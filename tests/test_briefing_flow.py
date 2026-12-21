@@ -285,7 +285,8 @@ FACTS = [
 
 
 def _md(body: str) -> str:
-    return "\n".join(f"## {s}\n" for s in REQUIRED_SECTIONS) + "\n" + body
+    """正文放在最前面，不落进最后的 Recommendations 章节。建议部分在 test_compare.py 里单独测。"""
+    return body + "\n\n" + "\n".join(f"## {s}\n" for s in REQUIRED_SECTIONS) + "Evidence is insufficient for a recommendation."
 
 
 def test_briefing_traced_numbers_pass():
@@ -326,7 +327,8 @@ def _brief() -> BriefingBrief:
     """真实 brief，关掉在售版本清单的要求：这里测的是返工和续跑，清单在 test_lineup.py 里单独测。"""
     b = BriefingBrief.load(BRIEF_PATH)
     for d in b.dimensions:
-        d.need_lineup = False
+        d.need_lineup, d.need_metrics = False, []
+    b.dimensions = b.dimensions[:4]  # 销量维度是后加的，这些测试只看原来4个
     return b
 
 
@@ -384,7 +386,7 @@ def test_flow_retries_only_failing_branch_and_drops_bad_facts(tmp_path, monkeypa
     assert all(br["final_ok"] for br in summary["branches"].values())
     assert summary["verified_facts"] == 4
     assert summary["briefing_rewrites"] == 1 and summary["briefing_ok"]
-    assert (paths.root / "briefing.md").read_text().endswith("Price is 10.99 [F1].")
+    assert (paths.root / "briefing.md").read_text().startswith("Price is 10.99 [F1].")
     assert json.loads((paths.root / "run_summary.json").read_text())["architecture"] == "v2-flow"
 
 

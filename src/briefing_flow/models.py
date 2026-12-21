@@ -10,7 +10,7 @@ import json
 from pathlib import Path
 from typing import Literal
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, field_validator
 
 
 class Dimension(BaseModel):
@@ -20,6 +20,7 @@ class Dimension(BaseModel):
     name: str
     questions: list[str] = Field(default_factory=list)
     site_hints: list[str] = Field(default_factory=list, description="优先检索的站点，如 dongchedi.com")
+    need_metrics: list[str] = Field(default_factory=list, description="要给代码做对比表的指标，见 compare.METRICS")
     need_lineup: bool = Field(default=False, description="这个维度要不要交每个车型的在售版本清单")
 
 
@@ -35,6 +36,7 @@ class BriefingBrief(BaseModel):
     output_language: Literal["en", "zh"] = "en"
     dimensions: list[Dimension]
     notes: str = ""
+    names_en: dict[str, str] = Field(default_factory=dict, description="车型的英文显示名，代码生成的表格用")
 
     @property
     def entities(self) -> list[str]:
@@ -71,7 +73,16 @@ class Fact(BaseModel):
     source_url: str = Field(description="具体页面的URL，必须是本次用 search_and_open 或 fetch_page 成功打开过的")
     quote: str = Field(description="页面原文摘录，逐字复制，30到200字")
     source_type: SourceType = "media"
-    kind: Literal["fact", "lineup"] = Field(default="fact", description="lineup 表示在售版本清单里的一条，attribute 是版本名，value 是指导价")
+    kind: Literal["fact", "lineup", "computed"] = Field(default="fact", description="lineup 表示在售版本清单里的一条，attribute 是版本名，value 是指导价。computed 只能由代码生成")
+    metric: str = Field(default="", description="给代码做对比表的指标名，见任务说明，其他事实留空")
+    needs_trade_in: bool = Field(default=False, description="限时价是否必须置换旧车才能享受")
+    label_en: str = Field(default="", description="版本名的英文短名，只有 lineup 需要")
+
+    @field_validator("metric", "label_en", "needs_trade_in", mode="before")
+    @classmethod
+    def _null_is_default(cls, v, info):
+        """研究员偶尔会把不适用的字段写成 null，不值得为这个作废整张表。"""
+        return ("" if info.field_name != "needs_trade_in" else False) if v is None else v
 
 
 class FactTable(BaseModel):

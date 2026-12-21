@@ -49,6 +49,7 @@ def test_lineup_is_per_vehicle_and_must_pass_quote_check(env):
 def test_branch_reworks_until_lineup_is_there(env):
     brief = BriefingBrief.load(BRIEF_PATH)
     dim = brief.dimensions[0]
+    dim.need_metrics = []  # 对比表指标在 test_compare.py 里测
     assert dim.need_lineup
     seen = []
 

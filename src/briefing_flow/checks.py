@@ -15,6 +15,7 @@ from urllib.parse import urlsplit
 
 from src.marketing_crew.citation_check import FAKE_DOMAINS
 
+from .compare import METRICS, MONTH_RE, read_number, version_key
 from .mcp_server import cache_key, normalize_url
 from .models import Fact, FactTable
 
@@ -215,11 +216,35 @@ def check_fact(fact: Fact, idx: int, entities: list[str], fetched: set[str], cac
     return issues
 
 
+def check_metric(fact: Fact, idx: int) -> list[Issue]:
+    """代码要拿来做表的事实，必须读得出唯一一个数字。"""
+    issues = []
+    if fact.kind == "computed":
+        issues.append(Issue("computed_by_model", SEVERE, "kind=computed 只能由代码生成", idx))
+    if fact.label_en and not numbers_in(fact.label_en) <= numbers_in(fact.attribute):
+        issues.append(Issue("bad_label", SEVERE, f"英文短名“{fact.label_en}”里有版本名没有的数字", idx))
+    if not fact.metric:
+        return issues
+    if fact.metric not in METRICS:
+        issues.append(Issue("bad_metric", SEVERE, f"没有 {fact.metric} 这个指标", idx))
+        return issues
+    m = METRICS[fact.metric]
+    if m.unit != "text" and read_number(fact) is None:
+        issues.append(Issue("bad_metric", SEVERE, f"{fact.metric} 的 value 必须只有一个带单位的数字，现在是“{fact.value}”", idx))
+    if fact.metric == "monthly_sales" and not MONTH_RE.match(fact.attribute.strip()):
+        issues.append(Issue("bad_metric", SEVERE, f"monthly_sales 的 attribute 只写月份，格式 2026-01，现在是“{fact.attribute}”", idx))
+    return issues
+
+
 def check_table(table: FactTable, entities: list[str], fetched: set[str], cache_dir: Path,
-                need_lineup: bool = False) -> TableCheck:
+                need_lineup: bool = False, need_metrics: list[str] | None = None) -> TableCheck:
     result = TableCheck(dimension=table.dimension)
     for i, fact in enumerate(table.facts):
-        issues = check_fact(fact, i, entities, fetched, cache_dir)
+        issues = check_fact(fact, i, entities, fetched, cache_dir) + check_metric(fact, i)
+        m = METRICS.get(fact.metric)
+        versions = {version_key(f.attribute) for f in table.facts if f.kind == "lineup" and f.entity == fact.entity}
+        if m and m.versioned and versions and version_key(fact.attribute) not in versions:
+            issues.append(Issue("unknown_version", SEVERE, f"版本名“{fact.attribute}”和在售版本清单里的对不上，要一字不差", i))
         result.issues.extend(issues)
         if any(x.severity == SEVERE for x in issues):
             result.failed_facts.append(i)
@@ -238,6 +263,16 @@ def check_table(table: FactTable, entities: list[str], fetched: set[str], cache_
             if ent not in listed and not any(ent in g and "在售版本" in g for g in table.gaps):
                 result.issues.append(Issue("missing_lineup", SEVERE,
                                            f"“{ent}”没有通过质检的在售版本清单（kind=lineup）。确实查不到就在 gaps 里写“{ent}：未找到在售版本清单”"))
+    have = {(table.facts[i].metric, table.facts[i].entity) for i in result.passed_facts}
+    for name in need_metrics or []:
+        m = METRICS[name]
+        if m.per_entity:
+            for ent in entities:
+                if (name, ent) not in have and not any(ent in g and m.label in g for g in table.gaps):
+                    result.issues.append(Issue("missing_metric", SEVERE,
+                                               f"“{ent}”缺 metric={name}（{m.label}）。确实查不到就在 gaps 里写“{ent}：未找到{m.label}”"))
+        elif not any(n == name for n, _ in have) and not any(m.label in g for g in table.gaps):
+            result.issues.append(Issue("missing_metric", SEVERE, f"缺 metric={name}（{m.label}）。确实查不到就在 gaps 里写“未找到{m.label}”"))
     return result
 
 
@@ -362,8 +397,35 @@ def omitted_versions(markdown: str, facts: list[Fact]) -> list[int]:
             and not (numbers_in(f.value) and numbers_in(f.value) <= seen_prices.get(f.entity, set()))]
 
 
-def check_briefing(markdown: str, facts: list[Fact], required_sections: list[str]) -> BriefingCheck:
-    """每个带数字的句子都要引用 [F编号]，数字要能在被引用的事实里找到。"""
+REC_HEADING = "Recommendations"
+REC_CONDITION = "Does not hold if"
+REC_NONE = "Evidence is insufficient for a recommendation"
+
+
+def check_recommendations(markdown: str, facts: list[Fact]) -> list[Issue]:
+    """建议不限条数，只查每条有没有依据、有没有写不成立的条件。建议好不好，代码判断不了。
+
+    一条都没有时，必须明说证据不足。"""
+    m = re.search(rf"(?ms)^##\s*{REC_HEADING}\s*$(.*?)(?=^##\s|\Z)", markdown)
+    body = m.group(1).strip() if m else ""
+    items = [x.strip() for x in re.split(r"(?m)^(?:[-*]|\d+[.)])\s+", body)[1:]]
+    if not items:
+        if REC_NONE.lower() in body.lower():
+            return []
+        return [Issue("rec_empty", SEVERE, f"Recommendations 里没有建议。证据不够就写“{REC_NONE}.”并说明缺什么")]
+    issues = []
+    for item in items:
+        if not any(1 <= int(r) <= len(facts) for r in _FACT_REF_RE.findall(item)):
+            issues.append(Issue("rec_no_evidence", SEVERE, f"这条建议没有引用事实：{item[:120]}"))
+        if REC_CONDITION.lower() not in item.lower():
+            issues.append(Issue("rec_no_condition", SEVERE, f"这条建议没有写“{REC_CONDITION}”：{item[:120]}"))
+    return issues
+
+
+def check_briefing(markdown: str, facts: list[Fact], required_sections: list[str], tables: str = "") -> BriefingCheck:
+    """每个带数字的句子都要引用 [F编号]，数字要能在被引用的事实里找到。
+
+    tables 是代码生成的表格，数字直接取自事实，不用再查；表里列出的版本算已经提到。"""
     result = BriefingCheck()
 
     if not facts:
@@ -378,13 +440,13 @@ def check_briefing(markdown: str, facts: list[Fact], required_sections: list[str
         if not (1 <= int(ref) <= len(facts)):
             result.issues.append(Issue("unknown_fact_ref", SEVERE, f"引用了不存在的 [F{ref}]"))
 
-    for n in omitted_versions(markdown, facts):
+    for n in omitted_versions(f"{markdown}\n{tables}", facts):
         f = facts[n - 1]
         result.issues.append(Issue("lineup_omitted", SEVERE,
                                    f"在售版本没有提到：{f.entity} {f.attribute}，{f.value} [F{n}]。写进价格部分，或者在 Data Gaps 里点名并引用"))
 
     cited = {int(r) for r in _FACT_REF_RE.findall(markdown)}
-    result.weak_refs = [n for n in sorted(cited) if 1 <= n <= len(facts) and weak_support(facts[n - 1])]
+    result.weak_refs = [n for n in sorted(cited) if 1 <= n <= len(facts) and facts[n - 1].kind != "computed" and weak_support(facts[n - 1])]
 
     for sent in split_sentences(markdown):
         if sent.lstrip().startswith("#"):

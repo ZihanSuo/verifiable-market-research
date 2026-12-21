@@ -29,7 +29,9 @@ import yaml
 from crewai.flow.flow import Flow, listen, start
 from pydantic import BaseModel, Field
 
-from .checks import SEVERE, TableCheck, check_briefing, check_table, load_fetched_urls, verified_facts
+from .checks import (REC_HEADING, SEVERE, TableCheck, check_briefing, check_recommendations, check_table,
+                     load_fetched_urls, verified_facts)
+from .compare import METRICS, build_comparison, computed_facts, insert_tables, metric_instructions
 from .models import BriefingBrief, Dimension, Fact, FactTable, PlannedDimension, ResearchPlan
 
 PKG_DIR = Path(__file__).resolve().parent
@@ -40,9 +42,9 @@ REQUIRED_SECTIONS = [
     "Price and Specs",
     "Technology",
     "Policy Context",
-    "Early Market Reaction",
-    "Implications for Volkswagen",
+    "Market Reaction and Sales",
     "Data Gaps",
+    REC_HEADING,
 ]
 
 
@@ -185,6 +187,8 @@ def make_researcher(models: dict[str, str], usage: Usage, paths: RunPaths) -> Re
         )
         if dim.need_lineup:
             msg += "\n\n" + read_prompt("lineup")
+        if dim.need_metrics:
+            msg += "\n\n" + metric_instructions(dim.need_metrics)
         if feedback:
             msg += f"\n\n上一版事实表没通过代码质检。只处理下面列出的问题，已通过的事实代码会保留：\n{feedback}"
         # 不用 response_format：带工具时 CrewAI 会另起一次模型调用把文字转成表格，那次调用看不到网页，
@@ -210,7 +214,7 @@ def make_synthesizer(models: dict[str, str], usage: Usage) -> Synthesizer:
         agent = Agent(role="Senior analyst, ICV Intelligence", goal="Write a fact-traceable management briefing",
                       backstory=read_prompt("synthesizer"), llm=_llm(models["synthesizer"]), verbose=False)
         fact_lines = "\n".join(
-            f"[F{i + 1}] {'LINEUP | ' if f.kind == 'lineup' else ''}{f.entity} | {f.attribute} | {f.value} | {f.source_type} | {f.source_url}\n      quote: {f.quote}"
+            f"[F{i + 1}] {'' if f.kind == 'fact' else f.kind.upper() + ' | '}{f.entity} | {f.attribute} | {f.value} | {f.source_type} | {f.source_url}\n      quote: {f.quote}"
             for i, f in enumerate(facts)
         )
         gap_lines = "\n".join(f"- {k}: {g}" for k, gs in gaps.items() for g in gs) or "（无）"
@@ -220,6 +224,9 @@ def make_synthesizer(models: dict[str, str], usage: Usage) -> Synthesizer:
             f"Audience: {brief.audience}\nContext: {brief.notes}\n\n"
             f"VERIFIED FACTS:\n{fact_lines}\n\nKNOWN GAPS:\n{gap_lines}"
         )
+        tables = build_comparison(brief, facts).text
+        if tables:
+            msg += f"\n\nTABLES that code will insert into the briefing (do not repeat them, interpret them):\n{tables}"
         if feedback:
             msg += f"\n\nYour previous draft failed the code check. Fix exactly these problems:\n{feedback}"
         out = _kickoff(agent, "synthesizer", usage, msg)
@@ -246,6 +253,8 @@ def validate_plan(brief: BriefingBrief, plan: ResearchPlan) -> ResearchPlan:
     for d in brief.dimensions:
         p = by_key[d.key]
         ents = [e for e in p.entities if e in allowed] or [brief.target]
+        if d.need_lineup or any(METRICS[m].per_entity for m in d.need_metrics):
+            ents = brief.entities  # 对比表要每款车都有，规划员不能漏
         cleaned.append(PlannedDimension(key=d.key, questions=p.questions or d.questions, entities=ents))
     return ResearchPlan(dimensions=cleaned)
 
@@ -317,7 +326,8 @@ def is_fatal(exc: Exception) -> bool:
     return any(code in repr(exc) for code in FATAL_API_ERRORS)
 
 
-def load_branch(paths: RunPaths, key: str, entities: list[str], need_lineup: bool = False) -> tuple[BranchResult, int] | None:
+def load_branch(paths: RunPaths, key: str, entities: list[str], need_lineup: bool = False,
+                need_metrics: list[str] | None = None) -> tuple[BranchResult, int] | None:
     """读出一个分支已落盘的最后一版事实表，用当前规则重新质检。返回（分支结果, 最后一轮编号）。
 
     不直接采信旧的 check 文件：质检规则可能在中断期间改过。"""
@@ -326,7 +336,8 @@ def load_branch(paths: RunPaths, key: str, entities: list[str], need_lineup: boo
         return None
     last = max(tries)
     table = FactTable.model_validate(paths.read_json(f"facts_{key}_try{last}.json"))
-    check = check_table(table, entities, load_fetched_urls(paths.audit, branch=key), paths.pages, need_lineup)
+    check = check_table(table, entities, load_fetched_urls(paths.audit, branch=key), paths.pages, need_lineup,
+                        need_metrics)
     attempts = paths.read_json(f"attempts_{key}.json")
     if attempts is None:  # 加断点续跑之前的运行没有这个文件，从质检文件里还原，耗时查不到
         attempts = []
@@ -349,7 +360,7 @@ def run_branch(brief: BriefingBrief, dim: Dimension, planned: PlannedDimension, 
     table = FactTable(dimension=dim.key)
     check = TableCheck(dimension=dim.key)
     first = 0
-    saved = load_branch(paths, dim.key, planned.entities, dim.need_lineup) if resume else None
+    saved = load_branch(paths, dim.key, planned.entities, dim.need_lineup, dim.need_metrics) if resume else None
     if saved:
         prev, last = saved
         if prev.check.ok:
@@ -371,7 +382,7 @@ def run_branch(brief: BriefingBrief, dim: Dimension, planned: PlannedDimension, 
         n_kept = len(kept)
         table = merge_kept(kept, new_table)
         fetched = load_fetched_urls(paths.audit, branch=dim.key)
-        check = check_table(table, planned.entities, fetched, paths.pages, dim.need_lineup)
+        check = check_table(table, planned.entities, fetched, paths.pages, dim.need_lineup, dim.need_metrics)
         attempts.append({
             "attempt": attempt, "seconds": round(time.time() - t0, 1), "n_facts": len(table.facts),
             "n_kept": n_kept, "n_passed": len(check.passed_facts), "n_severe": check.n_severe,
@@ -468,6 +479,8 @@ class BriefingFlow(Flow[BriefingState]):
             elif not br.check.ok:
                 gaps.append(f"{len(br.check.failed_facts)} facts dropped after failing code checks")
             self.state.gaps[br.key] = gaps
+        # 到手价由代码算好接在后面，编号不影响前面的事实
+        facts.extend(computed_facts(self.brief, facts))
         fact_dicts = [f.model_dump() for f in facts]
         self.state.facts = fact_dicts
         if self._resume and self.paths.read_json("verified_facts.json") != fact_dicts:
@@ -483,6 +496,7 @@ class BriefingFlow(Flow[BriefingState]):
         feedback = ""
         checks = []
         md = ""
+        comp = build_comparison(self.brief, facts)
         for attempt in range(rewrites + 1):
             draft = self.paths.root / f"briefing_try{attempt}.md"
             if self._resume and draft.exists():
@@ -490,11 +504,14 @@ class BriefingFlow(Flow[BriefingState]):
             else:
                 md = self.synthesizer(self.brief, facts, self.state.gaps, feedback)
                 draft.write_text(md, encoding="utf-8")
-            chk = check_briefing(md, facts, REQUIRED_SECTIONS)
+            chk = check_briefing(md, facts, REQUIRED_SECTIONS, comp.text)
+            chk.issues.extend(check_recommendations(md, facts))
             checks.append({"attempt": attempt, **chk.to_dict()})
             if chk.ok:
                 break
             feedback = chk.feedback()
+        md = insert_tables(md, comp)
+        self._comparison = comp
         self.state.briefing = md
         self.state.briefing_ok = checks[-1]["ok"]
         self.paths.write_json("briefing_checks.json", checks)
@@ -514,7 +531,9 @@ class BriefingFlow(Flow[BriefingState]):
             "branches": {b.key: {"attempts": b.attempts, "final_ok": b.ok,
                                  "facts_passed": len(b.check.passed_facts),
                                  "facts_failed": len(b.check.failed_facts)} for b in self._branches},
-            "verified_facts": len(self.state.facts),
+            "verified_facts": sum(f["kind"] != "computed" for f in self.state.facts),
+            "computed_facts": sum(f["kind"] == "computed" for f in self.state.facts),
+            "conflicts": self._comparison.conflicts or [],
             "gaps": dict(self.state.gaps),
             "briefing_rewrites": len(checks) - 1,
             "briefing_ok": last["ok"],
@@ -546,9 +565,9 @@ def resume_status(brief: BriefingBrief, paths: RunPaths, settings: dict) -> list
         return ["规划没做完，从头开始"]
     retries = int(settings.get("max_branch_retries", 2))
     lines = []
-    lineup = {d.key: d.need_lineup for d in brief.dimensions}
+    dims = {d.key: d for d in brief.dimensions}
     for p in validate_plan(brief, ResearchPlan.model_validate(plan)).dimensions:
-        saved = load_branch(paths, p.key, p.entities, lineup[p.key])
+        saved = load_branch(paths, p.key, p.entities, dims[p.key].need_lineup, dims[p.key].need_metrics)
         if saved is None:
             lines.append(f"{p.key}：没有落盘的事实表，重新调研")
             continue

@@ -6,7 +6,8 @@ Hard rules:
 3. Keep numbers in the same units as the facts (e.g. "RMB 40.00-50.00 (10k)").
 4. Manufacturer claims (order counts, "best in class") must be labelled as manufacturer claims.
 5. If a fact you would need is missing, say it is missing. Do not fill gaps from memory.
-6. Facts marked LINEUP list every version on sale. Give each vehicle's lowest list price across all of them, including versions the manufacturer leaves out of its launch announcement, and say what that version gives up. Every LINEUP version must be covered: put its price in Price and Specs, or name it in Data Gaps with its citation. Code checks this. Group versions in one table row or sentence to save space.
+6. Code inserts the comparison, price-paid, version and sales tables. You see them below the facts. Do not write tables of your own for those items and do not repeat their rows. Say what they mean: where the target car is ahead or behind, what a buyer actually pays, how a rival's sales are moving. If a table shows a conflict or "Not verified", do not guess the value.
+   Facts marked LINEUP are versions on sale. If a vehicle's cheapest version is discontinued stock or was left out of the launch announcement, say so. Facts marked COMPUTED were calculated by code and can be cited like any other fact. If no version table was inserted, cover every LINEUP version yourself.
 7. This is an outside analysis based on public information. Do not write as if you know Volkswagen's internal plans.
 
 Structure (use these exact section headings):
@@ -15,9 +16,12 @@ Structure (use these exact section headings):
 ## Price and Specs
 ## Technology
 ## Policy Context
-## Early Market Reaction
-## Implications for Volkswagen
-(Which VW models are exposed, where the target car is ahead or behind, 2 to 3 concrete options the team could consider, each tied to facts.)
+## Market Reaction and Sales
 ## Data Gaps
+## Recommendations
+(Bullet list, most important first. Write as many as the evidence supports and no more. There is no target number.
+Each bullet: the action in bold, then why, with citations, then "Does not hold if" and the condition that would make it wrong.
+Be specific to these cars: name the version, the price point, the date or the rival. Leave out advice that would fit any car, such as "monitor the market". Merge bullets that make the same point.
+If the evidence supports none, write "Evidence is insufficient for a recommendation." and say what is missing.)
 
-Style: plain business English, short sentences, no em dashes, no slogans, no rhetorical questions. Around 500 to 700 words.
+Style: plain business English, short sentences, no em dashes, no slogans, no rhetorical questions. Around 500 to 700 words, not counting the inserted tables.

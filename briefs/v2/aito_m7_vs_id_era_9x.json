@@ -3,7 +3,9 @@
   "target": "问界新M7",
   "launch_date": "2026-12-15",
   "competitors": [],
-  "vw_reference": ["上汽大众ID.ERA 9X"],
+  "vw_reference": [
+    "上汽大众ID.ERA 9X"
+  ],
   "audience": "Volkswagen Group China product strategy team (Group ICV Intelligence)",
   "output_language": "en",
   "notes": "研究者是没有内部资料的外部分析者，只用公开信息。“问界新M7”指2026年12月15日上市的2027款。M7在2026年内改过不止一次款，网上旧款资料很多，每条事实要写清是哪一款，旧款的价格和参数不能当成新款的。M7有增程和纯电两种动力，写参数时要写清是哪种。ID.ERA 9X 是上汽大众2026年4月上市的增程SUV，是大众体系内的直接对照。官方宣称（订单数、功能描述）要标明是厂商口径。",
@@ -15,9 +17,20 @@
       "questions": [
         "各车型的指导价、限时权益价或补贴后价格，各有几个配置版本",
         "车身尺寸、轴距、座位布局、电池容量与类型、纯电续航和综合续航、电机功率",
-        "各价位版本之间最大的配置差异"
+        "各价位版本之间最大的配置差异",
+        "各车型目前的限时价各有什么条件、何时到期，要不要置换旧车"
       ],
-      "site_hints": ["autohome.com.cn", "auto.sina.cn", "news.qq.com", "sohu.com"]
+      "site_hints": [
+        "autohome.com.cn",
+        "auto.sina.cn",
+        "news.qq.com",
+        "sohu.com"
+      ],
+      "need_metrics": [
+        "offer_price",
+        "range_ev",
+        "nav_from"
+      ]
     },
     {
       "key": "tech_roadmap",
@@ -27,17 +40,36 @@
         "电子电气架构、整车平台、高压平台和增程技术",
         "座舱系统、座舱芯片和OTA能力"
       ],
-      "site_hints": ["cnevpost.com", "autohome.com.cn", "news.qq.com", "svw-volkswagen.com"]
+      "site_hints": [
+        "cnevpost.com",
+        "autohome.com.cn",
+        "news.qq.com",
+        "svw-volkswagen.com"
+      ]
     },
     {
       "key": "policy",
       "name": "政策与补贴环境",
       "questions": [
-        "2026年底到2027年新能源车购置税政策的变化，对增程车型有没有额外的技术门槛",
-        "以旧换新、置换补贴等全国或地方政策对这两款车的影响",
-        "厂商自己的限时权益何时到期"
+        "2026年和2027年新能源乘用车购置税怎么减，减税上限是多少，插混车型有没有额外门槛",
+        "车辆购置税的税率、计税价格怎么算（含不含增值税），乘用车适用的增值税税率是多少",
+        "2026年全国置换更新和报废更新补贴的比例、上限和截止时间，两者能不能叠加，2027年有没有官方延续消息",
+        "厂商自己的限时补贴何时到期"
       ],
-      "site_hints": ["gov.cn", "mof.gov.cn", "mofcom.gov.cn", "miit.gov.cn"]
+      "site_hints": [
+        "gov.cn",
+        "chinatax.gov.cn",
+        "mofcom.gov.cn",
+        "miit.gov.cn"
+      ],
+      "need_metrics": [
+        "vat_rate",
+        "tax_rate",
+        "tax_relief",
+        "relief_cap",
+        "subsidy_rate",
+        "subsidy_cap"
+      ]
     },
     {
       "key": "sentiment",
@@ -47,7 +79,34 @@
         "价格是否被认为有竞争力",
         "有没有集中出现的质疑（改款频率、老车主反应、智驾、质量、品牌）"
       ],
-      "site_hints": ["autohome.com.cn", "weibo.com", "auto.sina.cn", "sohu.com"]
+      "site_hints": [
+        "autohome.com.cn",
+        "weibo.com",
+        "auto.sina.cn",
+        "sohu.com"
+      ]
+    },
+    {
+      "key": "sales",
+      "name": "销量走势与市场位置",
+      "questions": [
+        "各车型最近6个月每个月的销量或上险量是多少，来源口径是什么，包含哪些年款",
+        "同品牌有没有新车型分走销量，品牌整体在涨还是在跌",
+        "目标车型的预订、大定或交付数据，厂商怎么定义这个数字"
+      ],
+      "site_hints": [
+        "gasgoo.com",
+        "autohome.com.cn",
+        "cnevpost.com",
+        "cpcaauto.com"
+      ],
+      "need_metrics": [
+        "monthly_sales"
+      ]
     }
-  ]
+  ],
+  "names_en": {
+    "问界新M7": "AITO New M7",
+    "上汽大众ID.ERA 9X": "ID.ERA 9X"
+  }
 }

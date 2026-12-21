@@ -63,6 +63,8 @@ def main() -> None:
         print(f"\n{why}可以接着跑：\nPYTHONPATH=. python -m src.briefing_flow.main --brief {args.brief} --resume {run_dir}")
         raise
     print(json.dumps(summary, ensure_ascii=False, indent=2))
+    from .export import export_run
+    print("Word：", export_run(run_dir, f"{brief.names_en.get(brief.target, brief.target)}: launch briefing"))
 
 
 if __name__ == "__main__":

@@ -13,6 +13,7 @@ import json
 from pathlib import Path
 
 from src.briefing_flow.checks import numbers_in
+from src.briefing_flow.compare import purchase_tax, subsidy
 from src.briefing_flow.models import Fact
 
 
@@ -26,15 +27,6 @@ def sourced(item: dict, facts: list[Fact]) -> float:
     elif not numbers_in(str(item["value"])) <= numbers_in(text):
         raise ValueError(f"{item['value']} 不在 F{item['fact']} 里：{fact.value}")
     return float(item["value"])
-
-
-def purchase_tax(price: float, vat: float, rate: float, relief_share: float, relief_cap: float) -> float:
-    full = price / (1 + vat) * rate
-    return full - min(full * relief_share, relief_cap)
-
-
-def subsidy(price: float, share: float, cap: float) -> float:
-    return min(price * share, cap)
 
 
 def compute(spec: dict, facts: list[Fact]) -> list[dict]:

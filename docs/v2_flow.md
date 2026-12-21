@@ -47,6 +47,8 @@ v1 是完全 sequential 的：可行性、补证、开拓、竞品一个接一�
 | empty_value | 严重 | 值是空的，或者写的是“N/A”“不明”“暂无相关信息” |
 | title_as_evidence | 严重 | 摘录只是网页标题，而且标题里没有“值”的意思 |
 | missing_lineup | 严重 | 维度要求在售版本清单，某个车型没交，也没在 gaps 里说明 |
+| missing_metric | 严重 | 对比表要用的指标没交，也没在 gaps 里说明 |
+| bad_metric / unknown_version / bad_label | 严重 | 指标读不出唯一一个数字，版本名和在售清单对不上，英文短名里多了数字 |
 | homepage_as_evidence | 提醒 | 首页当证据 |
 | weak_support | 提醒 | 摘录可能撑不起“值”：有摘录里没有的英文术语，或字面几乎不重合。会误报，不作废事实 |
 
@@ -78,6 +80,21 @@ PYTHONPATH=. python -m pytest tests/ -q
 ```
 
 每次运行的产物在 `outputs_v2/<case>/<时间>_<profile>/`：规划、每个分支每一轮的事实表和质检结果、MCP 审计日志、简报各版本、`run_summary.json`（耗时、返工次数、通过和作废的事实数、数字溯源率、各角色 token 用量）。
+
+## 核心对比和建议
+
+全程不需要人参与。`compare.py` 用打了 `metric` 标记的事实生成四张表，直接插进简报，模型改不了表里的数字：
+
+- 核心对比：指导价、限时价、CLTC纯电续航、领航辅助起配版本
+- 到手价：开票价 + 购置税 - 全国置换补贴。税率、减免和补贴都来自查到的政策，缺一项就整张表不算。结果记成 `kind=computed` 的事实，可以被引用
+- 全部在售版本
+- 月销量，最多最近8个月
+
+同一项有互相冲突的数字时不挑一个用，在表后标出来，也记进 `run_summary.json` 的 `conflicts`。
+
+结尾的 Recommendations 不限条数。每条要有引用，并写明什么情况下不成立（`rec_no_evidence`、`rec_no_condition`）。证据撑不起任何建议时，写明证据不足也算合格。建议好不好，代码判断不了。
+
+跑完自动导出 `briefing.docx`。旧的运行目录也可以单独导出：`python -m src.briefing_flow.export <run目录> --title "..."`。
 
 ## 断点续跑
 
