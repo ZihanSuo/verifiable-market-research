@@ -104,6 +104,8 @@ def report(run: Path, prices: dict) -> float | None:
     print(f"简报 ok={s['briefing_ok']} 数字{s['numbers_traced']}/{s['numbers_in_briefing']} 重写{s['briefing_rewrites']} "
           f"耗时{s['seconds']}s token={tokens} 花费${cost:.4f}"
           + ("" if s.get("usage_complete", True) else "（只含续跑部分，中断前的用量没有记录）"))
+    if s.get("weak_refs"):
+        print("终稿引用了、摘录可能撑不起来的事实，要人看", [f"F{n}" for n in s["weak_refs"]])
     tools = Counter((r["tool"], r["ok"]) for r in read_audit(run))
     print("工具调用", {f"{t}{'' if ok else '失败'}": n for (t, ok), n in sorted(tools.items())})
     return cost

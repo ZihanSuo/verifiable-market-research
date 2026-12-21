@@ -518,6 +518,7 @@ class BriefingFlow(Flow[BriefingState]):
             "briefing_ok": last["ok"],
             "numbers_in_briefing": last["n_numbers"],
             "numbers_traced": last["n_traced"],
+            "weak_refs": last["weak_refs"],
             "usage": self.usage.by_role,
         }
         self.state.summary = summary

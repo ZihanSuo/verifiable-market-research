@@ -44,9 +44,12 @@ v1 是完全 sequential 的：可行性、补证、开拓、竞品一个接一�
 | value_not_in_quote | 严重 | 值里的数字不在摘录里 |
 | entity_out_of_scope | 严重 | 车型不在本维度范围 |
 | uncovered_entity | 严重 | 某个车型既没有事实，也没在 gaps 里说明 |
+| empty_value | 严重 | 值是空的，或者写的是“N/A”“不明”“暂无相关信息” |
+| title_as_evidence | 严重 | 摘录只是网页标题，而且标题里没有“值”的意思 |
 | homepage_as_evidence | 提醒 | 首页当证据 |
+| weak_support | 提醒 | 摘录可能撑不起“值”：有摘录里没有的英文术语，或字面几乎不重合。会误报，不作废事实 |
 
-简报（`checks.check_briefing`）：带数字的句子必须引用事实；数字要在被引用事实里找到（“10.99万”和“109,900”视为同一个数）；显式算式 `a - b = c` 会被重算；型号里的数字（L5、M03、5S）不算；事实里的“n万”写成 n thousand 会报 `wrong_unit`；一条通过的事实都没有时报 `no_verified_facts`。
+简报（`checks.check_briefing`）：带数字的句子必须引用事实；数字要在被引用事实里找到（“10.99万”和“109,900”视为同一个数）；显式算式 `a - b = c` 会被重算；型号里的数字（L5、M03、5S）不算；事实里的“n万”写成 n thousand 会报 `wrong_unit`；一条通过的事实都没有时报 `no_verified_facts`。终稿引用了 `weak_support` 的事实时不算不合格，编号记在 `run_summary.json` 的 `weak_refs` 里，交付前要人看。
 
 ## 模型
 

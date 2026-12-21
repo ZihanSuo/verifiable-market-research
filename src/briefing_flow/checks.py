@@ -114,6 +114,52 @@ def numbers_in(text: str) -> set[str]:
     return out
 
 
+# ---------------------------------------------------------------- 摘录撑不撑得起“值”
+
+# 这些值等于没说。写在 value 里会被当成事实用掉，应该写进 gaps
+_EMPTY_VALUE_RE = re.compile(
+    r"n/?a|null|none|无|不明|不详|未知|-+|(?:未找到|未查到|查不到).*|(?:暂无|没有|尚无)(?:相关|具体|公开)*(?:信息|数据|资料)",
+    re.IGNORECASE)
+_TERM_RE = re.compile(r"[A-Za-z][A-Za-z0-9.\-]*[A-Za-z0-9]")
+_UNIT_TERMS = {"mm", "cm", "km", "kw", "kwh", "ps", "nm", "tops", "dmips", "rmb"}
+# 0.1 和 0.3 是用 2026-12-21 的17次运行（913条事实）看着数据定的，见 docs/v2_changelog.md
+WEAK_OVERLAP = 0.1
+TITLE_OVERLAP = 0.3
+
+
+def is_empty_value(value: str) -> bool:
+    v = value.strip().strip("。.")
+    return not v or _EMPTY_VALUE_RE.fullmatch(v) is not None
+
+
+def _bigrams(text: str) -> set[str]:
+    t = re.sub(r"\W", "", squash(text)).lower()
+    return {t[i:i + 2] for i in range(len(t) - 1)}
+
+
+def overlap(value: str, quote: str) -> float:
+    """“值”里相邻两字的组合，有多大比例在摘录里出现过。改写会拉低它，所以不能单独当裁判。"""
+    v = _bigrams(value)
+    return len(v & _bigrams(quote)) / len(v) if v else 1.0
+
+
+def is_page_title(quote: str, page: str) -> bool:
+    title = squash((page.split("\n") + ["", ""])[1])
+    q = core_quote(quote)
+    return len(title) >= 8 and (q in title or (title in q and len(q) < len(title) * 1.3))
+
+
+def weak_support(fact: Fact) -> str | None:
+    """摘录可能撑不起“值”的理由，没问题返回 None。会误报，只用来提醒人去看，不用来作废。"""
+    known = squash(f"{fact.quote} {fact.entity}").lower()
+    terms = sorted({t for t in _TERM_RE.findall(fact.value) if t.lower() not in known and t.lower() not in _UNIT_TERMS})
+    if terms:
+        return f"值里的 {terms} 在摘录里没有出现"
+    if overlap(fact.value, fact.quote) < WEAK_OVERLAP:
+        return "值和摘录几乎没有相同的字"
+    return None
+
+
 def _path_depth(url: str) -> int:
     return len([p for p in urlsplit(url).path.split("/") if p])
 
@@ -150,6 +196,13 @@ def check_fact(fact: Fact, idx: int, entities: list[str], fetched: set[str], cac
             issues.append(Issue("quote_too_short", SEVERE, "摘录太短，无法核对", idx))
         elif page is None or quote not in squash(page):
             issues.append(Issue("quote_not_found", SEVERE, "摘录在抓到的页面原文里找不到，必须逐字复制", idx))
+        elif is_page_title(fact.quote, page) and overlap(fact.value, fact.quote) < TITLE_OVERLAP:
+            issues.append(Issue("title_as_evidence", SEVERE, "摘录只是网页标题，标题里没有这个意思，要引用正文里的原句", idx))
+
+    if is_empty_value(fact.value):
+        issues.append(Issue("empty_value", SEVERE, "值是空的或者等于没查到，应该写进 gaps", idx))
+    elif reason := weak_support(fact):
+        issues.append(Issue("weak_support", WARN, reason, idx))
 
     value_nums = numbers_in(fact.value)
     missing = value_nums - numbers_in(fact.quote)
@@ -204,6 +257,7 @@ class BriefingCheck:
     issues: list[Issue] = field(default_factory=list)
     n_numbers: int = 0
     n_traced: int = 0
+    weak_refs: list[int] = field(default_factory=list)  # 终稿引用了、但摘录可能撑不起来的 F 编号，要人看
 
     @property
     def ok(self) -> bool:
@@ -298,6 +352,9 @@ def check_briefing(markdown: str, facts: list[Fact], required_sections: list[str
     for ref in set(_FACT_REF_RE.findall(markdown)):
         if not (1 <= int(ref) <= len(facts)):
             result.issues.append(Issue("unknown_fact_ref", SEVERE, f"引用了不存在的 [F{ref}]"))
+
+    cited = {int(r) for r in _FACT_REF_RE.findall(markdown)}
+    result.weak_refs = [n for n in sorted(cited) if 1 <= n <= len(facts) and weak_support(facts[n - 1])]
 
     for sent in split_sentences(markdown):
         if sent.lstrip().startswith("#"):
