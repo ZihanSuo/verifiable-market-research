@@ -114,9 +114,25 @@ def html_to_text(html: str) -> tuple[str, str]:
 # ---------------------------------------------------------------- 工具实现
 
 
-# 这些状态码是站点明确拒绝自动访问。被拒一次后，本进程不再请求这个站点，换别的来源。
+# 这些状态码是站点明确拒绝自动访问。被拒一次后，本次运行不再请求这个站点，换别的来源。
 BLOCK_STATUSES = {401, 403, 429, 567}
-_blocked_hosts: dict[str, int] = {}
+
+
+def blocked_status(host: str) -> int | None:
+    """从审计日志里查这个站点有没有拒绝过。CrewAI 每次调用工具都新起一个进程，记在内存里没用。"""
+    path = audit_log_path()
+    if not path.exists():
+        return None
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if '"fetch_page"' not in line or host not in line:
+            continue
+        try:
+            rec = json.loads(line)
+        except json.JSONDecodeError:
+            continue
+        if rec.get("status") in BLOCK_STATUSES and urlsplit(rec.get("url", "")).netloc == host:
+            return rec["status"]
+    return None
 
 
 def _serper(query: str, site: str, num: int) -> list[dict]:
@@ -149,13 +165,13 @@ def _serper(query: str, site: str, num: int) -> list[dict]:
     return usable
 
 
-def web_search(query: str, site: str = "", num: int = 8) -> str:
+def web_search(query: str, site: str | None = "", num: int | None = 8) -> str:
     """只搜索，不打开网页。site 可选，例如 dongchedi.com、gov.cn。只返回标题和链接。
 
     标题不能当证据。要引用某个页面，必须先用 fetch_page 打开它。一般情况请直接用 search_and_open。
     """
     try:
-        items = _serper(query, site, num)
+        items = _serper(query, site or "", num or 8)
     except RuntimeError as exc:
         return f"ERROR: {exc}"
     return "\n\n".join(f"[{i + 1}] {it.get('title', '')}\n{it.get('link', '')}" for i, it in enumerate(items)) or "（无结果）"
@@ -174,19 +190,19 @@ def matching_lines(text: str, keywords: list[str], limit: int = 1500) -> str:
     return "\n".join(lines[i][:600] for i in sorted(picked))
 
 
-def search_and_open(query: str, keywords: str, site: str = "", pages: int = 3) -> str:
+def search_and_open(query: str, keywords: str, site: str | None = "", pages: int | None = 3) -> str:
     """搜索并真正打开前几个结果，返回每个页面里含关键词的原文。首选工具。
 
     query 写车型名加要查的内容。keywords 用空格分隔，写希望在正文里出现的词，例如“指导价 万元 续航”。
     返回的每一行都是页面原文，可以直接逐字复制当 quote，source_url 用该段上方的 URL。
     """
     try:
-        items = _serper(query, site, 10)
+        items = _serper(query, site or "", 10)
     except RuntimeError as exc:
         return f"ERROR: {exc}"
     words = [w for w in re.split(r"[\s,，、;；]+", keywords) if w]
     out, failed = [], []
-    pages = max(1, min(pages, 5))
+    pages = max(1, min(pages or 3, 5))
     for it in items:
         if len(out) >= pages or len(failed) >= pages + 2:
             break
@@ -204,18 +220,18 @@ def search_and_open(query: str, keywords: str, site: str = "", pages: int = 3) -
     return text
 
 
-def fetch_page(url: str, max_chars: int = MAX_RETURN_CHARS) -> str:
+def fetch_page(url: str, max_chars: int | None = MAX_RETURN_CHARS) -> str:
     """打开一个网页并返回正文文本。只有用这个工具成功打开过的页面，才能在事实表里引用。"""
+    # 严格模式的工具 schema 会把可选参数传成 null
+    max_chars = max_chars or MAX_RETURN_CHARS
     norm = normalize_url(url)
     host = urlsplit(norm).netloc
-    if host in _blocked_hosts:
-        write_audit({"tool": "fetch_page", "url": norm, "ok": False, "skipped": True, "error": f"host blocked earlier ({_blocked_hosts[host]})"})
+    if blocked := blocked_status(host):
+        write_audit({"tool": "fetch_page", "url": norm, "ok": False, "skipped": True, "error": f"host blocked earlier ({blocked})"})
         return f"ERROR: {host} 拒绝自动访问，不再请求，换一个来源"
     try:
         resp = httpx.get(url, headers={"User-Agent": USER_AGENT}, timeout=25, follow_redirects=True)
         status = resp.status_code
-        if status in BLOCK_STATUSES:
-            _blocked_hosts[host] = status
         if status >= 400:
             write_audit({"tool": "fetch_page", "url": norm, "ok": False, "status": status})
             return f"ERROR: HTTP {status}，这个页面不能引用"
@@ -238,8 +254,9 @@ def fetch_page(url: str, max_chars: int = MAX_RETURN_CHARS) -> str:
     return f"URL: {norm}\n标题: {title}\n\n{body}{more}"
 
 
-def find_in_page(url: str, keyword: str, window: int = 150) -> str:
+def find_in_page(url: str, keyword: str, window: int | None = 150) -> str:
     """在已经用 fetch_page 打开过的页面里查找关键词，返回上下文原文，方便逐字摘录。"""
+    window = window or 150
     path = page_cache_dir() / f"{cache_key(url)}.txt"
     if not path.exists():
         write_audit({"tool": "find_in_page", "url": normalize_url(url), "keyword": keyword, "ok": False, "error": "not fetched"})

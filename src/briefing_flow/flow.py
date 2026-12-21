@@ -112,10 +112,10 @@ Synthesizer = Callable[[BriefingBrief, list[Fact], dict[str, list[str]], str], s
 
 
 def _llm(model: str):
-    from crewai import LLM
+    from .crewai_glue import build_llm
 
     # 不设 temperature：推理模型（o 系列、GPT-6 Astra）不接受这个参数
-    return LLM(model=model)
+    return build_llm(model, load_settings().get("llm_options", {}).get(model, {}))
 
 
 def make_planner(models: dict[str, str], usage: Usage) -> Planner:
@@ -140,6 +140,8 @@ def make_researcher(models: dict[str, str], usage: Usage, paths: RunPaths) -> Re
         from crewai import Agent
         from crewai.mcp import MCPServerStdio
 
+        from .crewai_glue import restore_tool_names
+
         # 每个分支起自己的 MCP server 进程，审计日志里按 BRIEFING_BRANCH 区分
         server = MCPServerStdio(
             command=sys.executable,
@@ -154,7 +156,8 @@ def make_researcher(models: dict[str, str], usage: Usage, paths: RunPaths) -> Re
         )
         agent = Agent(role=f"研究员：{dim.name}", goal="交一张每条都能被代码核对的事实表",
                       backstory=read_prompt("researcher"), llm=_llm(models["researcher"]),
-                      mcps=[server], max_iter=25, verbose=False)
+                      max_iter=25, verbose=False)
+        agent.tools = restore_tool_names(agent.get_mcp_tools([server]))
         msg = (
             f"维度：{dim.name}（key={dim.key}）\n车型范围：{planned.entities}\n"
             f"优先站点：{dim.site_hints}\n背景：{brief.notes}\n\n要回答的问题：\n"
@@ -224,6 +227,11 @@ class BranchResult:
     table: FactTable
     check: TableCheck
     attempts: list[dict]
+
+    @property
+    def ok(self) -> bool:
+        """每一轮都报错、从来没做过质检的分支不算通过（空的 TableCheck 没有问题，但那不等于合格）。"""
+        return self.check.ok and any("error" not in a for a in self.attempts)
 
 
 def _fact_key(f: Fact) -> tuple[str, str, str, str]:
@@ -349,7 +357,9 @@ class BriefingFlow(Flow[BriefingState]):
         for br in self._branches:
             facts.extend(verified_facts(br.table, br.check))
             gaps = list(br.table.gaps)
-            if not br.check.ok:
+            if all("error" in a for a in br.attempts):
+                gaps.append("research branch failed to run, nothing was checked")
+            elif not br.check.ok:
                 gaps.append(f"{len(br.check.failed_facts)} facts dropped after failing code checks")
             self.state.gaps[br.key] = gaps
         fact_dicts = [f.model_dump() for f in facts]
@@ -385,7 +395,7 @@ class BriefingFlow(Flow[BriefingState]):
             "architecture": "v2-flow",
             "models": self.models,
             "seconds": round(time.time() - self._t0, 1),
-            "branches": {b.key: {"attempts": b.attempts, "final_ok": b.check.ok,
+            "branches": {b.key: {"attempts": b.attempts, "final_ok": b.ok,
                                  "facts_passed": len(b.check.passed_facts),
                                  "facts_failed": len(b.check.failed_facts)} for b in self._branches},
             "verified_facts": len(self.state.facts),

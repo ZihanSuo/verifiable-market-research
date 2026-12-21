@@ -253,6 +253,10 @@ def check_briefing(markdown: str, facts: list[Fact], required_sections: list[str
     """每个带数字的句子都要引用 [F编号]，数字要能在被引用的事实里找到。"""
     result = BriefingCheck()
 
+    if not facts:
+        # 没有事实时，简报里没有数字，数字溯源会全部“通过”，但这份简报没有内容可信
+        result.issues.append(Issue("no_verified_facts", SEVERE, "没有任何通过质检的事实，简报不能算合格"))
+
     for sec in required_sections:
         if sec.lower() not in markdown.lower():
             result.issues.append(Issue("missing_section", SEVERE, f"缺少必需章节“{sec}”"))

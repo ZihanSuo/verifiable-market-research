@@ -102,7 +102,6 @@ def _fake_serper(monkeypatch, links):
         def json(self): return {"organic": [{"title": f"标题{i}", "link": u, "snippet": "摘要里的假数字8.88万"} for i, u in enumerate(links)]}
 
     monkeypatch.setattr(mcp_server.httpx, "post", lambda *a, **kw: R())
-    monkeypatch.setattr(mcp_server, "_blocked_hosts", {})
 
 
 def test_web_search_hides_snippets_and_drops_google_redirects(run_env, monkeypatch):
@@ -127,11 +126,63 @@ def test_search_and_open_failed_page_is_not_citable(run_env, monkeypatch):
 
 def test_blocked_host_is_not_hit_again(run_env, monkeypatch):
     calls = []
-    monkeypatch.setattr(mcp_server, "_blocked_hosts", {})
     monkeypatch.setattr(mcp_server.httpx, "get", lambda url, **kw: calls.append(url) or _Resp("denied", 567))
     assert mcp_server.fetch_page(URL).startswith("ERROR")
     assert mcp_server.fetch_page(URL + "?p=2").startswith("ERROR")
     assert len(calls) == 1 and load_fetched_urls(run_env / "audit.jsonl") == set()
+
+
+def test_tools_accept_null_for_optional_args(run_env, monkeypatch):
+    _fake_serper(monkeypatch, [URL])
+    assert QUOTE in mcp_server.search_and_open("q", "售价", site=None, pages=None)
+    assert URL in mcp_server.web_search("q", site=None, num=None)
+    assert "192线" in mcp_server.find_in_page(URL, "激光雷达", window=None)
+    assert QUOTE in mcp_server.fetch_page(URL, max_chars=None)
+
+
+# ---------------------------------------------------------------- CrewAI 衔接
+
+
+def test_mcp_tool_names_are_what_the_prompt_says():
+    from crewai import Agent
+    from crewai.mcp import MCPServerStdio
+
+    from src.briefing_flow.crewai_glue import restore_tool_names
+    from src.briefing_flow.flow import read_prompt
+
+    import os
+    server = MCPServerStdio(command=sys.executable, args=["-m", "src.briefing_flow.mcp_server"],
+                            env={**os.environ, "PYTHONPATH": str(REPO)})
+    agent = Agent(role="r", goal="g", backstory="b", llm="gpt-4o-mini")
+    names = {t.name for t in restore_tool_names(agent.get_mcp_tools([server]))}
+    assert names == {"fetch_page", "find_in_page", "search_and_open", "web_search"}
+    assert all(n in read_prompt("researcher") for n in names - {"web_search"})
+
+
+def test_responses_llm_round_trips_tool_calls():
+    from types import SimpleNamespace as NS
+
+    from crewai.utilities.agent_utils import extract_tool_call_info, is_tool_call_list
+
+    from src.briefing_flow.crewai_glue import ResponsesLLM
+
+    llm = ResponsesLLM(model="gpt-6.1-terra", api="responses", api_key="test")
+    resp = NS(output=[NS(type="reasoning"), NS(type="function_call", call_id="c1", name="fetch_page", arguments='{"url": "u"}')])
+    calls = llm._extract_function_calls_from_response(resp)
+    assert is_tool_call_list(calls)
+    assert extract_tool_call_info(calls[0]) == ("c1", "fetch_page", '{"url": "u"}')
+
+    params = llm._prepare_responses_params([
+        {"role": "system", "content": "s"}, {"role": "user", "content": "q"},
+        {"role": "assistant", "content": None, "tool_calls": [{"id": "c1", "type": "function", **{"function": calls[0]["function"]}}]},
+        {"role": "tool", "tool_call_id": "c1", "name": "fetch_page", "content": "正文"},
+    ])
+    assert params["instructions"] == "s"
+    assert params["input"] == [
+        {"role": "user", "content": "q"},
+        {"type": "function_call", "call_id": "c1", "name": "fetch_page", "arguments": '{"url": "u"}'},
+        {"type": "function_call_output", "call_id": "c1", "output": "正文"},
+    ]
 
 
 # ---------------------------------------------------------------- 事实表质检
@@ -380,3 +431,22 @@ def test_kept_facts_survive_when_later_round_is_worse(run_env):
     res = run_branch(b, dim, planned, researcher, RunPaths(run_env), max_retries=1)
     assert not res.check.ok  # 没覆盖秦PLUS，还是不合格，标准没变
     assert len(res.check.passed_facts) == 1 and len(res.check.failed_facts) == 1
+
+
+def test_all_branches_crashing_is_not_reported_as_ok(tmp_path):
+    """2026-12-21 tiered 首跑：4个研究员全部因接口报错没跑起来，0条事实，run_summary 却写着 ok。"""
+    b = _brief()
+
+    def planner(brief):
+        return ResearchPlan(dimensions=[PlannedDimension(key=d.key, questions=["q"], entities=brief.entities) for d in brief.dimensions])
+
+    def researcher(brief, dim, planned, feedback):
+        raise RuntimeError("400 Bad Request")
+
+    flow = BriefingFlow(b, tmp_path / "run", planner=planner, researcher=researcher,
+                        synthesizer=lambda *a: _md("Nothing is known."),
+                        settings={"max_branch_retries": 1, "max_briefing_rewrites": 0, "max_parallel": 2})
+    summary = flow.kickoff()
+    assert not any(br["final_ok"] for br in summary["branches"].values())
+    assert not summary["briefing_ok"]
+    assert "failed to run" in summary["gaps"]["policy"][0]

@@ -20,6 +20,12 @@ profiles:
 
 default_profile: tiered
 
+# 单个模型的额外调用参数，原样传给 crewai.LLM。
+# gpt-6 系列在 chat/completions 接口里不能同时用工具和推理，必须走 responses 接口（2026-12-21 实测报400）。
+llm_options:
+  gpt-6.3-astra: {api: responses}
+  gpt-6.1-terra: {api: responses}
+
 # 每个分支质检没过时最多返工几轮
 max_branch_retries: 2
 # 简报终检没过时最多重写几次
