@@ -1,0 +1,61 @@
+[
+  {
+    "attempt": 0,
+    "issues": [
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：**The strongest competitive pressure is at the entry level.** The 2027 AITO New M7, launched on December 15, 2026, bring",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：The six-seat M7 EREV Max and ID.ERA 9X Pro have identical MSRPs: 30.98 − 30.98 = 0 (RMB 10k).",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：**Electrification and chassis.** Both new M7 powertrains reportedly use an 800V platform and standard dual-chamber close",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：**Assisted driving.** AITO's manufacturer-described ADS 5.0 package reportedly gives Max roof-mounted and rear LiDAR, wh",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：Eligible NEVs purchased between January 1, 2026 and December 31, 2027 receive a purchase-tax reduction of half, capped a",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：AITO claims launch benefits worth up to RMB 32,000 through January 31, 2027, primarily options and equipment upgrades ra",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：An early reviewer favored the M7 EREV Max five-seater for retaining core technology below RMB 30 (10k).",
+        "fact_index": null
+      }
+    ],
+    "n_numbers": 47,
+    "n_traced": 36,
+    "weak_refs": [],
+    "ok": false
+  },
+  {
+    "attempt": 1,
+    "issues": [],
+    "n_numbers": 45,
+    "n_traced": 45,
+    "weak_refs": [],
+    "ok": true
+  }
+]

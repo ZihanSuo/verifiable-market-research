@@ -1,0 +1,193 @@
+{
+  "dimension": "tech_roadmap",
+  "facts": [
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款增程及纯电智驾系统",
+      "value": "12月上市款搭载华为乾崑智驾ADS 5。",
+      "source_url": "https://www.autohome.com.cn/news/202612/1319044.html",
+      "quote": "外观方面，新款问界M7(参数|询价)基本沿用了在售车型的设计语言，主要针对细节部分进行了调整，其中最显著的变化是Ultra版车型将会搭载四激光雷达方案，包括896线双光路图像级激光雷达和高精度固态激光雷达。同时，升级华为乾崑智驾ADS 5，具备面向L3级自动驾驶的全域冗余架构。功能方面还新增手势泊出，极窄车位也能轻松驶出。",
+      "source_type": "media"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款增程及纯电各配置激光雷达",
+      "value": "汽车之家12月17日报道，Max配2颗激光雷达，Ultra配4颗；报道将该分级用于增程和纯电车型。",
+      "source_url": "https://www.autohome.com.cn/advice/202612/1319079.html",
+      "quote": "辅助驾驶：全系华为乾崑ADS 5.0。Max版标配1颗896线激光雷达加1颗后向高精度固态激光雷达；Ultra版在这个基础上再加2颗侧向固态激光雷达，构成四激光雷达方案，并按L3级自动驾驶架构设计。高速与城区领航辅助、全场景智能泊车、全维防碰撞5.0，全系都能用。",
+      "source_type": "media"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款Ultra传感器配置",
+      "value": "12月上市款Ultra版报道为4颗激光雷达、全车38个传感器。",
+      "source_url": "https://finance.sina.com.cn/wm/2026-12-16/doc-inkeieyu7985533.shtml",
+      "quote": "L2和L3的本质差别在于单点故障后的接管逻辑。L2级系统遇到传感器黑屏、供电波动或制动模块异常，默认由驾驶员立刻接管；L3级强标则要求车辆在单一硬件失效时，依靠自身冗余执行最小风险策略，维持安全可控。",
+      "source_type": "media"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款增程及纯电智驾场景",
+      "value": "汽车之家12月17日报道，全系支持高速与城区领航辅助及全场景智能泊车。",
+      "source_url": "https://www.autohome.com.cn/advice/202612/1319079.html",
+      "quote": "辅助驾驶：全系华为乾崑ADS 5.0。Max版标配1颗896线激光雷达加1颗后向高精度固态激光雷达；Ultra版在这个基础上再加2颗侧向固态激光雷达，构成四激光雷达方案，并按L3级自动驾驶架构设计。高速与城区领航辅助、全场景智能泊车、全维防碰撞5.0，全系都能用。",
+      "source_type": "media"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款Ultra泊车功能",
+      "value": "上市报道列出新增手势泊出，但未单独确认用户交付状态。",
+      "source_url": "https://www.autohome.com.cn/news/202612/1319044.html",
+      "quote": "外观方面，新款问界M7(参数|询价)基本沿用了在售车型的设计语言，主要针对细节部分进行了调整，其中最显著的变化是Ultra版车型将会搭载四激光雷达方案，包括896线双光路图像级激光雷达和高精度固态激光雷达。同时，升级华为乾崑智驾ADS 5，具备面向L3级自动驾驶的全域冗余架构。功能方面还新增手势泊出，极窄车位也能轻松驶出。",
+      "source_type": "media"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款整车架构厂商宣称",
+      "value": "厂商称12月上市款采用整车一体架构，设置感知、计算等八大冗余。",
+      "source_url": "https://www.seres.cn/company-news/1530.html",
+      "quote": "问界新M7采用整车一体架构设计，拥有感知、计算、定位、通信、供电、转向、制动、交互全链路八大冗余，做到单点失效时，功能不失效。",
+      "source_type": "official"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款增程及纯电高压架构厂商宣称",
+      "value": "厂商称12月上市款增程及纯电车型全系标配800V高压平台。",
+      "source_url": "https://www.seres.cn/company-news/1530.html",
+      "quote": "续航层面，问界新M7全系标配800V高压平台，搭配全新智能增程系统，实现更低能耗、更长续航与更平顺的动力输出，畅享安心无忧的幸福感。",
+      "source_type": "official"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款增程充电能力",
+      "value": "上市报道将30%-80%充电15分钟列在六座四驱增程版参数之后。",
+      "source_url": "https://www.autohome.com.cn/news/202612/1319044.html",
+      "quote": "此外，新车升级华为巨鲸电池平台，纯电版搭载100kWh华为巨鲸电池，两驱版CLTC续航最高715km，四驱版CLTC续航最高661km。增程版配备56kWh巨鲸电池，五座四驱版CLTC综合续航1475km，纯电CLTC续航350km；六座四驱版CLTC综合续航1230km，其中纯电CLTC续航330km，30%-80%充电15分钟。",
+      "source_type": "media"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款纯电充电能力",
+      "value": "汽车之家12月17日报道，纯电版20%—80%快充需15分钟。",
+      "source_url": "https://www.autohome.com.cn/advice/202612/1319079.html",
+      "quote": "平台与三电：全系800V高压平台，华为巨鲸电池平台3.0。增程版配56度电池，纯电版配100度电池，纯电版20%—80%快充15分钟。",
+      "source_type": "media"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款增程器",
+      "value": "12月上市款增程车型搭载1.5T增程动力系统。",
+      "source_url": "https://www.autohome.com.cn/news/202612/1319044.html",
+      "quote": "动力方面，新车全系升级800V高压平台架构，这也是Max版本最大的变化。车辆依旧提供纯电和增程动力，纯电车型搭载双电机，电机最大功率为160kW/227kW，并配备三元锂电池组；增程车型搭载1.5T增程动力系统，发动机最大功率118kW，双电机最大功率170kW/227kW，配备磷酸铁锂电池组。",
+      "source_type": "media"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款座舱功能厂商宣称",
+      "value": "厂商称专属鸿蒙座舱支持3D车控桌面。",
+      "source_url": "https://www.seres.cn/company-news/1530.html",
+      "quote": "问界新M7搭载专属鸿蒙座舱，智享随心所欲的幸福感。前排三联立体屏幕采用对称式布局，尽显平衡之美。中控屏提供3D车控桌面，可直观控制充电口开闭、车窗升降、后备箱等，老人新手一看就懂；",
+      "source_type": "official"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "智驾供应商厂商宣称",
+      "value": "行云智能辅助驾驶系统由上汽大众与Momenta联合打造。",
+      "source_url": "https://www.momenta.ai/article/442.html",
+      "quote": "大众9X新车预售已正式开启。由上汽大众与Momenta联合打造的行云智能辅助驾驶系统，即将走进更多用户的日常出行，带来更安全、更安心的出行体验。",
+      "source_type": "official"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "智驾版本上市时OTA计划厂商宣称",
+      "value": "供应商在上市时称，Pro、Max、Ultra车型的Momenta R7将通过后续OTA升级与用户见面。",
+      "source_url": "https://www.momenta.ai/article/472.html",
+      "quote": "Momenta CEO曹旭东于发布会同期宣布，即日起开启R7先锋体验，跟上汽大众一起邀请部分先锋媒体及用户，率先感受物理AI上车。ID. ERA 9X共推出Pro、Max、Ultra三款四驱版车型，限时权益价29.98万元-34.98万元*，随着车型正式上市，R7强化学习世界模型也将在不久后通过OTA升级与ID. ERA 9X用户见面。",
+      "source_type": "official"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "智驾OTA推送状态",
+      "value": "媒体报道，上汽大众于9月28日宣布Momenta R7正式开放OTA；这证明开放推送，不证明每辆车均已升级。",
+      "source_url": "https://www.ithome.com/1/007/931.htm",
+      "quote": "IT之家 9 月 28 日消息，上汽大众今日宣布，ID. ERA 9X 智能驾驶辅助全面升级，Momenta R7 世界模型正式开放 OTA。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "智驾传感器配置",
+      "value": "媒体报道配置前向192线激光雷达、12个超声波雷达和前向高精毫米波雷达。",
+      "source_url": "https://www.saicmotor.com/m/xwzx/mtbd/2026/64332.shtml",
+      "quote": "在辅助驾驶方面，ID.ERA 9X搭载Momenta R7大模型。硬件上配备了前向192线激光雷达、12个超声波雷达、前向高精毫米波雷达组成的感知硬件阵容。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "高速及城区领航场景",
+      "value": "上市报道列出城区领航、高速领航和ETC自主通行；功能是否在初次交付时全部开放未由该段确认。",
+      "source_url": "https://www.autohome.com.cn/news/202604/1313904.html",
+      "quote": "具体功能上，新车支持城区领航辅助、高速领航辅助、ETC自主通行、AVP记忆泊车、APA自动泊车、NSA狭窄空间辅助等功能，其中离车记忆循迹倒车功能可解决狭小区域泊车难题，AEB紧急制动功能可精准识别行人、车辆及常见动物，即便在低能见度场景下也能及时响应，降低碰撞风险。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "车位到车位OTA功能",
+      "value": "9月开放的OTA主要内容包括车位到车位领航辅助及智能泊出轨迹记忆。",
+      "source_url": "https://www.ithome.com/1/007/931.htm",
+      "quote": "IT之家 9 月 28 日消息，上汽大众今日宣布，ID. ERA 9X 智能驾驶辅助全面升级，Momenta R7 世界模型正式开放 OTA。\nIT之家附本次升级主要内容如下：\n车位到车位领航辅助\n智能泊出轨迹记忆功能：从停车到行驶，实现全场景 NOA 与记忆泊车",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "高压平台",
+      "value": "上市报道列出800V高压平台。",
+      "source_url": "https://www.autohome.com.cn/news/202604/1313904.html",
+      "quote": "同时搭载800V高压平台，充电效率大幅提升，Pro版本10%-80%充电时间为19分钟，Max、Ultra版本仅需16.5分钟，有效缓解充电焦虑，亏电油耗6.27L/100km，兼顾动力与经济性。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "各配置充电能力",
+      "value": "上市报道列出的10%-80%充电时间为Pro 19分钟，Max和Ultra 16.5分钟。",
+      "source_url": "https://www.autohome.com.cn/news/202604/1313904.html",
+      "quote": "同时搭载800V高压平台，充电效率大幅提升，Pro版本10%-80%充电时间为19分钟，Max、Ultra版本仅需16.5分钟，有效缓解充电焦虑，亏电油耗6.27L/100km，兼顾动力与经济性。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "增程器技术",
+      "value": "采用基于EA211 1.5T EVO II的增程器，报道列出VTG、深度米勒循环及350bar燃油系统。",
+      "source_url": "https://www.saicmotor.com/m/xwzx/mtbd/2026/64332.shtml",
+      "quote": "本次EA211黄金增程器，基于EA211 1.5T EVO II涡轮增压发动机打造，采用VTG可变截面涡轮增压器，可根据工况实时调节气流，提升发电效率并确保动力响应稳定；深度米勒循环配合350bar高压燃油系统，实现超高热效率和极低排放；",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "座舱处理器",
+      "value": "太平洋汽车报道中控屏使用高通骁龙8295芯片。",
+      "source_url": "https://www.pcauto.com.cn/gl/207092.html",
+      "quote": "智能交互上，15.6英寸中控屏（高通骁龙8295芯片）+15.6英寸副驾娱乐屏+8.88英寸全液晶仪表的组合，支持CarPlay/HiCar/Carlink，人脸识别与语音控制（“你好，大众”）提升操作便捷性。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "座舱交互功能",
+      "value": "上市报道列出后排门板魔术屏可调控空调、座椅和车载冰箱；该段不是独立实测。",
+      "source_url": "https://www.autohome.com.cn/news/202604/1313904.html",
+      "quote": "其中，魔术屏采用隐藏式屏显科技，关闭时可与内饰融为一体，二排门板魔术屏可直接调控空调温度、座椅位置、车载冰箱等功能，操作便捷。",
+      "source_type": "media"
+    }
+  ],
+  "gaps": [
+    "问界新M7：2027款增程及纯电各配置的智驾计算芯片型号、公开算力及完整传感器清单未查实。",
+    "问界新M7：赛力斯上市稿称配4颗激光雷达、全车38个传感器，但未在该段明确配置范围；汽车之家后续报道区分Max与Ultra，需以逐款官方配置表核实。",
+    "问界新M7：未找到截至2026年12月15日各项高速、城区及泊车功能的实际交付清单，不能将硬件冗余等同于已交付L3自动驾驶。",
+    "问界新M7：2027款纯电充电时间的所引报道发表于2026年12月17日，不能据此确认12月15日当天公开口径。",
+    "问界新M7：2027款增程和纯电的具体整车平台名称、电子电气架构拓扑，以及增程器更详细技术规格未查实；华为途灵平台系底盘平台口径。",
+    "问界新M7：2027款座舱操作系统具体版本、处理器型号、座舱OTA能力及可核对的独立路测或更新说明未查实。",
+    "上汽大众ID.ERA 9X：Pro、Max、Ultra各配置的智驾芯片型号、公开算力及完整逐款传感器配置未查实。",
+    "上汽大众ID.ERA 9X：未找到截至2026年12月15日每项城区、高速和泊车功能在各配置上的实际开通或用户安装完成情况。",
+    "上汽大众ID.ERA 9X：具体整车平台名称和电子电气架构拓扑未查实，不能将其他ID.ERA车型的平台直接套用。",
+    "上汽大众ID.ERA 9X：座舱操作系统具体名称与版本、座舱OTA更新说明及可核对的独立座舱功能路测未查实。"
+  ]
+}

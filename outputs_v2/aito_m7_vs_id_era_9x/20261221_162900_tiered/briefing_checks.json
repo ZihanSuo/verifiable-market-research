@@ -1,0 +1,137 @@
+[
+  {
+    "attempt": 0,
+    "issues": [
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：The 2027 AITO M7 launched on December 15, 2026.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：The reference vehicle is the 2026 ID.ERA 9X, launched on April 25.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：The six-seat EREV Ultra MSRP difference is 35.98 − 34.98 = 1.00 (RMB 10k), with Volkswagen priced higher.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：**Assisted driving:** AITO offers Huawei ADS 5.0 across both powertrains.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：Max has two lidars, including an 896-line unit.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：**Volkswagen:** The reported hardware includes a forward 192-line lidar.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：Momenta R7 OTA availability was announced on September 28, including parking-space-to-parking-space navigation assistanc",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：**Charging:** Both platforms support 800V.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：AITO BEV charging takes a reported 15 minutes from 20% to 80%; Volkswagen Max/Ultra EREV takes 16.5 minutes from 10% to ",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：**Cabin:** AITO Ultra includes a 17.3-inch rear display.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：Eligible NEVs purchased during 2026–2027 receive a 50% purchase-tax reduction, capped at RMB 1.5 (10k).",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：The 2026 national scrappage and replacement subsidies respectively cover 12% and 8% of qualifying vehicle prices, capped",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：Shanghai and Shenzhen replacement programmes require qualifying invoices and registrations by December 31, 2026.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：AITO claims over 5,800 firm orders within the first hour, versus Volkswagen's manufacturer-reported 11,079 locked orders",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：AITO advertises launch benefits worth up to RMB 32,000 for orders before January 31, 2027.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：**Defend the entry trim.** Consider emphasizing standard AWD and six-seat packaging at the shared RMB 30.98 (10k) price ",
+        "fact_index": null
+      }
+    ],
+    "n_numbers": 61,
+    "n_traced": 33,
+    "weak_refs": [
+      23,
+      24,
+      25,
+      28,
+      29,
+      30,
+      81
+    ],
+    "ok": false
+  },
+  {
+    "attempt": 1,
+    "issues": [
+      {
+        "code": "number_not_in_fact",
+        "severity": "severe",
+        "message": "数字 ['50'] 在引用的事实里找不到：Eligible NEVs purchased during 2026–2027 receive a 50% purchase-tax reduction, capped at RMB 1.5 (10k) [F54][F55].",
+        "fact_index": null
+      }
+    ],
+    "n_numbers": 60,
+    "n_traced": 59,
+    "weak_refs": [
+      23,
+      24,
+      25,
+      28,
+      29,
+      81
+    ],
+    "ok": false
+  }
+]

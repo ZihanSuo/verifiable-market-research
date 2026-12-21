@@ -1,0 +1,66 @@
+{
+  "seconds": 336.1,
+  "sessions": 1,
+  "usage_complete": true,
+  "models": {
+    "planner": "gpt-6.3-astra",
+    "researcher": "gpt-6.1-terra",
+    "synthesizer": "gpt-6.3-astra"
+  },
+  "usage": {
+    "planner": {
+      "total_tokens": 2494,
+      "prompt_tokens": 1265,
+      "cached_prompt_tokens": 0,
+      "completion_tokens": 1229,
+      "reasoning_tokens": 0,
+      "cache_creation_tokens": 0,
+      "successful_requests": 1
+    },
+    "researcher:tech_roadmap": {
+      "total_tokens": 76590,
+      "prompt_tokens": 72188,
+      "cached_prompt_tokens": 35271,
+      "completion_tokens": 4402,
+      "reasoning_tokens": 371,
+      "cache_creation_tokens": 0,
+      "successful_requests": 4
+    },
+    "researcher:sentiment": {
+      "total_tokens": 143562,
+      "prompt_tokens": 138397,
+      "cached_prompt_tokens": 91905,
+      "completion_tokens": 5165,
+      "reasoning_tokens": 329,
+      "cache_creation_tokens": 0,
+      "successful_requests": 6
+    },
+    "researcher:price_spec": {
+      "total_tokens": 220074,
+      "prompt_tokens": 212900,
+      "cached_prompt_tokens": 148358,
+      "completion_tokens": 7174,
+      "reasoning_tokens": 650,
+      "cache_creation_tokens": 0,
+      "successful_requests": 9
+    },
+    "researcher:policy": {
+      "total_tokens": 183851,
+      "prompt_tokens": 176906,
+      "cached_prompt_tokens": 110010,
+      "completion_tokens": 6945,
+      "reasoning_tokens": 437,
+      "cache_creation_tokens": 0,
+      "successful_requests": 5
+    },
+    "synthesizer": {
+      "total_tokens": 34033,
+      "prompt_tokens": 31133,
+      "cached_prompt_tokens": 0,
+      "completion_tokens": 2900,
+      "reasoning_tokens": 33,
+      "cache_creation_tokens": 0,
+      "successful_requests": 2
+    }
+  }
+}

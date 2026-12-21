@@ -1,0 +1,254 @@
+{
+  "dimension": "price_spec",
+  "facts": [
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款上市配置数量与动力形式",
+      "value": "上市报道列出8款配置，涵盖增程和纯电两种动力。",
+      "source_url": "https://www.autohome.com.cn/advice/202612/1319079.html",
+      "quote": "12月15日，问界新M7正式上市，官方指导价28.98万—36.98万元，共8款配置。这是问界M7(参数|询价)车型的中期改款，车身尺寸与现款一致，长宽高5080×1999×1780mm，轴距3030mm，定位中大型SUV。",
+      "source_type": "media"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款上市增程版Max售价",
+      "value": "Max增程五座版售价28.98万元，六座版售价30.98万元。",
+      "source_url": "https://chedongxi.com/p/381457.html",
+      "quote": "车东西12月15日消息，就在刚刚，问界新M7正式上市。新车分为五座和六座版本，两个版本都有增程和纯电动力可选，其中问界新M7 Max增程五座版本售价为28.98万元，增程六座版售价为30.98万元。",
+      "source_type": "media"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款上市增程版Ultra售价",
+      "value": "Ultra增程五座版售价32.98万元，六座版售价34.98万元。",
+      "source_url": "https://chedongxi.com/p/381457.html",
+      "quote": "问界新M7 Ultra增程五座版售价为32.98万元，增程六座版售价为34.98万元。",
+      "source_type": "media"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款上市纯电版Max售价",
+      "value": "Max纯电五座版售价30.98万元，六座版售价32.98万元。",
+      "source_url": "https://chedongxi.com/p/381457.html",
+      "quote": "问界新M7 Max纯电五座版售价为30.98万元，纯电六座版售价为32.98万元。",
+      "source_type": "media"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款上市纯电版Ultra售价",
+      "value": "Ultra纯电五座版售价34.98万元，六座版售价36.98万元。",
+      "source_url": "https://chedongxi.com/p/381457.html",
+      "quote": "问界新M7 Ultra纯电五座版售价为34.98万元，纯电六座版售价为36.98万元。",
+      "source_type": "media"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款厂商宣称首销权益",
+      "value": "2027年1月31日前下定可享至高32000元首销权益，包括选配金及指定配置权益，并非直接标明的现金降价。",
+      "source_url": "https://www.seres.cn/company-news/1530.html",
+      "quote": "问界新M7价格惊喜，诚意满满。新车售价28.98万元起，上市1小时大定突破5800台！2027年1月31日前下定可享至高32000元首销权益，包含10000元通用选配金、价值10000元主驾零重力座椅、价值12000元舒享包等，全国规模交付也即将开启。",
+      "source_type": "official"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款厂商宣称车身尺寸与轴距",
+      "value": "车身长5080mm、宽1999mm、高1780mm，轴距3030mm。",
+      "source_url": "https://www.seres.cn/company-news/1530.html",
+      "quote": "问界新M7延续家族鲲鹏设计语言，前脸采用星环双翼大灯设计，极具辨识度，整车线条利落流畅，风阻系数低至0.249Cd。车辆长5080mm、宽1999mm、高1780mm，轴距3030mm，舱内有效空间达3434mm。",
+      "source_type": "official"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款增程与纯电座位布局",
+      "value": "增程与纯电车型均提供五座和六座布局。",
+      "source_url": "https://www.seres.cn/company-news/1530.html",
+      "quote": "2026年12月15日，幸福旗舰问界新M7正式上市，新车提供增程与纯电双动力、阔五座与享六座布局，采用整车一体架构设计，以超60项配置升级实现全面焕新，为用户带来幸福新答案。",
+      "source_type": "official"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款增程版厂商宣称电池容量",
+      "value": "增程版配备56度巨鲸电池。",
+      "source_url": "https://www.seres.cn/company-news/1530.html",
+      "quote": "续航层面，问界新M7全系标配800V高压平台，搭配全新智能增程系统，实现更低能耗、更长续航与更平顺的动力输出，畅享安心无忧的幸福感。纯电版配备100度华为巨鲸电池，CLTC续航最高715km；增程版配备56度巨鲸电池，CLTC 综合续航最高1475km，真正做到全场景续航无忧。",
+      "source_type": "official"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款纯电版厂商宣称电池容量",
+      "value": "纯电版配备100度华为巨鲸电池。",
+      "source_url": "https://www.seres.cn/company-news/1530.html",
+      "quote": "续航层面，问界新M7全系标配800V高压平台，搭配全新智能增程系统，实现更低能耗、更长续航与更平顺的动力输出，畅享安心无忧的幸福感。纯电版配备100度华为巨鲸电池，CLTC续航最高715km；增程版配备56度巨鲸电池，CLTC 综合续航最高1475km，真正做到全场景续航无忧。",
+      "source_type": "official"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款增程后驱厂商宣称CLTC纯电续航",
+      "value": "增程后驱车型CLTC纯电续航350 km。",
+      "source_url": "https://aito.auto/model/m7-new",
+      "quote": "增程后驱车型 CLTC 纯电续航里程（满电）350 km；增程后驱五座车型 CLTC 综合续航里程（满油满电）1475 km；纯电 Max 后驱车型，当采用 21 英寸低风阻星辉轮毂，且无影响重量和能耗的选装项",
+      "source_type": "official"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款增程后驱五座厂商宣称CLTC综合续航",
+      "value": "增程后驱五座车型CLTC综合续航1475 km。",
+      "source_url": "https://aito.auto/model/m7-new",
+      "quote": "增程后驱车型 CLTC 纯电续航里程（满电）350 km；增程后驱五座车型 CLTC 综合续航里程（满油满电）1475 km；纯电 Max 后驱车型，当采用 21 英寸低风阻星辉轮毂，且无影响重量和能耗的选装项",
+      "source_type": "official"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款纯电Max后驱厂商宣称CLTC续航",
+      "value": "纯电Max后驱车型在指定轮毂且无影响重量和能耗的选装项时，CLTC纯电续航715 km。",
+      "source_url": "https://aito.auto/model/m7-new",
+      "quote": "纯电 Max 后驱车型，当采用 21 英寸低风阻星辉轮毂，且无影响重量和能耗的选装项（含电动踏板，副驾零重力座椅、后排娱乐屏等），CLTC 纯电续航里程（满电）715 km，其余状态 CLTC 纯电续航里程（满电）681 km。",
+      "source_type": "official"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款增程四驱厂商宣称峰值功率",
+      "value": "增程四驱车型峰值功率397 kW。",
+      "source_url": "https://aito.auto/model/m7-new",
+      "quote": "轮端峰值扭矩 7000 N·m 为四驱车型数据；峰值功率 397 kW 为增程四驱车型数⁠据。",
+      "source_type": "official"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款Max与Ultra辅助驾驶硬件差异",
+      "value": "Max版配备2颗激光雷达，Ultra版增加到4颗。",
+      "source_url": "https://m.sohu.com/a/1115976676_120008039?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "quote": "辅助驾驶是感知硬件加码的重点。新车全系搭载华为乾崑智驾ADS 5，主激光雷达为896线双光路图像级激光雷达。Max版配备2颗激光雷达，Ultra版增加到4颗，全车传感器38个。",
+      "source_type": "media"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款Ultra座舱配置",
+      "value": "报道列出的Ultra独享配置包括副驾零重力座椅和17.3英寸后排吸顶屏。",
+      "source_url": "https://www.autohome.com.cn/advice/202612/1319079.html",
+      "quote": "Ultra版独享两颗侧向固态激光雷达、L3级自动驾驶架构、副驾零重力座椅、17.3英寸3K后排吸顶屏、25扬声器HUAWEI SOUND卓越系列、流媒体内后视镜、后排独立小桌板。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "2026款上市车型数量与指导价区间",
+      "value": "上市推出3款车型，售价30.98-35.98万元。",
+      "source_url": "https://www.saicmotor.com/m/xwzx/mtbd/2026/64332.shtml",
+      "quote": "4月25日，上汽大众旗舰SUV ID. ERA 9X在北京车展正式上市，新车共计推出3款车型，售价30.98-35.98万元，限时权益价29.98-34.98万元。新车定位为大型增程式SUV，搭载EA211 1.5T增程器，CLTC纯电续航超400km，综合续航突破1600km，底盘部分更是配备空气悬架和后轮转向。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "2026款各版本厂商指导价",
+      "value": "Pro四驱版30.98万，Max四驱版33.98万，Ultra四驱版35.98万。",
+      "source_url": "https://www.evlook.com/id.era9x/peizhi",
+      "quote": "2026款 26款 406km 四驱Ultra版\n 35.98 万(厂家指导价)\n 删除\n 2026款 26款 406km 四驱Max版\n 33.98 万(厂家指导价)\n 删除\n 2026款 26款 347km 四驱Pro版\n 30.98 万(厂家指导价)",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "2026款上市期限时权益价",
+      "value": "上市期限时权益价为Pro四驱版29.98万元、Max四驱版32.98万元、Ultra四驱版34.98万元。",
+      "source_url": "https://www.ithome.com/0/943/460.htm",
+      "quote": "IT之家 4 月 25 日消息，今天下午，上汽大众 ID.ERA 9X 正式上市，新车提供 3 款不同配置，售价区间为 30.98 万-35.98 万元，限时权益价为 29.98 万-34.98 万元。\nPRO 四驱版：29.98 万元\nMAX 四驱版：32.98 万元\nULTRA 四驱版：34.98 万元",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "2026款车身尺寸与轴距",
+      "value": "长5207mm、宽1997mm、高1810mm，轴距3070mm。",
+      "source_url": "https://www.ithome.com/0/943/460.htm",
+      "quote": "据IT之家了解，这款新车的长宽高分别为 5207mm、1997mm 和 1810mm，轴距达 3070mm。车头部分，该车呈现出宽大的视觉效果，配备贯穿式 LED 灯带以及可发光的大众 LOGO，下方还设有两块矩形 LED 日间行车灯区域。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "2026款座位布局",
+      "value": "车型采用六座布局。",
+      "source_url": "https://www.ithome.com/0/943/460.htm",
+      "quote": "座舱方面，新车搭载 15.6 英寸超高清中控主副驾双联屏、21.4 英寸后排可折叠吸顶大屏，并配有可以拓展视野的视角补偿膜。新车采用了六座布局，并配备女王座椅和第二排行政级座椅。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "2026款各版本电池化学体系",
+      "value": "参数表列出的Ultra和Max为三元锂电池，Pro为磷酸铁锂电池。",
+      "source_url": "https://www.evlook.com/id.era9x/peizhi",
+      "quote": "电池类型 \n三元锂电池\n三元锂电池\n磷酸铁锂电池\n-\n 电芯品牌 \n时代上汽\n时代上汽\n江苏正力",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "2026款各版本电池容量",
+      "value": "参数表列出的Ultra和Max电池容量为65.2kWh，Pro为51.1kWh。",
+      "source_url": "https://www.evlook.com/id.era9x/peizhi",
+      "quote": "CLTC综合续航[km] \n1651\n1651\n1611\n-\n 电池电量[kWh] \n65.2\n65.2\n51.1",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "2026款各版本CLTC纯电续航",
+      "value": "参数表列出的Ultra和Max为406km，Pro为347km。",
+      "source_url": "https://www.evlook.com/id.era9x/peizhi",
+      "quote": "CLTC纯电续航[km] \n406\n406\n347\n-\n WLTC纯电续航[km] \n321\n321\n255",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "2026款各版本CLTC综合续航",
+      "value": "参数表列出的Ultra和Max为1651km，Pro为1611km。",
+      "source_url": "https://www.evlook.com/id.era9x/peizhi",
+      "quote": "CLTC综合续航[km] \n1651\n1651\n1611\n-\n 电池电量[kWh] \n65.2\n65.2\n51.1",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "2026款各版本电机总功率",
+      "value": "参数表列出的Ultra和Max电机总功率为380kW，Pro为370kW。",
+      "source_url": "https://www.evlook.com/id.era9x/peizhi",
+      "quote": "电动机总功率[kW] \n380\n380\n370\n-\n 电动机总马力[Ps] \n517\n517\n503",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "2026款各版本驱动形式",
+      "value": "参数表列出的三个版本均为双电机四驱。",
+      "source_url": "https://www.evlook.com/id.era9x/peizhi",
+      "quote": "驱动形式 \n双电机四驱\n双电机四驱\n双电机四驱\n-\n 四驱形式 \n电动四驱\n电动四驱\n电动四驱",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "2026款Pro与Max悬架配置差异",
+      "value": "参数表显示Max标配空气悬架，Pro未列配备。",
+      "source_url": "https://www.evlook.com/id.era9x/peizhi",
+      "quote": "可调悬架种类 \n●空气悬架\n●空气悬架\n-\n-\n 车体结构 \n承载式\n承载式\n承载式",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "2026款Max与Ultra后排屏幕差异",
+      "value": "参数表显示Ultra标配21.4英寸后排屏幕，Max为选配。",
+      "source_url": "https://www.evlook.com/id.era9x/peizhi",
+      "quote": "后排多媒体屏幕尺寸 \n●21.4\n○21.4\n-\n-\n 后排多媒体屏幕材质 \n-\n 后排多媒体屏幕分辨率[px] \n●3K\n○3K",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "2026款Max与Ultra零重力座椅差异",
+      "value": "参数表显示Ultra增加主驾零重力座椅；Max列有副驾及第二排右侧零重力座椅。",
+      "source_url": "https://www.evlook.com/id.era9x/peizhi",
+      "quote": "零重力座椅功能 \n●主驾●副驾●第二排右侧\n●副驾●第二排右侧\n●副驾●第二排右侧",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "2026款上市权益适用期",
+      "value": "上市权益限2026年4月26日至5月31日活动期内下定。",
+      "source_url": "https://www.saicmotor.com/m/xwzx/mtbd/2026/64332.shtml",
+      "quote": "一、上市权益\n 权益均限2026年4月26日-5月31日活动期内下定\n 1.超级置换礼：10000元尾款抵扣",
+      "source_type": "media"
+    }
+  ],
+  "gaps": []
+}

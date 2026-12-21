@@ -1,0 +1,54 @@
+{
+  "dimension": "sentiment",
+  "issues": [
+    {
+      "code": "value_not_in_quote",
+      "severity": "severe",
+      "message": "值里的数字 ['12', '15'] 在摘录里没有出现",
+      "fact_index": 0
+    },
+    {
+      "code": "weak_support",
+      "severity": "warn",
+      "message": "值和摘录几乎没有相同的字",
+      "fact_index": 1
+    },
+    {
+      "code": "value_not_in_quote",
+      "severity": "severe",
+      "message": "值里的数字 ['12', '15'] 在摘录里没有出现",
+      "fact_index": 4
+    },
+    {
+      "code": "value_not_in_quote",
+      "severity": "severe",
+      "message": "值里的数字 ['12'] 在摘录里没有出现",
+      "fact_index": 5
+    },
+    {
+      "code": "value_not_in_quote",
+      "severity": "severe",
+      "message": "值里的数字 ['12', '15'] 在摘录里没有出现",
+      "fact_index": 6
+    }
+  ],
+  "passed_facts": [
+    1,
+    2,
+    3,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "failed_facts": [
+    0,
+    4,
+    5,
+    6
+  ],
+  "n_severe": 4,
+  "ok": false
+}

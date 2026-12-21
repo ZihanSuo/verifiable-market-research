@@ -1,0 +1,11 @@
+[
+  {
+    "attempt": 0,
+    "seconds": 106.3,
+    "n_facts": 18,
+    "n_kept": 0,
+    "n_passed": 18,
+    "n_severe": 0,
+    "issue_codes": []
+  }
+]
