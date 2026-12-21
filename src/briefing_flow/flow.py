@@ -165,12 +165,21 @@ def make_researcher(models: dict[str, str], usage: Usage, paths: RunPaths) -> Re
         )
         if feedback:
             msg += f"\n\n上一版事实表没通过代码质检。只处理下面列出的问题，已通过的事实代码会保留：\n{feedback}"
-        out = agent.kickoff(msg, response_format=FactTable)
+        # 不用 response_format：带工具时 CrewAI 会另起一次模型调用把文字转成表格，那次调用看不到网页，
+        # 会改写摘录甚至删掉事实。让研究员直接交 JSON，由代码解析。
+        out = agent.kickoff(msg)
         usage.add(f"researcher:{dim.key}", getattr(out, "usage_metrics", None))
-        table = out.pydantic
-        table.dimension = dim.key
-        return table
+        return parse_fact_table(out.raw, dim.key)
     return run
+
+
+def parse_fact_table(raw: str, dimension: str) -> FactTable:
+    """从研究员的最终回答里取出 JSON。解析不了就报错，由返工机制重来，不猜、不补。"""
+    start, end = raw.find("{"), raw.rfind("}")
+    if start < 0 or end < start:
+        raise ValueError(f"最终回答里没有 JSON：{raw[:200]}")
+    data = json.loads(raw[start:end + 1])
+    return FactTable.model_validate({**data, "dimension": dimension})
 
 
 def make_synthesizer(models: dict[str, str], usage: Usage) -> Synthesizer:

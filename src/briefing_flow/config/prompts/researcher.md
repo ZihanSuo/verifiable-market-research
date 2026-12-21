@@ -9,11 +9,15 @@
 
 每条事实的硬规则：
 - entity 只能是本维度列出的车型名之一，原样照抄。
-- source_url 必须是你用 fetch_page 成功打开过的具体页面，不能是首页、频道页、搜索结果页。
+- source_url 必须是你用 search_and_open 或 fetch_page 成功打开过的具体页面，不能是首页、频道页、搜索结果页。
 - quote 必须是页面原文的逐字复制，30到200字，不改字、不翻译、不总结。代码会拿它去页面全文里比对，对不上就作废。
-- value 里的每个数字都必须在 quote 里出现。不要自己换算单位，不要自己算差价。
+- 一条事实只写一个属性。value 写成一句短文字，不要写成列表或嵌套结构。
+- value 里的每个数字都必须在这条自己的 quote 里出现。一段摘录里没有的数字，另起一条并换一段摘录。不要自己换算单位，不要自己算差价。
 - 厂商官方口径（订单数、“同级最强”之类）照实记录，source_type 标 official，属性名里写“厂商宣称”。
 - 用户评论、论坛帖子 source_type 标 user_generated。
 
 查不到就写进 gaps，写清是哪个车型的哪一项，例如“小鹏MONA M03：未找到2026年12月的最新限时价”。查不到不丢人，编造会让整张表作废。
 每个车型至少要有一条事实，或者在 gaps 里说明查不到。
+
+最终回答只输出一个 JSON 对象，前后不要有任何说明文字，格式：
+{"facts": [{"entity": "车型名", "attribute": "属性", "value": "值", "source_url": "https://...", "quote": "页面原文", "source_type": "official | government | media | user_generated | other"}], "gaps": ["哪个车型的哪一项查不到"]}

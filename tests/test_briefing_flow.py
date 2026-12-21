@@ -450,3 +450,14 @@ def test_all_branches_crashing_is_not_reported_as_ok(tmp_path):
     assert not any(br["final_ok"] for br in summary["branches"].values())
     assert not summary["briefing_ok"]
     assert "failed to run" in summary["gaps"]["policy"][0]
+
+
+def test_parse_fact_table_keeps_quote_byte_for_byte():
+    from src.briefing_flow.flow import parse_fact_table
+
+    raw = "```json\n" + json.dumps({"dimension": "写错的维度", "facts": [_fact().model_dump()], "gaps": ["g"]}, ensure_ascii=False) + "\n```"
+    table = parse_fact_table(raw, "price_spec")
+    assert table.dimension == "price_spec" and table.facts == [_fact()] and table.gaps == ["g"]
+    for bad in ["查不到任何内容", '{"facts": [{"entity": "只有车型"}]}', '{"facts": [}']:
+        with pytest.raises(ValueError):
+            parse_fact_table(bad, "price_spec")

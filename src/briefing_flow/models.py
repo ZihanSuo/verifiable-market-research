@@ -67,7 +67,7 @@ class Fact(BaseModel):
     entity: str = Field(description="车型名，必须是本维度列出的车型之一")
     attribute: str = Field(description="属性，如 指导价、CLTC续航、智驾芯片、政策名称、用户抱怨点")
     value: str = Field(description="值，数字要带单位")
-    source_url: str = Field(description="具体页面的URL，必须是本次用 fetch_page 成功打开过的")
+    source_url: str = Field(description="具体页面的URL，必须是本次用 search_and_open 或 fetch_page 成功打开过的")
     quote: str = Field(description="页面原文摘录，逐字复制，30到200字")
     source_type: SourceType = "media"
 
