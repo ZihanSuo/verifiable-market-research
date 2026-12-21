@@ -93,3 +93,31 @@ def test_briefing_lists_cited_weak_facts_without_failing():
     assert res.ok and res.weak_refs == [2]
     assert res.to_dict()["weak_refs"] == [2]
     assert check_briefing(_md("Price is 10.99 [F1]."), facts, REQUIRED_SECTIONS).weak_refs == []
+
+
+HALF = dict(value="购置税减半征收，每辆减税不超过1.5万元。", quote="期间的新能源汽车减半征收车辆购置税，其中，每辆新能源乘用车减税额不超过1.5万元")
+
+
+@pytest.mark.parametrize("text", ["a 50% purchase-tax reduction", "a 50 percent purchase-tax cut"])
+def test_half_written_as_50_percent_is_traced(text):
+    """两个案例各有一次终稿只因为这个数不合格：原文“减半征收”，简报写 50%。"""
+    assert check_briefing(_md(f"NEVs receive {text} [F1]."), [_fact(**HALF)], REQUIRED_SECTIONS).ok
+
+
+@pytest.mark.parametrize("text,fact", [
+    ("a 50% tax cut", {}),  # 引用的事实里没有“减半”
+    ("a 50 kWh battery", HALF),  # 50不是百分比
+    ("a 60% tax cut", HALF),
+    ("a 50% tax cut", dict(value="一半车主满意", quote="调查显示，大约一半车主对续航表示满意")),  # 只认“减半”
+])
+def test_half_rule_is_narrow(text, fact):
+    codes = {i.code for i in check_briefing(_md(f"It has {text} [F1]."), [_fact(**fact)], REQUIRED_SECTIONS).issues}
+    assert "number_not_in_fact" in codes
+
+
+def test_prompts_contain_no_real_prices():
+    """硬规则2：提示词不能写死车型价格。成稿提示词的举例曾经用了第一个案例的真实价格。"""
+    from src.briefing_flow.flow import read_prompt
+
+    for real in ("12.99", "10.99", "10.69", "9.69", "11.49", "13.99"):
+        assert real not in read_prompt("synthesizer") + read_prompt("researcher") + read_prompt("planner")

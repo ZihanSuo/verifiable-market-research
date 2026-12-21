@@ -247,6 +247,7 @@ _LIST_MARK_RE = re.compile(r"^\s*(?:[-*]|\d+[.)])\s+")
 _LEADING_REFS_RE = re.compile(r"^(?:\[F\d+\]\s*)+")
 # 版本号常和字母连写（CEA1.4），简报里会写成 CEA 1.4。只认带小数点的，L5、M03 这类型号不算
 _GLUED_VERSION_RE = re.compile(r"(?<=[A-Za-z])\d+\.\d+")
+_HALF_PCT_RE = re.compile(r"(?<![\d.])50\s*(?:%|percent\b|per cent\b)", re.IGNORECASE)
 _SCALE_RE = re.compile(r"(\d+(?:\.\d+)?)\s*(?:thousand|million|k)\b", re.IGNORECASE)
 # 不当作事实数字的：年份、列表序号、F 编号
 _YEAR_RE = re.compile(r"^(19|20)\d\d$")
@@ -377,6 +378,9 @@ def check_briefing(markdown: str, facts: list[Fact], required_sections: list[str
         for n in _scale_errors(body, [facts[r - 1] for r in refs]):
             result.issues.append(Issue("wrong_unit", SEVERE, f"{n} 在事实里的单位是“万”，不能写成 thousand、k 或 million：{sent.strip()[:120]}"))
         pool |= derived
+        # “减半”就是 50%。只认这个词，而且简报里必须写成百分比
+        if _HALF_PCT_RE.search(body) and any("减半" in f"{facts[r - 1].value}{facts[r - 1].quote}" for r in refs):
+            pool.add("50")
         missing = nums - pool
         result.n_traced += len(nums) - len(missing)
         if missing:
