@@ -46,3 +46,4 @@ outputs_v2/**/pages/
 outputs_v2/_scratch/
 # 给 Claude Code 的任务说明，含个人信息，不进公开仓库
 docs/claude_code_task.md
+CLAUDE.md
