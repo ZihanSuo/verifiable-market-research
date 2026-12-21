@@ -10,7 +10,12 @@ profiles:
     synthesizer: gpt-4o-mini
   tiered:
     planner: gpt-6.3-astra
-    researcher: gpt-6.1-terra   # 模型名待第一次调用时确认
+    researcher: gpt-6.1-terra   # 2026-12-21 用 models 列表接口确认存在，单价是 Astra 的八分之一
+    synthesizer: gpt-6.3-astra
+  # strong：全部用最强模型，花费约为 tiered 的数倍，用来看研究员换强模型还有多少提升
+  strong:
+    planner: gpt-6.3-astra
+    researcher: gpt-6.3-astra
     synthesizer: gpt-6.3-astra
 
 default_profile: tiered
@@ -21,3 +26,11 @@ max_branch_retries: 2
 max_briefing_rewrites: 1
 # 并行研究员数量上限
 max_parallel: 4
+
+# 官方标准价，美元/百万 token，只用来估算花费（experiments/v2_report.py）。
+# 来源 https://developers.openai.com/api/docs/pricing ，2026-12-21 查。
+# gpt-6 系列单次输入超过272K时价格更高，这里没算。
+pricing_usd_per_1m:
+  gpt-4o-mini:   {input: 0.15, cached_input: 0.075, output: 0.60}
+  gpt-6.3-astra: {input: 8.00, cached_input: 0.40, output: 40.00}
+  gpt-6.1-terra: {input: 1.00, cached_input: 0.05, output: 5.00}
