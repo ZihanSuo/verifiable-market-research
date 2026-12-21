@@ -1,0 +1,13 @@
+[
+  {
+    "attempt": 0,
+    "seconds": 71.0,
+    "n_facts": 15,
+    "n_kept": 0,
+    "n_passed": 15,
+    "n_severe": 0,
+    "issue_codes": [
+      "weak_support"
+    ]
+  }
+]

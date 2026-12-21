@@ -1,0 +1,34 @@
+[
+  {
+    "attempt": 0,
+    "issues": [
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：The L5 launched on December 17, immediately after the third-generation Qin PLUS EV on December 16.",
+        "fact_index": null
+      }
+    ],
+    "n_numbers": 34,
+    "n_traced": 32,
+    "weak_refs": [],
+    "ok": false
+  },
+  {
+    "attempt": 1,
+    "issues": [
+      {
+        "code": "number_not_in_fact",
+        "severity": "severe",
+        "message": "数字 ['510'] 在引用的事实里找不到：The L5 Max's estimated no-trade-in premium over the M03 510 Max is only 13.56 - 13.55 = 0.01 (RMB 10k). [F148][F156]",
+        "fact_index": null
+      }
+    ],
+    "n_numbers": 36,
+    "n_traced": 35,
+    "weak_refs": [
+      123
+    ],
+    "ok": false
+  }
+]

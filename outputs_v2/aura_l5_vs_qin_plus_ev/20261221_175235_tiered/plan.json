@@ -1,0 +1,88 @@
+{
+  "dimensions": [
+    {
+      "key": "price_spec",
+      "questions": [
+        "What are the official launch dates, trim names, number of variants, MSRP and announced limited-time prices for each model in China?",
+        "What are the length, width, height, wheelbase, battery capacity, battery chemistry, CLTC electric range and motor output of each trim?",
+        "What are the main equipment upgrades between adjacent price tiers, and which trims include lidar, advanced driver assistance and premium cockpit features?",
+        "What is the lowest-priced trim offering highway and urban navigation-assisted driving respectively, and are these functions standard, optional or subscription-based?",
+        "What are the eligibility requirements and expiry dates for each manufacturer's current promotional prices, including trade-in, financing, deposit and delivery requirements?",
+        "What are the comparable purchase prices of each trim before government subsidies, distinguishing unconditional manufacturer discounts from conditional incentives?"
+      ],
+      "entities": [
+        "一汽-大众ID. AURA L5",
+        "比亚迪第三代秦PLUS EV",
+        "小鹏MONA M03",
+        "上汽大众ID.ERA 5S"
+      ]
+    },
+    {
+      "key": "tech_roadmap",
+      "questions": [
+        "Which assisted-driving chips, computing power ratings, cameras, millimeter-wave radars, ultrasonic sensors and lidar units are specified for each trim?",
+        "Which companies supply the assisted-driving hardware and software, and which components are publicly identified as developed in-house?",
+        "Which highway, urban, parking and point-to-point navigation-assisted driving functions are available at launch, and which are only announced for future OTA releases?",
+        "Which vehicle platform and electronic/electrical architecture does each model use, according to manufacturer disclosures and technical launch materials?",
+        "Which cockpit processor, operating system and voice-assistant solution does each model use, and what vehicle domains support OTA updates?",
+        "What publicly confirmed hardware or software components are shared between the two Volkswagen models, and which technical features differentiate them?"
+      ],
+      "entities": [
+        "一汽-大众ID. AURA L5",
+        "比亚迪第三代秦PLUS EV",
+        "小鹏MONA M03",
+        "上汽大众ID.ERA 5S"
+      ]
+    },
+    {
+      "key": "policy",
+      "questions": [
+        "What vehicle purchase tax relief rate and per-vehicle relief cap apply to eligible new energy passenger vehicles in 2026 and 2027 under official Chinese tax regulations?",
+        "What are the statutory vehicle purchase tax rate and passenger-car VAT rate, and how is the taxable purchase price calculated from a VAT-inclusive invoice?",
+        "What technical thresholds apply to plug-in hybrid passenger vehicles seeking purchase tax relief in 2026 and 2027, and is the Volkswagen plug-in hybrid reference listed in the applicable official eligibility catalogue?",
+        "What are the 2026 national vehicle replacement and scrappage subsidy rates, maximum amounts, eligibility requirements, calculation bases and application deadlines for purchases of new energy passenger vehicles?",
+        "Can the national replacement and scrappage subsidies be combined, and have the relevant ministries officially confirmed any continuation or changes for 2027?",
+        "When do the manufacturer-funded purchase incentives for each model expire, and which published terms permit or prohibit combining them with government subsidies?"
+      ],
+      "entities": [
+        "一汽-大众ID. AURA L5",
+        "比亚迪第三代秦PLUS EV",
+        "小鹏MONA M03",
+        "上汽大众ID.ERA 5S"
+      ]
+    },
+    {
+      "key": "sentiment",
+      "questions": [
+        "Which advantages and complaints recur most frequently in public user discussions and independent media reviews of ID. AURA L5 since reservations or launch began?",
+        "How have users and automotive media assessed the launch pricing and equipment value of the third-generation BYD Qin PLUS EV relative to ID. AURA L5?",
+        "Which strengths and weaknesses of XPeng MONA M03 are repeatedly cited by owners and reviewers when discussing alternatives in the same price segment?",
+        "What recurring concerns about brand positioning, assisted-driving capability, battery suppliers or vehicle quality appear in public discussions of the three battery-electric models, and which are supported by documented owner experiences?",
+        "Do public discussions of the two Volkswagen models indicate cross-shopping between them, and which price, powertrain or equipment differences influence stated purchase preferences?"
+      ],
+      "entities": [
+        "一汽-大众ID. AURA L5",
+        "比亚迪第三代秦PLUS EV",
+        "小鹏MONA M03",
+        "上汽大众ID.ERA 5S"
+      ]
+    },
+    {
+      "key": "sales",
+      "questions": [
+        "What monthly retail sales or insurance registration figures are publicly available for ID. AURA L5 over the latest six complete months, and which months precede its commercial availability?",
+        "What are the monthly sales of BYD Qin PLUS EV over the latest six complete months, and does the source distinguish the third generation from earlier model years and plug-in hybrid variants?",
+        "What are the monthly retail sales or insurance registrations of XPeng MONA M03 and ID.ERA 5S over the latest six complete months, and which model years or variants are included?",
+        "How do the selected sales sources define retail sales, wholesale shipments and insurance registrations, and which consistent monthly series is available across the four models?",
+        "How have monthly sales of the relevant brands and their newly introduced same-brand products changed over the same six-month period, and is there public evidence of sales substitution?",
+        "What reservation, confirmed-order and delivery figures has the manufacturer publicly announced for ID. AURA L5, and what reporting periods, deposit requirements and cancellation conditions define each figure?"
+      ],
+      "entities": [
+        "一汽-大众ID. AURA L5",
+        "比亚迪第三代秦PLUS EV",
+        "小鹏MONA M03",
+        "上汽大众ID.ERA 5S"
+      ]
+    }
+  ]
+}

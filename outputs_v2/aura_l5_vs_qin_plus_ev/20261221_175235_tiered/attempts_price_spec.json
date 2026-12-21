@@ -1,0 +1,33 @@
+[
+  {
+    "attempt": 0,
+    "seconds": 225.5,
+    "n_facts": 52,
+    "n_kept": 0,
+    "n_passed": 47,
+    "n_severe": 5,
+    "issue_codes": [
+      "value_not_in_quote"
+    ]
+  },
+  {
+    "attempt": 1,
+    "seconds": 40.6,
+    "n_facts": 52,
+    "n_kept": 47,
+    "n_passed": 52,
+    "n_severe": 3,
+    "issue_codes": [
+      "missing_metric"
+    ]
+  },
+  {
+    "attempt": 2,
+    "seconds": 44.7,
+    "n_facts": 55,
+    "n_kept": 52,
+    "n_passed": 55,
+    "n_severe": 0,
+    "issue_codes": []
+  }
+]

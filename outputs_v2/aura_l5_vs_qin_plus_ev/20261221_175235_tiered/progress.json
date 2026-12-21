@@ -1,0 +1,75 @@
+{
+  "seconds": 402.4,
+  "sessions": 1,
+  "usage_complete": true,
+  "models": {
+    "planner": "gpt-6.3-astra",
+    "researcher": "gpt-6.1-terra",
+    "synthesizer": "gpt-6.3-astra"
+  },
+  "usage": {
+    "planner": {
+      "total_tokens": 2834,
+      "prompt_tokens": 1715,
+      "cached_prompt_tokens": 0,
+      "completion_tokens": 1119,
+      "reasoning_tokens": 0,
+      "cache_creation_tokens": 0,
+      "successful_requests": 1
+    },
+    "researcher:sentiment": {
+      "total_tokens": 92099,
+      "prompt_tokens": 89125,
+      "cached_prompt_tokens": 45425,
+      "completion_tokens": 2974,
+      "reasoning_tokens": 144,
+      "cache_creation_tokens": 0,
+      "successful_requests": 4
+    },
+    "researcher:tech_roadmap": {
+      "total_tokens": 77213,
+      "prompt_tokens": 70967,
+      "cached_prompt_tokens": 37290,
+      "completion_tokens": 6246,
+      "reasoning_tokens": 176,
+      "cache_creation_tokens": 0,
+      "successful_requests": 4
+    },
+    "researcher:policy": {
+      "total_tokens": 124713,
+      "prompt_tokens": 117793,
+      "cached_prompt_tokens": 65553,
+      "completion_tokens": 6920,
+      "reasoning_tokens": 561,
+      "cache_creation_tokens": 0,
+      "successful_requests": 6
+    },
+    "researcher:sales": {
+      "total_tokens": 272725,
+      "prompt_tokens": 266196,
+      "cached_prompt_tokens": 159186,
+      "completion_tokens": 6529,
+      "reasoning_tokens": 929,
+      "cache_creation_tokens": 0,
+      "successful_requests": 9
+    },
+    "researcher:price_spec": {
+      "total_tokens": 390042,
+      "prompt_tokens": 375713,
+      "cached_prompt_tokens": 252968,
+      "completion_tokens": 14329,
+      "reasoning_tokens": 1102,
+      "cache_creation_tokens": 0,
+      "successful_requests": 14
+    },
+    "synthesizer": {
+      "total_tokens": 50240,
+      "prompt_tokens": 47725,
+      "cached_prompt_tokens": 0,
+      "completion_tokens": 2515,
+      "reasoning_tokens": 35,
+      "cache_creation_tokens": 0,
+      "successful_requests": 2
+    }
+  }
+}

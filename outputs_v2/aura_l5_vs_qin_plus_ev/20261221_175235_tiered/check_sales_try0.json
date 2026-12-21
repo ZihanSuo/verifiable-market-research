@@ -1,0 +1,48 @@
+{
+  "dimension": "sales",
+  "issues": [
+    {
+      "code": "weak_support",
+      "severity": "warn",
+      "message": "值里的 ['T6'] 在摘录里没有出现",
+      "fact_index": 4
+    },
+    {
+      "code": "value_not_in_quote",
+      "severity": "severe",
+      "message": "值里的数字 ['5554'] 在摘录里没有出现",
+      "fact_index": 10
+    },
+    {
+      "code": "value_not_in_quote",
+      "severity": "severe",
+      "message": "值里的数字 ['10', '9'] 在摘录里没有出现",
+      "fact_index": 13
+    }
+  ],
+  "passed_facts": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "failed_facts": [
+    10,
+    13
+  ],
+  "n_severe": 2,
+  "ok": false
+}

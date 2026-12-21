@@ -1,0 +1,23 @@
+[
+  {
+    "attempt": 0,
+    "seconds": 136.3,
+    "n_facts": 25,
+    "n_kept": 0,
+    "n_passed": 24,
+    "n_severe": 2,
+    "issue_codes": [
+      "bad_metric",
+      "missing_metric"
+    ]
+  },
+  {
+    "attempt": 1,
+    "seconds": 10.8,
+    "n_facts": 25,
+    "n_kept": 24,
+    "n_passed": 25,
+    "n_severe": 0,
+    "issue_codes": []
+  }
+]

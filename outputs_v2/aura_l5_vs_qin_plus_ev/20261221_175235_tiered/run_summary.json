@@ -1,0 +1,264 @@
+{
+  "case_id": "aura_l5_vs_qin_plus_ev",
+  "architecture": "v2-flow",
+  "models": {
+    "planner": "gpt-6.3-astra",
+    "researcher": "gpt-6.1-terra",
+    "synthesizer": "gpt-6.3-astra"
+  },
+  "seconds": 402.4,
+  "sessions": 1,
+  "usage_complete": true,
+  "branches": {
+    "price_spec": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 225.5,
+          "n_facts": 52,
+          "n_kept": 0,
+          "n_passed": 47,
+          "n_severe": 5,
+          "issue_codes": [
+            "value_not_in_quote"
+          ]
+        },
+        {
+          "attempt": 1,
+          "seconds": 40.6,
+          "n_facts": 52,
+          "n_kept": 47,
+          "n_passed": 52,
+          "n_severe": 3,
+          "issue_codes": [
+            "missing_metric"
+          ]
+        },
+        {
+          "attempt": 2,
+          "seconds": 44.7,
+          "n_facts": 55,
+          "n_kept": 52,
+          "n_passed": 55,
+          "n_severe": 0,
+          "issue_codes": []
+        }
+      ],
+      "final_ok": true,
+      "facts_passed": 55,
+      "facts_failed": 0
+    },
+    "tech_roadmap": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 129.6,
+          "n_facts": 29,
+          "n_kept": 0,
+          "n_passed": 29,
+          "n_severe": 0,
+          "issue_codes": [
+            "weak_support"
+          ]
+        }
+      ],
+      "final_ok": true,
+      "facts_passed": 29,
+      "facts_failed": 0
+    },
+    "policy": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 136.3,
+          "n_facts": 25,
+          "n_kept": 0,
+          "n_passed": 24,
+          "n_severe": 2,
+          "issue_codes": [
+            "bad_metric",
+            "missing_metric"
+          ]
+        },
+        {
+          "attempt": 1,
+          "seconds": 10.8,
+          "n_facts": 25,
+          "n_kept": 24,
+          "n_passed": 25,
+          "n_severe": 0,
+          "issue_codes": []
+        }
+      ],
+      "final_ok": true,
+      "facts_passed": 25,
+      "facts_failed": 0
+    },
+    "sentiment": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 71.0,
+          "n_facts": 15,
+          "n_kept": 0,
+          "n_passed": 15,
+          "n_severe": 0,
+          "issue_codes": [
+            "weak_support"
+          ]
+        }
+      ],
+      "final_ok": true,
+      "facts_passed": 15,
+      "facts_failed": 0
+    },
+    "sales": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 131.9,
+          "n_facts": 19,
+          "n_kept": 0,
+          "n_passed": 17,
+          "n_severe": 2,
+          "issue_codes": [
+            "value_not_in_quote",
+            "weak_support"
+          ]
+        },
+        {
+          "attempt": 1,
+          "seconds": 13.1,
+          "n_facts": 19,
+          "n_kept": 17,
+          "n_passed": 19,
+          "n_severe": 2,
+          "issue_codes": [
+            "missing_metric",
+            "weak_support"
+          ]
+        },
+        {
+          "attempt": 2,
+          "seconds": 15.6,
+          "n_facts": 19,
+          "n_kept": 19,
+          "n_passed": 19,
+          "n_severe": 0,
+          "issue_codes": [
+            "weak_support"
+          ]
+        }
+      ],
+      "final_ok": true,
+      "facts_passed": 19,
+      "facts_failed": 0
+    }
+  },
+  "verified_facts": 143,
+  "computed_facts": 18,
+  "conflicts": [],
+  "gaps": {
+    "price_spec": [
+      "一汽-大众ID. AURA L5：未找到限时权益价的截止日期及超级焕新礼是否必须置换旧车的明确条件",
+      "小鹏MONA M03：未找到限时价",
+      "上汽大众ID.ERA 5S：未找到限时价"
+    ],
+    "tech_roadmap": [
+      "一汽-大众ID. AURA L5：未找到580 Plus、580 Pro各自完整的智驾芯片、算力和传感器数量；上述感知硬件报道未逐项明确适用版本。",
+      "一汽-大众ID. AURA L5：未核实座舱芯片具体型号、操作系统、语音供应商及各车辆域OTA覆盖范围。",
+      "比亚迪第三代秦PLUS EV：未找到各配置智驾芯片、算力、传感器数量及硬件供应商的可靠明细；有关天神之眼C是否全系标配的公开报道存在冲突。",
+      "比亚迪第三代秦PLUS EV：未核实城市领航、车位到车位功能及未来OTA计划，也未找到电子电气架构、座舱处理器、语音供应商和OTA车辆域的可靠明细。",
+      "小鹏MONA M03：未找到2026款各配置完整传感器数量、Plus版智驾芯片及算力；旧款Max硬件不能直接套用于2026款。",
+      "小鹏MONA M03：未核实整车平台、电子电气架构及2026款语音助手供应商和OTA车辆域。",
+      "上汽大众ID.ERA 5S：激光雷达和座舱芯片公开报道相互矛盾；未找到足以消除冲突的官方分配置清单。",
+      "上汽大众ID.ERA 5S：未核实所有配置的传感器数量、电子电气架构、座舱操作系统、OTA车辆域，以及各功能上市交付与后续OTA的完整时间表。",
+      "两款大众车型：公开报道均提及酷睿程HS8算法，但尚未找到能确认两车使用完全相同软件版本或共享具体硬件部件的资料。"
+    ],
+    "policy": [],
+    "sentiment": [
+      "一汽-大众ID. AURA L5：未找到足以统计预订或上市以来各项优点和投诉出现频率的代表性公开用户样本；上述试驾评价不能证明其出现频率。",
+      "一汽-大众ID. AURA L5：未找到可核验的已交付车主关于电芯供应商或具体车辆质量故障的亲历记录。",
+      "比亚迪第三代秦PLUS EV：未找到上市后用户或媒体直接对照ID. AURA L5评价两车价格与配置价值的可靠材料。",
+      "比亚迪第三代秦PLUS EV：未找到可核验的该代车型已交付车主关于智驾、电池供应商或车辆质量的亲历记录。",
+      "小鹏MONA M03：未找到足以比较各类品牌定位、电池供应商或质量投诉频率的代表性公开样本；单条车主帖子不能代表整体车主。",
+      "上汽大众ID.ERA 5S：未找到用户明确同时考虑该车与一汽-大众ID. AURA L5的购车讨论，也未找到由此记录的价格、动力或配置偏好。"
+    ],
+    "sales": [
+      "一汽-大众ID. AURA L5：未找到月销量",
+      "比亚迪第三代秦PLUS EV：未找到月销量"
+    ]
+  },
+  "briefing_rewrites": 1,
+  "briefing_ok": false,
+  "numbers_in_briefing": 36,
+  "numbers_traced": 35,
+  "weak_refs": [
+    123
+  ],
+  "usage": {
+    "planner": {
+      "total_tokens": 2834,
+      "prompt_tokens": 1715,
+      "cached_prompt_tokens": 0,
+      "completion_tokens": 1119,
+      "reasoning_tokens": 0,
+      "cache_creation_tokens": 0,
+      "successful_requests": 1
+    },
+    "researcher:sentiment": {
+      "total_tokens": 92099,
+      "prompt_tokens": 89125,
+      "cached_prompt_tokens": 45425,
+      "completion_tokens": 2974,
+      "reasoning_tokens": 144,
+      "cache_creation_tokens": 0,
+      "successful_requests": 4
+    },
+    "researcher:tech_roadmap": {
+      "total_tokens": 77213,
+      "prompt_tokens": 70967,
+      "cached_prompt_tokens": 37290,
+      "completion_tokens": 6246,
+      "reasoning_tokens": 176,
+      "cache_creation_tokens": 0,
+      "successful_requests": 4
+    },
+    "researcher:policy": {
+      "total_tokens": 124713,
+      "prompt_tokens": 117793,
+      "cached_prompt_tokens": 65553,
+      "completion_tokens": 6920,
+      "reasoning_tokens": 561,
+      "cache_creation_tokens": 0,
+      "successful_requests": 6
+    },
+    "researcher:sales": {
+      "total_tokens": 272725,
+      "prompt_tokens": 266196,
+      "cached_prompt_tokens": 159186,
+      "completion_tokens": 6529,
+      "reasoning_tokens": 929,
+      "cache_creation_tokens": 0,
+      "successful_requests": 9
+    },
+    "researcher:price_spec": {
+      "total_tokens": 390042,
+      "prompt_tokens": 375713,
+      "cached_prompt_tokens": 252968,
+      "completion_tokens": 14329,
+      "reasoning_tokens": 1102,
+      "cache_creation_tokens": 0,
+      "successful_requests": 14
+    },
+    "synthesizer": {
+      "total_tokens": 50240,
+      "prompt_tokens": 47725,
+      "cached_prompt_tokens": 0,
+      "completion_tokens": 2515,
+      "reasoning_tokens": 35,
+      "cache_creation_tokens": 0,
+      "successful_requests": 2
+    }
+  }
+}

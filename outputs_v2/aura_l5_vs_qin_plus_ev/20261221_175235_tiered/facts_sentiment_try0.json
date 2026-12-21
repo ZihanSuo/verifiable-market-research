@@ -1,0 +1,193 @@
+{
+  "dimension": "sentiment",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "媒体对智驾配置的评价",
+      "value": "媒体认为高阶智驾集中在顶配，中低配用户无法获得城市NOA和高速领航辅助。",
+      "source_url": "https://auto.ifeng.com/c/8yxA7Lax213",
+      "quote": "其三、 是智驾的分级。根据一汽大众官网配置表信息显示，Plus和Pro版本只支持L2级辅助驾驶，硬件层面不支持后续升级到城市NOA、高速领航辅助。",
+      "source_type": "media",
+      "kind": "fact",
+      "metric": "",
+      "needs_trade_in": false,
+      "label_en": ""
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "媒体试驾底盘评价",
+      "value": "一项媒体试驾认为底盘滤振干净，没有明显多余晃动。",
+      "source_url": "https://www.xchuxing.com/article/181197",
+      "quote": "在过减速带、压过路面接驳位置时，底盘处理得比较干净，车身上下没有多余的晃动，减震基本一次到位，没有松散感，也没有太拖泥带水的余振。",
+      "source_type": "media",
+      "kind": "fact",
+      "metric": "",
+      "needs_trade_in": false,
+      "label_en": ""
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "媒体试驾噪声评价",
+      "value": "一项媒体试驾认为高速风噪和胎噪抑制一般。",
+      "source_url": "https://www.xchuxing.com/article/181197",
+      "quote": "第二个，是风噪与胎噪的抑制只能算一般。低速不明显，速度上来之后比较容易察觉；长途行驶时若对座舱静谧性有要求，这一处多少有些可惜。",
+      "source_type": "media",
+      "kind": "fact",
+      "metric": "",
+      "needs_trade_in": false,
+      "label_en": ""
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "媒体试驾坐姿评价",
+      "value": "一项媒体试驾认为驾驶坐姿偏高，需要适应。",
+      "source_url": "https://www.xchuxing.com/article/181197",
+      "quote": "说完优点，就该说说还有值得提升的空间。第一个，是坐进驾驶位就能感受到的——坐姿偏高。如果习惯了低坐姿，确实需要一段时间适应。",
+      "source_type": "media",
+      "kind": "fact",
+      "metric": "",
+      "needs_trade_in": false,
+      "label_en": ""
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "媒体对品质验证的审慎评价",
+      "value": "媒体认为安全数据多来自官方口径，仍需观察第三方验证和真实事故表现。",
+      "source_url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405377200525803973?domain=auto",
+      "quote": "安全数据较为完整，但公开测试多为官方口径，第三方验证和真实事故表现仍是消费者持续观察的重点。",
+      "source_type": "media",
+      "kind": "fact",
+      "metric": "",
+      "needs_trade_in": false,
+      "label_en": ""
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "媒体报道的电芯供应商",
+      "value": "媒体试驾报道基础电池采用国轩高科电芯，顶配限时赠送宁德时代电池。",
+      "source_url": "https://www.xchuxing.com/article/181197",
+      "quote": "需要注意的是，虽然 ID. AURA L5 全系都采用国轩高科电池，但顶配车型目前是限时赠送宁德时代电池（时代一汽）。",
+      "source_type": "media",
+      "kind": "fact",
+      "metric": "",
+      "needs_trade_in": false,
+      "label_en": ""
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体对上市价格条件的报道",
+      "value": "媒体报道两款指导价为9.99万和10.99万元，限时价格需在指定时间开票并叠加置换补贴。",
+      "source_url": "https://auto.ifeng.com/c/8yu5x3LUWW3",
+      "quote": "12月16日，比亚迪第三代秦PLUS EV上市，推出505KM超越型、505KM卓越型两款，指导价9.99万和10.99万元；12月31日24点前开票并叠加3000元超级置换补贴，限时超级优享价9.69万和10.69万元，两款CLTC续航都是505公里。",
+      "source_type": "media",
+      "kind": "fact",
+      "metric": "",
+      "needs_trade_in": false,
+      "label_en": ""
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体对智驾配置价值的评价",
+      "value": "媒体认为高配增加的中控屏与天神之眼C实用实惠。",
+      "source_url": "https://finance.sina.com.cn/wm/2026-12-16/doc-inkeirqs4532873.shtml",
+      "quote": "10.69万元起售的高配相对9.69万元的低配，多了1万元，但是多出来了12.8英寸中控屏升级至15.6英寸，还有天神之眼C智能驾驶辅助，还是很实用实惠的。",
+      "source_type": "media",
+      "kind": "fact",
+      "metric": "",
+      "needs_trade_in": false,
+      "label_en": ""
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体对底盘配置价值的评价",
+      "value": "媒体认为后驱和五连杆在该价格级别具有配置优势，但动力账面表现一般。",
+      "source_url": "https://auto.ifeng.com/c/8yu5x3LUWW3",
+      "quote": "账面上不算强，100千瓦放在今天也就是代步水平，但后驱加五连杆放在9万级纯电轿车里，确实是往上够了一档。",
+      "source_type": "media",
+      "kind": "fact",
+      "metric": "",
+      "needs_trade_in": false,
+      "label_en": ""
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体对换代价格与续航的评价",
+      "value": "媒体认为相较旧款同续航级别车型，新款价格与续航变化不大。",
+      "source_url": "https://www.ifanr.com/1702212",
+      "quote": "如果只看价格和续航，第三代秦 PLUS EV 的变化实在算不上大。\n老款秦 PLUS EV 智驾版的 510KM 进取型，指导价 9.98 万元。相比之下，新款 505KM 超越型不仅贵了 100 块钱，续航还少了 5 公里。",
+      "source_type": "media",
+      "kind": "fact",
+      "metric": "",
+      "needs_trade_in": false,
+      "label_en": ""
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "车主对智驾和装载的评价",
+      "value": "一位自称车主的发帖者认为智驾和后备箱空间是同价位优势。",
+      "source_url": "https://bbs.xiaopeng.com/thread/3579285",
+      "quote": "作为小鹏老车主，自然是深知小鹏MONA m03的优缺点。同价位优势：智驾领先、后备箱空间超大、电控领先、能耗低。",
+      "source_type": "user_generated",
+      "kind": "fact",
+      "metric": "",
+      "needs_trade_in": false,
+      "label_en": ""
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "车主对充电和空间的评价",
+      "value": "同一位发帖者认为其所购版本充电较慢、后排空间小，底盘表现一般。",
+      "source_url": "https://bbs.xiaopeng.com/thread/3579285",
+      "quote": "他的缺点也很明显，电池只有51.8度，充电慢（峰值功率只有77kw）、后排空间小、底盘不算特别好、没有热泵空调。",
+      "source_type": "user_generated",
+      "kind": "fact",
+      "metric": "",
+      "needs_trade_in": false,
+      "label_en": ""
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "媒体整理的车主舒适性反馈",
+      "value": "媒体援引车主反馈称后排空间局促、底盘偏硬，高速隔音一般。",
+      "source_url": "https://www.sina.cn/gc/article/nisktzp2115498.html",
+      "quote": "多位车主指出：后排头部和腿部空间对身高178cm以上的人“有点憋屈”；坐垫偏硬，长途乘坐容易疲劳；底盘调校偏硬，过减速带“颠得屁股疼”；高速隔音也一般。",
+      "source_type": "media",
+      "kind": "fact",
+      "metric": "",
+      "needs_trade_in": false,
+      "label_en": ""
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "媒体对同门车型受众重叠的判断",
+      "value": "一篇媒体文章认为其与ID. AURA L5分别采用插混和纯电动力，受众不同，不是直接竞品。",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/26859578",
+      "quote": "严格来说尽管和上汽大众的5S都是中型家轿，但二者不是直接竞品，因为前者是纯电，后者是插混，就没落在同一个受众群体中。",
+      "source_type": "media",
+      "kind": "fact",
+      "metric": "",
+      "needs_trade_in": false,
+      "label_en": ""
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "媒体对智驾配置吸引力的评价",
+      "value": "媒体认为城市NOA进入主流家用价格区间对消费者有吸引力。",
+      "source_url": "https://chejiahao.autohome.com.cn/info/26235507",
+      "quote": "\"城市 NOA + 15 万级\"，这个组合的杀伤力在于：过去城市领航是 20 万+车型的标签，ID. ERA 5S 要把它拉进 15 万级。这是上汽大众在智能化上的一个重要落子。",
+      "source_type": "media",
+      "kind": "fact",
+      "metric": "",
+      "needs_trade_in": false,
+      "label_en": ""
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5：未找到足以统计预订或上市以来各项优点和投诉出现频率的代表性公开用户样本；上述试驾评价不能证明其出现频率。",
+    "一汽-大众ID. AURA L5：未找到可核验的已交付车主关于电芯供应商或具体车辆质量故障的亲历记录。",
+    "比亚迪第三代秦PLUS EV：未找到上市后用户或媒体直接对照ID. AURA L5评价两车价格与配置价值的可靠材料。",
+    "比亚迪第三代秦PLUS EV：未找到可核验的该代车型已交付车主关于智驾、电池供应商或车辆质量的亲历记录。",
+    "小鹏MONA M03：未找到足以比较各类品牌定位、电池供应商或质量投诉频率的代表性公开样本；单条车主帖子不能代表整体车主。",
+    "上汽大众ID.ERA 5S：未找到用户明确同时考虑该车与一汽-大众ID. AURA L5的购车讨论，也未找到由此记录的价格、动力或配置偏好。"
+  ]
+}

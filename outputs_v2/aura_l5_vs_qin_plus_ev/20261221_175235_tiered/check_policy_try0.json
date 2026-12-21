@@ -1,0 +1,48 @@
+{
+  "dimension": "policy",
+  "issues": [
+    {
+      "code": "bad_metric",
+      "severity": "severe",
+      "message": "vat_rate 的 value 必须只有一个带单位的数字，现在是“13％”",
+      "fact_index": 0
+    },
+    {
+      "code": "missing_metric",
+      "severity": "severe",
+      "message": "缺 metric=vat_rate（汽车增值税税率）。确实查不到就在 gaps 里写“未找到汽车增值税税率”",
+      "fact_index": null
+    }
+  ],
+  "passed_facts": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "failed_facts": [
+    0
+  ],
+  "n_severe": 2,
+  "ok": false
+}

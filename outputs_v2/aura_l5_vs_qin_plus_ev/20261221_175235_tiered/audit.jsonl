@@ -1,0 +1,806 @@
+{"ts": 1797846796.406585, "branch": "tech_roadmap", "tool": "web_search", "provider": "tavily", "query": "比亚迪 第三代秦PLUS EV 智驾 芯片 传感器 天神之眼 平台 座舱", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846796.4288151, "branch": "sentiment", "tool": "web_search", "provider": "tavily", "query": "一汽大众 ID. AURA L5 车主 口碑 价格 缺点 优点 智驾", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846796.4299, "branch": "tech_roadmap", "tool": "web_search", "provider": "tavily", "query": "一汽大众 ID. AURA L5 智驾 芯片 算力 激光雷达 配置", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846796.430167, "branch": "sentiment", "tool": "web_search", "provider": "tavily", "query": "小鹏 MONA M03 车主 口碑 优点 缺点 智驾 质量", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846796.430929, "branch": "sentiment", "tool": "web_search", "provider": "tavily", "query": "第三代秦PLUS EV ID AURA L5 对比 上市 价格 配置 评论", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846796.464967, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "上汽大众 ID.ERA 5S 上市 车型 售价 配置 续航", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846796.466475, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "比亚迪 第三代秦PLUS EV 12月17日 上市 售价 配置 版本", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846796.4665222, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "一汽大众 ID. AURA L5 上市 12月16日 售价 配置 续航 版本", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846796.4679308, "branch": "tech_roadmap", "tool": "web_search", "provider": "tavily", "query": "上汽大众 ID.ERA 5S 智驾 芯片 算力 激光雷达 平台 座舱", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846796.470976, "branch": "tech_roadmap", "tool": "web_search", "provider": "tavily", "query": "小鹏 MONA M03 智驾 芯片 算力 摄像头 雷达 MAX 纯视觉", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846796.471562, "branch": "sentiment", "tool": "web_search", "provider": "tavily", "query": "ID.ERA 5S ID. AURA L5 对比 选择 价格 插混 纯电", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846796.552222, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "小鹏 MONA M03 在售 版本 指导价 2026 配置", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846796.778008, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://news.qq.com/rain/a/20261210A0742O00", "ok": true, "status": 200, "chars": 1630}
+{"ts": 1797846796.907748, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://c.m.163.com/news/a/LE9LRVIT0527AHRK.html", "ok": true, "status": 200, "chars": 5609}
+{"ts": 1797846797.034434, "branch": "sentiment", "tool": "fetch_page", "url": "https://news.qq.com/rain/a/20261130A0B7PU00", "ok": true, "status": 200, "chars": 28461}
+{"ts": 1797846797.0411541, "branch": "price_spec", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879996679_1d5af3507068039hg8.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846797.041731, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://auto.ifeng.com/c/8vX6uP99YIq", "ok": true, "status": 200, "chars": 2310}
+{"ts": 1797846797.043623, "branch": "sentiment", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879923803_1d5ae185b06801jt94.html?from=auto", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846797.047133, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.163.com/dy/article/L4T07IIC051492T3.html", "ok": true, "status": 200, "chars": 6921}
+{"ts": 1797846797.0861728, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879923803_1d5ae185b06801mhsy.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846797.087069, "branch": "sentiment", "tool": "fetch_page", "url": "https://auto.ifeng.com/c/8yxA7Lax213", "ok": true, "status": 200, "chars": 2680}
+{"ts": 1797846797.097428, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.chinaautosupplier.com/show_article-100232.html", "ok": true, "status": 200, "chars": 2010}
+{"ts": 1797846797.249065, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27080305", "ok": true, "status": 200, "chars": 1770}
+{"ts": 1797846797.432944, "branch": "price_spec", "tool": "fetch_page", "url": "https://m.sohu.com/a/1066266509_115035?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334", "ok": true, "status": 200, "chars": 1971}
+{"ts": 1797846797.4338071, "branch": "sentiment", "tool": "fetch_page", "url": "https://cj.sina.cn/articles/view/9123214541/21fc934cd07201nx10", "ok": true, "status": 200, "chars": 2231}
+{"ts": 1797846797.434762, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.sohu.com/a/1116577263_387056", "ok": true, "status": 200, "chars": 1882}
+{"ts": 1797846797.499522, "branch": "price_spec", "tool": "fetch_page", "url": "https://post.m.smzdm.com/p/a70gm96d", "ok": true, "status": 200, "chars": 2782}
+{"ts": 1797846797.555084, "branch": "sentiment", "tool": "fetch_page", "url": "https://auto.sina.cn/2026-07-08/detail-inifzmyn8300071.d.html?vt=4", "ok": true, "status": 200, "chars": 2384}
+{"ts": 1797846797.625794, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879777159_1d5abdb8706801lv3s.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846797.6272159, "branch": "price_spec", "tool": "fetch_page", "url": "http://m.chexun.com/2026-12-17/114477661.html", "ok": true, "status": 200, "chars": 3289}
+{"ts": 1797846797.6564622, "branch": "sentiment", "tool": "fetch_page", "url": "https://cj.sina.com.cn/articles/view/7880069023/1d5b04f9f06802ff87", "ok": true, "status": 200, "chars": 3688}
+{"ts": 1797846797.7015529, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.ifanr.com/1660774", "ok": true, "status": 200, "chars": 4050}
+{"ts": 1797846797.7592351, "branch": "sentiment", "tool": "fetch_page", "url": "https://m.qctt.cn/news/1947955", "ok": false, "status": 403}
+{"ts": 1797846797.759499, "branch": "sentiment", "tool": "fetch_page", "url": "https://m.qctt.cn/news/1947840", "ok": false, "skipped": true, "error": "host blocked earlier (403)"}
+{"ts": 1797846797.7890701, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.sohu.com/a/1102851492_118622", "ok": true, "status": 200, "chars": 2460}
+{"ts": 1797846797.9308212, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.163.com/dy/article/LED9HHKI05566SCS.html", "ok": false, "status": 404}
+{"ts": 1797846797.931028, "branch": "price_spec", "tool": "fetch_page", "url": "https://m.sohu.com/a/1116275197_151376?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334", "ok": true, "status": 200, "chars": 1213}
+{"ts": 1797846797.938161, "branch": "price_spec", "tool": "fetch_page", "url": "https://finance.sina.com.cn/tech/digi/2026-08-21/doc-ininztwt6510297.shtml", "ok": true, "status": 200, "chars": 1996}
+{"ts": 1797846797.942073, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://auto.sina.cn/2026-07-12/detail-inihppwc4656464.d.html?vt=4", "ok": false, "status": 404}
+{"ts": 1797846797.962508, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405377544043234584?domain=auto", "ok": true, "status": 200, "chars": 2733}
+{"ts": 1797846798.1017, "branch": "sentiment", "tool": "fetch_page", "url": "https://price.pcauto.com.cn/comment/sg30174", "ok": true, "status": 200, "chars": 1808}
+{"ts": 1797846798.1669178, "branch": "price_spec", "tool": "fetch_page", "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405376751278096393?domain=auto", "ok": true, "status": 200, "chars": 1929}
+{"ts": 1797846798.263027, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.guancha.cn/qiche/2026_08_24_828380.shtml", "ok": true, "status": 200, "chars": 5062}
+{"ts": 1797846798.3295271, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/26213478", "ok": true, "status": 200, "chars": 690}
+{"ts": 1797846798.41554, "branch": "policy", "tool": "web_search", "provider": "tavily", "query": "一汽大众 ID. AURA L5 购车权益 2026 12月 限时 补贴", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846798.478064, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405376752439918734?domain=auto", "ok": true, "status": 200, "chars": 2777}
+{"ts": 1797846798.4818869, "branch": "policy", "tool": "web_search", "provider": "tavily", "query": "小鹏 MONA M03 购车 限时权益 截止 补贴 国补 2026", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846798.498674, "branch": "policy", "tool": "web_search", "provider": "tavily", "query": "2026 2027 新能源汽车 购置税 减半 1.5万元 公告 site:gov.cn", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846798.507143, "branch": "sentiment", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27104534", "ok": true, "status": 200, "chars": 2382}
+{"ts": 1797846798.507638, "branch": "sentiment", "tool": "fetch_page", "url": "https://m.qctt.cn/news/1947883", "ok": false, "skipped": true, "error": "host blocked earlier (403)"}
+{"ts": 1797846798.539558, "branch": "policy", "tool": "web_search", "provider": "tavily", "query": "2026 插电式混合动力 购置税 续驶里程 43公里 2027 技术要求 site:miit.gov.cn", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846798.598206, "branch": "policy", "tool": "web_search", "provider": "tavily", "query": "车辆购置税法 税率 百分之十 增值税 不包括 site:gov.cn", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846798.650626, "branch": "price_spec", "tool": "fetch_page", "url": "https://auto.ifeng.com/c/8ywMXhSD0K4", "ok": true, "status": 200, "chars": 1558}
+{"ts": 1797846798.703454, "branch": "price_spec", "tool": "fetch_page", "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405376699952398548?domain=auto", "ok": true, "status": 200, "chars": 2760}
+{"ts": 1797846798.703464, "branch": "policy", "tool": "web_search", "provider": "tavily", "query": "上汽大众 ID.ERA 5S 购车 权益 补贴 12月 2026", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846798.703669, "branch": "policy", "tool": "web_search", "provider": "tavily", "query": "比亚迪 第三代秦PLUS EV 上市 12月17日 权益 补贴", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846798.7084138, "branch": "sentiment", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27130500?reply=reply", "ok": true, "status": 200, "chars": 2445}
+{"ts": 1797846798.8021839, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/nivynsm5401985.html", "ok": true, "status": 200, "chars": 3484}
+{"ts": 1797846798.8049548, "branch": "policy", "tool": "web_search", "provider": "tavily", "query": "2026 汽车以旧换新 置换 更新 报废 补贴 12% 15% 截止 site:gov.cn", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846798.84515, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/niweywu2654627.html", "ok": true, "status": 200, "chars": 3594}
+{"ts": 1797846798.924054, "branch": "price_spec", "tool": "fetch_page", "url": "https://cj.sina.cn/articles/view/7879776495/1d5abd8ef06801ccd4?froms=ggmp", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797846798.9520798, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://db.m.auto.sohu.com/model_6032/a/1061714895_122909181", "ok": true, "status": 200, "chars": 1956}
+{"ts": 1797846798.998867, "branch": "policy", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/nkcyuci3574632.html", "ok": true, "status": 200, "chars": 3727}
+{"ts": 1797846799.009048, "branch": "policy", "tool": "fetch_page", "url": "https://www.mof.gov.cn/jrttts/202306/t20230629_3893518.htm", "ok": true, "status": 200, "chars": 3067}
+{"ts": 1797846799.009133, "branch": "policy", "tool": "fetch_page", "url": "https://www.chinaautosupplier.com/show_article-100232.html", "ok": true, "status": 200, "chars": 2010}
+{"ts": 1797846799.0141802, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://auto.sina.cn/2026-10-31/detail-inixarcc4075317.d.html?vt=4", "ok": false, "status": 404}
+{"ts": 1797846799.0785139, "branch": "sentiment", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879849732_1d5acf70406801krha.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846799.078665, "branch": "sentiment", "tool": "fetch_page", "url": "https://news.qq.com/rain/a/20261210A0742O00", "ok": true, "status": 200, "chars": 1630}
+{"ts": 1797846799.078757, "branch": "price_spec", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879777157_1d5abdb85068024v58.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846799.078819, "branch": "sentiment", "tool": "fetch_page", "url": "https://m.qctt.cn/news/1947813", "ok": false, "skipped": true, "error": "host blocked earlier (403)"}
+{"ts": 1797846799.157181, "branch": "policy", "tool": "fetch_page", "url": "https://cj.sina.cn/articles/view/7879848955/1d5acf3fb06803azgg?froms=ggmp", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797846799.246664, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://news.qq.com/rain/a/20260609A04LQZ00", "ok": true, "status": 200, "chars": 1568}
+{"ts": 1797846799.290981, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/niyupum3360795.html", "ok": true, "status": 200, "chars": 3594}
+{"ts": 1797846799.293615, "branch": "policy", "tool": "fetch_page", "url": "https://www.sohu.com/a/1112912202_126192", "ok": true, "status": 200, "chars": 2228}
+{"ts": 1797846799.3217752, "branch": "price_spec", "tool": "fetch_page", "url": "https://auto.sina.cn/2026-08-12/detail-ininaezp4000888.d.html?vt=", "ok": false, "status": 404}
+{"ts": 1797846799.324266, "branch": "policy", "tool": "fetch_page", "url": "https://www.miit.gov.cn/jgsj/zbys/wjfb/art/2025/art_1b43c010cb824f9ab7fedaba2750934d.html", "ok": true, "status": 200, "chars": 1553}
+{"ts": 1797846799.325702, "branch": "policy", "tool": "fetch_page", "url": "https://www.whxinzhou.gov.cn/xwzx_29/tpxw/202601/t20260104_2705946.shtml", "ok": true, "status": 200, "chars": 1497}
+{"ts": 1797846799.32709, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://news.qq.com/rain/a/20261218A07LGM00", "ok": true, "status": 200, "chars": 2273}
+{"ts": 1797846799.335713, "branch": "policy", "tool": "fetch_page", "url": "http://m.chexun.com/2026-12-17/114477661.html", "ok": true, "status": 200, "chars": 3289}
+{"ts": 1797846799.41034, "branch": "price_spec", "tool": "fetch_page", "url": "https://auto.ifeng.com/c/8yu5x3LUWW3", "ok": true, "status": 200, "chars": 3282}
+{"ts": 1797846799.411055, "branch": "price_spec", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879996685_1d5af350d06802fd84.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846799.414013, "branch": "policy", "tool": "fetch_page", "url": "https://www.huangpi.gov.cn/fbjd_33/zcwj_17652/zcwd/nlwwld/202307/t20230712_2230015.html", "ok": true, "status": 200, "chars": 3901}
+{"ts": 1797846799.47665, "branch": "sentiment", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27080305", "ok": true, "status": 200, "chars": 1770}
+{"ts": 1797846799.58064, "branch": "sentiment", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27105363?reply=reply", "ok": true, "status": 200, "chars": 2918}
+{"ts": 1797846799.58576, "branch": "sentiment", "tool": "fetch_page", "url": "https://bbs.xiaopeng.com/thread/3579285", "ok": true, "status": 200, "chars": 961}
+{"ts": 1797846799.633148, "branch": "policy", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879777161_1d5abdb8906801lsac.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846799.63754, "branch": "policy", "tool": "fetch_page", "url": "https://www.cqnews.net/app/content_1580979137566806016.html", "ok": true, "status": 200, "chars": 1479}
+{"ts": 1797846799.757859, "branch": "price_spec", "tool": "fetch_page", "url": "https://auto.sina.cn/2026-10-01/detail-initsawr1649110.d.html?vt=4", "ok": true, "status": 200, "chars": 1031}
+{"ts": 1797846799.761739, "branch": "price_spec", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7880069023_1d5b04f9f06802880s.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846799.863911, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://m.yoojia.com/article/9475614736044510437.html", "ok": true, "status": 200, "chars": 2682}
+{"ts": 1797846799.870189, "branch": "policy", "tool": "fetch_page", "url": "http://www.suzhou.gov.cn/szsrmzf/bmwjjd/202307/ca12f46343f748a88720071a6dd884c9.shtml", "ok": true, "status": 200, "chars": 4216}
+{"ts": 1797846799.884973, "branch": "sentiment", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/26235507", "ok": true, "status": 200, "chars": 2835}
+{"ts": 1797846799.887558, "branch": "policy", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27131060", "ok": true, "status": 200, "chars": 2779}
+{"ts": 1797846800.0404422, "branch": "policy", "tool": "fetch_page", "url": "https://www.gov.cn/zhengce/2019-06/04/content_5397217.htm", "ok": true, "status": 200, "chars": 1706}
+{"ts": 1797846800.0465448, "branch": "policy", "tool": "fetch_page", "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20243/3ccd11bc84ad4b5bbab15d8e2e6ae1e3.pdf", "ok": true, "status": 200, "chars": 139125}
+{"ts": 1797846800.1027682, "branch": "sentiment", "tool": "fetch_page", "url": "https://cj.sina.com.cn/articles/view/7880068271/1d5b04caf06802h7l8?froms=ggmp", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797846800.22258, "branch": "policy", "tool": "fetch_page", "url": "https://www.xchuxing.com/article/181866", "ok": true, "status": 200, "chars": 27561}
+{"ts": 1797846800.27646, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.163.com/dy/article/LECPB1LB0527B8EJ.html", "ok": true, "status": 200, "chars": 9238}
+{"ts": 1797846800.284189, "branch": "price_spec", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879923804_1d5ae185c06801m0tc.html?from=auto", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846800.323565, "branch": "sentiment", "tool": "fetch_page", "url": "https://cj.sina.com.cn/articles/view/7879923135/1d5ae15bf06801o0b6?froms=ggmp", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797846800.324505, "branch": "policy", "tool": "fetch_page", "url": "https://cj.sina.cn/articles/view/7879777161/1d5abdb8906801lsac?froms=ggmp&vt=4", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797846800.325375, "branch": "policy", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27132908", "ok": true, "status": 200, "chars": 2514}
+{"ts": 1797846800.331396, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/niyzhhm7748037.html", "ok": true, "status": 200, "chars": 3480}
+{"ts": 1797846800.3719912, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://m.voc.com.cn/xhn/news/202505/29485532.html", "ok": true, "status": 200, "chars": 1246}
+{"ts": 1797846800.398568, "branch": "policy", "tool": "fetch_page", "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2025/art_cc2e2f43c220460f96b57405b49bae7c.html", "ok": true, "status": 200, "chars": 1561}
+{"ts": 1797846800.491009, "branch": "sentiment", "tool": "fetch_page", "url": "https://auto.sina.cn/2026-09-28/detail-initkpex8571786.d.html?vt=4", "ok": false, "status": 404}
+{"ts": 1797846800.520594, "branch": "price_spec", "tool": "fetch_page", "url": "https://weibo.com/2/detail/comos:nisxhnx5247150", "ok": false, "status": 404}
+{"ts": 1797846800.5643342, "branch": "price_spec", "tool": "fetch_page", "url": "https://m.sohu.com/a/1116591563_120008039?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334", "ok": true, "status": 200, "chars": 1367}
+{"ts": 1797846800.580105, "branch": "sentiment", "tool": "fetch_page", "url": "https://search.bilibili.com/all?keyword=ID.AURA+L5+%E8%AF%84%E6%B5%8B", "ok": true, "status": 200, "chars": 2424}
+{"ts": 1797846800.655657, "branch": "policy", "tool": "fetch_page", "url": "https://m.sohu.com/a/1116269959_100106801?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334", "ok": true, "status": 200, "chars": 2486}
+{"ts": 1797846800.7987149, "branch": "policy", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/nitzkxp5651700.html", "ok": true, "status": 200, "chars": 1476}
+{"ts": 1797846800.909009, "branch": "policy", "tool": "fetch_page", "url": "https://shenzhen.chinatax.gov.cn/sztax/xwdt/mtsd/201906/89988c6731d64b02bb57fc0a4a5d899c.shtml", "ok": true, "status": 200, "chars": 822}
+{"ts": 1797846801.0079339, "branch": "sentiment", "tool": "fetch_page", "url": "https://news.qq.com/rain/a/20260828A06CNL00", "ok": true, "status": 200, "chars": 1918}
+{"ts": 1797846801.008003, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.pcauto.com.cn/gl/145642.html", "ok": true, "status": 200, "chars": 5034}
+{"ts": 1797846801.0836768, "branch": "policy", "tool": "fetch_page", "url": "https://www.dg.gov.cn/ztzllm/tddgmsbgxhyjhx/gzdt/content/post_4492165.html", "ok": true, "status": 200, "chars": 3428}
+{"ts": 1797846801.10816, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.sohu.com/a/1114590340_115542", "ok": true, "status": 200, "chars": 2821}
+{"ts": 1797846801.324916, "branch": "policy", "tool": "fetch_page", "url": "https://feng.ifeng.com/c/8ws0TSOW53K", "ok": true, "status": 200, "chars": 881}
+{"ts": 1797846801.405653, "branch": "policy", "tool": "fetch_page", "url": "http://swj.smx.gov.cn/2354/2026/1/2200234.html", "ok": true, "status": 200, "chars": 3670}
+{"ts": 1797846801.58746, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/nisktzp2115498.html", "ok": true, "status": 200, "chars": 4004}
+{"ts": 1797846801.7206771, "branch": "policy", "tool": "fetch_page", "url": "https://www.sohu.com/a/1083127267_115831", "ok": true, "status": 200, "chars": 1499}
+{"ts": 1797846801.897032, "branch": "policy", "tool": "fetch_page", "url": "https://www.ja.gov.cn/public/6601991/26364085.html", "ok": false, "status": 404}
+{"ts": 1797846801.897861, "branch": "policy", "tool": "fetch_page", "url": "https://czj.lf.gov.cn/jianshuijiangfeizhuanlan/guojiaheshengshuishouyouhuizhengce/guojiaheshengzuixinshuishouyouhuizhengce/6963.html", "ok": true, "status": 200, "chars": 1974}
+{"ts": 1797846802.5753, "branch": "price_spec", "tool": "fetch_page", "url": "https://cj.sina.cn/articles/view/7880068362/1d5b04d0a06801iupm?froms=ggmp&vt=4", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797846802.760903, "branch": "price_spec", "tool": "fetch_page", "url": "https://auto.sina.cn/2026-08-03/detail-inikzkki4634715.d.html?vt=4", "ok": false, "status": 404}
+{"ts": 1797846802.765855, "branch": "policy", "tool": "fetch_page", "url": "https://www.mdx.gov.cn/info/3008/337725.htm", "ok": true, "status": 200, "chars": 4274}
+{"ts": 1797846811.6315, "branch": "tech_roadmap", "tool": "web_search", "provider": "tavily", "query": "\"ID. AURA L5\" \"OTA\" 城市 NOA 酷睿程 上市", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846811.813899, "branch": "tech_roadmap", "tool": "web_search", "provider": "tavily", "query": "\"2026款\" \"MONA M03\" 图灵 \"摄像头\" 毫米波 雷达", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846811.814164, "branch": "tech_roadmap", "tool": "web_search", "provider": "tavily", "query": "\"ID.ERA 5S\" \"征程\" 128 摄像头 雷达 8295", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846811.9763331, "branch": "tech_roadmap", "tool": "web_search", "provider": "tavily", "query": "\"ID. AURA L5\" \"摄像头\" \"毫米波\" 超声波 580 Plus Pro", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846811.976732, "branch": "tech_roadmap", "tool": "web_search", "provider": "tavily", "query": "\"ID.ERA 5S\" 平台 \"架构\" 电子电气 云栖智舱", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846811.977139, "branch": "tech_roadmap", "tool": "web_search", "provider": "tavily", "query": "\"第三代秦PLUS EV\" 卓越型 超越型 智驾 摄像头 雷达 车机 芯片", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846811.9777842, "branch": "sentiment", "tool": "web_search", "provider": "tavily", "query": "\"第三代秦PLUS EV\" \"L5\" 上市 价格 12月", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846812.070501, "branch": "sentiment", "tool": "web_search", "provider": "tavily", "query": "\"ID.AURA L5\" 车主 电池 蜂巢 宁德 投诉 智驾", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846812.102102, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://weibo.com/2/detail/comos:niskimy7447003", "ok": false, "status": 404}
+{"ts": 1797846812.111076, "branch": "sentiment", "tool": "web_search", "provider": "tavily", "query": "\"ID.ERA 5S\" \"AURA L5\" 选择 插混 纯电 对比", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846812.223546, "branch": "sentiment", "tool": "web_search", "provider": "tavily", "query": "\"第三代秦PLUS EV\" 上市 价格 配置 失望 评价 2026", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846812.386672, "branch": "sentiment", "tool": "web_search", "provider": "tavily", "query": "\"ID.AURA L5\" 试驾 缺点 不足 隔音 能耗 悬架", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846812.480264, "branch": "sentiment", "tool": "fetch_page", "url": "https://zhuanlan.zhihu.com/p/2116666364773640071", "ok": false, "status": 403}
+{"ts": 1797846812.569046, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.geekpark.net/news/375588", "ok": true, "status": 200, "chars": 3429}
+{"ts": 1797846812.64395, "branch": "sentiment", "tool": "fetch_page", "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405377240652447987?domain=auto", "ok": true, "status": 200, "chars": 3769}
+{"ts": 1797846812.67425, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27128416", "ok": false, "status": 567}
+{"ts": 1797846812.887359, "branch": "sentiment", "tool": "fetch_page", "url": "https://finance.sina.com.cn/wm/2026-12-16/doc-inkeirqs4532873.shtml", "ok": true, "status": 200, "chars": 3619}
+{"ts": 1797846813.0365171, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.myzaker.com/article/6afacfd0b15ec0697c030dea", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846813.1597362, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://app.myzaker.com/news/article.php?pk=6b2497d58e9f091ea916e55c", "ok": true, "status": 200, "chars": 3723}
+{"ts": 1797846813.1665962, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879923871_1d5ae189f06801h5gr.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846813.166958, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27101202?reply=reply", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846813.192638, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879777159_1d5abdb8706801lv3s.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846813.2095392, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879776542_1d5abd91e068014a5e.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846813.212123, "branch": "sentiment", "tool": "fetch_page", "url": "https://timeline.sohu.com/news/3pqF7sCSLT?from=news", "ok": true, "status": 200, "chars": 1327}
+{"ts": 1797846813.285225, "branch": "sentiment", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/26693961", "ok": true, "status": 200, "chars": 1603}
+{"ts": 1797846813.286103, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.xchuxing.com/article/181197", "ok": true, "status": 200, "chars": 31009}
+{"ts": 1797846813.290112, "branch": "sentiment", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27132351", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846813.377495, "branch": "sentiment", "tool": "fetch_page", "url": "https://finance.sina.com.cn/jjxw/2026-12-16/doc-inkeivwh6904682.shtml", "ok": true, "status": 200, "chars": 4014}
+{"ts": 1797846813.3780842, "branch": "sentiment", "tool": "fetch_page", "url": "https://m.qctt.cn/news/1947883", "ok": false, "skipped": true, "error": "host blocked earlier (403)"}
+{"ts": 1797846813.531809, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://finance.sina.cn/stock/jdts/2026-08-14/detail-ininhtfn2528955.d.html?vt=4", "ok": true, "status": 200, "chars": 1826}
+{"ts": 1797846813.533719, "branch": "sentiment", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/26859578", "ok": true, "status": 200, "chars": 786}
+{"ts": 1797846813.537141, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.pcauto.com.cn/nation/5192/51928812.html", "ok": true, "status": 200, "chars": 3542}
+{"ts": 1797846813.604995, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.guancha.cn/qiche/2026_08_24_828380.shtml", "ok": true, "status": 200, "chars": 5062}
+{"ts": 1797846813.643415, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://weibo.com/2/detail/comos:nishkuw8246928", "ok": false, "status": 404}
+{"ts": 1797846813.657813, "branch": "sentiment", "tool": "fetch_page", "url": "https://m.sohu.com/a/1115603008_392905", "ok": true, "status": 200, "chars": 2930}
+{"ts": 1797846813.658416, "branch": "sentiment", "tool": "fetch_page", "url": "https://zhuanlan.zhihu.com/p/2116806690607723851", "ok": false, "skipped": true, "error": "host blocked earlier (403)"}
+{"ts": 1797846813.658775, "branch": "sentiment", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27120974", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846813.733439, "branch": "sentiment", "tool": "fetch_page", "url": "https://timeline.sohu.com/news/3pqF7sCSLT?from=news", "ok": true, "status": 200, "chars": 1327}
+{"ts": 1797846813.734048, "branch": "sentiment", "tool": "fetch_page", "url": "https://zhuanlan.zhihu.com/p/2116806690607723851", "ok": false, "skipped": true, "error": "host blocked earlier (403)"}
+{"ts": 1797846813.7524512, "branch": "sentiment", "tool": "fetch_page", "url": "https://club.m.autohome.com.cn/bbs/thread/9c6b55e55948bef0/116515126-1.html", "ok": true, "status": 200, "chars": 2059}
+{"ts": 1797846813.752681, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879995970_1d5af324206802mi62.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846813.753072, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://zhuanlan.zhihu.com/p/2115940046436161469", "ok": false, "skipped": true, "error": "host blocked earlier (403)"}
+{"ts": 1797846813.823779, "branch": "sentiment", "tool": "fetch_page", "url": "https://finance.sina.com.cn/roll/2026-11-26/doc-inizzsik8232413.shtml", "ok": true, "status": 200, "chars": 4589}
+{"ts": 1797846813.841683, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://wap.eastmoney.com/a/202608143841828334.html", "ok": true, "status": 200, "chars": 607}
+{"ts": 1797846813.923581, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://c.m.163.com/news/a/LECMPJF905279HKB.html", "ok": true, "status": 200, "chars": 4727}
+{"ts": 1797846813.926989, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://price.pcauto.com.cn/sg31533", "ok": true, "status": 200, "chars": 3713}
+{"ts": 1797846813.958667, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/nixuuqw8776646.html", "ok": true, "status": 200, "chars": 3668}
+{"ts": 1797846814.124137, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879776495_1d5abd8ef06801ciac.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846814.130423, "branch": "sentiment", "tool": "fetch_page", "url": "https://auto.ifeng.com/c/8yu5x3LUWW3", "ok": true, "status": 200, "chars": 3282}
+{"ts": 1797846814.130906, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.sohu.com/a/1115602363_115828", "ok": true, "status": 200, "chars": 2929}
+{"ts": 1797846814.1522481, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "ID.ERA 5S 五款 车型 指导价 Pure Neo Pro Max 160 车型", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846814.1574452, "branch": "sentiment", "tool": "fetch_page", "url": "https://c.m.163.com/news/a/LCMLGEMO0547A76F.html", "ok": true, "status": 200, "chars": 3120}
+{"ts": 1797846814.1839318, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "秦PLUS 2027款 第三代 EV 505 超越型 卓越型 在售 报价 site:dongchedi.com", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846814.1930728, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/nkemupz0387300.html", "ok": true, "status": 200, "chars": 2228}
+{"ts": 1797846814.2250571, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://auto.sina.cn/newcar/2026-11-12/detail-iniyntuy8484475.d.html?vt=4&pos=108", "ok": true, "status": 200, "chars": 5768}
+{"ts": 1797846814.241975, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "ID AURA L5 2027款 在售 580 Plus Pro Max 11.49 指导价 汽车之家 site:autohome.com.cn", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846814.242711, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27136597?reply=reply", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846814.243039, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27130172", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846814.2433002, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27131240", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846814.2540429, "branch": "sentiment", "tool": "fetch_page", "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405366183167131823?domain=auto", "ok": true, "status": 200, "chars": 2013}
+{"ts": 1797846814.254622, "branch": "sentiment", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27131060", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846814.2581, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "小鹏 MONA M03 2026款 在售 报价 540 640 510 610 Ultra SE site:autohome.com.cn", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846814.289718, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://cj.sina.cn/articles/view/7879996055/1d5af329706801geke?froms=ggmp", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797846814.3058372, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "ID ERA 5S 在售 2026款 Pure Neo Pro Max 报价 11.99 site:dongchedi.com", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846814.361674, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "ID AURA L5 上市 580 plus pro max 指导价 11.49 12.99 13.99", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846814.3623528, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27136597?reply=reply", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846814.3626492, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27130172", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846814.36392, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://tech.ifeng.com/c/8ytkmoXQ4ep", "ok": true, "status": 200, "chars": 1331}
+{"ts": 1797846814.4292, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://news.zol.com.cn/1276/12767545.html", "ok": true, "status": 200, "chars": 5831}
+{"ts": 1797846814.435894, "branch": "sentiment", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879849730_1d5acf70206801m9u2.html?from=auto", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846814.472199, "branch": "policy", "tool": "web_search", "provider": "tavily", "query": "\"第三代秦PLUS EV\" \"12月31日\" 补贴 国补 叠加", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846814.4962718, "branch": "policy", "tool": "web_search", "provider": "tavily", "query": "2026 汽车以旧换新 补贴实施细则 2027 1月10日 销售价格 发票 site:mofcom.gov.cn", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846814.556988, "branch": "policy", "tool": "web_search", "provider": "tavily", "query": "2027年 汽车以旧换新 补贴政策 商务部 2026 年12月 继续 site:mofcom.gov.cn", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846814.55967, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://tech.ifeng.com/c/8rpUuUh2i2D", "ok": true, "status": 200, "chars": 1024}
+{"ts": 1797846814.563414, "branch": "sentiment", "tool": "fetch_page", "url": "https://news.qq.com/rain/a/20261216A050WX00", "ok": true, "status": 200, "chars": 754}
+{"ts": 1797846814.570452, "branch": "policy", "tool": "web_search", "provider": "tavily", "query": "2026 汽车以旧换新 申请截止 2027 1月 10日 2027 2月 发票 价税合计 site:gov.cn", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846814.5940979, "branch": "sentiment", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879776391_1d5abd88706801jllc.html?from=auto", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846814.605626, "branch": "policy", "tool": "web_search", "provider": "tavily", "query": "\"AURA L5\" \"12月31日\" 国补 叠加 焕新 礼", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846814.6057441, "branch": "policy", "tool": "web_search", "provider": "tavily", "query": "\"ID.ERA 5S\" \"国补\" \"叠加\" 12月", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846814.622497, "branch": "policy", "tool": "web_search", "provider": "tavily", "query": "ID. ERA 5S 减免车辆购置税 新能源汽车 目录 型号 工信部", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846814.628624, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.ifanr.com/1702212", "ok": true, "status": 200, "chars": 4980}
+{"ts": 1797846814.633507, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/26309766", "ok": true, "status": 200, "chars": 2788}
+{"ts": 1797846814.666367, "branch": "policy", "tool": "web_search", "provider": "tavily", "query": "\"MONA M03\" \"12月31日\" 2026 补贴 国补 叠加", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846814.66732, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://db.m.auto.sohu.com/model_6032/a/1115469974_114760", "ok": true, "status": 200, "chars": 1070}
+{"ts": 1797846814.696268, "branch": "policy", "tool": "fetch_page", "url": "http://www.mofcom.gov.cn:8080/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html", "ok": true, "status": 200, "chars": 4134}
+{"ts": 1797846814.735371, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://m.online.sh.cn/auto/content/2026-06/01/content_10456241.htm", "ok": false, "status": 412}
+{"ts": 1797846814.735863, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/25599799", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846814.8072782, "branch": "policy", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/nkemqhc0432243.html", "ok": true, "status": 200, "chars": 2139}
+{"ts": 1797846814.8194182, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://c.m.163.com/news/a/LECROGMT05278SB9.html", "ok": true, "status": 200, "chars": 2621}
+{"ts": 1797846814.8378649, "branch": "policy", "tool": "fetch_page", "url": "https://www.mofcom.gov.cn/zcfg/art/2025/art_c5ba34448a2a4eea83b1d0b89b699807.html", "ok": true, "status": 200, "chars": 3898}
+{"ts": 1797846814.907889, "branch": "policy", "tool": "fetch_page", "url": "https://auto.sina.cn/2026-09-26/detail-initcuta8574744.d.html?vt=4", "ok": false, "status": 404}
+{"ts": 1797846814.90808, "branch": "price_spec", "tool": "fetch_page", "url": "https://dongchedi.com/section/25738-258738-1", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846814.9279208, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.newsfcar.com/16278", "ok": true, "status": 200, "chars": 2446}
+{"ts": 1797846814.93044, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://auto.sina.cn/2026-07-09/detail-inihczpf1478657.d.html?vt=4", "ok": false, "status": 404}
+{"ts": 1797846814.932489, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.163.com/dy/article/LECPB1LB0527B8EJ.html", "ok": true, "status": 200, "chars": 9238}
+{"ts": 1797846814.936696, "branch": "policy", "tool": "fetch_page", "url": "https://www.mofcom.gov.cn/zcfg/art/2025/art_c5ba34448a2a4eea83b1d0b89b699807.html", "ok": true, "status": 200, "chars": 3898}
+{"ts": 1797846814.963928, "branch": "policy", "tool": "fetch_page", "url": "http://www.mofcom.gov.cn:8080/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html", "ok": true, "status": 200, "chars": 4134}
+{"ts": 1797846814.9687061, "branch": "sentiment", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879777157_1d5abdb85068024yei.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846814.994278, "branch": "policy", "tool": "fetch_page", "url": "https://baike.baidu.com/item/ID.ERA%205S/67762859", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846815.0073652, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.sina.cn/news/article/nimrkxi4059642.html", "ok": true, "status": 200, "chars": 3482}
+{"ts": 1797846815.083025, "branch": "policy", "tool": "fetch_page", "url": "https://dzswgf.mofcom.gov.cn/news/43/2026/10/1793326426385.html", "ok": false, "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1028)"}
+{"ts": 1797846815.085568, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.dongchedi.com/dealer/25395?zt=dcd_pc_page_pgc_video_detail_relevant_car_series_ask_floor_price", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846815.086432, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7880069023_1d5b04f9f068027gwm.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846815.116483, "branch": "policy", "tool": "fetch_page", "url": "http://www.qhd.gov.cn/article/293/142955.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846815.210295, "branch": "price_spec", "tool": "fetch_page", "url": "https://post.m.smzdm.com/p/az8zvo85", "ok": true, "status": 200, "chars": 4286}
+{"ts": 1797846815.2110138, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27131240", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846815.2186549, "branch": "policy", "tool": "fetch_page", "url": "https://www.miit.gov.cn/jgsj/zbys/wjfb/art/2020/art_8d50db4fdb504681ab26a87e0c5c335f.html", "ok": true, "status": 200, "chars": 377}
+{"ts": 1797846815.218894, "branch": "policy", "tool": "fetch_page", "url": "https://www.mofcom.gov.cn/xwfb/sjfzrfb/art/2025/art_39e531e86ed94a1baad999252413d183.html", "ok": true, "status": 200, "chars": 1682}
+{"ts": 1797846815.226175, "branch": "policy", "tool": "fetch_page", "url": "https://www.163.com/dy/article/LECE6CUJ05279745.html", "ok": true, "status": 200, "chars": 8294}
+{"ts": 1797846815.227714, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/25128102", "ok": true, "status": 200, "chars": 2019}
+{"ts": 1797846815.228369, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/25131315", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846815.267333, "branch": "price_spec", "tool": "fetch_page", "url": "https://m.dongchedi.com/topic/92561", "ok": false, "status": 200, "chars": 3, "error": "too little text"}
+{"ts": 1797846815.274644, "branch": "sentiment", "tool": "fetch_page", "url": "https://c.m.163.com/news/a/LE9MHODE0527BFRH.html", "ok": true, "status": 200, "chars": 2779}
+{"ts": 1797846815.2843552, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://auto.news18a.com/news/storys_279021.html", "ok": true, "status": 200, "chars": 2853}
+{"ts": 1797846815.2917309, "branch": "policy", "tool": "fetch_page", "url": "https://www.163.com/dy/article/L4T07IIC051492T3.html", "ok": true, "status": 200, "chars": 6921}
+{"ts": 1797846815.306061, "branch": "policy", "tool": "fetch_page", "url": "https://www.mofcom.gov.cn/zcjd/gnmy/art/2026/art_e901b6586de14a1c9ac8b2c50641424e.html", "ok": true, "status": 200, "chars": 1686}
+{"ts": 1797846815.33119, "branch": "sentiment", "tool": "fetch_page", "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405377200525803973?domain=auto", "ok": true, "status": 200, "chars": 3094}
+{"ts": 1797846815.376032, "branch": "policy", "tool": "fetch_page", "url": "https://cj.sina.cn/articles/view/7879777161/1d5abdb8906801lsac?froms=ggmp&vt=4", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797846815.501327, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27132046", "ok": true, "status": 200, "chars": 1154}
+{"ts": 1797846815.5020092, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27137322", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846815.5023098, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27132080", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846815.502583, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27131798?reply=reply", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846815.618474, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://finance.sina.com.cn/tech/digi/2026-03-25/doc-inhseupw6877905.shtml", "ok": true, "status": 200, "chars": 1998}
+{"ts": 1797846815.618517, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/25148195", "ok": true, "status": 200, "chars": 1551}
+{"ts": 1797846815.619124, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/25145211", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846815.619437, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/25129488", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846815.657148, "branch": "policy", "tool": "fetch_page", "url": "https://dzswgf.mofcom.gov.cn/news/22/2025/12/1767143632250.html", "ok": true, "status": 200, "chars": 3976}
+{"ts": 1797846815.665523, "branch": "sentiment", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7880069023_1d5b04f9f068027gwm.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846815.68717, "branch": "policy", "tool": "fetch_page", "url": "https://app.myzaker.com/news/article.php?pk=6b2497d58e9f091ea916e55c", "ok": true, "status": 200, "chars": 3723}
+{"ts": 1797846815.713116, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.dongchedi.com/auto/series/4899", "ok": false, "status": 200, "chars": 3, "error": "too little text"}
+{"ts": 1797846815.933013, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27132496", "ok": true, "status": 200, "chars": 1573}
+{"ts": 1797846815.93362, "branch": "price_spec", "tool": "fetch_page", "url": "https://dongchedi.com/section/25395-257339-67", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846815.933782, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27132479", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846816.0377789, "branch": "price_spec", "tool": "fetch_page", "url": "https://c.m.163.com/news/a/LEEGPPKM054752XB.html", "ok": true, "status": 200, "chars": 2630}
+{"ts": 1797846816.158677, "branch": "price_spec", "tool": "fetch_page", "url": "https://dealer.autohome.com.cn/2184867/news_1521050873.html", "ok": true, "status": 200, "chars": 1458}
+{"ts": 1797846816.169268, "branch": "tech_roadmap", "tool": "fetch_page", "url": "http://www.caam.org.cn/doc_card/chn/8/cate_81/con_5237268.html", "ok": false, "status": 200, "chars": 26, "error": "too little text"}
+{"ts": 1797846816.16939, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.dongchedi.com/auto/series/4899/model-243286", "ok": false, "status": 200, "chars": 3, "error": "too little text"}
+{"ts": 1797846816.194842, "branch": "policy", "tool": "fetch_page", "url": "http://auto.news18a.com/news/storys_289390.html", "ok": true, "status": 200, "chars": 4050}
+{"ts": 1797846816.232727, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.globalchinaev.com/post/faw-volkswagen-launches-the-id-aura-l5-electric-sedan-at-a-limited-time-109900-cny-20000-below-the-t6-suv-after-more-than-15000-pre-orders", "ok": true, "status": 200, "chars": 8449}
+{"ts": 1797846816.25353, "branch": "policy", "tool": "fetch_page", "url": "https://auto.zol.com.cn/1199/11997488.html", "ok": true, "status": 200, "chars": 4645}
+{"ts": 1797846816.281604, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.163.com/dy/article/LECE6CUJ05279745.html", "ok": true, "status": 200, "chars": 8294}
+{"ts": 1797846816.40514, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://cj.sina.cn/articles/view/7880068399/1d5b04d2f06803ays6?froms=ggmp&vt=4", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797846816.421588, "branch": "price_spec", "tool": "fetch_page", "url": "https://dongchedi.com/section/25395-257339-30", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846816.5354528, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.geekpark.net/news/375588", "ok": true, "status": 200, "chars": 3429}
+{"ts": 1797846816.5360792, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27137322", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846816.577174, "branch": "price_spec", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879996679_1d5af350706803b0ic.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846816.6506, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://tech.sina.com.cn/csj/2026-09-22/doc-inissyqx6845228.shtml", "ok": true, "status": 200, "chars": 2273}
+{"ts": 1797846816.7085, "branch": "price_spec", "tool": "fetch_page", "url": "https://m.dongchedi.com/article/7559146357202698790", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846816.725096, "branch": "price_spec", "tool": "fetch_page", "url": "https://dealer.autohome.com.cn/2191020/news_1533690707.html", "ok": true, "status": 200, "chars": 1316}
+{"ts": 1797846816.868048, "branch": "policy", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879776542_1d5abd91e068014e00.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846816.8875751, "branch": "price_spec", "tool": "fetch_page", "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405377200525803973?domain=auto", "ok": true, "status": 200, "chars": 3094}
+{"ts": 1797846816.889483, "branch": "price_spec", "tool": "fetch_page", "url": "https://dongchedi.com/section/25395-257005-3", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846816.988354, "branch": "policy", "tool": "fetch_page", "url": "https://www.moomoo.com/hans/news/post/1007710327/byd-launches-third-gen-qin-plus-ev-in-china-starting", "ok": true, "status": 200, "chars": 11194}
+{"ts": 1797846817.01761, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://hao.m.yiche.com/wenzhang/115493481", "ok": true, "status": 200, "chars": 3940}
+{"ts": 1797846817.021485, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://cj.sina.cn/articles/view/7857141524/1d452771401902qmg0?froms=ggmp", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797846817.040295, "branch": "policy", "tool": "fetch_page", "url": "https://cj.sina.cn/articles/view/7879848955/1d5acf3fb06803azgg?froms=ggmp", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797846817.0583081, "branch": "price_spec", "tool": "fetch_page", "url": "https://club.autohome.com.cn/bbs/thread/277ca11509039720/115946798-1.html", "ok": true, "status": 200, "chars": 3477}
+{"ts": 1797846817.088843, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/nivynsm5401985.html", "ok": true, "status": 200, "chars": 3595}
+{"ts": 1797846817.1291058, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.dongchedi.com/auto/series/4899/model-246244", "ok": false, "status": 200, "chars": 3, "error": "too little text"}
+{"ts": 1797846817.199287, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.autohome.com.cn/news/202604/1313329.html", "ok": true, "status": 200, "chars": 2573}
+{"ts": 1797846817.2499268, "branch": "policy", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_1677057875_63f5df5300101c4dq.html?from=auto", "ok": true, "status": 200, "chars": 3680}
+{"ts": 1797846817.2502651, "branch": "policy", "tool": "fetch_page", "url": "https://cj.sina.com.cn/articles/view/8268554532/1ecd8212407201y6ke", "ok": true, "status": 200, "chars": 2162}
+{"ts": 1797846817.308249, "branch": "price_spec", "tool": "fetch_page", "url": "https://auto.sina.cn/2026-10-13/detail-inivamwi8061971.d.html?vt=4", "ok": false, "status": 404}
+{"ts": 1797846817.308249, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://auto.sina.cn/2026-07-19/detail-iniiiwie8290711.d.html", "ok": false, "status": 404}
+{"ts": 1797846817.3083038, "branch": "price_spec", "tool": "fetch_page", "url": "https://dongchedi.com/section/25395-257005-22", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846817.308684, "branch": "policy", "tool": "fetch_page", "url": "https://auto.sina.cn/2026-08-01/detail-iniktqks9206599.d.html?vt=4", "ok": false, "status": 404}
+{"ts": 1797846817.363105, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://news.qq.com/rain/a/20261214A0HFMT00", "ok": true, "status": 200, "chars": 1294}
+{"ts": 1797846817.397654, "branch": "sentiment", "tool": "fetch_page", "url": "https://weibo.com/2/detail/comos:nisxnuv5226498", "ok": false, "status": 404}
+{"ts": 1797846817.422474, "branch": "policy", "tool": "fetch_page", "url": "https://www.autohome.com.cn/news/202606/1315065.html", "ok": true, "status": 200, "chars": 1736}
+{"ts": 1797846817.48441, "branch": "policy", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27132908", "ok": true, "status": 200, "chars": 2514}
+{"ts": 1797846817.5637891, "branch": "policy", "tool": "fetch_page", "url": "https://app.myzaker.com/news/article.php?pk=6b2399b68e9f093a4d0cb376", "ok": true, "status": 200, "chars": 1599}
+{"ts": 1797846817.636238, "branch": "price_spec", "tool": "fetch_page", "url": "https://dongchedi.com/dealer/25395/stagingpurchase?carId=257339&zt=dcd_pc_page_pgc_video_detail_relevant_car_series_ask_floor_price", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846817.655396, "branch": "policy", "tool": "fetch_page", "url": "https://baike.baidu.com/item/ID.ERA%205S/67762859", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846817.665849, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/26308365", "ok": true, "status": 200, "chars": 5735}
+{"ts": 1797846817.672841, "branch": "policy", "tool": "fetch_page", "url": "https://swj.fuzhou.gov.cn/zwgk/tzgg_5914/202611/t20261119_5394980.htm", "ok": true, "status": 200, "chars": 1896}
+{"ts": 1797846817.700547, "branch": "policy", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879995970_1d5af324206802lod2.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846817.773769, "branch": "sentiment", "tool": "fetch_page", "url": "https://post.smzdm.com/p/ak8o89v8", "ok": false, "status": 404}
+{"ts": 1797846817.790255, "branch": "policy", "tool": "fetch_page", "url": "http://swj.smx.gov.cn/2354/2026/1/2200234.html", "ok": true, "status": 200, "chars": 3670}
+{"ts": 1797846817.868973, "branch": "policy", "tool": "fetch_page", "url": "https://post.smzdm.com/p/az8zmq2o", "ok": true, "status": 200, "chars": 2617}
+{"ts": 1797846817.934485, "branch": "policy", "tool": "fetch_page", "url": "https://mchd.in-en.com/html/chd-2451996.shtml", "ok": true, "status": 200, "chars": 2301}
+{"ts": 1797846818.136159, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/26309338", "ok": true, "status": 200, "chars": 2876}
+{"ts": 1797846818.1436439, "branch": "policy", "tool": "fetch_page", "url": "https://auto.zol.com.cn/1241/12418376.html", "ok": true, "status": 200, "chars": 6537}
+{"ts": 1797846818.460265, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.dongchedi.com/auto/series/4899/model-252118", "ok": false, "status": 200, "chars": 3, "error": "too little text"}
+{"ts": 1797846818.5767748, "branch": "policy", "tool": "fetch_page", "url": "https://cj.sina.cn/articles/view/7879996096/1d5af32c006801llcc?froms=ggmp", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797846818.7556102, "branch": "price_spec", "tool": "fetch_page", "url": "http://m.chexun.com/2026-08-28/114434195.html", "ok": true, "status": 200, "chars": 4504}
+{"ts": 1797846818.881669, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.dongchedi.com/auto/series/4899/model-244135", "ok": false, "status": 200, "chars": 3, "error": "too little text"}
+{"ts": 1797846818.887328, "branch": "policy", "tool": "fetch_page", "url": "https://post.m.smzdm.com/p/ak8oqx6k", "ok": true, "status": 200, "chars": 4701}
+{"ts": 1797846819.034708, "branch": "policy", "tool": "fetch_page", "url": "https://www.dzwww.com/xinwen/jishixinwen/202605/t20260509_17716910.htm", "ok": false, "status": 403}
+{"ts": 1797846819.257192, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/nivnvkp7290030.html", "ok": true, "status": 200, "chars": 1476}
+{"ts": 1797846819.272088, "branch": "policy", "tool": "fetch_page", "url": "https://swt.fujian.gov.cn/xxgk/zfxxgkzl/zfxxgkml/gfxwjql/202602/P020260225633097428041.pdf", "ok": true, "status": 200, "chars": 203722}
+{"ts": 1797846819.301461, "branch": "policy", "tool": "fetch_page", "url": "https://www.sohu.com/a/1023119869_121117075", "ok": true, "status": 200, "chars": 4285}
+{"ts": 1797846819.6481001, "branch": "policy", "tool": "fetch_page", "url": "https://www.yynews.com.cn/syzx/202605/t20260526_7424992.shtml", "ok": false, "status": 404}
+{"ts": 1797846819.726063, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.wanche168.com/article/16273.html", "ok": false, "status": 200, "chars": 5, "error": "too little text"}
+{"ts": 1797846819.726911, "branch": "sentiment", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/26235507", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846820.598183, "branch": "policy", "tool": "fetch_page", "url": "http://swt.nmg.gov.cn/zwgk/zcxxgk/fdzdgknr/tzgg/202601/t20260120_2851329.html", "ok": true, "status": 200, "chars": 17886}
+{"ts": 1797846825.203692, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.xchuxing.com/article/181197", "ok": true, "status": 200, "chars": 31009}
+{"ts": 1797846828.691645, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "\"秦PLUS\" \"2027款\" \"505KM卓越型\" 指导价 在售", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846828.703379, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "\"ID. AURA L5\" \"2027款\" \"580\" 车型 报价", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846828.7487712, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "小鹏 MONA M03 2026款 12月 最新 权益 限时 价格 XNGP 续航", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846828.751873, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "\"ID. ERA 5S\" \"在售\" \"2026款\" Pure Neo Max 汽车之家", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846828.821771, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "ID ERA 5S 2026 12月 限时 权益 置换 12月31", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846828.850956, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "\"秦PLUS\" \"2026款\" \"505KM超越型\" 2026年 12月", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846829.038733, "branch": "price_spec", "tool": "fetch_page", "url": "https://price.pcauto.com.cn/sg31533", "ok": true, "status": 200, "chars": 3713}
+{"ts": 1797846829.1044638, "branch": "price_spec", "tool": "fetch_page", "url": "https://m.sohu.com/a/1115532664_362225?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334", "ok": true, "status": 200, "chars": 1085}
+{"ts": 1797846829.190557, "branch": "price_spec", "tool": "fetch_page", "url": "https://club.autohome.com.cn/bbs/thread/277ca11509039720/115946798-1.html", "ok": true, "status": 200, "chars": 3477}
+{"ts": 1797846829.390615, "branch": "price_spec", "tool": "fetch_page", "url": "https://cj.sina.cn/articles/view/7879776391/1d5abd88706801juf8?froms=ggmp", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797846829.394114, "branch": "price_spec", "tool": "fetch_page", "url": "https://cj.sina.cn/articles/view/7879849041/1d5acf45106801fakk?froms=ggmp", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797846829.6726139, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.autohome.com.cn/spec/79506", "ok": true, "status": 200, "chars": 748}
+{"ts": 1797846829.8478248, "branch": "price_spec", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7880068271_1d5b04caf06802hvj2.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846829.850527, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.pcauto.com.cn/gl/171036.html", "ok": true, "status": 200, "chars": 5400}
+{"ts": 1797846829.9687839, "branch": "price_spec", "tool": "fetch_page", "url": "https://post.m.smzdm.com/p/a70gglk5", "ok": true, "status": 200, "chars": 3717}
+{"ts": 1797846830.038381, "branch": "price_spec", "tool": "fetch_page", "url": "http://db.auto.sina.cn/photo/c107672-1-1-0-0-0.html", "ok": true, "status": 200, "chars": 1315}
+{"ts": 1797846830.24819, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.pcauto.com.cn/gl/171136.html", "ok": true, "status": 200, "chars": 4798}
+{"ts": 1797846830.307672, "branch": "price_spec", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879776495_1d5abd8ef06801ct6o.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846830.530901, "branch": "price_spec", "tool": "fetch_page", "url": "https://db.auto.sohu.com/model_7646", "ok": true, "status": 200, "chars": 3563}
+{"ts": 1797846830.754347, "branch": "price_spec", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879923803_1d5ae185b06801hq7m.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846830.9185998, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/nkemupz0387300.html", "ok": true, "status": 200, "chars": 2228}
+{"ts": 1797846830.927705, "branch": "price_spec", "tool": "fetch_page", "url": "https://dealer.autohome.com.cn/2151756/news_1569177039.html", "ok": true, "status": 200, "chars": 1128}
+{"ts": 1797846831.0539782, "branch": "price_spec", "tool": "fetch_page", "url": "https://auto.sina.cn/2026-10-01/detail-initsawr1649110.d.html?vt=4", "ok": true, "status": 200, "chars": 1031}
+{"ts": 1797846831.2006779, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/26308365", "ok": true, "status": 200, "chars": 5735}
+{"ts": 1797846831.322007, "branch": "price_spec", "tool": "fetch_page", "url": "https://cj.sina.cn/articles/view/9175295289/222e3e53907201ryyk?from=auto&vt=4", "ok": true, "status": 200, "chars": 1979}
+{"ts": 1797846831.386827, "branch": "policy", "tool": "web_search", "provider": "tavily", "query": "\"ID. AURA L5\" \"12月31日\" \"购车\" 权益 2026", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846831.394182, "branch": "price_spec", "tool": "fetch_page", "url": "https://finance.sina.com.cn/wm/2026-12-16/doc-inkekaek1165727.shtml", "ok": true, "status": 200, "chars": 4506}
+{"ts": 1797846831.434064, "branch": "policy", "tool": "web_search", "provider": "tavily", "query": "\"2027年1月10日\" \"汽车\" \"商务部\" 以旧换新 补贴 2026 申报 site:gov.cn", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846831.59004, "branch": "policy", "tool": "web_search", "provider": "tavily", "query": "\"MONA M03\" \"12月31日\" \"2026\" 8400 权益 置换", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846831.707726, "branch": "price_spec", "tool": "fetch_page", "url": "https://m.pcauto.com.cn/auto/sg27043/m120862/config.html", "ok": true, "status": 200, "chars": 50130}
+{"ts": 1797846831.773494, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.sohu.com/a/1115994891_120302799", "ok": true, "status": 200, "chars": 2897}
+{"ts": 1797846831.779938, "branch": "policy", "tool": "fetch_page", "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405377200525803973?domain=auto", "ok": true, "status": 200, "chars": 3094}
+{"ts": 1797846831.804823, "branch": "price_spec", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879849086_1d5acf47e06801ivh0.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846831.9953642, "branch": "policy", "tool": "fetch_page", "url": "https://swj.chengde.gov.cn/art/2026/3/3/art_12523_1111078.html", "ok": true, "status": 200, "chars": 3720}
+{"ts": 1797846832.092721, "branch": "price_spec", "tool": "fetch_page", "url": "https://post.m.smzdm.com/p/az8zvo85", "ok": true, "status": 200, "chars": 4286}
+{"ts": 1797846832.184318, "branch": "policy", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27130984", "ok": true, "status": 200, "chars": 2577}
+{"ts": 1797846832.2301152, "branch": "price_spec", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879776541_1d5abd91d06801yv22.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846832.230688, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/26251665", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846832.2349272, "branch": "price_spec", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7880069023_1d5b04f9f06802aeb4.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846832.319044, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.163.com/dy/article/LECE6CUJ05279745.html", "ok": true, "status": 200, "chars": 8294}
+{"ts": 1797846832.4984908, "branch": "price_spec", "tool": "fetch_page", "url": "http://auto.news18a.com/news/storys_289390.html", "ok": true, "status": 200, "chars": 4050}
+{"ts": 1797846832.5022342, "branch": "policy", "tool": "fetch_page", "url": "https://www.pcauto.com.cn/nation/5126/51268251.html", "ok": true, "status": 200, "chars": 4774}
+{"ts": 1797846832.81961, "branch": "price_spec", "tool": "fetch_page", "url": "https://m.autohome.com.cn/spec/80093", "ok": true, "status": 200, "chars": 712}
+{"ts": 1797846832.825969, "branch": "price_spec", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879996685_1d5af350d06802fd84.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846832.9393752, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.pcauto.com.cn/gl/229758.html", "ok": true, "status": 200, "chars": 4797}
+{"ts": 1797846832.985924, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.163.com/dy/article/L4RS6SGI0553TBPJ.html", "ok": true, "status": 200, "chars": 8741}
+{"ts": 1797846833.1468658, "branch": "policy", "tool": "fetch_page", "url": "https://cj.sina.cn/articles/view/7879848955/1d5acf3fb06803azgg?froms=ggmp", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797846833.149044, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://thecars.com.cn/41319.html", "ok": false, "status": 502}
+{"ts": 1797846833.298765, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.pcauto.com.cn/hq/1843996.html", "ok": true, "status": 200, "chars": 2993}
+{"ts": 1797846833.368501, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://weibo.com/2/detail/comos:niszmne9613922", "ok": false, "status": 404}
+{"ts": 1797846833.48288, "branch": "policy", "tool": "fetch_page", "url": "https://feng.ifeng.com/c/8ws0TSOW53K", "ok": true, "status": 200, "chars": 881}
+{"ts": 1797846833.615545, "branch": "policy", "tool": "fetch_page", "url": "https://cj.sina.com.cn/articles/view/9100016833/21e673cc107201ojac?from=auto", "ok": true, "status": 200, "chars": 2175}
+{"ts": 1797846833.7287538, "branch": "policy", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/nkctzrk5963082.html", "ok": true, "status": 200, "chars": 4254}
+{"ts": 1797846833.862357, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879923187_1d5ae15f3068019a9g.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846834.072288, "branch": "price_spec", "tool": "fetch_page", "url": "https://auto.sina.cn/2026-08-23/detail-inipiiqn2384001.d.html?vt=4", "ok": false, "status": 404}
+{"ts": 1797846834.0733461, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/25669055", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846834.2205172, "branch": "policy", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7880068201_1d5b04c6906802amhc.html?from=", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846834.3638668, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://finance.sina.com.cn/wm/2026-11-16/doc-iniyxynz2665138.shtml?froms=ggmp", "ok": true, "status": 200, "chars": 7154}
+{"ts": 1797846834.561043, "branch": "price_spec", "tool": "fetch_page", "url": "https://car.autohome.com.cn/config/spec/80092.html", "ok": true, "status": 200, "chars": 838}
+{"ts": 1797846834.6023, "branch": "price_spec", "tool": "fetch_page", "url": "https://auto.cctv.com/2026/08/11/ARTIDSKT2ks6Qg79KGLj3L2d260811.shtml", "ok": true, "status": 200, "chars": 1846}
+{"ts": 1797846834.945376, "branch": "price_spec", "tool": "fetch_page", "url": "https://baike.baidu.com/item/ID.ERA%205S/67762859", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846835.054527, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://finance.sina.cn/stock/jdts/2026-09-02/detail-iniqkzma1416686.d.html?oid=800&vt=4&cid=76993&node_id=76993", "ok": true, "status": 200, "chars": 1755}
+{"ts": 1797846835.282491, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.myzaker.com/article/6a87cb188e9f0937ff6e4560", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846835.2834089, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/26169548", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846835.441082, "branch": "price_spec", "tool": "fetch_page", "url": "https://ai.autohome.com.cn/content/7c5bfa327e85ca39", "ok": true, "status": 200, "chars": 4358}
+{"ts": 1797846836.756487, "branch": "policy", "tool": "fetch_page", "url": "https://club.m.autohome.com.cn/bbs/thread-c-6998-109064967-1.html?type=None", "ok": true, "status": 200, "chars": 3540}
+{"ts": 1797846836.770775, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.edufair.com.cn/czix/202612/483047.html", "ok": true, "status": 200, "chars": 5548}
+{"ts": 1797846837.057419, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.pcauto.com.cn/gl/171107.html", "ok": false, "status": 503}
+{"ts": 1797846842.247055, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://tech.ifeng.com/c/8ytkmoXQ4ep", "ok": true, "status": 200, "chars": 1331}
+{"ts": 1797846843.206335, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.geekpark.net/news/375588", "ok": true, "status": 200, "chars": 3429}
+{"ts": 1797846843.4207911, "branch": "tech_roadmap", "tool": "web_search", "provider": "tavily", "query": "\"ID.ERA 5S\" \"OTA\" \"城市\" 上市 开通 智驾", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846843.489537, "branch": "tech_roadmap", "tool": "web_search", "provider": "tavily", "query": "\"第三代秦PLUS EV\" \"天神之眼\" \"泊车\" 智驾 2026", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846843.490329, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27127617?reply=reply", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846844.130197, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879776542_1d5abd91e068014pzg.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846844.13293, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879777159_1d5abdb8706801lv3s.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846845.671576, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://k.sina.cn/article_7880069024_1d5b04fa006803ijt8.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846845.997313, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.ithome.com/tags/%E5%9F%8E%E5%B8%82%20NOA", "ok": true, "status": 200, "chars": 1917}
+{"ts": 1797846846.3360379, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.pcauto.com.cn/hq/1843996.html", "ok": true, "status": 200, "chars": 2993}
+{"ts": 1797846846.34972, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/25128102", "ok": true, "status": 200, "chars": 2019}
+{"ts": 1797846846.415155, "branch": "price_spec", "tool": "fetch_page", "url": "http://m.chexun.com/2026-12-17/114477661.html", "ok": true, "status": 200, "chars": 3289}
+{"ts": 1797846846.567274, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879923187_1d5ae15f3068019kec.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846846.5680451, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/26264037", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846846.5702322, "branch": "price_spec", "tool": "fetch_page", "url": "https://price.pcauto.com.cn/sg31533", "ok": true, "status": 200, "chars": 3713}
+{"ts": 1797846846.8351622, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/nkcyyma4457504.html", "ok": true, "status": 200, "chars": 4115}
+{"ts": 1797846846.989197, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://k.sina.cn/article_7879923803_1d5ae185b06801pm15.html?from=auto", "ok": true, "status": 200, "chars": 3386}
+{"ts": 1797846847.099662, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.myzaker.com/article/6a87cb188e9f0937ff6e4560", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846847.528409, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "小鹏 MONA M03 在售 2025款 2026款 报价 515 620 502 600 11.98 site:pcauto.com.cn", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846847.556193, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879923804_1d5ae185c06801m6ma.html?from=auto", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846847.5568361, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://zhuanlan.zhihu.com/p/2076378694176747594", "ok": false, "skipped": true, "error": "host blocked earlier (403)"}
+{"ts": 1797846847.59085, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://cj.sina.cn/articles/view/7879849732/1d5acf70406801iv3s?finpagefr=ttzz&froms=ttmp&vt=4", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797846847.59373, "branch": "price_spec", "tool": "fetch_page", "url": "https://dealer.autohome.com.cn/2151756/news_1569177039.html", "ok": true, "status": 200, "chars": 1128}
+{"ts": 1797846847.878608, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "\"秦PLUS\" \"2027款 EV 505KM\" \"2026款\" 420 在售 价格 site:pcauto.com.cn", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846848.558794, "branch": "price_spec", "tool": "fetch_page", "url": "https://m.pcauto.com.cn/auto/sg27043/m120862/config.html", "ok": true, "status": 200, "chars": 50130}
+{"ts": 1797846848.647153, "branch": "price_spec", "tool": "fetch_page", "url": "https://price.pcauto.com.cn/cars/sg30174?ad=28672", "ok": true, "status": 200, "chars": 1693}
+{"ts": 1797846848.917432, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://cj.sina.cn/articles/view/7879777164/1d5abdb8c068035l6m", "ok": true, "status": 200, "chars": 4211}
+{"ts": 1797846849.205139, "branch": "price_spec", "tool": "fetch_page", "url": "https://price.pcauto.com.cn/m136890/config.html", "ok": true, "status": 200, "chars": 10541}
+{"ts": 1797846849.928992, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.pcauto.com.cn/sg27043/price?ad=28672", "ok": true, "status": 200, "chars": 1719}
+{"ts": 1797846850.361592, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://i.gasgoo.com/news/70481285.html", "ok": true, "status": 200, "chars": 5615}
+{"ts": 1797846851.026423, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7880069022_1d5b04f9e06801aby6.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846851.587329, "branch": "price_spec", "tool": "fetch_page", "url": "https://price.pcauto.com.cn/m136890?ad=15354", "ok": true, "status": 200, "chars": 2256}
+{"ts": 1797846851.632253, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://auto.ifeng.com/c/8ytyR10gd3y", "ok": true, "status": 200, "chars": 1596}
+{"ts": 1797846852.12541, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.pcauto.com.cn/hq/1313638.html", "ok": true, "status": 200, "chars": 4040}
+{"ts": 1797846852.263863, "branch": "price_spec", "tool": "fetch_page", "url": "https://qa-model.pcauto.com.cn/auto/sg30174/config.html", "ok": true, "status": 200, "chars": 18357}
+{"ts": 1797846852.540808, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.pcauto.com.cn/gl/171136.html", "ok": true, "status": 200, "chars": 4798}
+{"ts": 1797846852.6174421, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.itheat.com/view/65154.html", "ok": true, "status": 200, "chars": 2898}
+{"ts": 1797846852.8688571, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.pcauto.com.cn/gl/171036.html", "ok": true, "status": 200, "chars": 5400}
+{"ts": 1797846853.288318, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.pcauto.com.cn/gl/145574.html", "ok": true, "status": 200, "chars": 4995}
+{"ts": 1797846859.045957, "branch": "policy", "tool": "fetch_page", "url": "https://swj.fuzhou.gov.cn/zwgk/tzgg_5914/202611/t20261119_5394980.htm", "ok": false, "error": "The read operation timed out"}
+{"ts": 1797846859.849838, "branch": "policy", "tool": "fetch_page", "url": "https://www.dg.gov.cn/dgzmtz/gkmlpt/content/4/4486/post_4486526.html", "ok": true, "status": 200, "chars": 1090}
+{"ts": 1797846860.052086, "branch": "policy", "tool": "fetch_page", "url": "https://www.mofcom.gov.cn/cms_files/filemanager/policySummary/viewcore_422194155541428daa323d8d2f448e9c.html", "ok": true, "status": 200, "chars": 1212}
+{"ts": 1797846861.887551, "branch": "policy", "tool": "web_search", "provider": "tavily", "query": "\"2027年1月10日\" \"汽车\" \"商务部\" 以旧换新 补贴 2026 申报 site:gov.cn", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846861.989693, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.pcauto.com.cn/sg27043/price?ad=28672", "ok": true, "status": 200, "chars": 1719}
+{"ts": 1797846862.2521741, "branch": "policy", "tool": "fetch_page", "url": "https://swj.chengde.gov.cn/art/2026/3/3/art_12523_1111078.html", "ok": true, "status": 200, "chars": 3720}
+{"ts": 1797846863.179771, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "小鹏 MONA M03 2025 2026 款 在售 停售 2026款 2025款 报价", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846863.1822138, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "ID ERA 5S 磷酸铁锂 电池 19.1 160 4836 电机130", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846863.581393, "branch": "policy", "tool": "fetch_page", "url": "https://swj.fuzhou.gov.cn/zwgk/tzgg_5914/202611/t20261119_5394980.htm", "ok": true, "status": 200, "chars": 1896}
+{"ts": 1797846863.592981, "branch": "price_spec", "tool": "fetch_page", "url": "http://k.sina.com.cn/article_7880068201_1d5b04c69068026878.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846863.62093, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "秦PLUS EV 2027 2026 420 510 在售 厂商指导价 比亚迪", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846863.898009, "branch": "price_spec", "tool": "fetch_page", "url": "https://db.auto.sina.cn/5947/price", "ok": true, "status": 200, "chars": 1063}
+{"ts": 1797846864.257321, "branch": "price_spec", "tool": "fetch_page", "url": "https://cj.sina.cn/articles/view/7879995970/1d5af324206802nccg", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797846864.372393, "branch": "policy", "tool": "fetch_page", "url": "https://www.dg.gov.cn/dgzmtz/gkmlpt/content/4/4486/post_4486526.html", "ok": true, "status": 200, "chars": 1090}
+{"ts": 1797846864.47933, "branch": "price_spec", "tool": "fetch_page", "url": "https://auto.sina.cn/2026-07-09/detail-inihcvfk8233369.d.html", "ok": false, "status": 404}
+{"ts": 1797846864.9818602, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/nivcxxr7821285.html", "ok": true, "status": 200, "chars": 3594}
+{"ts": 1797846865.101244, "branch": "price_spec", "tool": "fetch_page", "url": "https://qa-model.pcauto.com.cn/auto/sg30174/config.html", "ok": true, "status": 200, "chars": 18357}
+{"ts": 1797846865.3380532, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.modernetdigital.cat/en/engine/3-facts-that-explain-why-volkswagen-id-era-5s-ends-up-shaking-china/20260825071822041279.html", "ok": false, "status": 403}
+{"ts": 1797846865.4185228, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.sohu.com/a/1113993357_190872", "ok": true, "status": 200, "chars": 2861}
+{"ts": 1797846865.4437041, "branch": "price_spec", "tool": "fetch_page", "url": "https://creator.geeknev.com/serialPage/30174?ad=177", "ok": true, "status": 200, "chars": 2059}
+{"ts": 1797846865.482883, "branch": "sales", "tool": "web_search", "provider": "tavily", "query": "第三代 秦PLUS EV 2026 1月 2月 月销量 秦PLUS EV 零售", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846865.482916, "branch": "sales", "tool": "web_search", "provider": "tavily", "query": "上汽大众 ID.ERA 5S 2026 月 销量 1月 2月 交付", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846865.4846752, "branch": "sales", "tool": "web_search", "provider": "tavily", "query": "小鹏 MONA M03 月销量 2026 1月 2月 销量", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846865.4909818, "branch": "sales", "tool": "web_search", "provider": "tavily", "query": "一汽-大众 ID. AURA L5 2026 月销量 2月 1月 销量", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846865.570463, "branch": "sales", "tool": "web_search", "provider": "tavily", "query": "乘联会 零售销量 批发销量 上险量 定义 汽车", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846865.571233, "branch": "sales", "tool": "fetch_page", "url": "https://zhuanlan.zhihu.com/p/611990616", "ok": false, "skipped": true, "error": "host blocked earlier (403)"}
+{"ts": 1797846865.7679958, "branch": "sales", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/nizmwam5172572.html", "ok": true, "status": 200, "chars": 3616}
+{"ts": 1797846865.7689931, "branch": "sales", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/26497717?isfrom=m", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846865.77717, "branch": "sales", "tool": "fetch_page", "url": "https://db.m.auto.sohu.com/model_6419/a/1114894955_789939", "ok": true, "status": 200, "chars": 2437}
+{"ts": 1797846865.880922, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.evlook.com/id.era5s/peizhi", "ok": true, "status": 200, "chars": 16468}
+{"ts": 1797846865.8933399, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7880068271_1d5b04caf06802l7sa.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846865.909306, "branch": "sales", "tool": "fetch_page", "url": "https://www.163.com/dy/article/LECKMUP40519APGA.html?clickfrom=w_money", "ok": true, "status": 200, "chars": 9118}
+{"ts": 1797846866.066614, "branch": "price_spec", "tool": "fetch_page", "url": "https://news.58che.com/news/11203668_all.html", "ok": true, "status": 200, "chars": 4556}
+{"ts": 1797846866.138876, "branch": "sales", "tool": "fetch_page", "url": "https://auto.sina.com.cn/zz/sh/2019-08-07/detail-ihytcerm9115020.shtml", "ok": true, "status": 200, "chars": 4031}
+{"ts": 1797846866.1397839, "branch": "sales", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27079029", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846866.154795, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.chigua100.cn/qczx/5883.html", "ok": true, "status": 200, "chars": 1527}
+{"ts": 1797846866.22162, "branch": "sales", "tool": "fetch_page", "url": "https://baike.baidu.com/item/ID.ERA%205S/67762859", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846866.261167, "branch": "price_spec", "tool": "fetch_page", "url": "https://auto.sina.cn/2026-08-03/detail-inikzkki4634715.d.html?vt=4", "ok": false, "status": 404}
+{"ts": 1797846866.263767, "branch": "sales", "tool": "fetch_page", "url": "https://www.sohu.com/a/1114894955_789939", "ok": true, "status": 200, "chars": 3081}
+{"ts": 1797846866.391219, "branch": "sales", "tool": "fetch_page", "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405377374266458115?domain=auto", "ok": true, "status": 200, "chars": 3256}
+{"ts": 1797846866.4261508, "branch": "price_spec", "tool": "fetch_page", "url": "https://db.m.auto.sohu.com/model_6419/a/671062851_294030", "ok": true, "status": 200, "chars": 2437}
+{"ts": 1797846866.46033, "branch": "sales", "tool": "fetch_page", "url": "https://www.sina.cn/news/detail/5374298803931648.html", "ok": true, "status": 200, "chars": 4954}
+{"ts": 1797846866.501722, "branch": "sales", "tool": "fetch_page", "url": "https://m.sohu.com/a/1114894955_789939?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334", "ok": true, "status": 200, "chars": 2189}
+{"ts": 1797846866.630101, "branch": "price_spec", "tool": "fetch_page", "url": "https://auto.news18a.com/news/storys_289997.html", "ok": true, "status": 200, "chars": 7681}
+{"ts": 1797846866.68709, "branch": "sales", "tool": "fetch_page", "url": "https://cj.sina.com.cn/articles/view/7880068361/1d5b04d0906801xh50", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797846866.804468, "branch": "sales", "tool": "fetch_page", "url": "https://www.dongchedi.com/article/7217098275743334923", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846866.856668, "branch": "sales", "tool": "fetch_page", "url": "https://c.m.163.com/news/a/LEBI380O054752XB.html", "ok": true, "status": 200, "chars": 2800}
+{"ts": 1797846866.865816, "branch": "sales", "tool": "fetch_page", "url": "https://news.ifeng.com/c/8yxYLXZtNLf", "ok": true, "status": 200, "chars": 2098}
+{"ts": 1797846867.0929, "branch": "sales", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/nixcfyv3852863.html", "ok": true, "status": 200, "chars": 3668}
+{"ts": 1797846867.151648, "branch": "price_spec", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879923804_1d5ae185c06801m0tc.html?from=auto", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846867.228371, "branch": "sales", "tool": "fetch_page", "url": "https://www.sohu.com/a/1077735944_122944268", "ok": true, "status": 200, "chars": 3669}
+{"ts": 1797846867.263998, "branch": "sales", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27111457", "ok": true, "status": 200, "chars": 1510}
+{"ts": 1797846867.3195431, "branch": "sales", "tool": "fetch_page", "url": "https://c.m.163.com/news/a/LEE20UTD05561VHD.html", "ok": true, "status": 200, "chars": 5093}
+{"ts": 1797846867.487592, "branch": "price_spec", "tool": "fetch_page", "url": "https://en.wikipedia.org/wiki/Volkswagen_ID._Era_5S", "ok": false, "status": 429}
+{"ts": 1797846867.497976, "branch": "sales", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/26650620", "ok": true, "status": 200, "chars": 738}
+{"ts": 1797846867.699459, "branch": "sales", "tool": "fetch_page", "url": "https://m.sohu.com/a/1117338011_115542?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334", "ok": true, "status": 200, "chars": 2395}
+{"ts": 1797846867.77725, "branch": "price_spec", "tool": "fetch_page", "url": "https://10064516.4s.16888.com", "ok": true, "status": 200, "chars": 4708}
+{"ts": 1797846867.914785, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879777156_1d5abdb8406801ni06.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846867.915458, "branch": "sales", "tool": "fetch_page", "url": "http://en.wikipedia.org/wiki/Volkswagen_ID._Era_5S", "ok": false, "skipped": true, "error": "host blocked earlier (429)"}
+{"ts": 1797846867.944552, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.pcauto.com.cn/gl/171136.html", "ok": true, "status": 200, "chars": 4798}
+{"ts": 1797846868.2293818, "branch": "sales", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/26528036", "ok": true, "status": 200, "chars": 616}
+{"ts": 1797846868.6931221, "branch": "sales", "tool": "fetch_page", "url": "https://www.cqnews.net/web/content_1559971152403447808.html", "ok": true, "status": 200, "chars": 2049}
+{"ts": 1797846869.154583, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879996679_1d5af3507068039sjy.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846870.1792068, "branch": "price_spec", "tool": "fetch_page", "url": "https://syarah.com/carsguide/en/volkswagen-id-era-5s", "ok": true, "status": 200, "chars": 12592}
+{"ts": 1797846871.753945, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.youtube.com/watch?v=cjoiualQJCY", "ok": false, "status": 200, "chars": 68, "error": "too little text"}
+{"ts": 1797846873.325408, "branch": "price_spec", "tool": "fetch_page", "url": "https://auto.ae/catalog/volkswagen/idera_5s/2026-2026/sedan", "ok": false, "status": 403}
+{"ts": 1797846874.992703, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.youtube.com/watch?v=FW68rmnX2l0", "ok": false, "status": 200, "chars": 68, "error": "too little text"}
+{"ts": 1797846875.572856, "branch": "price_spec", "tool": "fetch_page", "url": "https://auto.news18a.com/news/storys_287297.html", "ok": false, "status": 404}
+{"ts": 1797846877.8778, "branch": "sales", "tool": "fetch_page", "url": "http://m.myhomeok.com/m/xiaoliang/chexing/65976.htm", "ok": true, "status": 200, "chars": 925}
+{"ts": 1797846878.397444, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879923187_1d5ae15f3068019oxy.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846878.9405382, "branch": "sales", "tool": "fetch_page", "url": "http://mp.cnfol.com/55379/article/1779763941-142443767.html", "ok": true, "status": 200, "chars": 2494}
+{"ts": 1797846879.442537, "branch": "sales", "tool": "fetch_page", "url": "https://finance.sina.cn/stock/jdts/2026-04-02/detail-inhtcspt4222065.d.html?oid=%E5%93%88%E5%B0%94%E6%BB%A8%E5%8D%97%E5%B2%97%E5%8C%BA%E5%B0%8F%E5%A6%B9%E4%B8%8A%E9%97%A8%E4%BB%B7%E6%A0%BC%EF%BC%88%E9%A1%B6%E7%BA%A7%E5%B0%8F%E5%A7%90%EF%BC%89%E5%A8%81%E5%85%B4%EF%BC%9A%EF%BC%8818649688694%EF%BC%89%E6%94%AF%E6%8C%81%E5%BD%93%E9%9D%A2%E7%8E%B0%E9%87%91&vt=4", "ok": true, "status": 200, "chars": 3153}
+{"ts": 1797846879.804257, "branch": "sales", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/25136804", "ok": true, "status": 200, "chars": 1745}
+{"ts": 1797846880.379074, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7880068361_1d5b04d0906801ta20.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846881.03492, "branch": "sales", "tool": "fetch_page", "url": "https://user.guancha.cn/main/content?id=1658369", "ok": true, "status": 200, "chars": 2945}
+{"ts": 1797846887.6343381, "branch": "price_spec", "tool": "fetch_page", "url": "https://db.auto.sohu.com/model_7646", "ok": true, "status": 200, "chars": 3563}
+{"ts": 1797846887.788827, "branch": "price_spec", "tool": "fetch_page", "url": "https://db.auto.sina.cn/5947/price", "ok": true, "status": 200, "chars": 1063}
+{"ts": 1797846888.058918, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.autohome.com.cn/news/202604/1313329.html", "ok": true, "status": 200, "chars": 2573}
+{"ts": 1797846888.9886029, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "ID AURA L5 限时权益价 12月31日 焕新礼 2026", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846889.199125, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27130984", "ok": true, "status": 200, "chars": 2577}
+{"ts": 1797846889.26177, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "2026款 小鹏 MONA M03 540 640 510 610 CLTC 续航 Max Ultra", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846889.48564, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27132908", "ok": true, "status": 200, "chars": 2514}
+{"ts": 1797846889.664921, "branch": "price_spec", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7880068271_1d5b04caf06802ksha.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846889.7420769, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.163.com/dy/article/LECE6CUJ05279745.html", "ok": true, "status": 200, "chars": 8294}
+{"ts": 1797846890.166389, "branch": "price_spec", "tool": "fetch_page", "url": "https://c.m.163.com/news/a/LECMPJF905279HKB.html", "ok": true, "status": 200, "chars": 4727}
+{"ts": 1797846890.167386, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27131798?reply=reply", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846890.778048, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.xchuxing.com/article/181921", "ok": true, "status": 200, "chars": 27557}
+{"ts": 1797846892.813098, "branch": "sales", "tool": "web_search", "provider": "tavily", "query": "\"MONA M03\" \"2026年9月\" \"销量\"", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846892.823658, "branch": "sales", "tool": "web_search", "provider": "tavily", "query": "\"ID. ERA 5S\" \"11月\" \"零售\" 销量 2026", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846892.8571079, "branch": "sales", "tool": "web_search", "provider": "tavily", "query": "\"MONA M03\" \"2026年8月\" \"销量\"", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846892.882005, "branch": "sales", "tool": "web_search", "provider": "tavily", "query": "\"MONA M03\" \"2026年11月\" \"销量\"", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846892.99913, "branch": "sales", "tool": "web_search", "provider": "tavily", "query": "\"MONA M03\" \"2026年6月\" \"销量\"", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846892.9990778, "branch": "sales", "tool": "web_search", "provider": "tavily", "query": "\"MONA M03\" \"2026年10月\" \"销量\"", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846892.99915, "branch": "sales", "tool": "web_search", "provider": "tavily", "query": "\"ID. ERA 5S\" \"10月\" \"9月\" 销量", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846893.039186, "branch": "sales", "tool": "web_search", "provider": "tavily", "query": "\"MONA M03\" \"2026年7月\" \"销量\"", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846893.127667, "branch": "price_spec", "tool": "fetch_page", "url": "https://gmgroup.msk.ru/en/news/xpeng-mona-m03-2026-china-launch", "ok": true, "status": 200, "chars": 10231}
+{"ts": 1797846893.2561762, "branch": "sales", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/nixfrfr6468702.html", "ok": true, "status": 200, "chars": 3469}
+{"ts": 1797846893.271209, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879777156_1d5abdb8406801ni06.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846893.3584971, "branch": "sales", "tool": "fetch_page", "url": "https://www.sohu.com/a/1099800345_99937858", "ok": true, "status": 200, "chars": 2418}
+{"ts": 1797846893.3797219, "branch": "price_spec", "tool": "fetch_page", "url": "https://k.sina.cn/article_7879923802_1d5ae185a06801fzne.html?vt=4", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846893.432223, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7880068362_1d5b04d0a06801kc92.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846893.5705228, "branch": "sales", "tool": "fetch_page", "url": "https://baike.baidu.com/item/ID.ERA%205S/67762859", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846893.655454, "branch": "sales", "tool": "fetch_page", "url": "http://auto.gasgoo.com/qcxl/cxxl/2026/06/2402", "ok": true, "status": 200, "chars": 1718}
+{"ts": 1797846893.7466218, "branch": "sales", "tool": "fetch_page", "url": "https://cj.sina.cn/articles/view/7879996685/1d5af350d06802n8hc?froms=ggmp", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797846893.754611, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7880068361_1d5b04d0906801xh50.html?from=auto", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846893.782837, "branch": "sales", "tool": "fetch_page", "url": "https://cj.sina.cn/articles/view/7879777156/1d5abdb8406801pbi1", "ok": true, "status": 200, "chars": 2033}
+{"ts": 1797846893.8688262, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879996689_1d5af351106801eb4k.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846893.878766, "branch": "sales", "tool": "fetch_page", "url": "https://cj.sina.cn/articles/view/7879923135/1d5ae15bf06801ooho?froms=ggmp", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797846893.9405398, "branch": "sales", "tool": "fetch_page", "url": "https://www.sohu.com/a/1099800345_99937858", "ok": true, "status": 200, "chars": 2418}
+{"ts": 1797846894.0444858, "branch": "sales", "tool": "fetch_page", "url": "https://m.gasgoo.com/qcxl/cxxl/2026/10/2759", "ok": true, "status": 200, "chars": 673}
+{"ts": 1797846894.0954292, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7880068362_1d5b04d0a06801kc92.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846894.103335, "branch": "sales", "tool": "fetch_page", "url": "http://m.myhomeok.com/m/xiaoliang/chexing/70812.htm", "ok": true, "status": 200, "chars": 1046}
+{"ts": 1797846894.126125, "branch": "sales", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/niyzhhm7702346.html", "ok": true, "status": 200, "chars": 3721}
+{"ts": 1797846894.180309, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7880069024_1d5b04fa006803clrm.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846894.2830248, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879923054_1d5ae156e06801e9e2.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846894.292038, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879777156_1d5abdb8406801mlx2.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846894.294955, "branch": "sales", "tool": "fetch_page", "url": "https://cj.sina.com.cn/articles/view/7880068361/1d5b04d0906801xh50", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797846894.295617, "branch": "sales", "tool": "fetch_page", "url": "http://en.wikipedia.org/wiki/Volkswagen_ID._Era_5S", "ok": false, "skipped": true, "error": "host blocked earlier (429)"}
+{"ts": 1797846894.409958, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7880068271_1d5b04caf06802jcyo.html?from=auto", "ok": true, "status": 200, "chars": 4119}
+{"ts": 1797846894.416686, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7880068271_1d5b04caf06802jcyo.html?from=auto", "ok": true, "status": 200, "chars": 4119}
+{"ts": 1797846894.528654, "branch": "sales", "tool": "fetch_page", "url": "https://baike.baidu.com/item/ID.ERA%205S/67762859", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846894.5295, "branch": "sales", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/26984236", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846894.5902112, "branch": "sales", "tool": "fetch_page", "url": "http://k.sina.cn/article_7879776496_1d5abd8f00680193f4.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846894.740134, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879923871_1d5ae189f06801fmmm.html", "ok": true, "status": 200, "chars": 4230}
+{"ts": 1797846894.7479858, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879777157_1d5abdb850680246k6.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846894.858915, "branch": "sales", "tool": "fetch_page", "url": "https://finance.sina.cn/stock/jdts/2026-07-05/detail-iniftryz9463762.d.html?vt=4", "ok": true, "status": 200, "chars": 3157}
+{"ts": 1797846894.9090219, "branch": "sales", "tool": "fetch_page", "url": "https://cj.sina.cn/articles/view/7879996685/1d5af350d06802n8hc?froms=ggmp", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797846894.952391, "branch": "sales", "tool": "fetch_page", "url": "https://carji.cn/electric/m03-october-wholesale-two-directions-20261208.html", "ok": true, "status": 200, "chars": 2421}
+{"ts": 1797846894.978977, "branch": "sales", "tool": "fetch_page", "url": "https://weibo.com/2/detail/comos:niskptw7381774", "ok": true, "status": 200, "chars": 4656}
+{"ts": 1797846894.981757, "branch": "sales", "tool": "fetch_page", "url": "https://auto.gasgoo.com/news/202611/27I70479331C109.shtml", "ok": true, "status": 200, "chars": 2808}
+{"ts": 1797846895.04458, "branch": "sales", "tool": "fetch_page", "url": "https://youjia.baidu.com/view/articleDetail/10297175133008872189?sa=%E5%BB%A3%E6%9D%B1%E5%8E%BB%E9%A6%99%E6%B8%AF%E7%9A%84%E9%9B%86%E9%81%8B%E5%80%89_auto", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846895.193376, "branch": "sales", "tool": "fetch_page", "url": "https://c.m.163.com/news/a/L4P9DTVM051191D6.html", "ok": true, "status": 200, "chars": 1783}
+{"ts": 1797846895.252139, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879923187_1d5ae15f3068019oxy.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846895.2528481, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879996689_1d5af351106801eb4k.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846895.2531588, "branch": "sales", "tool": "fetch_page", "url": "https://zhuanlan.zhihu.com/p/2023172067449677492", "ok": false, "skipped": true, "error": "host blocked earlier (403)"}
+{"ts": 1797846895.255261, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879996689_1d5af351106801eb4k.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846895.2873979, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7880068271_1d5b04caf06802jcyo.html?from=auto", "ok": true, "status": 200, "chars": 4119}
+{"ts": 1797846895.354845, "branch": "sales", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/nipeccx1281521.html", "ok": true, "status": 200, "chars": 3667}
+{"ts": 1797846895.379853, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7880068361_1d5b04d0906801xh50.html?from=auto", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846895.3811588, "branch": "sales", "tool": "fetch_page", "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405355844757225714?domain=auto", "ok": true, "status": 200, "chars": 2061}
+{"ts": 1797846895.423622, "branch": "sales", "tool": "fetch_page", "url": "https://m.sohu.com/a/1065258374_115831?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334", "ok": true, "status": 200, "chars": 625}
+{"ts": 1797846895.593451, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879923871_1d5ae189f06801fmmm.html", "ok": true, "status": 200, "chars": 4230}
+{"ts": 1797846895.676631, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7880069024_1d5b04fa006803clrm.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846895.724271, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7880068271_1d5b04caf06802l7sa.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846895.761475, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7880068271_1d5b04caf06802ir7k.html", "ok": true, "status": 200, "chars": 3892}
+{"ts": 1797846895.806699, "branch": "sales", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/nimvhfp2839217.html", "ok": true, "status": 200, "chars": 1589}
+{"ts": 1797846895.870176, "branch": "sales", "tool": "fetch_page", "url": "https://m.gasgoo.com/qcxl/cxxl/2026/10/2759", "ok": true, "status": 200, "chars": 673}
+{"ts": 1797846895.953215, "branch": "sales", "tool": "fetch_page", "url": "https://news.m.yiche.com/hao/wenzhang/108788349", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846895.9774022, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879923187_1d5ae15f3068019oxy.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846895.989295, "branch": "sales", "tool": "fetch_page", "url": "https://auto.sina.cn/2026-09-02/detail-iniqmfta7780646.d.html?vt=4", "ok": false, "status": 404}
+{"ts": 1797846896.051121, "branch": "sales", "tool": "fetch_page", "url": "https://cj.sina.com.cn/articles/view/7880068361/1d5b04d0906801xh50", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797846896.2101288, "branch": "sales", "tool": "fetch_page", "url": "https://www.news18a.com/news/storys_265298.html", "ok": true, "status": 200, "chars": 2190}
+{"ts": 1797846896.263668, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879996689_1d5af351106801eb4k.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846896.30913, "branch": "sales", "tool": "fetch_page", "url": "https://weibo.com/2/detail/comos:niskptw7381774", "ok": true, "status": 200, "chars": 4778}
+{"ts": 1797846896.449527, "branch": "sales", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/nixcfyv3852863.html", "ok": true, "status": 200, "chars": 3579}
+{"ts": 1797846896.4503732, "branch": "sales", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/26984236", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846896.510217, "branch": "sales", "tool": "fetch_page", "url": "https://finance.sina.cn/2024-09-24/detail-incqfhaw6173057.d.html?from=wap", "ok": true, "status": 200, "chars": 3649}
+{"ts": 1797846896.604201, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7880068271_1d5b04caf06802jcyo.html?from=auto", "ok": true, "status": 200, "chars": 4119}
+{"ts": 1797846896.8728561, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879777157_1d5abdb850680246k6.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846897.0165818, "branch": "sales", "tool": "fetch_page", "url": "http://www.news18a.com/news/storys_313410.html", "ok": true, "status": 200, "chars": 2237}
+{"ts": 1797846897.0910668, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.xpeng.com/uz/downloads/specifications/XPENG-M03-2026-Specification-UZ.pdf", "ok": true, "status": 200, "chars": 141361}
+{"ts": 1797846897.201024, "branch": "sales", "tool": "fetch_page", "url": "https://www.bitauto.my/a/85844", "ok": true, "status": 200, "chars": 1777}
+{"ts": 1797846897.6597261, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879923187_1d5ae15f3068019oxy.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846897.993314, "branch": "sales", "tool": "web_search", "provider": "tavily", "query": "\"ID. AURA L5\" 预订 订单 15000 小定 定金 退款 交付", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846897.994498, "branch": "sales", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27135309", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846898.56658, "branch": "sales", "tool": "fetch_page", "url": "https://www.bitauto.my/zh/wiki/%E5%B0%8F%E9%B9%8FMONA%20M03", "ok": true, "status": 200, "chars": 2393}
+{"ts": 1797846898.56749, "branch": "sales", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/25135433", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846898.632116, "branch": "sales", "tool": "web_search", "provider": "tavily", "query": "\"秦PLUS EV\" \"2026年11月\" 零售 销量", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846898.633522, "branch": "sales", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27081362", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846898.772547, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/nixferx3113359.html", "ok": true, "status": 200, "chars": 3666}
+{"ts": 1797846899.117435, "branch": "price_spec", "tool": "fetch_page", "url": "https://auto.sina.cn/2026-07-17/detail-iniianxh4236110.d.html?vt=4", "ok": false, "status": 404}
+{"ts": 1797846899.227725, "branch": "sales", "tool": "fetch_page", "url": "https://c.m.163.com/news/a/LEBI380O054752XB.html", "ok": true, "status": 200, "chars": 2793}
+{"ts": 1797846899.2288451, "branch": "sales", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27106754", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846899.30255, "branch": "sales", "tool": "fetch_page", "url": "https://www.autolw.com/archives/91893", "ok": true, "status": 200, "chars": 3013}
+{"ts": 1797846899.3221, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7880069024_1d5b04fa006803clrm.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846899.32301, "branch": "sales", "tool": "fetch_page", "url": "https://zhuanlan.zhihu.com/p/2023172067449677492", "ok": false, "skipped": true, "error": "host blocked earlier (403)"}
+{"ts": 1797846899.715073, "branch": "sales", "tool": "fetch_page", "url": "https://db.m.auto.sohu.com/model_6419/a/1114894955_789939", "ok": true, "status": 200, "chars": 2437}
+{"ts": 1797846899.925919, "branch": "price_spec", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879776541_1d5abd91d06801x34u.html?from=auto", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846899.9532878, "branch": "sales", "tool": "fetch_page", "url": "https://m.sohu.com/a/1114894955_789939?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334", "ok": true, "status": 200, "chars": 2189}
+{"ts": 1797846899.955342, "branch": "sales", "tool": "fetch_page", "url": "https://www.ithome.com/0/938/624.htm", "ok": true, "status": 200, "chars": 1568}
+{"ts": 1797846900.1086621, "branch": "sales", "tool": "fetch_page", "url": "https://www.sohu.com/a/1114894955_789939", "ok": true, "status": 200, "chars": 3081}
+{"ts": 1797846900.109828, "branch": "sales", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27122227?reply=reply", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846900.1107001, "branch": "sales", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27122227", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846900.353099, "branch": "price_spec", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7880068396_1d5b04d2c06801aky8.html?from=auto", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846900.7672892, "branch": "sales", "tool": "fetch_page", "url": "https://m.163.com/dy/article/LE9EQN6905279C7K.html", "ok": true, "status": 200, "chars": 3892}
+{"ts": 1797846900.775973, "branch": "sales", "tool": "fetch_page", "url": "https://news.m.yiche.com/hao/wenzhang/108788349", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846902.154892, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.youtube.com/watch?v=q1ObuplqQpk", "ok": false, "status": 200, "chars": 68, "error": "too little text"}
+{"ts": 1797846902.719106, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.xiaopeng.com/m03_2026/configuration.html", "ok": true, "status": 200, "chars": 5912}
+{"ts": 1797846903.018663, "branch": "sales", "tool": "fetch_page", "url": "https://c.m.163.com/news/a/LECQD8BK05279V5H.html", "ok": false, "error": "[Errno 54] Connection reset by peer"}
+{"ts": 1797846903.333386, "branch": "sales", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/nizcmfm7035694.html", "ok": true, "status": 200, "chars": 1723}
+{"ts": 1797846903.897254, "branch": "sales", "tool": "fetch_page", "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405366380907593842?domain=auto", "ok": true, "status": 200, "chars": 1545}
+{"ts": 1797846904.563827, "branch": "sales", "tool": "fetch_page", "url": "https://c.m.163.com/news/a/LEEG8K4905278V7N.html", "ok": true, "status": 200, "chars": 3587}
+{"ts": 1797846904.564948, "branch": "sales", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/26892921", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846905.91629, "branch": "sales", "tool": "fetch_page", "url": "https://www.globalchinaev.com/post/faw-volkswagen-launches-the-id-aura-l5-electric-sedan-at-a-limited-time-109900-cny-20000-below-the-t6-suv-after-more-than-15000-pre-orders", "ok": true, "status": 200, "chars": 8449}
+{"ts": 1797846906.248554, "branch": "sales", "tool": "fetch_page", "url": "https://db.m.auto.sohu.com/model_8044/a/1106700295_122988187", "ok": true, "status": 200, "chars": 2153}
+{"ts": 1797846916.341247, "branch": "sales", "tool": "web_search", "provider": "tavily", "query": "\"ID.AURA L5\" 12月17日 上市 预订 订单 一汽大众", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846916.5303092, "branch": "sales", "tool": "web_search", "provider": "tavily", "query": "\"ID. ERA 5S\" \"11月\" \"零售\" 辆 2026", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846916.562855, "branch": "sales", "tool": "web_search", "provider": "tavily", "query": "\"小鹏MONA M03\" 2026 \"6月\" \"14160\" 零售", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846916.562906, "branch": "sales", "tool": "web_search", "provider": "tavily", "query": "\"ID. AURA L5\" \"15000\" 预订单 一汽 大众 上市 12月17 site:gasgoo.com", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846916.562986, "branch": "sales", "tool": "web_search", "provider": "tavily", "query": "\"小鹏MONA M03\" \"2026年11月\" \"零售\" 辆", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846916.562973, "branch": "sales", "tool": "web_search", "provider": "tavily", "query": "\"ID. AURA L5\" \"预订\" \"15000\" 12月 订单", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846916.5641248, "branch": "sales", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27130351?reply=reply", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846916.5647712, "branch": "sales", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27135309", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846916.740582, "branch": "sales", "tool": "fetch_page", "url": "http://auto.news18a.com/news/storys_325135.html", "ok": true, "status": 200, "chars": 3092}
+{"ts": 1797846916.7816231, "branch": "sales", "tool": "fetch_page", "url": "https://baike.baidu.com/item/%E5%B0%8F%E9%B9%8FM03/64535795", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846916.87285, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879923871_1d5ae189f06801fmmm.html", "ok": true, "status": 200, "chars": 4230}
+{"ts": 1797846917.004113, "branch": "sales", "tool": "fetch_page", "url": "https://auto.gasgoo.com/news/202612/3I70479940C107.shtml", "ok": true, "status": 200, "chars": 4987}
+{"ts": 1797846917.135616, "branch": "sales", "tool": "fetch_page", "url": "http://www.qichequan.net/news/hangyexinwen/2026/47063.html", "ok": true, "status": 200, "chars": 2942}
+{"ts": 1797846917.137065, "branch": "sales", "tool": "fetch_page", "url": "https://www.geekpark.net/news/375588", "ok": true, "status": 200, "chars": 3429}
+{"ts": 1797846917.518541, "branch": "sales", "tool": "fetch_page", "url": "http://3g.cnfol.com/auto/cheshidongtai/20260403/32125551.shtml", "ok": true, "status": 200, "chars": 3091}
+{"ts": 1797846917.528642, "branch": "sales", "tool": "fetch_page", "url": "https://baike.baidu.com/item/ID.ERA%205S/67762859", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846917.53205, "branch": "sales", "tool": "fetch_page", "url": "https://auto.gasgoo.com/news/202611/17I70478255C109.shtml", "ok": true, "status": 200, "chars": 3254}
+{"ts": 1797846917.603101, "branch": "sales", "tool": "fetch_page", "url": "https://cj.sina.com.cn/articles/view/1644119190/61ff449602002rdb2", "ok": true, "status": 200, "chars": 1782}
+{"ts": 1797846917.627402, "branch": "sales", "tool": "fetch_page", "url": "http://auto.gasgoo.com/qcxl/cxxl/2026/06/2402", "ok": true, "status": 200, "chars": 1718}
+{"ts": 1797846917.681548, "branch": "sales", "tool": "fetch_page", "url": "https://news.qq.com/rain/a/20261217A0DQOS00", "ok": true, "status": 200, "chars": 395}
+{"ts": 1797846917.8975282, "branch": "sales", "tool": "fetch_page", "url": "https://www.sohu.com/a/1099800345_99937858", "ok": true, "status": 200, "chars": 2418}
+{"ts": 1797846917.89862, "branch": "sales", "tool": "fetch_page", "url": "http://en.wikipedia.org/wiki/Volkswagen_ID._Era_5S", "ok": false, "skipped": true, "error": "host blocked earlier (429)"}
+{"ts": 1797846917.974008, "branch": "sales", "tool": "fetch_page", "url": "https://m.sohu.com/a/1116591563_120008039?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334", "ok": true, "status": 200, "chars": 1367}
+{"ts": 1797846918.048587, "branch": "sales", "tool": "fetch_page", "url": "https://i.gasgoo.com/news/70479940.html", "ok": true, "status": 200, "chars": 6336}
+{"ts": 1797846918.1175659, "branch": "sales", "tool": "fetch_page", "url": "https://m.gasgoo.com/qcxl/cxxl/2026/6/2402", "ok": true, "status": 200, "chars": 675}
+{"ts": 1797846918.119301, "branch": "sales", "tool": "fetch_page", "url": "http://auto.news18a.com/news/storys_325135.html", "ok": true, "status": 200, "chars": 3092}
+{"ts": 1797846918.4247522, "branch": "sales", "tool": "fetch_page", "url": "https://m.sohu.com/a/1116211433_237556?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334", "ok": true, "status": 200, "chars": 403}
+{"ts": 1797846918.4288142, "branch": "sales", "tool": "fetch_page", "url": "https://autonews.gasgoo.com/articles/news/saic-volkswagen-id-era-8x-ultra-hits-market-at-auto-guangzhou-2026-2126250745976205313", "ok": true, "status": 200, "chars": 5703}
+{"ts": 1797846918.443746, "branch": "sales", "tool": "fetch_page", "url": "https://m.gasgoo.com/news/70478255.html", "ok": true, "status": 200, "chars": 1363}
+{"ts": 1797846918.459017, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879996689_1d5af351106801eb4k.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846918.6142652, "branch": "sales", "tool": "fetch_page", "url": "https://price.pcauto.com.cn/sg30174", "ok": true, "status": 200, "chars": 4733}
+{"ts": 1797846918.669549, "branch": "sales", "tool": "fetch_page", "url": "https://www.globalchinaev.com/post/faw-volkswagen-launches-the-id-aura-l5-electric-sedan-at-a-limited-time-109900-cny-20000-below-the-t6-suv-after-more-than-15000-pre-orders", "ok": true, "status": 200, "chars": 8449}
+{"ts": 1797846918.830396, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879849086_1d5acf47e06801ivh0.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846918.837297, "branch": "sales", "tool": "fetch_page", "url": "https://auto.gasgoo.com/news/202612/1I70479652C109.shtml", "ok": true, "status": 200, "chars": 6233}
+{"ts": 1797846918.9174411, "branch": "sales", "tool": "fetch_page", "url": "https://m.sohu.com/a/1116271998_115831?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334", "ok": true, "status": 200, "chars": 795}
+{"ts": 1797846919.042751, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7857201856_1d45362c001903m3i2.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846919.0829408, "branch": "sales", "tool": "fetch_page", "url": "https://c.m.163.com/news/a/LECQD8BK05279V5H.html", "ok": true, "status": 200, "chars": 4919}
+{"ts": 1797846919.190594, "branch": "sales", "tool": "fetch_page", "url": "http://mp.cnfol.com/27172/article/1775224804-142345330.html", "ok": true, "status": 200, "chars": 257}
+{"ts": 1797846919.272991, "branch": "sales", "tool": "fetch_page", "url": "https://h5.ifeng.com/c/vivoArticle/v002aZmS1HgiRFHUiezYYefKGpTHsaQHW5kOlazckjYr7Eg__?isNews=", "ok": true, "status": 200, "chars": 1315}
+{"ts": 1797846919.782635, "branch": "sales", "tool": "fetch_page", "url": "https://www.autolw.com/archives/91893", "ok": true, "status": 200, "chars": 3013}
+{"ts": 1797846919.819957, "branch": "sales", "tool": "fetch_page", "url": "https://news.yiche.com/xinchexiaoxi/20260402/20108786898.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846920.051902, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.cn/article_7879849041_1d5acf45106801c79g.html?vt=4", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846920.1188638, "branch": "sales", "tool": "fetch_page", "url": "https://cn.investing.com/news/stock-market-news/article-3297326", "ok": false, "status": 403}
+{"ts": 1797846920.466424, "branch": "sales", "tool": "fetch_page", "url": "https://d1ev.com/carnews/xinche/294085", "ok": true, "status": 200, "chars": 3257}
+{"ts": 1797846920.5457642, "branch": "sales", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/25128443", "ok": true, "status": 200, "chars": 1598}
+{"ts": 1797846920.86411, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879777157_1d5abdb85068023zfm.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846920.9322062, "branch": "sales", "tool": "fetch_page", "url": "https://www.time-weekly.com/post/328580", "ok": true, "status": 200, "chars": 4163}
+{"ts": 1797846921.235451, "branch": "sales", "tool": "fetch_page", "url": "http://3g.cnfol.com/auto/cheshidongtai/20260403/32125551.shtml", "ok": true, "status": 200, "chars": 3091}
+{"ts": 1797846928.216726, "branch": "policy", "tool": "fetch_page", "url": "https://shenzhen.chinatax.gov.cn/sztax/xwdt/mtsd/201906/89988c6731d64b02bb57fc0a4a5d899c.shtml", "ok": true, "status": 200, "chars": 822}
+{"ts": 1797846931.210874, "branch": "sales", "tool": "web_search", "provider": "tavily", "query": "\"ID. AURA T6\" \"11月\" \"11010\" \"10月\" site:gasgoo.com", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846931.37812, "branch": "sales", "tool": "web_search", "provider": "tavily", "query": "\"ID.ERA 5S\" \"5007\" \"11月\" 零售", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846931.407299, "branch": "sales", "tool": "web_search", "provider": "tavily", "query": "\"小鹏MONA M03\" \"2026年9月\" \"零售\" 5554", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846931.4655218, "branch": "sales", "tool": "web_search", "provider": "tavily", "query": "\"ID. ERA 5S\" \"5,007\" 11月 零售", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797846931.608997, "branch": "sales", "tool": "fetch_page", "url": "https://i.gasgoo.com/news/70480739.html", "ok": true, "status": 200, "chars": 4124}
+{"ts": 1797846931.665118, "branch": "sales", "tool": "fetch_page", "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405355844757225714?domain=auto", "ok": true, "status": 200, "chars": 2028}
+{"ts": 1797846931.759559, "branch": "sales", "tool": "fetch_page", "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405355844757225714?domain=auto", "ok": true, "status": 200, "chars": 2028}
+{"ts": 1797846931.772311, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879996685_1d5af350d06802fd84.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846932.0175061, "branch": "sales", "tool": "fetch_page", "url": "https://db.m.auto.sohu.com/model_7646/a/1100264420_123030070", "ok": true, "status": 200, "chars": 2687}
+{"ts": 1797846932.0291588, "branch": "sales", "tool": "fetch_page", "url": "https://autonews.gasgoo.com/articles/news/faw-volkswagen-id-aura-t6-tops-november-joint-venture-nev-retail-sales-chart-2131413398860259329", "ok": true, "status": 200, "chars": 4759}
+{"ts": 1797846932.053154, "branch": "sales", "tool": "fetch_page", "url": "https://www.sohu.com/a/1099800345_99937858", "ok": true, "status": 200, "chars": 2418}
+{"ts": 1797846932.0539498, "branch": "sales", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/26268632", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846932.235348, "branch": "sales", "tool": "fetch_page", "url": "https://www.sohu.com/a/1099800345_99937858", "ok": true, "status": 200, "chars": 2418}
+{"ts": 1797846932.267658, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879776542_1d5abd91e068014eba.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846932.3509948, "branch": "sales", "tool": "fetch_page", "url": "https://h5.ifeng.com/c/vivoArticle/v002aZmS1HgiRFHUiezYYefKGpTHsaQHW5kOlazckjYr7Eg__?isNews=", "ok": true, "status": 200, "chars": 1315}
+{"ts": 1797846932.45084, "branch": "sales", "tool": "fetch_page", "url": "https://autonews.gasgoo.com/articles/news/gasgoo-daily-chery-tenneco-ink-mou-for-overseas-localized-supply-id-aura-t6-tops-november-jv-nev-retail-sales-catl-capacity-utilization-stays-high-2131424012395540481", "ok": true, "status": 200, "chars": 5944}
+{"ts": 1797846932.67966, "branch": "sales", "tool": "fetch_page", "url": "https://baike.baidu.com/en/item/ID.ERA%205S/3609649", "ok": true, "status": 200, "chars": 24174}
+{"ts": 1797846932.686411, "branch": "sales", "tool": "fetch_page", "url": "https://m.qctt.cn/news/1923546", "ok": false, "skipped": true, "error": "host blocked earlier (403)"}
+{"ts": 1797846932.8271549, "branch": "sales", "tool": "fetch_page", "url": "https://auto.gasgoo.com/news/202611/11I70477652C110.shtml", "ok": true, "status": 200, "chars": 2374}
+{"ts": 1797846932.837343, "branch": "sales", "tool": "fetch_page", "url": "https://www.pcauto.com.cn/hq/1602290.html", "ok": true, "status": 200, "chars": 4065}
+{"ts": 1797846933.069855, "branch": "sales", "tool": "fetch_page", "url": "http://aikahao.xcar.com.cn/item/3815859.html", "ok": true, "status": 200, "chars": 5812}
+{"ts": 1797846933.1158662, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879849300_1d5acf554068013in8.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846933.215433, "branch": "sales", "tool": "fetch_page", "url": "https://auto.gasgoo.com/news/202611/27I70479328C109.shtml", "ok": true, "status": 200, "chars": 2778}
+{"ts": 1797846933.419411, "branch": "sales", "tool": "fetch_page", "url": "https://www.ithome.com/tags/%E4%B8%8A%E6%B1%BD%E5%A4%A7%E4%BC%97", "ok": true, "status": 200, "chars": 3752}
+{"ts": 1797846933.5013728, "branch": "sales", "tool": "fetch_page", "url": "http://auto.news18a.com/news/storys_286299.html", "ok": true, "status": 200, "chars": 3188}
+{"ts": 1797846933.7005708, "branch": "sales", "tool": "fetch_page", "url": "https://cj.sina.cn/articles/view/7879923135/1d5ae15bf06801ooho?froms=ggmp", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797846934.323693, "branch": "sales", "tool": "fetch_page", "url": "https://price.pcauto.com.cn/sg30174", "ok": true, "status": 200, "chars": 4733}
+{"ts": 1797846934.721695, "branch": "sales", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879923805_1d5ae185d06801q8kg.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797846934.7229922, "branch": "sales", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/25222062", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797846936.0562901, "branch": "sales", "tool": "fetch_page", "url": "https://cj.sina.com.cn/articles/view/7880069023/1d5b04f9f068028d80?froms=ggmp", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797846995.3049972, "branch": "sales", "tool": "find_in_page", "url": "https://autonews.gasgoo.com/articles/news/saic-volkswagen-id-era-8x-ultra-hits-market-at-auto-guangzhou-2026-2126250745976205313", "keyword": "Its monthly retail sales", "ok": true, "hits": 1}
+{"ts": 1797846995.308578, "branch": "sales", "tool": "find_in_page", "url": "https://carji.cn/electric/m03-october-wholesale-two-directions-20261208.html", "keyword": "盖世汽车据乘联会整理", "ok": true, "hits": 3}
+{"ts": 1797847009.853296, "branch": "sales", "tool": "web_search", "provider": "tavily", "query": "一汽大众 ID AURA L5 2026 11月 12月 销量 交付 上市", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797847009.8850749, "branch": "sales", "tool": "web_search", "provider": "tavily", "query": "第三代 秦PLUS EV 12月16 上市 2026 交付 销量 11月", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797847009.897661, "branch": "sales", "tool": "web_search", "provider": "tavily", "query": "\"第三代秦PLUS EV\" \"销量\" 2026 12 月", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797847010.1061661, "branch": "sales", "tool": "fetch_page", "url": "https://www.sohu.com/a/1114894955_789939", "ok": true, "status": 200, "chars": 3081}
+{"ts": 1797847010.1151848, "branch": "sales", "tool": "fetch_page", "url": "https://m.sohu.com/a/1114894955_789939?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334", "ok": true, "status": 200, "chars": 2189}
+{"ts": 1797847010.2705011, "branch": "sales", "tool": "fetch_page", "url": "https://news.ifeng.com/c/8yxYLXZtNLf", "ok": true, "status": 200, "chars": 2098}
+{"ts": 1797847010.504863, "branch": "sales", "tool": "fetch_page", "url": "https://db.m.auto.sohu.com/model_6419/a/1114894955_789939", "ok": true, "status": 200, "chars": 2437}
+{"ts": 1797847010.505981, "branch": "sales", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27106754", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797847010.575762, "branch": "sales", "tool": "fetch_page", "url": "https://db.m.auto.sohu.com/model_6419/a/1114894955_789939", "ok": true, "status": 200, "chars": 2437}
+{"ts": 1797847010.7951329, "branch": "sales", "tool": "fetch_page", "url": "https://c.m.163.com/news/a/LEE20UTD05561VHD.html", "ok": true, "status": 200, "chars": 5091}
+{"ts": 1797847011.1337228, "branch": "sales", "tool": "fetch_page", "url": "https://m.sohu.com/a/1114894955_789939?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334", "ok": true, "status": 200, "chars": 2189}
+{"ts": 1797847011.2797282, "branch": "sales", "tool": "fetch_page", "url": "https://www.sohu.com/a/1114894955_789939", "ok": true, "status": 200, "chars": 3081}
+{"ts": 1797847011.280879, "branch": "sales", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27106754", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797847011.670167, "branch": "sales", "tool": "fetch_page", "url": "https://m.sohu.com/a/1115719217_120996841?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334", "ok": true, "status": 200, "chars": 2176}
+{"ts": 1797847011.7438169, "branch": "sales", "tool": "fetch_page", "url": "https://m.sohu.com/a/1115764636_100130736?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334", "ok": true, "status": 200, "chars": 1926}
+{"ts": 1797847011.9107058, "branch": "sales", "tool": "fetch_page", "url": "https://m.sohu.com/a/1115764636_100130736?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334", "ok": true, "status": 200, "chars": 1926}
+{"ts": 1797847012.6447182, "branch": "sales", "tool": "fetch_page", "url": "https://fffcn.com/events/volkswagen-id-aura-l5-2026-12-17", "ok": true, "status": 200, "chars": 1493}
+{"ts": 1797847013.087121, "branch": "sales", "tool": "fetch_page", "url": "https://m.sohu.com/a/1117338011_115542?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334", "ok": true, "status": 200, "chars": 2395}
+{"ts": 1797847018.248467, "branch": "price_spec", "tool": "find_in_page", "url": "https://m.sohu.com/a/1066266509_115035?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334", "keyword": "8月21日", "ok": true, "hits": 1}
+{"ts": 1797847018.248805, "branch": "price_spec", "tool": "find_in_page", "url": "https://chejiahao.m.autohome.com.cn/info/27132046", "keyword": "2026年12月17日", "ok": true, "hits": 1}
+{"ts": 1797847018.2490098, "branch": "price_spec", "tool": "find_in_page", "url": "http://m.chexun.com/2026-12-17/114477661.html", "keyword": "12月16日", "ok": true, "hits": 1}
+{"ts": 1797847019.949877, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "ID AURA L5 580 Plus 11.49万元 580 Pro 12.49万元 官方指导价", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797847019.951343, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27136597?reply=reply", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797847019.951989, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27131240", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797847020.2407382, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.163.com/dy/article/LECE6CUJ05279745.html", "ok": true, "status": 200, "chars": 8294}
+{"ts": 1797847021.159023, "branch": "price_spec", "tool": "fetch_page", "url": "https://post.m.smzdm.com/p/al34rlmp", "ok": true, "status": 200, "chars": 2888}
+{"ts": 1797847021.67226, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.donews.com/news/detail/4/6803309.html", "ok": true, "status": 200, "chars": 2979}
+{"ts": 1797847022.04091, "branch": "price_spec", "tool": "fetch_page", "url": "https://c.m.163.com/news/a/LEEGPPKM054752XB.html", "ok": true, "status": 200, "chars": 2630}
+{"ts": 1797847022.8292549, "branch": "price_spec", "tool": "fetch_page", "url": "https://post.m.smzdm.com/p/az8zvo85", "ok": true, "status": 200, "chars": 4286}
+{"ts": 1797847029.55862, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "\"2027款\" \"580 Plus\" \"11.49\" ID AURA L5 汽车报价", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797847029.5600598, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27136597?reply=reply", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797847029.591218, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "\"2027款\" \"580 Pro\" \"12.49\" AURA L5 报价", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797847029.706918, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "\"580 Pro\" \"指导价\" \"12.49万元\" L5", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797847029.708405, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27131240", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797847030.14204, "branch": "price_spec", "tool": "fetch_page", "url": "https://c.m.163.com/news/a/LECQD8BK05279V5H.html", "ok": true, "status": 200, "chars": 4919}
+{"ts": 1797847030.203732, "branch": "price_spec", "tool": "fetch_page", "url": "https://post.m.smzdm.com/p/az8zvo85", "ok": true, "status": 200, "chars": 4286}
+{"ts": 1797847030.554898, "branch": "price_spec", "tool": "fetch_page", "url": "https://app.myzaker.com/news/article.php?pk=6b2497d58e9f091ea916e55c", "ok": true, "status": 200, "chars": 3723}
+{"ts": 1797847030.7986019, "branch": "price_spec", "tool": "fetch_page", "url": "https://price.pcauto.com.cn/sg31533", "ok": true, "status": 200, "chars": 3713}
+{"ts": 1797847030.914515, "branch": "price_spec", "tool": "fetch_page", "url": "https://car.autohome.com.cn/config/spec/79879.html", "ok": true, "status": 200, "chars": 776}
+{"ts": 1797847031.058025, "branch": "price_spec", "tool": "fetch_page", "url": "https://news.qq.com/rain/a/20261217A0FAKL00", "ok": true, "status": 200, "chars": 3419}
+{"ts": 1797847031.059102, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27137322", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797847031.313256, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/nizfcqm0631442.html", "ok": true, "status": 200, "chars": 1912}
+{"ts": 1797847031.420774, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.autohome.com.cn/spec/79506", "ok": true, "status": 200, "chars": 748}
+{"ts": 1797847031.8123908, "branch": "price_spec", "tool": "fetch_page", "url": "https://auto.ifeng.com/c/7oj4tk1X2KO", "ok": true, "status": 200, "chars": 1344}
+{"ts": 1797847031.864331, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.citmt.cn/news/202612/128100.html", "ok": true, "status": 200, "chars": 6419}
+{"ts": 1797847032.334016, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.autohome.com.cn/config/spec/79879.html", "ok": true, "status": 200, "chars": 200}
+{"ts": 1797847032.439281, "branch": "price_spec", "tool": "fetch_page", "url": "https://post.m.smzdm.com/p/al34rlmp", "ok": true, "status": 200, "chars": 2888}
+{"ts": 1797847032.7144709, "branch": "price_spec", "tool": "fetch_page", "url": "https://m.sohu.com/a/1116252939_156265", "ok": true, "status": 200, "chars": 3576}
+{"ts": 1797847032.922337, "branch": "price_spec", "tool": "fetch_page", "url": "https://m.cnmo.com/news/824851.html", "ok": true, "status": 200, "chars": 1227}
+{"ts": 1797847032.942644, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.163.com/dy/article/LECE6CUJ05279745.html", "ok": true, "status": 200, "chars": 8294}
+{"ts": 1797847039.939242, "branch": "price_spec", "tool": "fetch_page", "url": "https://m.sohu.com/a/1116252939_156265", "ok": true, "status": 200, "chars": 3576}
+{"ts": 1797847060.3344278, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "一汽大众 ID AURA L5 2027 限时权益价 2026 12月 2027", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797847060.348072, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "ID ERA 5S 限时价 2026 12月 2027 促销", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797847060.350477, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "小鹏 MONA M03 2026款 限时价 优惠 限时 2026 12月", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797847060.630233, "branch": "price_spec", "tool": "fetch_page", "url": "https://auto.sina.cn/2026-09-26/detail-initcuta8574744.d.html?vt=4", "ok": false, "status": 404}
+{"ts": 1797847060.6574552, "branch": "price_spec", "tool": "fetch_page", "url": "https://auto.sina.com.cn/newcar/2026-12-17/detail-inkemyvf1516962.shtml", "ok": true, "status": 200, "chars": 2860}
+{"ts": 1797847060.658444, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27131798?reply=reply", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797847060.866643, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/niynpnv1217298.html", "ok": true, "status": 200, "chars": 3593}
+{"ts": 1797847060.98239, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/nivafqp8838961.html", "ok": true, "status": 200, "chars": 3667}
+{"ts": 1797847061.234935, "branch": "price_spec", "tool": "fetch_page", "url": "https://k.sina.cn/article_7879849086_1d5acf47e06801kj8s.html?from=auto", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797847061.2370281, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.ithome.com/tags/MONA%20M03", "ok": true, "status": 200, "chars": 4667}
+{"ts": 1797847061.4611251, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.163.com/dy/article/LECOS0KE05562PT0.html", "ok": true, "status": 200, "chars": 8645}
+{"ts": 1797847061.6012568, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.163.com/dy/article/KPHU1E5I05118CQ1.html", "ok": true, "status": 200, "chars": 7890}
+{"ts": 1797847061.669076, "branch": "price_spec", "tool": "fetch_page", "url": "https://m.sohu.com/a/1116242376_136712?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334", "ok": true, "status": 200, "chars": 960}
+{"ts": 1797847062.161546, "branch": "price_spec", "tool": "fetch_page", "url": "https://c.m.163.com/news/a/LECDPKDS054783H3.html", "ok": true, "status": 200, "chars": 3209}
+{"ts": 1797847062.5644958, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.youtube.com/watch?v=FW68rmnX2l0", "ok": false, "status": 200, "chars": 68, "error": "too little text"}
+{"ts": 1797847062.573573, "branch": "price_spec", "tool": "fetch_page", "url": "https://m.dongchedi.com/article/7624783604476576280", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797847062.8219662, "branch": "price_spec", "tool": "fetch_page", "url": "https://youjia.baidu.com/view/articleDetail/10224616299010147771", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797847062.878332, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.pcauto.com.cn/hq/1843996.html", "ok": true, "status": 200, "chars": 2993}
+{"ts": 1797847062.880097, "branch": "price_spec", "tool": "fetch_page", "url": "http://auto.news18a.com/news/storys_324941.html", "ok": true, "status": 200, "chars": 2384}
+{"ts": 1797847062.9836512, "branch": "price_spec", "tool": "fetch_page", "url": "https://k.sina.cn/article_7879923802_1d5ae185a06801fzne.html?vt=4", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797847063.646274, "branch": "price_spec", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7880069023_1d5b04f9f068025veu.html", "ok": true, "status": 200, "chars": 3616}
+{"ts": 1797847064.1210518, "branch": "price_spec", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879776492_1d5abd8ec06801f76w.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797847064.207564, "branch": "price_spec", "tool": "fetch_page", "url": "https://cj.sina.cn/articles/view/7879849041/1d5acf45106801fakk?froms=ggmp", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797847064.736469, "branch": "price_spec", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_1677057875_63f5df5300101c4dq.html?from=auto", "ok": true, "status": 200, "chars": 3680}
+{"ts": 1797847064.8512828, "branch": "price_spec", "tool": "fetch_page", "url": "https://cj.sina.cn/articles/view/7880068362/1d5b04d0a06801iupm?froms=ggmp&vt=4", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797847064.967229, "branch": "price_spec", "tool": "fetch_page", "url": "https://m.sohu.com/a/1068504371_376050?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334", "ok": true, "status": 200, "chars": 1393}
+{"ts": 1797847065.3839848, "branch": "price_spec", "tool": "fetch_page", "url": "https://bbs.xiaopeng.com/article/3730673?tidType=1", "ok": true, "status": 200, "chars": 2729}
+{"ts": 1797847065.829761, "branch": "price_spec", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7880069023_1d5b04f9f06802a5u6.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797847080.908121, "branch": "price_spec", "tool": "find_in_page", "url": "https://www.163.com/dy/article/LECOS0KE05562PT0.html", "keyword": "2026年12月", "ok": true, "hits": 1}
+{"ts": 1797847082.668174, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "\"小鹏\" \"MONA M03\" \"12月31日\" \"限时\" 2026", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797847082.668174, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "\"AURA L5\" \"12月31日\" \"10.99\" 限时", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797847082.668305, "branch": "price_spec", "tool": "web_search", "provider": "tavily", "query": "\"ID.ERA 5S\" \"12月31日\" 权益 限时", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797847083.176258, "branch": "price_spec", "tool": "fetch_page", "url": "https://auto.sina.com.cn/newcar/2026-12-17/detail-inkemyvf1516962.shtml", "ok": true, "status": 200, "chars": 2860}
+{"ts": 1797847083.409054, "branch": "price_spec", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7879776495_1d5abd8ef06801ct6o.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797847083.4159749, "branch": "price_spec", "tool": "fetch_page", "url": "https://smartcar.cnmo.com/news/806654.html", "ok": true, "status": 200, "chars": 3441}
+{"ts": 1797847083.555999, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.geekpark.net/news/375588", "ok": true, "status": 200, "chars": 3429}
+{"ts": 1797847083.7361338, "branch": "price_spec", "tool": "fetch_page", "url": "http://auto.news18a.com/news/storys_289390.html", "ok": true, "status": 200, "chars": 4050}
+{"ts": 1797847083.896388, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.163.com/dy/article/KPJND9B00525AK0T.html?spss=dy_author", "ok": true, "status": 200, "chars": 8254}
+{"ts": 1797847084.096402, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/nkemupz0387300.html", "ok": true, "status": 200, "chars": 2179}
+{"ts": 1797847084.228112, "branch": "price_spec", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7880069023_1d5b04f9f068025veu.html", "ok": true, "status": 200, "chars": 3616}
+{"ts": 1797847084.332609, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.163.com/dy/article/KPHU1E5I05118CQ1.html", "ok": true, "status": 200, "chars": 7890}
+{"ts": 1797847084.6332722, "branch": "price_spec", "tool": "fetch_page", "url": "https://auto.ifeng.com/c/8yw6gOlxG82", "ok": true, "status": 200, "chars": 1169}
+{"ts": 1797847084.6552389, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.zhihu.com/tardis/jm/art/2023672091635926402", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797847084.695097, "branch": "price_spec", "tool": "fetch_page", "url": "https://k.sina.com.cn/article_7880068361_1d5b04d0906801xh50.html?from=auto", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797847085.4671948, "branch": "price_spec", "tool": "fetch_page", "url": "https://hao.yiche.com/wenzhang/108800545", "ok": true, "status": 200, "chars": 4011}
+{"ts": 1797847085.4940531, "branch": "price_spec", "tool": "fetch_page", "url": "https://auto.ifeng.com/c/8yxWqmb4uYX", "ok": true, "status": 200, "chars": 3647}
+{"ts": 1797847085.746919, "branch": "price_spec", "tool": "fetch_page", "url": "https://auto.ifeng.com/c/8vleOndFwWT", "ok": true, "status": 200, "chars": 1697}
+{"ts": 1797847086.235138, "branch": "price_spec", "tool": "fetch_page", "url": "https://auto.cctv.com/2026/08/11/ARTIDSKT2ks6Qg79KGLj3L2d260811.shtml", "ok": true, "status": 200, "chars": 1846}
+{"ts": 1797847086.331419, "branch": "price_spec", "tool": "fetch_page", "url": "https://youjia.baidu.com/view/articleDetail/10224616299010147771", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797847086.77426, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.ithome.com/1/035/072.htm", "ok": true, "status": 200, "chars": 1468}
+{"ts": 1797847086.841265, "branch": "price_spec", "tool": "fetch_page", "url": "https://app.xinhuanet.com/news/article.html?articleId=202608222ebac5fa29c04d22a763f3f9b301351a", "ok": true, "status": 200, "chars": 2271}
