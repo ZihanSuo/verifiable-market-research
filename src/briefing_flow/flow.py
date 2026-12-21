@@ -33,6 +33,7 @@ from .checks import (REC_HEADING, SEVERE, TableCheck, check_briefing, check_reco
                      load_fetched_urls, verified_facts)
 from .compare import METRICS, build_comparison, computed_facts, insert_tables, metric_instructions
 from .models import BriefingBrief, Dimension, Fact, FactTable, PlannedDimension, ResearchPlan
+from .search import QUOTA
 
 PKG_DIR = Path(__file__).resolve().parent
 REPO_ROOT = PKG_DIR.parents[1]
@@ -172,6 +173,9 @@ def make_researcher(models: dict[str, str], usage: Usage, paths: RunPaths) -> Re
                 **os.environ,
                 "PYTHONPATH": str(REPO_ROOT),
                 "BRIEFING_BRANCH": dim.key,
+                "BRIEFING_COUNTRY": brief.market.country,
+                "BRIEFING_LANGUAGE": brief.market.language,
+                "BRIEFING_ONLY_LANGUAGE": "1" if brief.market.only_language else "",
                 "BRIEFING_AUDIT_LOG": str(paths.audit.resolve()),
                 "BRIEFING_PAGE_CACHE": str(paths.pages.resolve()),
             },
@@ -319,11 +323,19 @@ class ResumeError(RuntimeError):
 
 
 # 重试也没用的错误。遇到就停下来，留着返工次数，处理好以后用 --resume 接着跑
-FATAL_API_ERRORS = ("insufficient_quota", "credit_balance_exhausted", "invalid_api_key")
+FATAL_API_ERRORS = ("insufficient_quota", "credit_balance_exhausted", "invalid_api_key", QUOTA)
 
 
 def is_fatal(exc: Exception) -> bool:
     return any(code in repr(exc) for code in FATAL_API_ERRORS)
+
+
+def search_quota_hit(audit: Path, since: float) -> bool:
+    """这一轮调研期间有没有搜索因为额度用完而失败。"""
+    if not audit.exists():
+        return False
+    recs = (json.loads(ln) for ln in audit.read_text(encoding="utf-8").splitlines() if QUOTA in ln)
+    return any(r["ts"] >= since for r in recs)
 
 
 def load_branch(paths: RunPaths, key: str, entities: list[str], need_lineup: bool = False,
@@ -379,6 +391,9 @@ def run_branch(brief: BriefingBrief, dim: Dimension, planned: PlannedDimension, 
             paths.write_json(f"attempts_{dim.key}.json", attempts)
             feedback = "\n".join(x for x in (feedback, f"上一次运行出错：{exc!r}"[:500]) if x)
             continue
+        if search_quota_hit(paths.audit, t0):
+            # 2026-12-21 有一次搜索额度中途用完，模型照样跑完，花了5美元多，政策和销量是空的
+            raise RuntimeError(f"{QUOTA}: 搜索额度用完了，充值或换服务后用 --resume 接着跑")
         n_kept = len(kept)
         table = merge_kept(kept, new_table)
         fetched = load_fetched_urls(paths.audit, branch=dim.key)

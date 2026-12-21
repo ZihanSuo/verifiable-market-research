@@ -24,6 +24,14 @@ class Dimension(BaseModel):
     need_lineup: bool = Field(default=False, description="这个维度要不要交每个车型的在售版本清单")
 
 
+class Market(BaseModel):
+    """搜索时优先哪个国家、哪种语言的结果。"""
+
+    country: str = Field(default="cn", description="两位国家代码，如 cn、th、gb")
+    language: str = Field(default="zh-cn", description="语言代码，如 zh-cn、th、en")
+    only_language: bool = Field(default=False, description="只要这种语言的网页。只有 Tavily 支持。小语种市场建议打开")
+
+
 class BriefingBrief(BaseModel):
     """输入：一款新车加上固定的对比范围。范围由人定，模型不能改。"""
 
@@ -36,6 +44,7 @@ class BriefingBrief(BaseModel):
     output_language: Literal["en", "zh"] = "en"
     dimensions: list[Dimension]
     notes: str = ""
+    market: Market = Field(default_factory=Market)
     names_en: dict[str, str] = Field(default_factory=dict, description="车型的英文显示名，代码生成的表格用")
 
     @property

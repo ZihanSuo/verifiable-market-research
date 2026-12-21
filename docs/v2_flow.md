@@ -96,6 +96,19 @@ PYTHONPATH=. python -m pytest tests/ -q
 
 跑完自动导出 `briefing.docx`。旧的运行目录也可以单独导出：`python -m src.briefing_flow.export <run目录> --title "..."`。
 
+## 搜索服务和市场
+
+`.env` 里的 `SEARCH_PROVIDER` 选 `serper`（默认）或 `tavily`，填对应的 key。启动时先检查配置。额度中途用完会立即停下，充值或换服务后用 `--resume` 接着跑。
+
+brief 里可以写 `market`，不写就是中国、中文：
+
+```json
+"market": {"country": "th", "language": "th", "only_language": true}
+```
+
+国家和语言只影响排序。`only_language` 只留这种语言的网页，只有 Tavily 支持。
+提示词和对比表目前是按汽车和大众的场景写的，换行业还要另外改。
+
 ## 断点续跑
 
 - 规划、每个分支每一轮的事实表、每版初稿都已落盘。续跑时已合格的分支不再调研，没合格的用剩下的返工次数，成稿从已有的初稿接着改。

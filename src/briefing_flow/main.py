@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 from datetime import datetime
 from pathlib import Path
 
@@ -22,6 +23,7 @@ from dotenv import load_dotenv
 
 from .flow import REPO_ROOT, RunPaths, build_flow, is_fatal, load_settings, resolve_models, resume_status
 from .models import BriefingBrief
+from .search import check_config
 
 
 def main() -> None:
@@ -51,6 +53,8 @@ def main() -> None:
     print(f"case: {brief.case_id}\nentities: {brief.entities}\nmodels: {models}\nrun_dir: {run_dir}")
     if args.resume:
         print("续跑：\n  " + "\n  ".join(resume_status(brief, RunPaths(run_dir), load_settings())))
+    os.environ.update(BRIEFING_COUNTRY=brief.market.country, BRIEFING_LANGUAGE=brief.market.language)
+    print(f"搜索：{check_config()}，优先 {brief.market.country} / {brief.market.language}")
     if args.dry_run:
         print("dry run：配置和 brief 都能读，没有调用 API。")
         return
@@ -59,7 +63,7 @@ def main() -> None:
     try:
         summary = flow.kickoff()
     except Exception as exc:
-        why = "OpenAI 余额或密钥有问题，处理好以后" if is_fatal(exc) else "运行中断，"
+        why = "OpenAI 或搜索服务的额度、密钥有问题，处理好以后" if is_fatal(exc) else "运行中断，"
         print(f"\n{why}可以接着跑：\nPYTHONPATH=. python -m src.briefing_flow.main --brief {args.brief} --resume {run_dir}")
         raise
     print(json.dumps(summary, ensure_ascii=False, indent=2))

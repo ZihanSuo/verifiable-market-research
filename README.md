@@ -28,6 +28,8 @@
 - 网页有没有真的打开过，以 server 的记录为准，模型自己说的不算
 - 支持断点续跑，token 用量随时落盘
 
+- 搜索服务可以选 Serper 或 Tavily，在 `.env` 里配。brief 的 `market` 决定优先哪个国家和语言的结果
+
 架构和全部质检规则见 [docs/v2_flow.md](docs/v2_flow.md)。
 
 ## 结果
@@ -56,7 +58,7 @@
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-cp -n .env.example .env        # 填入 OPENAI_API_KEY 和 SERPER_API_KEY
+cp -n .env.example .env        # 填入 OPENAI_API_KEY，再选一个搜索服务填 key
 
 PYTHONPATH=. python -m pytest tests/ -q      # 离线测试，不花 API
 PYTHONPATH=. python -m src.briefing_flow.main --brief briefs/v2/aura_l5_vs_qin_plus_ev.json --model-profile tiered

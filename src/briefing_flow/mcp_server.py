@@ -24,12 +24,13 @@ from urllib.parse import urlsplit, urlunsplit
 
 import httpx
 
+from . import search
+
 USER_AGENT = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 )
 MAX_RETURN_CHARS = 8000
-SERPER_URL = "https://google.serper.dev/search"
 
 
 # ---------------------------------------------------------------- 路径与日志
@@ -135,33 +136,18 @@ def blocked_status(host: str) -> int | None:
     return None
 
 
-def _serper(query: str, site: str, num: int) -> list[dict]:
-    """调 Serper，写审计，返回结果列表。失败时抛 RuntimeError。"""
+def _search(query: str, site: str, num: int) -> list[dict]:
+    """搜索并写审计。失败时抛 SearchError。"""
     q = f"{query} site:{site}" if site and "site:" not in query else query
-    key = os.getenv("SERPER_API_KEY", "")
-    if not key:
-        write_audit({"tool": "web_search", "query": q, "ok": False, "error": "no SERPER_API_KEY"})
-        raise RuntimeError("SERPER_API_KEY 未设置")
-    for wait in (2, 5, None):  # 4个分支同时搜会碰到 Serper 限流，等一下再试
-        try:
-            resp = httpx.post(
-                SERPER_URL,
-                headers={"X-API-KEY": key, "Content-Type": "application/json"},
-                json={"q": q, "num": max(1, min(num, 10)), "gl": "cn", "hl": "zh-cn"},
-                timeout=20,
-            )
-            if resp.status_code == 429 and wait is not None:
-                time.sleep(wait)
-                continue
-            resp.raise_for_status()
-            items = resp.json().get("organic", [])
-            break
-        except Exception as exc:  # noqa: BLE001
-            write_audit({"tool": "web_search", "query": q, "ok": False, "error": str(exc)[:200]})
-            raise RuntimeError(f"搜索失败 {exc}") from exc
+    base = {"tool": "web_search", "provider": search.provider(), "query": q}
+    try:
+        items = search.search(query, site, num)
+    except search.SearchError as exc:
+        write_audit({**base, "ok": False, "error": str(exc)[:200]})
+        raise
     # google.com/goto 是临时跳转链接，会过期，不能当来源
-    usable = [it for it in items if not urlsplit(it.get("link", "")).netloc.endswith("google.com")]
-    write_audit({"tool": "web_search", "query": q, "ok": True, "n_results": len(usable), "n_dropped": len(items) - len(usable)})
+    usable = [it for it in items if not urlsplit(it["link"]).netloc.endswith("google.com")]
+    write_audit({**base, "ok": True, "n_results": len(usable), "n_dropped": len(items) - len(usable)})
     return usable
 
 
@@ -171,7 +157,7 @@ def web_search(query: str, site: str | None = "", num: int | None = 8) -> str:
     标题不能当证据。要引用某个页面，必须先用 fetch_page 打开它。一般情况请直接用 search_and_open。
     """
     try:
-        items = _serper(query, site or "", num or 8)
+        items = _search(query, site or "", num or 8)
     except RuntimeError as exc:
         return f"ERROR: {exc}"
     return "\n\n".join(f"[{i + 1}] {it.get('title', '')}\n{it.get('link', '')}" for i, it in enumerate(items)) or "（无结果）"
@@ -197,7 +183,7 @@ def search_and_open(query: str, keywords: str, site: str | None = "", pages: int
     返回的每一行都是页面原文，可以直接逐字复制当 quote，source_url 用该段上方的 URL。
     """
     try:
-        items = _serper(query, site or "", 10)
+        items = _search(query, site or "", 10)
     except RuntimeError as exc:
         return f"ERROR: {exc}"
     words = [w for w in re.split(r"[\s,，、;；]+", keywords) if w]

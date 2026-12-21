@@ -94,6 +94,7 @@ def test_mcp_server_exposes_tools_over_stdio():
 
 
 def _fake_serper(monkeypatch, links):
+    monkeypatch.setenv("SEARCH_PROVIDER", "serper")
     monkeypatch.setenv("SERPER_API_KEY", "test")
 
     class R:
