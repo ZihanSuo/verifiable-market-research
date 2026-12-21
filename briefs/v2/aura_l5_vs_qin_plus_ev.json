@@ -1,0 +1,52 @@
+{
+  "case_id": "aura_l5_vs_qin_plus_ev",
+  "target": "一汽-大众ID. AURA L5",
+  "launch_date": "2026-12-17",
+  "competitors": ["比亚迪第三代秦PLUS EV", "小鹏MONA M03"],
+  "vw_reference": ["上汽大众ID.ERA 5S"],
+  "audience": "Volkswagen Group China product strategy team (Group ICV Intelligence)",
+  "output_language": "en",
+  "notes": "研究者是没有内部资料的外部分析者，只用公开信息。ID. AURA L5 与第三代秦PLUS EV 只差一天上市（12月16日、17日）。ID.ERA 5S 是大众体系内同价位的插混车型，用来看内部协同或内部竞争。官方宣称（订单数、功能描述）要标明是厂商口径。",
+  "dimensions": [
+    {
+      "key": "price_spec",
+      "name": "价格与核心配置",
+      "questions": [
+        "各车型的指导价、限时权益价或补贴后价格，各有几个配置版本",
+        "车身尺寸、轴距、电池容量与类型、CLTC续航、电机功率",
+        "各价位版本之间最大的配置差异（例如激光雷达只在哪个版本有）"
+      ],
+      "site_hints": ["autohome.com.cn", "dongchedi.com", "yiche.com", "auto.sina.cn"]
+    },
+    {
+      "key": "tech_roadmap",
+      "name": "技术路线：智驾、座舱、平台",
+      "questions": [
+        "辅助驾驶方案：芯片、算力、传感器、供应商或自研、支持的NOA场景",
+        "电子电气架构和平台（例如大众CEA、CMP，比亚迪e平台3.0 Evo）",
+        "座舱芯片和OTA能力"
+      ],
+      "site_hints": ["cnevpost.com", "electrive.com", "autohome.com.cn", "36kr.com"]
+    },
+    {
+      "key": "policy",
+      "name": "政策与补贴环境",
+      "questions": [
+        "2026年底到2027年新能源车购置税政策的变化",
+        "以旧换新、置换补贴等全国或地方政策对这几款车的影响",
+        "厂商自己的限时补贴何时到期"
+      ],
+      "site_hints": ["gov.cn", "mof.gov.cn", "mofcom.gov.cn", "miit.gov.cn"]
+    },
+    {
+      "key": "sentiment",
+      "name": "上市后口碑与舆情",
+      "questions": [
+        "上市或预订以来用户和媒体讨论最多的优点与槽点",
+        "价格是否被认为有竞争力",
+        "有没有集中出现的质疑（品牌、智驾、电池供应商、质量）"
+      ],
+      "site_hints": ["dongchedi.com", "autohome.com.cn", "weibo.com", "xiaohongshu.com"]
+    }
+  ]
+}

@@ -40,3 +40,7 @@ SECURITY_TODO.md
 # 个人学习笔记（含面试讲法），不进公开仓库
 docs/crewai_功能梳理与下一步.md
 _backups/
+
+# v2：抓到的网页全文只用于质检比对，不进仓库
+outputs_v2/**/pages/
+outputs_v2/_scratch/

@@ -1,0 +1,23 @@
+# 按角色配模型。换模型只改这里，不用动代码。
+# 运行时用 --model-profile 选一组；也可以用环境变量 BRIEFING_MODEL_<ROLE> 临时覆盖单个角色。
+#
+# baseline：全部用 v1 的模型，用来单独测“只换架构”的效果。
+# tiered：规划和成稿用最强模型（读得少、最考验判断）；4个并行研究员用便宜一档（读得多，事实对错有代码把关）。
+profiles:
+  baseline:
+    planner: gpt-4o-mini
+    researcher: gpt-4o-mini
+    synthesizer: gpt-4o-mini
+  tiered:
+    planner: gpt-6.3-astra
+    researcher: gpt-6.1-terra   # 模型名待第一次调用时确认
+    synthesizer: gpt-6.3-astra
+
+default_profile: tiered
+
+# 每个分支质检没过时最多返工几轮
+max_branch_retries: 2
+# 简报终检没过时最多重写几次
+max_briefing_rewrites: 1
+# 并行研究员数量上限
+max_parallel: 4

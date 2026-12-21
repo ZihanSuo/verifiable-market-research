@@ -1,0 +1,283 @@
+"""代码质检：事实表逐条检查，简报逐个数字溯源。
+
+原则和 v1 一样：凡是能被客观判定的事，都不留给模型自述。
+新的一点是，v1 只能检查“链接看起来像不像真的”，v2 能检查“这个页面到底有没有被打开过、
+摘录是不是真的在页面里”，因为抓取记录和页面全文都在 MCP server 那边留了底。
+"""
+
+from __future__ import annotations
+
+import json
+import re
+from dataclasses import asdict, dataclass, field
+from pathlib import Path
+from urllib.parse import urlsplit
+
+from src.marketing_crew.citation_check import FAKE_DOMAINS
+
+from .mcp_server import cache_key, normalize_url
+from .models import Fact, FactTable
+
+SEVERE = "severe"
+WARN = "warn"
+
+
+@dataclass
+class Issue:
+    code: str
+    severity: str
+    message: str
+    fact_index: int | None = None
+
+
+@dataclass
+class TableCheck:
+    dimension: str
+    issues: list[Issue] = field(default_factory=list)
+    passed_facts: list[int] = field(default_factory=list)
+    failed_facts: list[int] = field(default_factory=list)
+
+    @property
+    def n_severe(self) -> int:
+        return sum(1 for i in self.issues if i.severity == SEVERE)
+
+    @property
+    def ok(self) -> bool:
+        return self.n_severe == 0
+
+    def to_dict(self) -> dict:
+        d = asdict(self)
+        d["n_severe"] = self.n_severe
+        d["ok"] = self.ok
+        return d
+
+    def feedback(self) -> str:
+        """喂回给研究员返工用的问题清单。"""
+        lines = [f"- [{i.code}] 第{i.fact_index}条: {i.message}" if i.fact_index is not None else f"- [{i.code}] {i.message}"
+                 for i in self.issues if i.severity == SEVERE]
+        return "\n".join(lines)
+
+
+# ---------------------------------------------------------------- 审计与缓存
+
+
+def load_fetched_urls(audit_path: Path, branch: str | None = None) -> set[str]:
+    """从 MCP server 的审计日志里取出成功抓取的 URL。branch 为 None 时不区分分支。"""
+    urls: set[str] = set()
+    if not audit_path.exists():
+        return urls
+    for line in audit_path.read_text(encoding="utf-8").splitlines():
+        try:
+            rec = json.loads(line)
+        except json.JSONDecodeError:
+            continue
+        if rec.get("tool") != "fetch_page" or not rec.get("ok"):
+            continue
+        if branch is not None and rec.get("branch") != branch:
+            continue
+        urls.add(rec.get("url", ""))
+    return urls
+
+
+def load_cached_text(cache_dir: Path, url: str) -> str | None:
+    path = cache_dir / f"{cache_key(url)}.txt"
+    return path.read_text(encoding="utf-8") if path.exists() else None
+
+
+# ---------------------------------------------------------------- 文本工具
+
+_WS_RE = re.compile(r"\s+")
+# 不算数字的情况：前面紧挨字母或数字（L5、M03、F1），或后面紧跟单个大写字母（5S、6H、5X 这类型号）
+_NUM_RE = re.compile(r"(?<![A-Za-z\d.])\d+(?:[.,]\d+)*(?![A-Z](?![A-Za-z]))")
+# 单位标注，不是事实数字：(10k)、(RMB 10k)
+_UNIT_NOTE_RE = re.compile(r"\b10k\b", re.IGNORECASE)
+
+
+def squash(text: str) -> str:
+    """比对摘录时去掉所有空白，并统一全角标点里最常见的几种。"""
+    text = text.replace("，", ",").replace("：", ":").replace("（", "(").replace("）", ")")
+    return _WS_RE.sub("", text)
+
+
+def numbers_in(text: str) -> set[str]:
+    out = set()
+    for m in _NUM_RE.findall(_UNIT_NOTE_RE.sub(" ", text or "")):
+        n = m.replace(",", "")
+        if "." in n:
+            n = n.rstrip("0").rstrip(".") or "0"
+        out.add(n)
+    return out
+
+
+def _path_depth(url: str) -> int:
+    return len([p for p in urlsplit(url).path.split("/") if p])
+
+
+def _host(url: str) -> str:
+    host = urlsplit(url).netloc.lower()
+    return host[4:] if host.startswith("www.") else host
+
+
+# ---------------------------------------------------------------- 事实表检查
+
+
+def check_fact(fact: Fact, idx: int, entities: list[str], fetched: set[str], cache_dir: Path) -> list[Issue]:
+    issues: list[Issue] = []
+    url = (fact.source_url or "").strip()
+
+    if not url.startswith(("http://", "https://")):
+        return [Issue("missing_url", SEVERE, "没有有效的来源链接", idx)]
+
+    host = _host(url)
+    if host in FAKE_DOMAINS or any(host.endswith("." + d) for d in FAKE_DOMAINS):
+        issues.append(Issue("fake_domain", SEVERE, f"占位域名 {host}", idx))
+
+    if fact.entity not in entities:
+        issues.append(Issue("entity_out_of_scope", SEVERE, f"车型“{fact.entity}”不在本维度范围 {entities} 内", idx))
+
+    norm = normalize_url(url)
+    if norm not in fetched:
+        issues.append(Issue("not_fetched", SEVERE, f"{norm} 没有被 fetch_page 成功打开过，不能引用", idx))
+    else:
+        page = load_cached_text(cache_dir, url)
+        quote = squash(fact.quote)
+        if len(quote) < 8:
+            issues.append(Issue("quote_too_short", SEVERE, "摘录太短，无法核对", idx))
+        elif page is None or quote not in squash(page):
+            issues.append(Issue("quote_not_found", SEVERE, "摘录在抓到的页面原文里找不到，必须逐字复制", idx))
+
+    value_nums = numbers_in(fact.value)
+    missing = value_nums - numbers_in(fact.quote)
+    if missing:
+        issues.append(Issue("value_not_in_quote", SEVERE, f"值里的数字 {sorted(missing)} 在摘录里没有出现", idx))
+
+    if _path_depth(url) == 0:
+        issues.append(Issue("homepage_as_evidence", WARN, "用网站首页当证据，最好换成具体页面", idx))
+
+    return issues
+
+
+def check_table(table: FactTable, entities: list[str], fetched: set[str], cache_dir: Path) -> TableCheck:
+    result = TableCheck(dimension=table.dimension)
+    for i, fact in enumerate(table.facts):
+        issues = check_fact(fact, i, entities, fetched, cache_dir)
+        result.issues.extend(issues)
+        if any(x.severity == SEVERE for x in issues):
+            result.failed_facts.append(i)
+        else:
+            result.passed_facts.append(i)
+
+    # 覆盖率：每个车型要么至少一条通过的事实，要么在 gaps 里明说查不到
+    covered = {table.facts[i].entity for i in result.passed_facts}
+    gap_text = " ".join(table.gaps)
+    for ent in entities:
+        if ent not in covered and ent not in gap_text:
+            result.issues.append(Issue("uncovered_entity", SEVERE, f"“{ent}”既没有通过质检的事实，也没有在 gaps 里说明查不到"))
+    return result
+
+
+def verified_facts(table: FactTable, check: TableCheck) -> list[Fact]:
+    return [table.facts[i] for i in check.passed_facts]
+
+
+# ---------------------------------------------------------------- 简报终检
+
+_FACT_REF_RE = re.compile(r"\[F(\d+)\]")
+_SENT_SPLIT_RE = re.compile(r"(?<=[.!?。！？])\s+|\n+")
+# 不当作事实数字的：年份、列表序号、F 编号
+_YEAR_RE = re.compile(r"^(19|20)\d\d$")
+
+
+@dataclass
+class BriefingCheck:
+    issues: list[Issue] = field(default_factory=list)
+    n_numbers: int = 0
+    n_traced: int = 0
+
+    @property
+    def ok(self) -> bool:
+        return not any(i.severity == SEVERE for i in self.issues)
+
+    def to_dict(self) -> dict:
+        d = asdict(self)
+        d["ok"] = self.ok
+        return d
+
+    def feedback(self) -> str:
+        return "\n".join(f"- [{i.code}] {i.message}" for i in self.issues if i.severity == SEVERE)
+
+
+def _fact_number_pool(fact: Fact) -> set[str]:
+    """事实里的数字；带“万”的再补一份换算成个位的写法（10.99万 = 109900），英文简报常这么写。"""
+    pool = numbers_in(fact.value) | numbers_in(fact.quote)
+    if "万" in fact.value or "万" in fact.quote:
+        for n in list(pool):
+            try:
+                pool.add(str(int(round(float(n) * 10000))))
+            except ValueError:
+                pass
+    return pool
+
+
+_CALC_RE = re.compile(
+    r"(\d+(?:\.\d+)?)\s*([-−+×x*/÷])\s*(\d+(?:\.\d+)?)\s*=\s*(\d+(?:\.\d+)?)"
+)
+
+
+def _verified_calcs(text: str, pool: set[str]) -> tuple[set[str], list[str]]:
+    """句子里显式写出的算式（a - b = c）：a、b 必须来自事实，c 必须算对。返回 (新增可用数字, 错误)。"""
+    derived: set[str] = set()
+    errors: list[str] = []
+    for a, op, b, c in _CALC_RE.findall(text.replace(",", "")):
+        x, y, z = float(a), float(b), float(c)
+        val = {"-": x - y, "−": x - y, "+": x + y, "×": x * y, "x": x * y, "*": x * y,
+               "/": x / y if y else None, "÷": x / y if y else None}[op]
+        if val is None or abs(val - z) > max(0.051, abs(val) * 0.005):
+            errors.append(f"{a}{op}{b}={c} 算错了")
+            continue
+        missing = numbers_in(a) | numbers_in(b)
+        missing -= pool
+        if missing:
+            errors.append(f"算式里的 {sorted(missing)} 不在引用的事实里")
+            continue
+        derived |= numbers_in(c)
+    return derived, errors
+
+
+def check_briefing(markdown: str, facts: list[Fact], required_sections: list[str]) -> BriefingCheck:
+    """每个带数字的句子都要引用 [F编号]，数字要能在被引用的事实里找到。"""
+    result = BriefingCheck()
+
+    for sec in required_sections:
+        if sec.lower() not in markdown.lower():
+            result.issues.append(Issue("missing_section", SEVERE, f"缺少必需章节“{sec}”"))
+
+    for ref in set(_FACT_REF_RE.findall(markdown)):
+        if not (1 <= int(ref) <= len(facts)):
+            result.issues.append(Issue("unknown_fact_ref", SEVERE, f"引用了不存在的 [F{ref}]"))
+
+    for sent in _SENT_SPLIT_RE.split(markdown):
+        if sent.lstrip().startswith("#"):
+            continue
+        refs = [int(r) for r in _FACT_REF_RE.findall(sent) if 1 <= int(r) <= len(facts)]
+        body = _FACT_REF_RE.sub("", sent)
+        body = re.sub(r"^\s*(?:[-*]|\d+[.)])\s+", "", body)  # 列表序号
+        nums = {n for n in numbers_in(body) if not _YEAR_RE.match(n)}
+        if not nums:
+            continue
+        result.n_numbers += len(nums)
+        if not refs:
+            result.issues.append(Issue("uncited_number", SEVERE, f"这句有数字但没有引用事实：{sent.strip()[:120]}"))
+            continue
+        pool: set[str] = set()
+        for r in refs:
+            pool |= _fact_number_pool(facts[r - 1])
+        derived, calc_errors = _verified_calcs(body, pool)
+        for err in calc_errors:
+            result.issues.append(Issue("bad_calculation", SEVERE, f"{err}：{sent.strip()[:120]}"))
+        pool |= derived
+        missing = nums - pool
+        result.n_traced += len(nums) - len(missing)
+        if missing:
+            result.issues.append(Issue("number_not_in_fact", SEVERE, f"数字 {sorted(missing)} 在引用的事实里找不到：{sent.strip()[:120]}"))
+    return result

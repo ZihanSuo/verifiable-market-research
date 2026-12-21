@@ -1,0 +1,259 @@
+"""v2 简报流程的离线测试：不调模型、不联网。
+
+测的是“尺子”本身：质检会不会漏判、会不会误判，返工是不是只重跑没过的分支。
+"""
+
+from __future__ import annotations
+
+import asyncio
+import json
+import sys
+from pathlib import Path
+
+import pytest
+
+from src.briefing_flow import mcp_server
+from src.briefing_flow.checks import check_briefing, check_table, load_fetched_urls, numbers_in
+from src.briefing_flow.flow import REQUIRED_SECTIONS, BriefingFlow, PlanScopeError, RunPaths, validate_plan
+from src.briefing_flow.models import BriefingBrief, Fact, FactTable, PlannedDimension, ResearchPlan
+
+REPO = Path(__file__).resolve().parents[1]
+BRIEF_PATH = REPO / "briefs" / "v2" / "aura_l5_vs_qin_plus_ev.json"
+
+PAGE_HTML = """<html><head><title>大众ID. AURA L5上市</title><script>var x=1;</script></head><body>
+<p>12月17日，一汽-大众ID. AURA L5正式上市，共推出3款配置，售价区间为11.49-13.99万元，权益后10.99-12.99万。</p>
+<p>全系CLTC续航580km，Max版配备192线激光雷达和征程6H芯片，算力420TOPS。</p>
+""" + "<p>填充正文，保证页面不会被当成反爬空页面。</p>" * 20 + "</body></html>"
+URL = "https://www.example-auto.cn/news/2026/aura-l5.html"
+QUOTE = "共推出3款配置，售价区间为11.49-13.99万元，权益后10.99-12.99万。"
+
+
+class _Resp:
+    def __init__(self, text: str, status: int = 200):
+        self.text, self.status_code = text, status
+
+
+@pytest.fixture()
+def run_env(tmp_path, monkeypatch):
+    monkeypatch.setenv("BRIEFING_AUDIT_LOG", str(tmp_path / "audit.jsonl"))
+    monkeypatch.setenv("BRIEFING_PAGE_CACHE", str(tmp_path / "pages"))
+    monkeypatch.setenv("BRIEFING_BRANCH", "price_spec")
+    monkeypatch.setattr(mcp_server.httpx, "get", lambda url, **kw: _Resp(PAGE_HTML))
+    return tmp_path
+
+
+def _fact(**kw) -> Fact:
+    base = dict(entity="一汽-大众ID. AURA L5", attribute="限时权益价", value="10.99-12.99万元",
+                source_url=URL, quote=QUOTE, source_type="media")
+    base.update(kw)
+    return Fact(**base)
+
+
+# ---------------------------------------------------------------- MCP 工具
+
+
+def test_fetch_page_writes_audit_and_cache(run_env):
+    out = mcp_server.fetch_page(URL)
+    assert "11.49-13.99万元" in out and "var x" not in out
+    recs = [json.loads(l) for l in (run_env / "audit.jsonl").read_text().splitlines()]
+    assert recs[-1]["tool"] == "fetch_page" and recs[-1]["ok"] and recs[-1]["branch"] == "price_spec"
+    assert load_fetched_urls(run_env / "audit.jsonl", branch="price_spec") == {mcp_server.normalize_url(URL)}
+    assert load_fetched_urls(run_env / "audit.jsonl", branch="policy") == set()
+
+
+def test_fetch_page_rejects_http_error_and_empty_page(run_env, monkeypatch):
+    monkeypatch.setattr(mcp_server.httpx, "get", lambda url, **kw: _Resp("not found", 404))
+    assert mcp_server.fetch_page(URL).startswith("ERROR")
+    monkeypatch.setattr(mcp_server.httpx, "get", lambda url, **kw: _Resp("<html><body>请开启JS</body></html>"))
+    assert mcp_server.fetch_page(URL).startswith("ERROR")
+    assert load_fetched_urls(run_env / "audit.jsonl") == set()
+
+
+def test_find_in_page_requires_fetch_first(run_env):
+    assert mcp_server.find_in_page(URL, "激光雷达").startswith("ERROR")
+    mcp_server.fetch_page(URL)
+    assert "192线激光雷达" in mcp_server.find_in_page(URL, "激光雷达")
+
+
+def test_normalize_url():
+    assert mcp_server.normalize_url("HTTPS://WWW.A.com/x/#top") == "https://www.a.com/x"
+
+
+def test_mcp_server_exposes_tools_over_stdio():
+    from mcp import ClientSession, StdioServerParameters
+    from mcp.client.stdio import stdio_client
+
+    async def list_tools():
+        params = StdioServerParameters(command=sys.executable, args=["-m", "src.briefing_flow.mcp_server"], cwd=str(REPO))
+        async with stdio_client(params) as (r, w):
+            async with ClientSession(r, w) as s:
+                await s.initialize()
+                return sorted(t.name for t in (await s.list_tools()).tools)
+
+    assert asyncio.run(list_tools()) == ["fetch_page", "find_in_page", "web_search"]
+
+
+# ---------------------------------------------------------------- 事实表质检
+
+ENTS = ["一汽-大众ID. AURA L5", "比亚迪第三代秦PLUS EV"]
+
+
+def _check(run_env, facts, gaps=()):
+    fetched = load_fetched_urls(run_env / "audit.jsonl")
+    return check_table(FactTable(dimension="price_spec", facts=facts, gaps=list(gaps)), ENTS, fetched, run_env / "pages")
+
+
+def test_good_fact_passes(run_env):
+    mcp_server.fetch_page(URL)
+    res = _check(run_env, [_fact()], gaps=["比亚迪第三代秦PLUS EV：未找到价格页"])
+    assert res.ok, res.issues
+
+
+def test_not_fetched_is_severe(run_env):
+    res = _check(run_env, [_fact()], gaps=["比亚迪第三代秦PLUS EV"])
+    assert {i.code for i in res.issues} >= {"not_fetched"} and not res.ok
+
+
+def test_paraphrased_quote_is_caught(run_env):
+    mcp_server.fetch_page(URL)
+    res = _check(run_env, [_fact(quote="大众ID. AURA L5售价11.49万起，权益价10.99万起，很有诚意")],
+                 gaps=["比亚迪第三代秦PLUS EV"])
+    assert "quote_not_found" in {i.code for i in res.issues}
+
+
+def test_quote_whitespace_and_punctuation_tolerated(run_env):
+    mcp_server.fetch_page(URL)
+    res = _check(run_env, [_fact(quote="共推出3款配置, 售价区间为 11.49-13.99万元，权益后10.99-12.99万。")],
+                 gaps=["比亚迪第三代秦PLUS EV"])
+    assert res.ok, res.issues
+
+
+def test_number_not_in_quote(run_env):
+    mcp_server.fetch_page(URL)
+    res = _check(run_env, [_fact(value="9.99万元")], gaps=["比亚迪第三代秦PLUS EV"])
+    assert "value_not_in_quote" in {i.code for i in res.issues}
+
+
+def test_out_of_scope_entity_and_fake_domain(run_env):
+    res = _check(run_env, [_fact(entity="特斯拉Model 3", source_url="https://example.com/a/b")],
+                 gaps=ENTS)
+    codes = {i.code for i in res.issues}
+    assert {"entity_out_of_scope", "fake_domain"} <= codes
+
+
+def test_uncovered_entity_without_gap(run_env):
+    mcp_server.fetch_page(URL)
+    res = _check(run_env, [_fact()])
+    assert any(i.code == "uncovered_entity" and "秦PLUS" in i.message for i in res.issues)
+
+
+def test_numbers_in_normalizes():
+    assert numbers_in("售价10.990万，续航 1,050 km，算力420TOPS") == {"10.99", "1050", "420"}
+
+
+# ---------------------------------------------------------------- 简报终检
+
+FACTS = [
+    _fact(),
+    _fact(entity="比亚迪第三代秦PLUS EV", value="9.69-10.69万元", quote="限时优享价9.69-10.69万元"),
+]
+
+
+def _md(body: str) -> str:
+    return "\n".join(f"## {s}\n" for s in REQUIRED_SECTIONS) + "\n" + body
+
+
+def test_briefing_traced_numbers_pass():
+    md = _md("The L5 sells for RMB 10.99-12.99 (10k) after incentives [F1]. Qin PLUS EV: 9.69-10.69 [F2].")
+    res = check_briefing(md, FACTS, REQUIRED_SECTIONS)
+    assert res.ok, res.issues
+    assert res.n_traced == res.n_numbers == 4
+
+
+def test_briefing_wan_converted_to_units():
+    md = _md("Entry price is RMB 109,900 [F1].")
+    assert check_briefing(md, FACTS, REQUIRED_SECTIONS).ok
+
+
+def test_briefing_uncited_and_untraceable_numbers():
+    md = _md("The L5 has 600 km range.\nQin is RMB 8.99 (10k) [F2].")
+    codes = {i.code for i in check_briefing(md, FACTS, REQUIRED_SECTIONS).issues}
+    assert {"uncited_number", "number_not_in_fact"} <= codes
+
+
+def test_briefing_explicit_calculation_checked():
+    ok = _md("Entry gap: 10.99 - 9.69 = 1.30 (RMB 10k) [F1][F2].")
+    bad = _md("Entry gap: 10.99 - 9.69 = 1.80 (RMB 10k) [F1][F2].")
+    assert check_briefing(ok, FACTS, REQUIRED_SECTIONS).ok
+    assert "bad_calculation" in {i.code for i in check_briefing(bad, FACTS, REQUIRED_SECTIONS).issues}
+
+
+def test_briefing_missing_section_and_bad_ref():
+    res = check_briefing("## Key Takeaways\nPrice 10.99 [F9].", FACTS, REQUIRED_SECTIONS)
+    codes = {i.code for i in res.issues}
+    assert {"missing_section", "unknown_fact_ref"} <= codes
+
+
+# ---------------------------------------------------------------- 规划校验与整条 Flow
+
+
+def _brief() -> BriefingBrief:
+    return BriefingBrief.load(BRIEF_PATH)
+
+
+def test_validate_plan_drops_out_of_scope_entities():
+    b = _brief()
+    plan = ResearchPlan(dimensions=[PlannedDimension(key=d.key, questions=["q"], entities=[b.target, "特斯拉Model Y"])
+                                    for d in b.dimensions])
+    cleaned = validate_plan(b, plan)
+    assert all(d.entities == [b.target] for d in cleaned.dimensions)
+
+
+def test_validate_plan_missing_dimension_raises():
+    b = _brief()
+    with pytest.raises(PlanScopeError):
+        validate_plan(b, ResearchPlan(dimensions=[]))
+
+
+def test_flow_retries_only_failing_branch_and_drops_bad_facts(tmp_path, monkeypatch):
+    """price_spec 第一次交了一条没打开过的链接，返工后通过；其他分支一次通过、不重跑。
+    终稿第一版有一个没引用的数字，重写一次后通过。"""
+    b = _brief()
+    paths = RunPaths(tmp_path / "run")
+    monkeypatch.setenv("BRIEFING_PAGE_CACHE", str(paths.pages))
+    monkeypatch.setenv("BRIEFING_AUDIT_LOG", str(paths.audit))
+    monkeypatch.setattr(mcp_server.httpx, "get", lambda url, **kw: _Resp(PAGE_HTML))
+    calls: dict[str, int] = {}
+
+    def planner(brief):
+        return ResearchPlan(dimensions=[PlannedDimension(key=d.key, questions=d.questions, entities=[brief.target])
+                                        for d in brief.dimensions])
+
+    def researcher(brief, dim, planned, feedback):
+        calls[dim.key] = calls.get(dim.key, 0) + 1
+        monkeypatch.setenv("BRIEFING_BRANCH", dim.key)  # 测试里串行，模拟各分支自己的 MCP 进程
+        mcp_server.fetch_page(URL)
+        facts = [_fact()]
+        if dim.key == "price_spec" and not feedback:
+            facts.append(_fact(source_url="https://www.example-auto.cn/never-opened/1"))
+        return FactTable(dimension=dim.key, facts=facts)
+
+    drafts = iter([
+        _md("Price is 10.99 [F1]. Range is 600 km."),
+        _md("Price is 10.99 [F1]."),
+    ])
+
+    def synthesizer(brief, facts, gaps, feedback):
+        return next(drafts)
+
+    flow = BriefingFlow(b, paths.root, planner=planner, researcher=researcher, synthesizer=synthesizer,
+                        settings={"max_branch_retries": 2, "max_briefing_rewrites": 1, "max_parallel": 1})
+    summary = flow.kickoff()
+
+    assert calls == {"price_spec": 2, "tech_roadmap": 1, "policy": 1, "sentiment": 1}
+    assert summary["branches"]["price_spec"]["attempts"][0]["n_severe"] == 1
+    assert all(br["final_ok"] for br in summary["branches"].values())
+    assert summary["verified_facts"] == 4
+    assert summary["briefing_rewrites"] == 1 and summary["briefing_ok"]
+    assert (paths.root / "briefing.md").read_text().endswith("Price is 10.99 [F1].")
+    assert json.loads((paths.root / "run_summary.json").read_text())["architecture"] == "v2-flow"
