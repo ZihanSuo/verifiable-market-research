@@ -99,6 +99,17 @@ def squash(text: str) -> str:
     return _WS_RE.sub("", text)
 
 
+_WRAP_MARKS = "“”‘’\"'「」『』"
+
+
+def core_quote(quote: str) -> str:
+    """去掉模型包在摘录最外层的引号，以及截断处自己补的一个句末标点；中间的字一个都不动。"""
+    q = squash(quote).strip(_WRAP_MARKS)
+    if q.endswith(("。", ";", "；", ",")):
+        q = q[:-1]
+    return q.strip(_WRAP_MARKS)
+
+
 def numbers_in(text: str) -> set[str]:
     out = set()
     for m in _NUM_RE.findall(_UNIT_NOTE_RE.sub(" ", text or "")):
@@ -140,7 +151,7 @@ def check_fact(fact: Fact, idx: int, entities: list[str], fetched: set[str], cac
         issues.append(Issue("not_fetched", SEVERE, f"{norm} 没有被 fetch_page 成功打开过，不能引用", idx))
     else:
         page = load_cached_text(cache_dir, url)
-        quote = squash(fact.quote)
+        quote = core_quote(fact.quote)
         if len(quote) < 8:
             issues.append(Issue("quote_too_short", SEVERE, "摘录太短，无法核对", idx))
         elif page is None or quote not in squash(page):

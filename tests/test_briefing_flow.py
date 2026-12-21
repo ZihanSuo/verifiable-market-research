@@ -128,6 +128,39 @@ def test_quote_whitespace_and_punctuation_tolerated(run_env):
     assert res.ok, res.issues
 
 
+@pytest.mark.parametrize("quote", [
+    f"“{QUOTE}”",  # 模型给摘录外面包了一对引号
+    f'"{QUOTE}"',
+    f"「{QUOTE}」",
+    "共推出3款配置，售价区间为11.49-13.99万元。",  # 在逗号处截断，自己补了句号
+    "“共推出3款配置，售价区间为11.49-13.99万元。”",
+])
+def test_quote_wrapping_marks_are_not_part_of_quote(run_env, quote):
+    """2026-12-21 首跑：37条 quote_not_found 里20条是这两种情况，引号里的字和原文完全一致。"""
+    mcp_server.fetch_page(URL)
+    res = _check(run_env, [_fact(quote=quote, value="11.49-13.99万元")], gaps=["比亚迪第三代秦PLUS EV"])
+    assert res.ok, res.issues
+
+
+@pytest.mark.parametrize("quote", [
+    "“共推出3款配置，售价区间为11.49-14.99万元，权益后10.99-12.99万。”",  # 改了一个数字
+    "“共推出3款配置……权益后10.99-12.99万。”",  # 用省略号跳过中间
+    "“共推出3款配置，权益后10.99-12.99万。”",  # 悄悄删掉中间
+    "“全系CLTC续航580km，共推出3款配置，售价区间为11.49-13.99万元”",  # 两句拼接
+    "共推出“3款配置”，售价区间为11.49-13.99万元",  # 引号加在中间
+])
+def test_quote_unwrapping_does_not_loosen_the_check(run_env, quote):
+    mcp_server.fetch_page(URL)
+    res = _check(run_env, [_fact(quote=quote, value="3款")], gaps=["比亚迪第三代秦PLUS EV"])
+    assert "quote_not_found" in {i.code for i in res.issues}
+
+
+def test_quote_of_only_marks_is_too_short(run_env):
+    mcp_server.fetch_page(URL)
+    res = _check(run_env, [_fact(quote="“““3款配置”””。", value="3款")], gaps=["比亚迪第三代秦PLUS EV"])
+    assert "quote_too_short" in {i.code for i in res.issues}
+
+
 def test_number_not_in_quote(run_env):
     mcp_server.fetch_page(URL)
     res = _check(run_env, [_fact(value="9.99万元")], gaps=["比亚迪第三代秦PLUS EV"])
