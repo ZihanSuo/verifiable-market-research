@@ -1,0 +1,66 @@
+{
+  "dimension": "price_spec",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "指导价",
+      "value": "11.49万到13.99万",
+      "source_url": "https://chejiahao.autohome.com.cn/info/27136810",
+      "quote": "“新车共三款配置，官方指导价11.49万到13.99万，权益后10.99万到12.99万”",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "限时权益价",
+      "value": "10.99万到12.99万",
+      "source_url": "https://chejiahao.autohome.com.cn/info/27136810",
+      "quote": "“新车共三款配置，官方指导价11.49万到13.99万，权益后10.99万到12.99万”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "指导价",
+      "value": "9.99万和10.99万",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27147802",
+      "quote": "“指导价分别为9.99万元和10.99万元。我跟你说，这车现在还有超级置换补贴，限时优享价下探到9.69万元至10.69万元”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "限时优享价",
+      "value": "9.69万至10.69万",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27147802",
+      "quote": "“指导价分别为9.99万元和10.99万元。我跟你说，这车现在还有超级置换补贴，限时优享价下探到9.69万元至10.69万元”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "指导价",
+      "value": "11.98万到15.18万",
+      "source_url": "https://m.autohome.com.cn/6998",
+      "quote": "“厂商指导价：11.98-15.18万”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "续航",
+      "value": "505公里",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27147802",
+      "quote": "“新车全系CLTC工况续航统一为505公里，搭载宽温域高效热泵”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "续航",
+      "value": "640公里",
+      "source_url": "https://m.autohome.com.cn/6998",
+      "quote": "“2026款 610 超长续航 Max，官方续航640KM”",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5: 未找到具体的车身尺寸、轴距、电池容量与类型、电机功率。",
+    "比亚迪第三代秦PLUS EV: 未找到每个版本之间最大的配置差异。",
+    "小鹏MONA M03: 未找到车身尺寸、轴距、电池容量与类型、电机功率等信息。"
+  ]
+}

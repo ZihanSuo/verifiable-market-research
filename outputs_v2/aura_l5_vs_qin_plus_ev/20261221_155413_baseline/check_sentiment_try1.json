@@ -1,0 +1,32 @@
+{
+  "dimension": "sentiment",
+  "issues": [
+    {
+      "code": "quote_not_found",
+      "severity": "severe",
+      "message": "摘录在抓到的页面原文里找不到，必须逐字复制",
+      "fact_index": 0
+    },
+    {
+      "code": "quote_not_found",
+      "severity": "severe",
+      "message": "摘录在抓到的页面原文里找不到，必须逐字复制",
+      "fact_index": 2
+    },
+    {
+      "code": "uncovered_entity",
+      "severity": "severe",
+      "message": "“一汽-大众ID. AURA L5”既没有通过质检的事实，也没有在 gaps 里说明查不到",
+      "fact_index": null
+    }
+  ],
+  "passed_facts": [
+    1
+  ],
+  "failed_facts": [
+    0,
+    2
+  ],
+  "n_severe": 3,
+  "ok": false
+}

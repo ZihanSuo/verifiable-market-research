@@ -1,0 +1,178 @@
+[
+  {
+    "entity": "小鹏MONA M03",
+    "attribute": "续航",
+    "value": "515-620km",
+    "source_url": "https://k.sina.com.cn/article_7879923053_1d5ae156d01901mt2w.html",
+    "quote": "CLTC综合续航515-620km。",
+    "source_type": "official"
+  },
+  {
+    "entity": "小鹏MONA M03",
+    "attribute": "电机功率",
+    "value": "160kW（218马力）",
+    "source_url": "https://k.sina.com.cn/article_7879923053_1d5ae156d01901mt2w.html",
+    "quote": "电机功率160kW（218马力），零百加速7.4秒",
+    "source_type": "official"
+  },
+  {
+    "entity": "上汽大众ID.ERA 5S",
+    "attribute": "指导价",
+    "value": "11.99万—14.99万元",
+    "source_url": "https://k.sina.com.cn/article_7879996689_1d5af351106801f2iq.html",
+    "quote": "常规指导价为11.99万—14.99万元（Pure/Neo/Pro/Max四档）。",
+    "source_type": "official"
+  },
+  {
+    "entity": "上汽大众ID.ERA 5S",
+    "attribute": "续航",
+    "value": "CLTC纯电续航160km",
+    "source_url": "https://k.sina.com.cn/article_7879776492_1d5abd8ec06801gt0f.html",
+    "quote": "CLTC纯电续航160km，WLTC纯电续航120km。",
+    "source_type": "official"
+  },
+  {
+    "entity": "上汽大众ID.ERA 5S",
+    "attribute": "续航",
+    "value": "CLTC纯电续航160km",
+    "source_url": "https://www.xchuxing.com/article/173432",
+    "quote": "CLTC纯电续航160km",
+    "source_type": "official"
+  },
+  {
+    "entity": "一汽-大众ID. AURA L5",
+    "attribute": "辅助驾驶方案",
+    "value": "该车采用4纳米座舱芯片，算力达到17万DMIPS，支持城市和高速NOA，传感器由大众中国与小鹏联合开发，整体OTA能力强。",
+    "source_url": "https://www.jnexpert.com/article/detail?id=38888",
+    "quote": "在一个集成控制盒里，右脑是一颗 4 纳米座舱芯片，算力达到 17 万 DMIPS，比目前主流的高通 8155 芯片高出 60%；左脑是一颗车规级 MCU，专门负责车身控制和功能安全。物理上合在一个盒子里省下了线束和硬件成本，逻辑上保持隔离，依然守住了传统车企看重的功能安全底线。",
+    "source_type": "official"
+  },
+  {
+    "entity": "小鹏MONA M03",
+    "attribute": "辅助驾驶方案",
+    "value": "该车结合高性能座舱芯片MT8676，车载计算平台支持高性能算法，定位准确，同时具备开放的OTA能力。",
+    "source_url": "https://www.xiaopeng.com/m03_2026.html",
+    "quote": "MT8676高性能座舱芯片",
+    "source_type": "official"
+  },
+  {
+    "entity": "比亚迪第三代秦PLUS EV",
+    "attribute": "OTA能力",
+    "value": "该车支持整车OTA升级，系统功能会随着使用而不断更新。",
+    "source_url": "https://antutu.com/doc/138838",
+    "quote": "系统支持整车OTA升级，功能越用越新。",
+    "source_type": "official"
+  },
+  {
+    "entity": "一汽-大众ID. AURA L5",
+    "attribute": "电气架构和平台",
+    "value": "该车基于CMP平台和CEA 1.4电子电气架构，支持高阶智驾功能。",
+    "source_url": "https://auto.sina.cn/2026-12-18/detail-inkenrsy6227287.d.html?vt=4",
+    "quote": "ID. AURA L5基于CMP平台与CEA 1.4电子电气架构打造。",
+    "source_type": "official"
+  },
+  {
+    "entity": "一汽-大众ID. AURA L5",
+    "attribute": "政策变化",
+    "value": "2026年1月1日至2027年12月31日期间的新能源汽车减半征收车辆购置税，其中，每辆新能源乘用车减税额不超过1.5万元。",
+    "source_url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207352/content.html",
+    "quote": "对购置日期在2026年1月1日至2027年12月31日期间的新能源汽车减半征收车辆购置税，其中，每辆新能源乘用车减税额不超过1.5万元。",
+    "source_type": "official"
+  },
+  {
+    "entity": "小鹏MONA M03",
+    "attribute": "限时补贴",
+    "value": "目前购买MONA新车主可享3000元品牌补贴，置换可享5000元品牌补贴。",
+    "source_url": "https://bbs.xiaopeng.com/thread/2859671",
+    "quote": "购买MONA新车主可享3000元品牌补贴，同品牌置换可享5000元品牌补贴。",
+    "source_type": "user_generated"
+  },
+  {
+    "entity": "一汽-大众ID. AURA L5",
+    "attribute": "限时补贴",
+    "value": "暂无相关信息。",
+    "source_url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207352/content.html",
+    "quote": "为支持新能源汽车产业发展，促进汽车消费，现就延续和优化新能源汽车车辆购置税减免政策有关事项公告如下：",
+    "source_type": "official"
+  },
+  {
+    "entity": "比亚迪第三代秦PLUS EV",
+    "attribute": "限时补贴",
+    "value": "如在2026年12月31日24:00前完成购车开票可获3000元超级置换补贴，最终限时优享价9.69万元。",
+    "source_url": "https://www.sina.cn/gc/article/nkeqqka5841731.html",
+    "quote": "第三代秦PLUS EV的9.69万元是限时超级优享价，实际由9.99万元指导价减去3000元超级置换补贴而来，本人或亲友旧车行驶证即可用于申请，并须在2026年12月31日24:00前完成购车开票。",
+    "source_type": "official"
+  },
+  {
+    "entity": "一汽-大众ID. AURA L5",
+    "attribute": "优点",
+    "value": "底盘扎实、品质高",
+    "source_url": "https://k.sina.cn/article_7880069023_1d5b04f9f06802ff87.html?vt=4&from=auto",
+    "quote": "底盘扎实是大众的传统强项，L5定位中型掀背纯电家轿，底盘调校延续了德系车的稳健风格，高速巡航和过弯支撑性在同价位中属于第一梯队。",
+    "source_type": "user_generated"
+  },
+  {
+    "entity": "一汽-大众ID. AURA L5",
+    "attribute": "价格竞争力",
+    "value": "主打“德系体系+中国智能+中型尺寸”的组合拳，打破了合资电车贵且配置低的固有认知",
+    "source_url": "https://news.qq.com/rain/a/20261219A08KQB00",
+    "quote": "ID.AURA序列的核心竞争力，在于把合资品质与本土智能配置打包，打入主流家用车的价格腹地，打破了“合资电车贵且配置低”的固有认知。",
+    "source_type": "media"
+  },
+  {
+    "entity": "比亚迪第三代秦PLUS EV",
+    "attribute": "槽点",
+    "value": "补贴后价格不理想，需置换旧车才可享受优惠",
+    "source_url": "https://m.sohu.com/a/1116612030_120558317",
+    "quote": "9.69万元是叠加3000元置换补贴之后的价格，车主需要凭旧车行驶证申请。",
+    "source_type": "user_generated"
+  },
+  {
+    "entity": "比亚迪第三代秦PLUS EV",
+    "attribute": "价格竞争力",
+    "value": "10万元这个价位，这套组合此前几乎没有出现过",
+    "source_url": "https://m.sohu.com/a/1116612030_120558317",
+    "quote": "在10万元这个价位，这套组合此前几乎没有出现过。",
+    "source_type": "user_generated"
+  },
+  {
+    "entity": "小鹏MONA M03",
+    "attribute": "优点",
+    "value": "智驾表现成熟，空间合理",
+    "source_url": "https://weibo.com/2/detail/comos:nkcpxzf0058300?utm_source=comos",
+    "quote": "多数车主对智驾表现给出正面评价，尤其是高速路段的车道保持和自动变道，被反复提到“比预期成熟”。",
+    "source_type": "user_generated"
+  },
+  {
+    "entity": "小鹏MONA M03",
+    "attribute": "槽点",
+    "value": "后排空间不足，冬季续航下降",
+    "source_url": "https://weibo.com/2/detail/comos:nkcpxzf0058300?utm_source=comos",
+    "quote": "后排腿部空间和头部空间是车主反馈最集中的槽点。身高175cm以上的乘客坐后排，膝盖离前排座椅靠背余量有限，溜背造型也压缩了后排头部空间。",
+    "source_type": "user_generated"
+  },
+  {
+    "entity": "一汽-大众ID. AURA L5",
+    "attribute": "槽点",
+    "value": "用户反馈认为智能驾驶的体验尚需提升，尤其在软件迭代和实际使用中需要验证。",
+    "source_url": "https://auto.sina.cn/2026-12-18/detail-inkenmma6334778.d.html?vt=4",
+    "quote": "大众ID. AURA L5上市：智能掀背超级家轿配置与市场反馈解读。",
+    "source_type": "user_generated"
+  },
+  {
+    "entity": "比亚迪第三代秦PLUS EV",
+    "attribute": "优点",
+    "value": "配备后驱和五连杆独立悬架，提升了行驶稳定性和舒适性。",
+    "source_url": "https://chejiahao.m.autohome.com.cn/pingan/chejiahao/detailinfo/27148337",
+    "quote": "这一代车型在平台、底盘、空间、内饰以及智能安全层面完成大范围调整，也把后驱、五连杆悬架这套以往更高价位才会出现的硬件，带到十万级纯电轿车市场。",
+    "source_type": "official"
+  },
+  {
+    "entity": "小鹏MONA M03",
+    "attribute": "价格竞争力",
+    "value": "在10-20万的纯电轿车市场中，具备明显价格优势。",
+    "source_url": "https://chejiahao.m.autohome.com.cn/info/25129349",
+    "quote": "在10-20万纯电轿车市场，新款MONA M03具备明显优势，同时也面临同质化与价格竞争压力。",
+    "source_type": "official"
+  }
+]

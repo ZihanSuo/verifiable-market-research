@@ -1,0 +1,34 @@
+{
+  "dimension": "tech_roadmap",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "智能驾驶辅助方案",
+      "value": "{\"芯片\":\"地平线征程6H\",\"算力\":\"420TOPS\",\"传感器数量\":\"25\"}",
+      "source_url": "https://chejiahao.autohome.com.cn/info/27140742",
+      "quote": "“580 Max激光雷达版搭载酷睿程HS8一段式端到端全场景智能驾驶辅助方案，硬件与算法均做了针对性升级。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "变革平台",
+      "value": "{\"平台\":\"e平台3.0 Evo\"}",
+      "source_url": "https://www.google.com/goto?url=CAESbwHEIkXXiStsauQyW2ZwdfB3kM_J7tzyYFaODcX771rCRuATGyNkKWBPv5iTv4uNOUKHyxuaEk4znMEuEt1Uoadp3Y_T6VikmXJDfhtqs8FWkb4lHfgah1hsOk2ZfnSI4IT-ALLwqpeDk5nhEaa_VA&gsessionid=UyvlW0NCwV9W9Ki119VWBaODaQXva7TLcZwclXi5CMj5FsCDeBx43Q",
+      "quote": "“第三代秦PLUS EV的核心变革源自e平台3.0 Evo的全面赋能。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "OTA能力和座舱芯片",
+      "value": "{\"OTA能力\":\"多次OTA更新\",\"座舱芯片\":\"图灵芯片\"}",
+      "source_url": "https://www.google.com/goto?url=CAESdgHEIkXX09ziYESdH2eNYL8g87XTOni_fJihLhU5EyRAytYV80KYyNeYIDVSCNCq0y0-Z7PWg70yeZvTIXKD0m0SvPsth5P-6tzx6H1JT8uZDG_nW7WBbef8MnEpxUESjrT4c8UlCBoXSRBu5Xf02EiaZRRPky0&gsessionid=YuA-zoMbkOE-FfyyJQg3_2U5djk1Kius1r9rRvylZFhN_7Mt37i17g",
+      "quote": "“小鹏MONA M03迎首次大规模OTA更新含智能座舱等5项体验升级”。",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5：未找到更详细的辅助驾驶方案涉及的具体传感器数据。",
+    "比亚迪第三代秦PLUS EV：未找到详细的电子电气架构和平台数据。",
+    "小鹏MONA M03：未找到总结行车辅助功能和具体OTA能力的详细数据。"
+  ]
+}

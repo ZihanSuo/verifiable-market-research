@@ -1,0 +1,76 @@
+{
+  "dimension": "policy",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称",
+      "value": "限时补贴3000元",
+      "source_url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405365994553475802?domain=auto",
+      "quote": "“用户增换购可额外享3,000元专项补贴，其中指定车型增换购还可享首任车主终身免费基础保养。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "厂商宣称",
+      "value": "限时补贴3000元",
+      "source_url": "https://cj.sina.cn/articles/view/7879848959/1d5acf3ff06801mrsc",
+      "quote": "“限时9.69万起并非直接降价，而是要同时满足两个条件：用个人或亲友旧车行驶证申请3000元超级置换补贴。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "置换补贴",
+      "value": "5000元、他品置换补贴3000元",
+      "source_url": "https://dealer.autohome.com.cn/2250346/news_1582058250.html",
+      "quote": "“购车可享置换补贴政策，本品置换补贴5000元，他品置换补贴3000元，同时支持首付0成的贷款方案。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "限时补贴信息",
+      "value": "未找到限时补贴信息",
+      "source_url": "https://m.mof.gov.cn/czxw/202306/t20230625_3891974.htm",
+      "quote": "页面里没有找到“一汽-大众ID. AURA L5”",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "限时补贴信息",
+      "value": "未找到限时补贴信息",
+      "source_url": "https://m.mof.gov.cn/czxw/202306/t20230625_3891974.htm",
+      "quote": "页面里没有找到“比亚迪第三代秦PLUS EV”",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "限时补贴信息",
+      "value": "未找到限时补贴信息",
+      "source_url": "https://m.mof.gov.cn/czxw/202306/t20230625_3891974.htm",
+      "quote": "页面里没有找到“小鹏MONA M03”",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "购置税政策",
+      "attribute": "购置政策",
+      "value": "2026年1月1日起，购置列入《减免税目录》的新能源汽车，可按规定享受车辆购置税减免政策。",
+      "source_url": "https://guangdong.chinatax.gov.cn/gdsw/zjfg/2025-10/10/content_287010380d67487486b3b760488d6926.shtml",
+      "quote": "“2026年1月1日（含）起，在2026年及以后生效的《减免税目录》发布后，购置列入《减免税目录》的新能源汽车，可按规定享受车辆购置税减免政策。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "以旧换新政策",
+      "attribute": "补贴政策",
+      "value": "2026年汽车以旧换新补贴资金按月均衡使用，各地结合本地区支持资金规模，合理把握工作节奏。",
+      "source_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html",
+      "quote": "“2026年汽车以旧换新政策实施期间，每位个人消费者只能选择享受一次汽车报废更新补贴或一次汽车置换更新补贴。”",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5：未找到限时补贴信息。",
+    "比亚迪第三代秦PLUS EV：未找到限时补贴信息。",
+    "小鹏MONA M03：未找到限时补贴信息。",
+    "购置税政策：未找到更详细的2026年及后续购置税政策信息。",
+    "以旧换新政策：未找到各车型具体的补贴数额信息。"
+  ]
+}

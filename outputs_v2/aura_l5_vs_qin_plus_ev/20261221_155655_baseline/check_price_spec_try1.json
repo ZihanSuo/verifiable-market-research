@@ -1,0 +1,35 @@
+{
+  "dimension": "price_spec",
+  "issues": [
+    {
+      "code": "quote_not_found",
+      "severity": "severe",
+      "message": "摘录在抓到的页面原文里找不到，必须逐字复制",
+      "fact_index": 10
+    },
+    {
+      "code": "quote_not_found",
+      "severity": "severe",
+      "message": "摘录在抓到的页面原文里找不到，必须逐字复制",
+      "fact_index": 11
+    }
+  ],
+  "passed_facts": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "failed_facts": [
+    10,
+    11
+  ],
+  "n_severe": 2,
+  "ok": false
+}

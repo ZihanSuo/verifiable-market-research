@@ -1,0 +1,105 @@
+{
+  "dimension": "tech_roadmap",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称",
+      "value": "{\"芯片\":\"征程6H\",\"传感器\":\"192线激光雷达\"}",
+      "source_url": "https://ai.autohome.com.cn/content/e2a05be5dfb76e62",
+      "quote": "搭载CEA 1.4电子电气架构和酷睿程智能驾驶辅助方案，配192线激光雷达与征程6H芯片",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "厂商宣称",
+      "value": "{\"芯片\":\"天神之眼C\"}",
+      "source_url": "https://ai.autohome.com.cn/content/0678a71a237bd3f8",
+      "quote": "卓越型增加天神之眼C三目辅助驾驶及高快领航等功能",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "厂商宣称",
+      "value": "{\"芯片\": \"未明确提供\"}",
+      "source_url": "https://chejiahao.autohome.com.cn/info/15720776",
+      "quote": "将提供多种智能驾驶方案...包括更高级的自动驾驶技术",
+      "source_type": "official"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "厂商宣称",
+      "value": "{\"芯片\": \"地平线征程系列\"}",
+      "source_url": "https://chejiahao.autohome.com.cn/info/25611668",
+      "quote": "搭载的行云智能辅助驾驶系统，基于地平线征程系列芯片及HSD算法体系深度定制开发",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "",
+      "value": "",
+      "source_url": "",
+      "quote": "未找到相关信息",
+      "source_type": "other"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "",
+      "value": "",
+      "source_url": "",
+      "quote": "未找到相关信息",
+      "source_type": "other"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "",
+      "value": "",
+      "source_url": "",
+      "quote": "未找到相关信息",
+      "source_type": "other"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "",
+      "value": "",
+      "source_url": "",
+      "quote": "未找到相关信息",
+      "source_type": "other"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "",
+      "value": "",
+      "source_url": "",
+      "quote": "未找到相关信息",
+      "source_type": "other"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "",
+      "value": "",
+      "source_url": "",
+      "quote": "未找到相关信息",
+      "source_type": "other"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "厂商宣称",
+      "value": "{\"OTA能力\":\"第三次OTA全量推送\", \"座舱芯片\":\"未明确提供\"}",
+      "source_url": "https://m.36kr.com/p/3062964160947587",
+      "quote": "小鹏MONA M03，在11月已经开启了第三次OTA全量推送",
+      "source_type": "official"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "",
+      "value": "",
+      "source_url": "",
+      "quote": "未找到相关信息",
+      "source_type": "other"
+    }
+  ],
+  "gaps": [
+    "电子电气架构和平台未找到",
+    "座舱芯片和OTA能力未找到"
+  ]
+}

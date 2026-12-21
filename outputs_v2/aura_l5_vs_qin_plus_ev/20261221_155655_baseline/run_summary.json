@@ -1,0 +1,224 @@
+{
+  "case_id": "aura_l5_vs_qin_plus_ev",
+  "architecture": "v2-flow",
+  "models": {
+    "planner": "gpt-4o-mini",
+    "researcher": "gpt-4o-mini",
+    "synthesizer": "gpt-4o-mini"
+  },
+  "seconds": 284.7,
+  "branches": {
+    "price_spec": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 92.7,
+          "n_facts": 12,
+          "n_kept": 0,
+          "n_passed": 9,
+          "n_severe": 5,
+          "issue_codes": [
+            "quote_not_found",
+            "value_not_in_quote"
+          ]
+        },
+        {
+          "attempt": 1,
+          "seconds": 42.7,
+          "n_facts": 12,
+          "n_kept": 9,
+          "n_passed": 10,
+          "n_severe": 2,
+          "issue_codes": [
+            "quote_not_found"
+          ]
+        },
+        {
+          "attempt": 2,
+          "seconds": 111.3,
+          "n_facts": 12,
+          "n_kept": 10,
+          "n_passed": 11,
+          "n_severe": 1,
+          "issue_codes": [
+            "quote_not_found"
+          ]
+        }
+      ],
+      "final_ok": false,
+      "facts_passed": 11,
+      "facts_failed": 1
+    },
+    "tech_roadmap": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 97.2,
+          "n_facts": 0,
+          "n_kept": 0,
+          "n_passed": 0,
+          "n_severe": 0,
+          "issue_codes": []
+        }
+      ],
+      "final_ok": true,
+      "facts_passed": 0,
+      "facts_failed": 0
+    },
+    "policy": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 67.0,
+          "n_facts": 7,
+          "n_kept": 0,
+          "n_passed": 1,
+          "n_severe": 9,
+          "issue_codes": [
+            "entity_out_of_scope",
+            "quote_not_found",
+            "uncovered_entity",
+            "value_not_in_quote"
+          ]
+        },
+        {
+          "attempt": 1,
+          "seconds": 47.9,
+          "n_facts": 4,
+          "n_kept": 1,
+          "n_passed": 3,
+          "n_severe": 1,
+          "issue_codes": [
+            "quote_not_found"
+          ]
+        },
+        {
+          "attempt": 2,
+          "seconds": 55.7,
+          "n_facts": 6,
+          "n_kept": 3,
+          "n_passed": 3,
+          "n_severe": 3,
+          "issue_codes": [
+            "not_fetched",
+            "quote_not_found"
+          ]
+        }
+      ],
+      "final_ok": false,
+      "facts_passed": 3,
+      "facts_failed": 3
+    },
+    "sentiment": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 35.1,
+          "n_facts": 4,
+          "n_kept": 0,
+          "n_passed": 3,
+          "n_severe": 1,
+          "issue_codes": [
+            "quote_not_found"
+          ]
+        },
+        {
+          "attempt": 1,
+          "seconds": 139.9,
+          "n_facts": 4,
+          "n_kept": 3,
+          "n_passed": 4,
+          "n_severe": 0,
+          "issue_codes": []
+        }
+      ],
+      "final_ok": true,
+      "facts_passed": 4,
+      "facts_failed": 0
+    }
+  },
+  "verified_facts": 18,
+  "gaps": {
+    "price_spec": [
+      "小鹏MONA M03：未找到电池容量。",
+      "一汽-大众ID. AURA L5：未找到电池容量。",
+      "比亚迪第三代秦PLUS EV：未找到各价位版本之间最大的配置差异。",
+      "1 facts dropped after failing code checks"
+    ],
+    "tech_roadmap": [
+      "一汽-大众ID. AURA L5：未找到辅助驾驶方案包括的具体芯片和传感器。",
+      "比亚迪第三代秦PLUS EV：未找到电子电气架构相关资料。",
+      "小鹏MONA M03：未找到座舱芯片和OTA能力的详细信息。",
+      "上汽大众ID.ERA 5S：未找到平台技术上的具体特点。",
+      "一汽-大众ID. AURA L5：未找到支持的NOA场景。"
+    ],
+    "policy": [
+      "小鹏MONA M03：未找到各厂商在2026年底之前的限时补贴何时到期。",
+      "小鹏MONA M03：未找到国家和地方对新能源车的专项补贴政策有哪些变化。",
+      "3 facts dropped after failing code checks"
+    ],
+    "sentiment": [
+      "上汽大众ID.ERA 5S：未找到关于舆情反馈的其它用户评论总结。"
+    ]
+  },
+  "briefing_rewrites": 1,
+  "briefing_ok": false,
+  "numbers_in_briefing": 19,
+  "numbers_traced": 12,
+  "usage": {
+    "planner": {
+      "total_tokens": 1853,
+      "prompt_tokens": 1267,
+      "cached_prompt_tokens": 1152,
+      "completion_tokens": 586,
+      "reasoning_tokens": 0,
+      "cache_creation_tokens": 0,
+      "successful_requests": 1
+    },
+    "researcher:sentiment": {
+      "total_tokens": 90057,
+      "prompt_tokens": 87510,
+      "cached_prompt_tokens": 73216,
+      "completion_tokens": 2547,
+      "reasoning_tokens": 0,
+      "cache_creation_tokens": 0,
+      "successful_requests": 20
+    },
+    "researcher:policy": {
+      "total_tokens": 93521,
+      "prompt_tokens": 89177,
+      "cached_prompt_tokens": 62592,
+      "completion_tokens": 4344,
+      "reasoning_tokens": 0,
+      "cache_creation_tokens": 0,
+      "successful_requests": 15
+    },
+    "researcher:price_spec": {
+      "total_tokens": 113430,
+      "prompt_tokens": 109137,
+      "cached_prompt_tokens": 88576,
+      "completion_tokens": 4293,
+      "reasoning_tokens": 0,
+      "cache_creation_tokens": 0,
+      "successful_requests": 23
+    },
+    "researcher:tech_roadmap": {
+      "total_tokens": 48594,
+      "prompt_tokens": 46344,
+      "cached_prompt_tokens": 40704,
+      "completion_tokens": 2250,
+      "reasoning_tokens": 0,
+      "cache_creation_tokens": 0,
+      "successful_requests": 10
+    },
+    "synthesizer": {
+      "total_tokens": 7401,
+      "prompt_tokens": 5540,
+      "cached_prompt_tokens": 2560,
+      "completion_tokens": 1861,
+      "reasoning_tokens": 0,
+      "cache_creation_tokens": 0,
+      "successful_requests": 2
+    }
+  }
+}

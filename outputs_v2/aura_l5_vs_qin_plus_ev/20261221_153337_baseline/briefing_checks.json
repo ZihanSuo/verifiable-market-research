@@ -1,0 +1,42 @@
+[
+  {
+    "attempt": 0,
+    "issues": [
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：AURA L5 launched on December 17, 2026, is strategically positioned closely to the 比亚迪第三代秦PLUS EV which launched on Decem",
+        "fact_index": null
+      }
+    ],
+    "n_numbers": 12,
+    "n_traced": 10,
+    "ok": false
+  },
+  {
+    "attempt": 1,
+    "issues": [
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：AURA L5, launched on December 17, 2026, enters a competitive EV market, closely timed with the launch of the 比亚迪第三代秦PLUS",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：- With a price starting from RMB 10.99 (10k) and impressive specifications, the ID.",
+        "fact_index": null
+      },
+      {
+        "code": "number_not_in_fact",
+        "severity": "severe",
+        "message": "数字 ['9.99'] 在引用的事实里找不到：AURA L5's starting price of RMB 10.99万 (10k) positions it at a strategic price point, slightly overshadowing the 比亚迪 mod",
+        "fact_index": null
+      }
+    ],
+    "n_numbers": 22,
+    "n_traced": 18,
+    "ok": false
+  }
+]

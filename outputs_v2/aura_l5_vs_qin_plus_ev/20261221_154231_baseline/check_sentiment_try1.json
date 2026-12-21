@@ -1,0 +1,32 @@
+{
+  "dimension": "sentiment",
+  "issues": [
+    {
+      "code": "quote_not_found",
+      "severity": "severe",
+      "message": "摘录在抓到的页面原文里找不到，必须逐字复制",
+      "fact_index": 1
+    },
+    {
+      "code": "value_not_in_quote",
+      "severity": "severe",
+      "message": "值里的数字 ['9.69'] 在摘录里没有出现",
+      "fact_index": 1
+    },
+    {
+      "code": "quote_not_found",
+      "severity": "severe",
+      "message": "摘录在抓到的页面原文里找不到，必须逐字复制",
+      "fact_index": 2
+    }
+  ],
+  "passed_facts": [
+    0
+  ],
+  "failed_facts": [
+    1,
+    2
+  ],
+  "n_severe": 3,
+  "ok": false
+}

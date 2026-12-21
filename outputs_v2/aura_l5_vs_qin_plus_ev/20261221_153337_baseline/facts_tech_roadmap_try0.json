@@ -1,0 +1,58 @@
+{
+  "dimension": "tech_roadmap",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "算力",
+      "value": "420 TOPS",
+      "source_url": "https://www.google.com/goto?url=CAESbQHEIkXX5UePSYKigQm4wlGgwRie1626c8eEWcr985hHMCyQCHvEEusE2pjEnZF5SgfOK9G6-6V3Fm5-HsT-oLGMMHehbhdP04D7KKfuIp-lsALojW_lC3q3JEuDV3d0ar2X81ZDWapdkPvn5HQ&gsessionid=-JoM2XHKSccno6ugXB6b2-WzAswH43DDnTvQSHoLdiy1RUU3G6B9gg",
+      "quote": "“搭载酷睿程HS8一段式端到端全场景智能驾驶辅助方案，采用地平线征程6H芯片，算力达420TOPS。整车拥有25个感知传感器，支持高速。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "算力",
+      "value": "未提供算力信息或芯片详情",
+      "source_url": "https://www.google.com/goto?url=CAESbQHEIkXX2AYTBk2TOhrJBOgZRcJu-N4beIsoLvn2cBrt1vDhFmj82d_a82Y85bJXD-2WNVgrkniBsHKQVLA7dyFN6gjOBus_dDcEpB_WGdfCTBHWZ-4JGK8&gsessionid=gCr3-99VAK1Hgl8gvoefeCVapEcvQ0zf-3AYcdIWGSHmzxe7VCF0QA",
+      "quote": "“高配车型还搭载天神之眼C辅助驾驶系统。”",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "算力",
+      "value": "508 TOPS",
+      "source_url": "https://www.google.com/goto?url=CAEScQHEIkXX_IDg1PX8Q64dywxzwTNyQcSIEYq4AlVbfuPcRvlYWqbBg2MGEYHk0b-_w0L0E_KSOxgo0vwYFPOocZYF958SQaVBKzZpeE&gsessionid=XYttSqsUzCG8ZtzCfdZaXQQJF9hkYIONEpPZk_GCpXUCkV7UEViNmw",
+      "quote": "“小鹏MONA M03则根据配置不同，提供2颗图灵芯片、单颗图灵芯片或无辅助驾驶芯片的版本。”",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "硬件和算法",
+      "value": "未提到具体数值",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27148777",
+      "quote": "“整车控制单元减少约30%，硬件和算法均做了针对性升级。”",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "平台信息",
+      "value": "未提到具体数值",
+      "source_url": "https://chejiahao.autohome.com.cn/info/27118407",
+      "quote": "“第三代秦PLUS EV基于e平台3.0 Evo全新打造。”",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "集成芯片",
+      "value": "未提到具体数值",
+      "source_url": "https://www.google.com/goto?url=CAESd2gHEIkXX3U0wMgwhGTF9kKgFFV7mteMa1Sad2TFUS-a1_GcBcXxE1uIZyNf1nhuETQgbq7P-H5s8OMw&gsessionid=XYttSqsUzCG8ZtzCfdZaXQQJF9hkYIONEpPZk_GCpXUCkV7UEViNmw",
+      "quote": "“小鹏MONA M03的座舱搭载了4nm制程芯片，支持常规及复杂的语音交互。”",
+      "source_type": "user_generated"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5、比亚迪第三代秦PLUS EV的小鹏、平台信息均未查找到相关的信息。",
+    "比亚迪第三代秦PLUS EV未找到具体的辅助驾驶芯片信息和算力。",
+    "小鹏MONA M03的电子电气架构信息未查到。"
+  ]
+}

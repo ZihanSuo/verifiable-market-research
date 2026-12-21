@@ -1,0 +1,20 @@
+{
+  "dimension": "tech_roadmap",
+  "issues": [
+    {
+      "code": "value_not_in_quote",
+      "severity": "severe",
+      "message": "值里的数字 ['333'] 在摘录里没有出现",
+      "fact_index": 1
+    }
+  ],
+  "passed_facts": [
+    0,
+    2
+  ],
+  "failed_facts": [
+    1
+  ],
+  "n_severe": 1,
+  "ok": false
+}

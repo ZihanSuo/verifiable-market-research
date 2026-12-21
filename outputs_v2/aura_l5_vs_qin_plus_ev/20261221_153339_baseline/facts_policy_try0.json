@@ -1,0 +1,32 @@
+{
+  "dimension": "policy",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "减半征收车辆购置税",
+      "value": "{\"减半征收车辆购置税\": 1.5}",
+      "source_url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207352/content.html",
+      "quote": "\"对购置日期在2026年1月1日至2027年12月31日期间的新能源汽车减半征收车辆购置税，其中，每辆新能源乘用车减税额不超过1.5万元。\"",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "置换补贴",
+      "value": "{\"置换补贴\": \"undefined\"}",
+      "source_url": "https://www.mofcom.gov.cn/dl/yjhx-static/file/instruction-pc.pdf",
+      "quote": "\"汽车以旧换新补贴申请，可通过“全国汽车流通信息管理”系统网站或“汽车以旧换新”小程序（以下称“汽车以旧换新平台）进入申请。\"",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "专项补贴",
+      "value": "{\"专项补贴\": 5000}",
+      "source_url": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11138823.html",
+      "quote": "\"在小鹏汽车展台，刚下订一台小鹏MONA M03的吴先生告诉记者，自己是首次购车，符合申领5000元专项补贴的条件。\"",
+      "source_type": "user_generated"
+    }
+  ],
+  "gaps": [
+    "比亚迪第三代秦PLUS EV：未找到关于以旧换新和置换补贴的具体数额信息。"
+  ]
+}

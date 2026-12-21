@@ -1,0 +1,65 @@
+{
+  "dimension": "sentiment",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称",
+      "value": "10.99",
+      "source_url": "https://chejiahao.autohome.com.cn/info/27136810",
+      "quote": "新车共三款配置，官方指导价11.49万到13.99万，权益后10.99万到12.99万，搭的是大众CMP纯电平台，还塞进了CEA 1.4电子电气架构和酷睿程的智能驾驶辅助方案，这套组合放在这个价位段，竞争力确实有点东西。",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "",
+      "value": "",
+      "source_url": "https://chejiahao.autohome.com.cn/info/26726610",
+      "quote": "要追求零百加速推背感的性能党，可以直接绕路了。同级别国产纯电家轿好多都上了双电机，零百跑进5秒的一抓一大把，这个动力水平也就是家用够用的程度。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "厂商宣称",
+      "value": "9.69",
+      "source_url": "https://chejiahao.autohome.com.cn/info/27142313",
+      "quote": "12月16日，比亚迪第三代秦PLUS EV正式上市，推出两个款型，续航均为505公里，限时价9.69万-10.69万元。",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "",
+      "value": "",
+      "source_url": "https://chejiahao.autohome.com.cn/info/27135752",
+      "quote": "对于普通家庭选车来说，核心诉求…日常通勤、接娃买菜、周末短途出游都能用…空间够坐人、能装东西…3月前发布的第三代秦PLUS EV是比亚迪王朝网的全新换代车型…。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "",
+      "value": "",
+      "source_url": "https://k.m.autohome.com.cn/6998",
+      "quote": "方向盘握持手感不错，按键布局简洁，上手没有学习成本，辅助驾驶相关的功能用起来很省心，在城市道路通勤能明显减轻驾驶疲劳。续航和性价比也是选择它很关键的理由。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "",
+      "value": "",
+      "source_url": "https://car.autohome.com.cn/config/series/6998.html",
+      "quote": "小鹏MONA M03预计前排座椅还会加入座椅通风和加热功能。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称",
+      "value": "",
+      "source_url": "https://chejiahao.autohome.com.cn/info/27146031",
+      "quote": "自11月16日开启预订以来，新车订单已突破15000台，其中35岁以下用户占40%，女性用户占35%，第一次选择一汽-大众的新用户则占了65%。",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "小鹏MONA M03：未找到有关2026年12月的最新限时价。",
+    "奇瑞小蚂蚁：未找到相关资料。"
+  ]
+}

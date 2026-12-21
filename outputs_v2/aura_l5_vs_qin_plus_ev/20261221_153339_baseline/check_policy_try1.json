@@ -1,0 +1,10 @@
+{
+  "dimension": "policy",
+  "issues": [],
+  "passed_facts": [
+    0
+  ],
+  "failed_facts": [],
+  "n_severe": 0,
+  "ok": true
+}

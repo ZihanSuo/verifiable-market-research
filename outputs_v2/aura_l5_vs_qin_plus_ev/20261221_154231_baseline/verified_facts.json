@@ -1,0 +1,98 @@
+[
+  {
+    "entity": "比亚迪第三代秦PLUS EV",
+    "attribute": "厂商宣称",
+    "value": "车身尺寸：4840×1900×1498mm；轴距：2800mm",
+    "source_url": "https://chejiahao.m.autohome.com.cn/info/27117967",
+    "quote": "\"车身尺寸4840×1900×1498mm，轴距2800mm，带105L前备厢，转弯半径4.75 米，开起来更灵活。\"",
+    "source_type": "official"
+  },
+  {
+    "entity": "比亚迪第三代秦PLUS EV",
+    "attribute": "续航与电池",
+    "value": "505km，刀片电池",
+    "source_url": "https://chejiahao.m.autohome.com.cn/info/27117967",
+    "quote": "全系续航505km，搭载刀片电池",
+    "source_type": "official"
+  },
+  {
+    "entity": "一汽-大众ID. AURA L5",
+    "attribute": "技术细节",
+    "value": "辅助驾驶方案中包含：192线激光雷达；地平线征程6H芯片（420 TOPS）",
+    "source_url": "https://m.sohu.com/a/1117685966_118622?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+    "quote": "产品层面，ID. AURA L5基于大众专为中国市场打造的CMP平台，首搭CEA 1.4电子电气架构，主打智能化、大空间和高性价比。智驾是新车的一大看点：顶配版搭载192线激光雷达与地平线征程6H芯片（420 TOPS），配合酷睿程HS8一段式端到端方案，覆盖城区、高速领航辅助与智能泊车。座舱采用环抱式布局，全系配备10.25英寸液晶仪表、15.6英寸2.5K中控屏，并提供25.8英寸AR-HUD抬头显示、50W风冷无线充电、257色氛围灯、前排座椅加热及通风等配置。动力部分，全系搭载前置驱动电机，最大可输出211马力，配备磷酸铁锂电池组，CLTC纯电续航里程为580km。",
+    "source_type": "official"
+  },
+  {
+    "entity": "比亚迪第三代秦PLUS EV",
+    "attribute": "未查到",
+    "value": "未找到该车型的电子电气架构具体信息。",
+    "source_url": "https://www.byd.com/cn/dynasty-home/models/qin/3-qin-plus-EV",
+    "quote": "比亚迪汽车王朝门店查询海洋门店查询比亚迪对公下载用户手册帮助中心订购流程买家须知交易条款线上活动相关链接加入比亚迪经销商加盟大客户服务隐私及数据保护更多网站集团官网腾势汽车仰望汽车方程豹汽车比亚迪商用车企业相关比亚迪汽金网站比亚迪融资租赁生态开放平台充电桩查询。",
+    "source_type": "user_generated"
+  },
+  {
+    "entity": "小鹏MONA M03",
+    "attribute": "座舱芯片",
+    "value": "MT8676高性能座舱芯片",
+    "source_url": "https://www.xiaopeng.com/m03_2026.html",
+    "quote": "“智能不一样 AI到底 MT8676高性能座舱芯片 车机更丝滑 15.6英寸2.5k超高清”",
+    "source_type": "official"
+  },
+  {
+    "entity": "一汽-大众ID. AURA L5",
+    "attribute": "购置税政策",
+    "value": "2026年购置税减半征收",
+    "source_url": "https://m.sohu.com/a/1117685966_118622?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+    "quote": "2026年购置税改为减半征收、以旧换新补贴与车价挂钩，15万元以下市场显著萎缩；另一方面，10万—13万元纯电轿车区间已挤满对手，如小鹏MONA M03、零跑B01以及比亚迪秦PLUS EV等。",
+    "source_type": "official"
+  },
+  {
+    "entity": "一汽-大众ID. AURA L5",
+    "attribute": "车辆配置",
+    "value": "不明",
+    "source_url": "https://m.sohu.com/a/1117685966_118622?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+    "quote": "座舱采用环抱式布局，全系配备10.25英寸液晶仪表、15.6英寸2.5K中控屏，并提供25.8英寸AR-HUD抬头显示、50W风冷无线充电、2",
+    "source_type": "official"
+  },
+  {
+    "entity": "比亚迪第三代秦PLUS EV",
+    "attribute": "置换补贴",
+    "value": "3000元 期限至12月31日 24:00",
+    "source_url": "https://chejiahao.m.autohome.com.cn/info/27128684",
+    "quote": "3000元置换补贴需在2026年12月31日24:00前完成购车开票",
+    "source_type": "official"
+  },
+  {
+    "entity": "比亚迪第三代秦PLUS EV",
+    "attribute": "购置补贴政策",
+    "value": "9.69万和10.69万",
+    "source_url": "https://chejiahao.m.autohome.com.cn/info/27117967",
+    "quote": "比亚迪第三代秦PLUS EV上市，两款车型，置换补贴价9.69万和10.69万",
+    "source_type": "official"
+  },
+  {
+    "entity": "一汽-大众ID. AURA L5",
+    "attribute": "购置税政策",
+    "value": "2026年减半征收",
+    "source_url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207352/content.html",
+    "quote": "“对购置日期在2026年1月1日至2027年12月31日期间的新能源汽车减半征收车辆购置税，其中，每辆新能源乘用车减税额不超过1.5万元。”",
+    "source_type": "official"
+  },
+  {
+    "entity": "一汽-大众ID. AURA L5",
+    "attribute": "价格",
+    "value": "10.99万元",
+    "source_url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405377408626196562?domain=auto",
+    "quote": "“580 Plus限时权益价10.99万元、580 Pro限时权益价11.99万元、580 MAX激光雷达版限时权益价12.99万元，把中型纯电轿车带入10万级时代，同时配套多重上市权益，给到用户实打实的购车福利。”",
+    "source_type": "official"
+  },
+  {
+    "entity": "比亚迪第三代秦PLUS EV",
+    "attribute": "竞争力",
+    "value": "9.69万元",
+    "source_url": "https://chejiahao.m.autohome.com.cn/info/27136779",
+    "quote": "“PLUS EV到店，9.69万起配置亮眼”",
+    "source_type": "official"
+  }
+]

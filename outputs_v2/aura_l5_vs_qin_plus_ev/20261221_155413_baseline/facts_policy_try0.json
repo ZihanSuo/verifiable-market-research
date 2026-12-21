@@ -1,0 +1,48 @@
+{
+  "dimension": "policy",
+  "facts": [
+    {
+      "entity": "购置税政策",
+      "attribute": "政策变化",
+      "value": "2026年新能源汽车购置税政策调整",
+      "source_url": "http://m.mof.gov.cn/czxw/202306/t20230625_3891974.htm",
+      "quote": "“2026-2027年减免车辆购置税新能源汽车产品技术要求的公告”详细描述了纯电动乘用车的电能消耗量要求等信息。",
+      "source_type": "official"
+    },
+    {
+      "entity": "以旧换新政策",
+      "attribute": "置换补贴影响",
+      "value": "2026年汽车以旧换新执行细则发布",
+      "source_url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202603/t20260316_3985331.htm",
+      "quote": "“按照2026年实施大规模设备更新和消费品以旧换新政策的通知，为更好实施2026年汽车以旧换新补贴政策，现将《2026年汽车以旧换新补贴实施细则》印发。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称",
+      "value": "限时补贴3000元",
+      "source_url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405365994553475802?domain=auto",
+      "quote": "“用户增换购可额外享3,000元专项补贴，其中指定车型增换购还可享首任车主终身免费基础保养。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "厂商宣称",
+      "value": "限时补贴3000元",
+      "source_url": "https://cj.sina.cn/articles/view/7879848959/1d5acf3ff06801mrsc",
+      "quote": "“限时9.69万起并非直接降价，而是要同时满足两个条件：用个人或亲友旧车行驶证申请3000元超级置换补贴。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "购车补贴未知",
+      "value": "未找到最新限时补贴信息",
+      "source_url": "",
+      "quote": "小鹏MONA M03的限时补贴信息未找到。",
+      "source_type": "other"
+    }
+  ],
+  "gaps": [
+    "小鹏MONA M03的最新限时补贴信息未找到。"
+  ]
+}

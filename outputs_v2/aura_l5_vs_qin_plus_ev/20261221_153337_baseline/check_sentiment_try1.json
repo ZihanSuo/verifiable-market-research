@@ -1,0 +1,31 @@
+{
+  "dimension": "sentiment",
+  "issues": [
+    {
+      "code": "not_fetched",
+      "severity": "severe",
+      "message": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405377408626196562?domain=auto 没有被 fetch_page 成功打开过，不能引用",
+      "fact_index": 0
+    },
+    {
+      "code": "not_fetched",
+      "severity": "severe",
+      "message": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405376909311082916?domain=auto 没有被 fetch_page 成功打开过，不能引用",
+      "fact_index": 1
+    },
+    {
+      "code": "not_fetched",
+      "severity": "severe",
+      "message": "https://www.google.com/goto?url=CAEShAEBxCJF1ygdLmtbDOkOLE1u9t2FmW6LkDLklCzzZarwLYwdk1JlxB6xsXqcgX0RMwbyqIiQORuHaRvw0mLMi24dMKE4PoHpPilwfw2kzjUhlTD21sP_WpAWukTxvTF5zDJikG7oO24lb_PFO5LPEt15aui-_Dywz2INBs9Z8Evneuokj6o&gsessionid=sL_h-Rf3wl59ug01a27rxx8a68SQ-Wkuzmc7y-ngCmzp52U47wRMgw 没有被 fetch_page 成功打开过，不能引用",
+      "fact_index": 2
+    }
+  ],
+  "passed_facts": [],
+  "failed_facts": [
+    0,
+    1,
+    2
+  ],
+  "n_severe": 3,
+  "ok": false
+}

@@ -1,0 +1,74 @@
+{
+  "dimension": "price_spec",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "指导价",
+      "value": "11.49万至13.99万元",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27144213",
+      "quote": "“一汽-大众旗下全新中型纯电轿车ID.AURA L5于12月17日正式投放市场，三款配置车型的指导价落在11.49万至13.99万元区间，限时权益价则为10.99万至12.99万元。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "限时权益价",
+      "value": "10.99万至12.99万元",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27144213",
+      "quote": "“一汽-大众旗下全新中型纯电轿车ID.AURA L5于12月17日正式投放市场，三款配置车型的指导价落在11.49万至13.99万元区间，限时权益价则为10.99万至12.99万元。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "车身尺寸",
+      "value": "长4883mm、宽1881mm、高1506mm、轴距2820mm",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27144213",
+      "quote": "“车身遵循短悬长轴思路，长宽高分别为4883mm、1881mm与1506mm，轴距2820mm。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "超越型指导价",
+      "value": "9.99万元",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27147802",
+      "quote": "“新车共推出505KM超越型和505KM卓越型两款配置，指导价分别为9.99万元和10.99万元，限时优享价下探到9.69万元至10.69万元。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "卓越型指导价",
+      "value": "10.99万元",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27147802",
+      "quote": "“新车共推出505KM超越型和505KM卓越型两款配置，指导价分别为9.99万元和10.99万元，限时优享价下探到9.69万元至10.69万元。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "限时优享价",
+      "value": "9.69-10.69万元",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27147802",
+      "quote": "“新车共推出505KM超越型和505KM卓越型两款配置，指导价分别为9.99万元和10.99万元，限时优享价下探到9.69万元至10.69万元。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "CLTC续航",
+      "value": "505公里",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27147802",
+      "quote": "“全系CLTC工况续航统一为505公里。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "指导价区间",
+      "value": "11.98万元-15.18万元",
+      "source_url": "https://car.autohome.com.cn/config/series/6998.html",
+      "quote": "“近日，我们从小鹏汽车官方获悉，旗下的新款小鹏MONA M03正式上市，新车定位为紧凑型纯电轿车，共提供6款配置可选，官方售价区间为11.98万元-15.18万元。”",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5：未找到电池容量与类型、电机功率相关信息。",
+    "比亚迪第三代秦PLUS EV：未找到电池容量与类型、电机功率相关信息。最大配置差异的详细信息未找到。",
+    "小鹏MONA M03：未找到电池容量与类型、电机功率相关信息，最大配置差异的详细信息未找到。"
+  ]
+}

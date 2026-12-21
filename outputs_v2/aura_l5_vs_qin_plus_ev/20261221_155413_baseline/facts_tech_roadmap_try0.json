@@ -1,0 +1,32 @@
+{
+  "dimension": "tech_roadmap",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "顶配580 Max配置",
+      "value": "192线激光雷达，地平线征程6H芯片，支持城市NOA、高速NOA、自动泊车",
+      "source_url": "https://post.m.smzdm.com/p/anv58zlp",
+      "quote": "“顶配580 Max配备192线激光雷达和地平线征程6H芯片，支持城市NOA、高速NOA和自动泊车。...智驾方案为酷睿程端到端系统。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "平台配置",
+      "value": "CMP纯电平台，CEA 1.4电子电气架构",
+      "source_url": "https://ai.autohome.com.cn/content/2b50ef22f6bb4f53",
+      "quote": "“平台方面，该车基于CMP纯电平台和CEA 1.4电子电气架构，智驾方案为酷睿程端到端系统。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "座舱芯片",
+      "value": "MT8676高性能座舱芯片",
+      "source_url": "https://www.xiaopeng.com/m03_2026.html",
+      "quote": "“MT8676高性能座舱芯片”",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "小鹏MONA M03：未找到OTA能力的相关信息。"
+  ]
+}

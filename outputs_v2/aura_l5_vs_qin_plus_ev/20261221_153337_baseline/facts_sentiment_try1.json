@@ -1,0 +1,33 @@
+{
+  "dimension": "sentiment",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "价格",
+      "value": "10.99",
+      "source_url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405377408626196562?domain=auto",
+      "quote": "“一汽-大众正式推出ID.AURA L5智能掀背超级家轿，以极具冲击力的定价打破市场格局，580 Plus限时权益价10.99万元、580 Pro限时权益价11.99万元、580 MAX激光 ...”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "价格",
+      "value": "9.69",
+      "source_url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405376909311082916?domain=auto",
+      "quote": "“新车两个款式，价格分别是9.99、10.99万元，目前有置换补贴价9.69、10.69万元，比起旧车型横跨8.98~17.38万元的价位区间明显缩窄许多。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "价格",
+      "value": "11.98",
+      "source_url": "https://www.google.com/goto?url=CAEShAEBxCJF1ygdLmtbDOkOLE1u9t2FmW6LkDLklCzzZarwLYwdk1JlxB6xsXqcgX0RMwbyqIiQORuHaRvw0mLMi24dMKE4PoHpPilwfw2kzjUhlTD21sP_WpAWukTxvTF5zDJikG7oO24lb_PFO5LPEt15aui-_Dywz2INBs9Z8Evneuokj6o&gsessionid=sL_h-Rf3wl59ug01a27rxx8a68SQ-Wkuzmc7y-ngCmzp52U47wRMgw",
+      "quote": "“现款M03售价11.98万-13.98万元，定位15万级AI汽车，车主平均年龄27.8岁、女性占比超过50%。”",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5、比亚迪第三代秦PLUS EV 和小鹏MONA M03 口碑与舆情：未找到相关数据。",
+    "价格方面，尽管已找到信息，但关于消费者如何评价价格竞争力以及舆论集中出现的质疑（品牌、智驾、电池供应商、质量等）均未找到相关数据。"
+  ]
+}

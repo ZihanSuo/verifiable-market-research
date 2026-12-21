@@ -1,0 +1,80 @@
+{
+  "dimension": "price_spec",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "价格",
+      "value": "[\"10.99\", \"12.99\", \"3\"]",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27148777",
+      "quote": "新车共推出三款配置，限时权益价10.99万‑12.99万元",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "车身尺寸",
+      "value": "[\"4883\", \"1915\", \"1506\", \"2820\"]",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27148777",
+      "quote": "车身尺寸4883×1915×1506mm，轴距2820mm",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "续航",
+      "value": "[\"580\"]",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27148777",
+      "quote": "续航均为580公里，580 MAX激光雷达版搭载地平线征程6H芯片与192线激光雷达，支持城市NOA、高速NOA",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "价格",
+      "value": "[\"9.69\", \"10.69\", \"2\"]",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27147802",
+      "quote": "新车共推出505KM超越型和505KM卓越型两款配置，指导价分别为9.99万元和10.99万元，限时优享价下探到9.69万元至10.69万元",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "车身尺寸",
+      "value": "[\"4840\", \"1900\", \"1498\", \"2800\"]",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27147802",
+      "quote": "车身尺寸方面，新车长宽高分别为4840mm、1900mm、1498mm，轴距达到2800mm",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "续航",
+      "value": "[\"505\", \"100\"]",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27147802",
+      "quote": "新车采用后置单电机，最大功率100kW，全系CLTC续航里程为505km",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "电池容量与续航",
+      "value": "[\"51.8\", \"515\", \"62.2\", \"620\"]",
+      "source_url": "https://car.autohome.com.cn/config/series/6998.html",
+      "quote": "2024款小鹏MONA M03提供两种电池容量：515版搭载51.8kWh磷酸铁锂电池，CLTC续航515公里；620版搭载62.2kWh电池，CLTC续航620公里",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "车身尺寸",
+      "value": "[\"4780\", \"1896\", \"1445\", \"2815\"]",
+      "source_url": "https://auto.sina.cn/2026-12-17/detail-inkemqfn6490359.d.html?vt=4",
+      "quote": "2024款小鹏MONA M03车身尺寸为4780×1896×1445mm，轴距2815mm",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "电机",
+      "value": "[\"190\", \"140\", \"225\"]",
+      "source_url": "https://auto.sina.cn/2026-12-17/detail-inkemqfn6490359.d.html?vt=4",
+      "quote": "电机马力190Ps，电机功率/扭矩140kW/225N·m",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "小鹏MONA M03：未找到2024款与其各价位版本之间的最大配置差异（例如，是否某个版本独有某项配置等）。"
+  ]
+}

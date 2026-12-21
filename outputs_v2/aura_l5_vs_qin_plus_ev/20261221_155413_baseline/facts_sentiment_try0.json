@@ -1,0 +1,33 @@
+{
+  "dimension": "sentiment",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "价格",
+      "value": "10万元",
+      "source_url": "https://m.sohu.com/a/1116624231_121218495?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "quote": "“对于家庭用户来说，ID. AURA L5 以10万区间的价格提供了B级车身、智能安全配置和令用户安心的德系底盘质感。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "价格",
+      "value": "9.99万元",
+      "source_url": "https://ai.autohome.com.cn/content/d781162102d15c66",
+      "quote": "“第三代秦PLUS EV以9.99万元起售，后驱布局和独立悬架提升了底盘滤震和灵活性，适合日常通勤。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "智驾能力",
+      "value": "数值1500TOPS 智驾",
+      "source_url": "https://k.m.autohome.com.cn/6998",
+      "quote": "“小鹏MONA M03在10-15万级纯电轿车中，智驾能力突出，但后排空间是其最明显的短板。”",
+      "source_type": "user_generated"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5：未找到用户对其具体优缺点的详细评论。",
+    "小鹏MONA M03：未找到关于其品牌质疑、电池供应商或质量等的集中讨论。"
+  ]
+}

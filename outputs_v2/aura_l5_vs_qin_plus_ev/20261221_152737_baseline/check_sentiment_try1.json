@@ -1,0 +1,37 @@
+{
+  "dimension": "sentiment",
+  "issues": [
+    {
+      "code": "quote_not_found",
+      "severity": "severe",
+      "message": "摘录在抓到的页面原文里找不到，必须逐字复制",
+      "fact_index": 0
+    },
+    {
+      "code": "quote_not_found",
+      "severity": "severe",
+      "message": "摘录在抓到的页面原文里找不到，必须逐字复制",
+      "fact_index": 1
+    },
+    {
+      "code": "not_fetched",
+      "severity": "severe",
+      "message": "https://www.google.com/goto?url=CAESfQHEIkXXec_AVpAF4CaXWqwhe-289mRvDk8iEn1rdyTu_CQt0e55xrjEnMzcpMe3paO5U-zTFKCSOLDbxW-7yKZieq9r7OjIgrDk6YZbQi8wY7BgSh_JY4VLgWBUPJTVsAPs28dvlC737YSq9sP5tTnPNdqDHMElGwQIfbsC&gsessionid=hUOpzABogMiSjfFqc3AC1HBpW5FECBVORhUgEBnXQIAfaJ3L7fkdbQ 没有被 fetch_page 成功打开过，不能引用",
+      "fact_index": 2
+    },
+    {
+      "code": "value_not_in_quote",
+      "severity": "severe",
+      "message": "值里的数字 ['10.98'] 在摘录里没有出现",
+      "fact_index": 2
+    }
+  ],
+  "passed_facts": [],
+  "failed_facts": [
+    0,
+    1,
+    2
+  ],
+  "n_severe": 4,
+  "ok": false
+}

@@ -1,0 +1,34 @@
+{
+  "dimension": "sentiment",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称",
+      "value": "{\"579.99元\": 10.99, \"11.99万元\": 11.99, \"12.99万元\": 12.99}",
+      "source_url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405377200525803973?domain=auto",
+      "quote": "新车推出580 Plus、580 Pro、580 MAX激光雷达版三个版本，限时权益价分别为10.99万元、11.99万元和12.99万元。顶配激光雷达版以12.99万元进入市场，使一款B级尺寸纯电轿车直接切入10万级价格区间，这是此次上市最受关注的信息。",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "厂商宣称",
+      "value": "{\"价格\": [\"9.99万\", \"10.99万\"], \"价格范围\": \"9.69万至10.69万\"}",
+      "source_url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405378163927810124?domain=auto",
+      "quote": "本次上市共推出505KM超越型、505KM卓越型两款车型，指导价分别为9.99万元和10.99万元；叠加超级置换补贴后，限时优享价为9.69万元至10.69万元，全系统一CLTC 505公里续航。",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "厂商宣称",
+      "value": "{\"价格\": [\"11.98万\", \"15.18万\"], \"续航\": [\"515km\", \"620km\", \"640km\"]}",
+      "source_url": "https://weibo.com/2/detail/comos:nkcpxzf0058300?utm_source=comos",
+      "quote": "小鹏MONA M03是10-15万级纯电轿车里智驾能力最突出的选手，2026款Max版搭载小鹏新一代智驾方案，算力平台达到1500TOPS级别。",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5：未找到用户对该车型的主要优点与槽点。",
+    "比亚迪第三代秦PLUS EV：未找到用户对该车型的主要优点与槽点。",
+    "小鹏MONA M03：未找到用户对该车型的主要优点与槽点。"
+  ]
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "attempt": 0,
+    "issues": [
+      {
+        "code": "number_not_in_fact",
+        "severity": "severe",
+        "message": "数字 ['17'] 在引用的事实里找不到：AURA L5 offers competitive pricing starting at RMB 10.99万, entering the market on December 17, 2026, just a day after th",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：- A comprehensive cabin layout that includes a 10.25-inch digital instrument panel and a 15.6-inch central control displ",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：1.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：2.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：3.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：Investigating customer feedback more thoroughly to understand user needs and preferences better in the 10万—13万元 market s",
+        "fact_index": null
+      }
+    ],
+    "n_numbers": 21,
+    "n_traced": 13,
+    "ok": false
+  },
+  {
+    "attempt": 1,
+    "issues": [
+      {
+        "code": "number_not_in_fact",
+        "severity": "severe",
+        "message": "数字 ['16', '17'] 在引用的事实里找不到：AURA L5 is positioned to compete in the mid-level electric sedan market, launching on December 17, 2026, at a price of R",
+        "fact_index": null
+      },
+      {
+        "code": "number_not_in_fact",
+        "severity": "severe",
+        "message": "数字 ['580'] 在引用的事实里找不到：- It boasts a larger electric range of 580 km compared to the 505 km of the 比亚迪第三代秦PLUS EV [F2].",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：The impact of this policy on consumer purchasing behavior in the 10万—13万元 segment will be critical, particularly given t",
+        "fact_index": null
+      }
+    ],
+    "n_numbers": 22,
+    "n_traced": 17,
+    "ok": false
+  }
+]

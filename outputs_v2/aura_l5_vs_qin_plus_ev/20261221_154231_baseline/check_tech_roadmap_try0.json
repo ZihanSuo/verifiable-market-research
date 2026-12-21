@@ -1,0 +1,26 @@
+{
+  "dimension": "tech_roadmap",
+  "issues": [
+    {
+      "code": "quote_not_found",
+      "severity": "severe",
+      "message": "摘录在抓到的页面原文里找不到，必须逐字复制",
+      "fact_index": 2
+    },
+    {
+      "code": "uncovered_entity",
+      "severity": "severe",
+      "message": "“小鹏MONA M03”既没有通过质检的事实，也没有在 gaps 里说明查不到",
+      "fact_index": null
+    }
+  ],
+  "passed_facts": [
+    0,
+    1
+  ],
+  "failed_facts": [
+    2
+  ],
+  "n_severe": 2,
+  "ok": false
+}

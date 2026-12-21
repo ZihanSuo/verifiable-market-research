@@ -1,0 +1,304 @@
+{"ts": 1797839851.9846709, "branch": "policy", "tool": "web_search", "query": "一汽-大众ID. AURA L5 上市 12月 权益 购置税", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839852.117038, "branch": "sentiment", "tool": "web_search", "query": "小鹏MONA M03 2026年12月 车主口碑 真实续航 智驾", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839852.4127932, "branch": "policy", "tool": "web_search", "query": "上汽大众ID.ERA 5S 权益 12月 购置税", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797839852.587853, "branch": "policy", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/pingan/chejiahao/detailinfo/27132790", "ok": true, "status": 200, "chars": 2336}
+{"ts": 1797839852.6102111, "branch": "policy", "tool": "fetch_page", "url": "https://zhuanlan.zhihu.com/p/2076339967798921074", "ok": false, "status": 403}
+{"ts": 1797839852.6390212, "branch": "sentiment", "tool": "fetch_page", "url": "https://m.yoojia.com/article/9858358509014477660.html", "ok": true, "status": 200, "chars": 2208}
+{"ts": 1797839852.7349372, "branch": "price_spec", "tool": "web_search", "query": "上汽大众 ID.ERA 5S 上市 指导价 12月", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797839852.87887, "branch": "sentiment", "tool": "web_search", "query": "一汽大众 ID. AURA L5 2026年12月16日 上市 订单", "ok": true, "n_results": 7, "n_dropped": 0}
+{"ts": 1797839852.88893, "branch": "policy", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 12月 上市 权益 购置税", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839853.005449, "branch": "policy", "tool": "fetch_page", "url": "https://finance.ifeng.com/c/8z28j7zgtNR", "ok": true, "status": 200, "chars": 1799}
+{"ts": 1797839853.054283, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.ithome.com/0/992/487.htm", "ok": true, "status": 200, "chars": 1620}
+{"ts": 1797839853.083526, "branch": "sentiment", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 2026年12月17日 上市 订单", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839853.124774, "branch": "sentiment", "tool": "fetch_page", "url": "https://news.qq.com/rain/a/20261216A050WX00", "ok": true, "status": 200, "chars": 754}
+{"ts": 1797839853.234327, "branch": "price_spec", "tool": "web_search", "query": "小鹏MONA M03 2026年12月 价格 版本", "ok": true, "n_results": 7, "n_dropped": 0}
+{"ts": 1797839853.463199, "branch": "sentiment", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/26005458", "ok": true, "status": 200, "chars": 768}
+{"ts": 1797839853.5154712, "branch": "sentiment", "tool": "fetch_page", "url": "https://feng.ifeng.com/c/8ymCEBibzzZ", "ok": true, "status": 200, "chars": 1521}
+{"ts": 1797839853.528491, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.autohome.com.cn/news/202612/1319080.html", "ok": true, "status": 200, "chars": 3183}
+{"ts": 1797839853.5937762, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.xiaopeng.com/m03_2026.html", "ok": true, "status": 200, "chars": 2961}
+{"ts": 1797839853.876964, "branch": "price_spec", "tool": "web_search", "query": "一汽大众 ID. AURA L5 12月16日 上市 指导价", "ok": true, "n_results": 7, "n_dropped": 0}
+{"ts": 1797839853.957097, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.163.com/dy/article/LEC3IP3405118O8G.html", "ok": true, "status": 200, "chars": 10549}
+{"ts": 1797839854.134219, "branch": "price_spec", "tool": "fetch_page", "url": "https://cj.sina.com.cn/articles/view/7879996679/1d5af3507068037vo8", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797839854.144366, "branch": "sentiment", "tool": "fetch_page", "url": "https://news.yiche.com/xinchexiaoxi/20261217/17115522638.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797839854.250628, "branch": "price_spec", "tool": "fetch_page", "url": "https://news.qq.com/rain/a/20261218A0B6JT00", "ok": true, "status": 200, "chars": 2954}
+{"ts": 1797839854.492332, "branch": "price_spec", "tool": "fetch_page", "url": "https://auto.sina.cn/2026-07-10/detail-inihhvkf8471764.d.html?vt=4", "ok": true, "status": 200, "chars": 2423}
+{"ts": 1797839854.746858, "branch": "sentiment", "tool": "fetch_page", "url": "https://auto.ifeng.com/c/8yuFXx3qCNU", "ok": true, "status": 200, "chars": 952}
+{"ts": 1797839854.7544708, "branch": "price_spec", "tool": "web_search", "query": "第三代秦PLUS EV 12月17日 上市 指导价", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839854.8055942, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.autohome.com.cn/news/202612/1318922.html", "ok": true, "status": 200, "chars": 1750}
+{"ts": 1797839855.014902, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27141244", "ok": false, "status": 567}
+{"ts": 1797839855.4384289, "branch": "price_spec", "tool": "fetch_page", "url": "https://hpn6.com/2026/12/17/byd-qin-plus-ev-third-gen-rwd-launch-20261217", "ok": true, "status": 200, "chars": 2068}
+{"ts": 1797839855.8134232, "branch": "price_spec", "tool": "fetch_page", "url": "https://ai.autohome.com.cn/content/0053b2a8400f6cd4", "ok": true, "status": 200, "chars": 5398}
+{"ts": 1797839858.5384, "branch": "price_spec", "tool": "fetch_page", "url": "https://evsofchina.com/zh/news/faw-vw-id-aura-l5-launch-prices-2026", "ok": true, "status": 200, "chars": 3564}
+{"ts": 1797839860.157435, "branch": "policy", "tool": "web_search", "query": "小鹏MONA M03 2026年12月 购车权益 购置税", "ok": false, "error": "Client error '429 Too Many Requests' for url 'https://google.serper.dev/search'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"}
+{"ts": 1797839861.501815, "branch": "tech_roadmap", "tool": "web_search", "query": "上汽大众 ID.ERA 5S 平台 CEA 座舱 芯片", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797839861.5193212, "branch": "tech_roadmap", "tool": "web_search", "query": "第三代秦PLUS EV 智驾 分版本 芯片 上市", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839861.6119401, "branch": "tech_roadmap", "tool": "web_search", "query": "一汽大众 ID. AURA L5 智驾 芯片 配置 版本", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839862.3777542, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 2026款 智驾 芯片 配置 版本", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839862.7647412, "branch": "sentiment", "tool": "web_search", "query": "第三代秦PLUS EV 上市 价格 车友圈 贵 12月 site:dongchedi.com", "ok": true, "n_results": 0, "n_dropped": 0}
+{"ts": 1797839862.770831, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27120901", "ok": true, "status": 200, "chars": 2031}
+{"ts": 1797839862.888656, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.svw-volkswagen.com/idera", "ok": false, "status": 200, "chars": 6, "error": "too little text"}
+{"ts": 1797839863.1604428, "branch": "sentiment", "tool": "web_search", "query": "ID. AURA L5 车友圈 电池 价格 预订 site:dongchedi.com", "ok": true, "n_results": 0, "n_dropped": 0}
+{"ts": 1797839863.606914, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.bitauto.com/article/1003114733850", "ok": true, "status": 200, "chars": 2896}
+{"ts": 1797839863.670849, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://auto.ifeng.com/c/8z1Ew1KZrd3", "ok": true, "status": 200, "chars": 1865}
+{"ts": 1797839864.054612, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://longbridge.com/zh-CN/news/281537986", "ok": false, "status": 403}
+{"ts": 1797839864.500661, "branch": "sentiment", "tool": "web_search", "query": "小鹏MONA M03 2026-12 口碑 车主 最不满意 site:k.autohome.com.cn", "ok": true, "n_results": 1, "n_dropped": 1}
+{"ts": 1797839864.648705, "branch": "sentiment", "tool": "web_search", "query": "ID. AURA L5 论坛 价格 电池 12月 site:club.autohome.com.cn", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797839864.979841, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://bbs.xiaopeng.com/thread/2864175", "ok": true, "status": 200, "chars": 4259}
+{"ts": 1797839864.9802299, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/26177746", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797839865.201456, "branch": "sentiment", "tool": "fetch_page", "url": "https://k.autohome.com.cn/detail/view_01m9hz30yg6mwkedhj70t00000.html", "ok": true, "status": 200, "chars": 2663}
+{"ts": 1797839865.70305, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.instagram.com/p/DhDYtMFBgbK", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797839865.858468, "branch": "sentiment", "tool": "fetch_page", "url": "https://club.autohome.com.cn/bbs/thread-c-8832-116990337-1.html", "ok": true, "status": 200, "chars": 5669}
+{"ts": 1797839867.375524, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.leikeji.com/article/65123", "ok": true, "status": 200, "chars": 4873}
+{"ts": 1797839868.665761, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.bitauto.com/article/1003114730097", "ok": true, "status": 200, "chars": 2745}
+{"ts": 1797839870.544665, "branch": "price_spec", "tool": "web_search", "query": "ID.ERA 5S 电池容量 纯电续航 Pure 长宽高 版本 区别", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797839870.7732081, "branch": "price_spec", "tool": "web_search", "query": "第三代 秦PLUS EV 47.52 弗迪 长宽高", "ok": true, "n_results": 3, "n_dropped": 7}
+{"ts": 1797839870.838003, "branch": "price_spec", "tool": "web_search", "query": "ID.AURA L5 58.5 电池 供应商 长宽高 宁德时代", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797839871.387137, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.ithome.com/1/043/575.htm", "ok": true, "status": 200, "chars": 2460}
+{"ts": 1797839871.6824782, "branch": "policy", "tool": "fetch_page", "url": "https://www.spdbi.com/getfile/index/action/images/name/6572bbeea085f.pdf", "ok": true, "status": 200, "chars": 3051696}
+{"ts": 1797839872.1469061, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.xchuxing.com/article/173432", "ok": true, "status": 200, "chars": 31400}
+{"ts": 1797839872.284406, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27128684", "ok": true, "status": 200, "chars": 4350}
+{"ts": 1797839872.51414, "branch": "policy", "tool": "fetch_page", "url": "https://www.jinguxun.com/article/7651489", "ok": true, "status": 200, "chars": 14995}
+{"ts": 1797839872.697855, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.xchuxing.com/article/181858", "ok": true, "status": 200, "chars": 30137}
+{"ts": 1797839873.4783769, "branch": "price_spec", "tool": "fetch_page", "url": "https://db.m.auto.sohu.com/model_6032/a/1115646977_121674275", "ok": true, "status": 200, "chars": 1059}
+{"ts": 1797839873.974714, "branch": "price_spec", "tool": "web_search", "query": "2026款 MONA M03 版本 价格 电池容量 长宽高 540 640", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839874.91731, "branch": "price_spec", "tool": "fetch_page", "url": "https://kuku.baidu.com/landing/tscp_doc/be77ff6aae6a11dc2f78db3db9d675a6", "ok": false, "status": 200, "chars": 101, "error": "too little text"}
+{"ts": 1797839875.915385, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.bitauto.com/article/1003115270500", "ok": true, "status": 200, "chars": 5588}
+{"ts": 1797839875.9831948, "branch": "sentiment", "tool": "web_search", "query": "\"L5 上市现场\" 10.99 万起 这价能打吗 大众 site:club.autohome.com.cn", "ok": true, "n_results": 1, "n_dropped": 1}
+{"ts": 1797839876.204501, "branch": "sentiment", "tool": "fetch_page", "url": "https://club.autohome.com.cn/bbs/thread/d23950f3c92390da/117052137-1.html", "ok": false, "status": 405}
+{"ts": 1797839876.5355809, "branch": "sentiment", "tool": "web_search", "query": "第三代秦PLUS EV 上市 订单 510 选哪款 12月16日 site:autohome.com.cn", "ok": true, "n_results": 3, "n_dropped": 7}
+{"ts": 1797839876.634769, "branch": "price_spec", "tool": "fetch_page", "url": "https://m.zol.com.cn/article_sitemap/20260204.html", "ok": true, "status": 200, "chars": 145334}
+{"ts": 1797839877.116168, "branch": "sentiment", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27125393", "ok": false, "status": 405}
+{"ts": 1797839877.1166348, "branch": "sentiment", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27118361", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797839877.893402, "branch": "sentiment", "tool": "web_search", "query": "一汽大众ID.AURA L5 小鹏MONA M03 10.99 哪款值得买 580 Pro", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797839877.893902, "branch": "sentiment", "tool": "fetch_page", "url": "https://zhuanlan.zhihu.com/p/2117305430905050527", "ok": false, "skipped": true, "error": "host blocked earlier (403)"}
+{"ts": 1797839878.164171, "branch": "sentiment", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27135393", "ok": false, "status": 405}
+{"ts": 1797839878.585493, "branch": "tech_roadmap", "tool": "web_search", "query": "\"AURA L5\" 580 Pro 高速领航 Plus 上市 酷睿程", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839878.772167, "branch": "sentiment", "tool": "web_search", "query": "\"小鹏MONA M03\" \"2026-12\" 续航 车主 智驾 site:club.autohome.com.cn", "ok": true, "n_results": 7, "n_dropped": 0}
+{"ts": 1797839879.0040178, "branch": "sentiment", "tool": "fetch_page", "url": "https://club.autohome.com.cn/bbs/thread/4d7d7ca439532044/114650892-1.html", "ok": false, "status": 405}
+{"ts": 1797839879.0572429, "branch": "tech_roadmap", "tool": "web_search", "query": "第三代 秦PLUS EV 505KM 版 摄像头 雷达 领先型", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839879.2059782, "branch": "sentiment", "tool": "fetch_page", "url": "https://club.autohome.com.cn/bbs/thread/194e800c3669b663/114501723-1.html", "ok": false, "status": 405}
+{"ts": 1797839879.208312, "branch": "policy", "tool": "web_search", "query": "2026年 汽车以旧换新补贴实施细则 2027年 申请 截止", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839879.237222, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://ai.autohome.com.cn/content/8518999276222079", "ok": true, "status": 200, "chars": 3245}
+{"ts": 1797839879.3441632, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.sohu.com/a/1115603008_392905", "ok": true, "status": 200, "chars": 3833}
+{"ts": 1797839879.431734, "branch": "sentiment", "tool": "fetch_page", "url": "https://club.autohome.com.cn/bbs/forum-c-6998-1.html", "ok": true, "status": 200, "chars": 903}
+{"ts": 1797839879.487691, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://news.qq.com/rain/a/20261217A0FAKL00", "ok": true, "status": 200, "chars": 3419}
+{"ts": 1797839879.593025, "branch": "policy", "tool": "fetch_page", "url": "https://www.shanghai.gov.cn/nw17239/20261203/fe4d3e3581b746b2b4210b0292ddc901.html", "ok": true, "status": 200, "chars": 707}
+{"ts": 1797839879.6289039, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.163.com/dy/article/LE9NOBSS0511D91O.html", "ok": true, "status": 200, "chars": 6091}
+{"ts": 1797839879.67644, "branch": "tech_roadmap", "tool": "web_search", "query": "\"2026款\" 小鹏MONA M03 Ultra Max 图灵 传感器 site:autohome.com.cn", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797839879.718417, "branch": "sentiment", "tool": "fetch_page", "url": "https://club.autohome.com.cn/bbs/thread/66fcbb6c49c29e88/115272949-1.html", "ok": false, "status": 405}
+{"ts": 1797839879.8330398, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.iautocloud.com.cn/news/detail.html?id=21662", "ok": true, "status": 200, "chars": 2137}
+{"ts": 1797839880.070208, "branch": "policy", "tool": "fetch_page", "url": "http://swt.hubei.gov.cn/stdt/tzgg/202612/t20261203_6139932.shtml", "ok": true, "status": 200, "chars": 2374}
+{"ts": 1797839880.2526689, "branch": "sentiment", "tool": "fetch_page", "url": "https://club.autohome.com.cn/bbs/thread/886b1ab4669318d6/114801459-1.html", "ok": true, "status": 200, "chars": 3473}
+{"ts": 1797839880.256314, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://car.autohome.com.cn/config/series/6998.html", "ok": true, "status": 200, "chars": 790}
+{"ts": 1797839882.102976, "branch": "tech_roadmap", "tool": "web_search", "query": "\"ID.ERA 5S\" 插混 电子电气架构 大众 5S", "ok": true, "n_results": 7, "n_dropped": 0}
+{"ts": 1797839882.6839921, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.svw-volkswagen.com/idera5s", "ok": false, "status": 200, "chars": 9, "error": "too little text"}
+{"ts": 1797839883.700337, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.autohome.com.cn/8651", "ok": true, "status": 200, "chars": 1393}
+{"ts": 1797839884.752467, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://en.wikipedia.org/wiki/Volkswagen_ID._Era_5S", "ok": false, "status": 429}
+{"ts": 1797839885.412832, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://baike.baidu.com/item/ID.ERA%205S/67762859", "ok": false, "status": 403}
+{"ts": 1797839885.975276, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://news.qq.com/rain/a/20260707A04K2900", "ok": true, "status": 200, "chars": 1840}
+{"ts": 1797839886.1697412, "branch": "sentiment", "tool": "find_in_page", "url": "https://www.autohome.com.cn/news/202612/1319080.html", "keyword": "M03", "ok": true, "hits": 2}
+{"ts": 1797839886.622431, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://auto.sina.com.cn/review/2026-08-12/detail-inimzyti6857696.shtml", "ok": true, "status": 200, "chars": 6431}
+{"ts": 1797839886.6623092, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.163.com/dy/article/LEC3IP3405118O8G.html", "ok": true, "status": 200, "chars": 10549}
+{"ts": 1797839887.165022, "branch": "sentiment", "tool": "fetch_page", "url": "https://club.autohome.com.cn/bbs/thread-c-8832-117052137-1.html", "ok": true, "status": 200, "chars": 3428}
+{"ts": 1797839888.420388, "branch": "sentiment", "tool": "web_search", "query": "第三代秦PLUS EV 9.69万 值得买 高配 低配", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797839888.720989, "branch": "policy", "tool": "web_search", "query": "延续和优化 新能源汽车车辆购置税 2027年 发票", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839889.2902699, "branch": "policy", "tool": "fetch_page", "url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207352/content.html", "ok": true, "status": 200, "chars": 2094}
+{"ts": 1797839890.322647, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.ifanr.com/1702212", "ok": true, "status": 200, "chars": 4980}
+{"ts": 1797839896.209846, "branch": "sentiment", "tool": "find_in_page", "url": "https://club.autohome.com.cn/bbs/thread-c-8832-117052137-1.html", "keyword": "坐垫很短", "ok": true, "hits": 1}
+{"ts": 1797839896.219433, "branch": "sentiment", "tool": "find_in_page", "url": "https://www.ifanr.com/1702212", "keyword": "AEB", "ok": true, "hits": 1}
+{"ts": 1797839896.75668, "branch": "tech_roadmap", "tool": "web_search", "query": "\"ID. ERA 5S\" 上市 座舱 芯片 车机 OTA 8155", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839896.9033432, "branch": "tech_roadmap", "tool": "web_search", "query": "\"AURA L5\" 座舱 芯片 车机 系统 旗舰 骁龙 车机", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839897.348161, "branch": "tech_roadmap", "tool": "web_search", "query": "\"ID. ERA 5S\" \"平台\" MQB CMP CEA 量产 架构", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839897.4731588, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/pingan/chejiahao/detailinfo/27132568", "ok": true, "status": 200, "chars": 876}
+{"ts": 1797839897.802624, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://cj.sina.cn/articles/view/7880068271/1d5b04caf06802jpby", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797839897.857503, "branch": "sentiment", "tool": "web_search", "query": "\"第三代秦PLUS EV\" 订单 破万 比亚迪 预订量 12月", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839898.333538, "branch": "policy", "tool": "web_search", "query": "2026年 2027年 减免车辆购置税 新能源汽车产品技术要求 100公里", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839898.600994, "branch": "sentiment", "tool": "fetch_page", "url": "https://feng.ifeng.com/c/8ymCEBibzzZ", "ok": true, "status": 200, "chars": 1521}
+{"ts": 1797839898.618918, "branch": "policy", "tool": "fetch_page", "url": "http://beijing.chinatax.gov.cn/bjswj/sszc/zxwj/202510/9d35d80004fe4a948362ef92659ec867.shtml", "ok": false, "status": 412}
+{"ts": 1797839898.629528, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://aikahao.xcar.com.cn/item/3825811.html", "ok": true, "status": 200, "chars": 6771}
+{"ts": 1797839898.7226398, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://post.m.smzdm.com/p/ad7dld9k", "ok": true, "status": 200, "chars": 3616}
+{"ts": 1797839898.72299, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://zhuanlan.zhihu.com/p/2104571533540713598", "ok": false, "skipped": true, "error": "host blocked earlier (403)"}
+{"ts": 1797839898.7231119, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/25894456", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797839899.023735, "branch": "tech_roadmap", "tool": "web_search", "query": "\"2026款\" MONA M03 Ultra SE Max 版本 图灵 2026年4月", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839899.1368341, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://cj.sina.cn/articles/view/7879995970/1d5af324206802jnse?froms=ggmp", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797839899.145507, "branch": "policy", "tool": "fetch_page", "url": "https://www.news.cn/fortune/20251009/38de1246e33743d78f5c2e70725b737d/c.html", "ok": true, "status": 200, "chars": 982}
+{"ts": 1797839899.3421812, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://c.m.163.com/news/a/LCU0VGQ30556BSAL.html", "ok": true, "status": 200, "chars": 5058}
+{"ts": 1797839899.4634619, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.xiaopeng.com/news/company_news/5551.html", "ok": true, "status": 200, "chars": 3735}
+{"ts": 1797839899.6964622, "branch": "sentiment", "tool": "web_search", "query": "小鹏MONA M03 2026款 价格 Max Plus 2026年 上市", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839900.059598, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://ai.autohome.com.cn/content/f01618af0264dcb1", "ok": true, "status": 200, "chars": 4780}
+{"ts": 1797839900.0874171, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.xiaopeng.com/m03_2026.html", "ok": true, "status": 200, "chars": 2961}
+{"ts": 1797839900.400022, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.spdbi.com/getfile/index/action/images/name/%E6%99%BA%E9%A9%BE%E8%8A%AF%E7%89%87%E8%A1%8C%E4%B8%9A%EF%BC%9A%E6%8A%80%E6%9C%AF%E6%99%AE%E6%83%A0%E5%9B%A0%E9%A3%8E%E8%B5%B7%EF%BC%8C%E5%9B%BD%E4%BA%A7%E6%9B%BF%E4%BB%A3%E6%81%B0%E9%80%A2%E6%97%B6_%E6%B5%A6%E9%93%B6%E5%9B%BD%E9%99%85%E7%A0%94%E7%A9%B6.pdf", "ok": true, "status": 200, "chars": 6444446}
+{"ts": 1797839900.4998138, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.bitauto.com/article/1003108803482", "ok": true, "status": 200, "chars": 2483}
+{"ts": 1797839900.567101, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://auto.zol.com.cn/1242/12425051.html", "ok": false, "status": 502}
+{"ts": 1797839902.111116, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://aikahao.xcar.com.cn/item/2184561.html", "ok": true, "status": 200, "chars": 6699}
+{"ts": 1797839902.6720052, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://youjia.baidu.com/view/articleDetail/9287835535934881106?sa=%E6%9F%A5%E8%AF%A2%E9%85%92%E5%BA%97%E5%85%A5%E4%BD%8F%E8%AE%B0%E5%BD%95%E6%9F%A5%E5%8F%A6%E4%B8%80%E5%8D%8A%E7%A4%BE%E4%BA%A4%E8%BD%AF%E4%BB%B6%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95,%E7%A4%BE%E5%B7%A5%E5%BA%93%E8%BD%AF%E4%BB%B6%E3%8A%99%EF%B8%8F%2Bshegongv.com", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797839903.199583, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://k.sina.cn/article_7879923054_1d5ae156e06801jfhq.html?vt=4&from=auto", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797839904.1325939, "branch": "price_spec", "tool": "web_search", "query": "2026款 MONA M03 版本 价格 电池容量 长宽高 540 640", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839905.027176, "branch": "price_spec", "tool": "fetch_page", "url": "https://kuku.baidu.com/landing/tscp_doc/a046cd28633fc19b861e58f19e9d6a55", "ok": false, "status": 200, "chars": 101, "error": "too little text"}
+{"ts": 1797839905.900908, "branch": "price_spec", "tool": "fetch_page", "url": "https://post.m.smzdm.com/p/az8mrxor", "ok": true, "status": 200, "chars": 2425}
+{"ts": 1797839905.970353, "branch": "policy", "tool": "web_search", "query": "2026年汽车以旧换新补贴实施细则 12% 8% site:mofcom.gov.cn", "ok": true, "n_results": 1, "n_dropped": 4}
+{"ts": 1797839906.42469, "branch": "policy", "tool": "fetch_page", "url": "https://www.mofcom.gov.cn/zcjd/gnmy/art/2026/art_e901b6586de14a1c9ac8b2c50641424e.html", "ok": true, "status": 200, "chars": 1686}
+{"ts": 1797839907.408221, "branch": "price_spec", "tool": "fetch_page", "url": "https://ai.autohome.com.cn/content/f1d3b5c8f2e58add", "ok": true, "status": 200, "chars": 4296}
+{"ts": 1797839907.9015071, "branch": "price_spec", "tool": "fetch_page", "url": "https://kuku.baidu.com/landing/tscp_doc/0e8f4c4f0c313fa2a95132a0856b6e99", "ok": false, "status": 200, "chars": 101, "error": "too little text"}
+{"ts": 1797839908.916497, "branch": "price_spec", "tool": "fetch_page", "url": "https://ai.autohome.com.cn/content/e66e5c7e1d0b28a2", "ok": true, "status": 200, "chars": 4408}
+{"ts": 1797839913.429015, "branch": "policy", "tool": "web_search", "query": "2026年汽车以旧换新补贴实施细则 2013年 2025年1月8日 site:mofcom.gov.cn", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797839913.9083688, "branch": "policy", "tool": "fetch_page", "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html", "ok": true, "status": 200, "chars": 4134}
+{"ts": 1797839914.392807, "branch": "tech_roadmap", "tool": "web_search", "query": "2026款 MONA M03 Plus 摄像头 毫米波 雷达 城市NGP 泊车", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839914.7646961, "branch": "tech_roadmap", "tool": "web_search", "query": "\"ID.ERA 5S\" \"CEA\" 上汽大众 5S site:36kr.com", "ok": true, "n_results": 1, "n_dropped": 0}
+{"ts": 1797839914.806635, "branch": "tech_roadmap", "tool": "web_search", "query": "\"ID.ERA 5S\" 车机系统 云栖智舱 上汽大众 座舱芯片", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797839914.990675, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://cj.sina.cn/articles/view/7879923802/1d5ae185a06801ir3s", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797839914.991025, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://baike.baidu.com/item/%E5%B0%8F%E9%B9%8FM03/64535795", "ok": false, "skipped": true, "error": "host blocked earlier (403)"}
+{"ts": 1797839915.256633, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://m.36kr.com/p/4066640878228360", "ok": false, "status": 200, "chars": 60, "error": "too little text"}
+{"ts": 1797839915.504757, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/24504072", "ok": false, "status": 405}
+{"ts": 1797839915.5055559, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://m.svw-volkswagen.com/idera5s", "ok": false, "status": 200, "chars": 9, "error": "too little text"}
+{"ts": 1797839915.8712509, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://post.smzdm.com/p/a6z6ee7z", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797839916.1083038, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/nkeieyq6961641.html", "ok": true, "status": 200, "chars": 4270}
+{"ts": 1797839916.373538, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://share-m.kakamobi.com/m.toutiao.kakamobi.com/detail?origin=1&id=3213355", "ok": false, "status": 200, "chars": 96, "error": "too little text"}
+{"ts": 1797839917.0401962, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.ithome.com/0/992/487.htm", "ok": true, "status": 200, "chars": 1620}
+{"ts": 1797839917.6834922, "branch": "tech_roadmap", "tool": "web_search", "query": "2026款 MONA M03 座舱 芯片 天玑 系统 8155", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839918.502584, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://auto.cri.cn/2026-04-03/ceb4c9ca-8155-4cef-a604-a04aef48ed57.html", "ok": true, "status": 200, "chars": 3586}
+{"ts": 1797839918.9172852, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://kuku.baidu.com/landing/tscp_doc/cf1ed06724b2a09eb956fce9901b6bda", "ok": false, "status": 200, "chars": 101, "error": "too little text"}
+{"ts": 1797839920.088862, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://news.qq.com/rain/a/20260324A06QX600", "ok": true, "status": 200, "chars": 649}
+{"ts": 1797839920.276064, "branch": "policy", "tool": "web_search", "query": "2027年 汽车以旧换新 衔接 2026年12月 政策 商务部 site:mofcom.gov.cn", "ok": true, "n_results": 3, "n_dropped": 7}
+{"ts": 1797839920.2776089, "branch": "price_spec", "tool": "web_search", "query": "2026款 MONA M03 510 610 540 640 电池容量 62.2 功率 site:yiche.com", "ok": true, "n_results": 1, "n_dropped": 0}
+{"ts": 1797839920.491572, "branch": "price_spec", "tool": "web_search", "query": "ID.ERA 5S Pure Neo 续航 版本差异 磷酸铁锂 site:autohome.com.cn", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797839920.492336, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/26535120", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797839920.5699048, "branch": "price_spec", "tool": "web_search", "query": "小鹏MONA M03 2026款 上市 6款 价格 640 610 Ultra SE site:autohome.com.cn", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797839920.570352, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/25145211", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797839921.073117, "branch": "policy", "tool": "fetch_page", "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html", "ok": true, "status": 200, "chars": 4134}
+{"ts": 1797839921.9900758, "branch": "price_spec", "tool": "fetch_page", "url": "https://news.m.yiche.com/hao/wenzhang/114369789", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797839926.7189481, "branch": "policy", "tool": "web_search", "query": "北京 2026年12月 新能源汽车 置换 额外 补贴 叠加 site:beijing.gov.cn", "ok": true, "n_results": 1, "n_dropped": 5}
+{"ts": 1797839927.0196428, "branch": "policy", "tool": "fetch_page", "url": "https://sw.beijing.gov.cn/phone/zwxx/2024zcjdphone/202602/t20260205_4493866.html", "ok": true, "status": 200, "chars": 3900}
+{"ts": 1797839928.1824, "branch": "tech_roadmap", "tool": "find_in_page", "url": "https://www.xiaopeng.com/news/company_news/5551.html", "keyword": "AIOS", "ok": true, "hits": 2}
+{"ts": 1797839929.312195, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.ithome.com/1/043/575.htm", "ok": true, "status": 200, "chars": 2460}
+{"ts": 1797839930.1672199, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27128684", "ok": false, "status": 405}
+{"ts": 1797839930.2682, "branch": "tech_roadmap", "tool": "web_search", "query": "\"ID.ERA 5S\" \"架构\" 行云智舱 车机 上市 芯片 site:autohome.com.cn", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797839930.268617, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/26896855", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797839930.564998, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 平台 滴滴 扶摇 架构 平台开发 site:36kr.com", "ok": true, "n_results": 1, "n_dropped": 2}
+{"ts": 1797839930.826232, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://m.36kr.com/p/2944884029348744", "ok": false, "status": 200, "chars": 60, "error": "too little text"}
+{"ts": 1797839933.006568, "branch": "policy", "tool": "web_search", "query": "广州 2026年12月 汽车置换更新 补贴 叠加 site:gz.gov.cn", "ok": true, "n_results": 3, "n_dropped": 7}
+{"ts": 1797839935.665421, "branch": "policy", "tool": "fetch_page", "url": "https://sw.gz.gov.cn/xxgk/tzgg/tz/content/post_10839685.html", "ok": true, "status": 200, "chars": 3533}
+{"ts": 1797839935.740185, "branch": "tech_roadmap", "tool": "web_search", "query": "\"MONA M03\" \"Ultra SE\" 泊车 Plus 全系 标配 2026款", "ok": true, "n_results": 7, "n_dropped": 0}
+{"ts": 1797839935.870529, "branch": "price_spec", "tool": "web_search", "query": "2026款小鹏MONA M03 540 510 640 电池 51.8 62.2 电机功率", "ok": true, "n_results": 2, "n_dropped": 0}
+{"ts": 1797839936.267074, "branch": "price_spec", "tool": "web_search", "query": "ID.ERA 5S Pure Neo 选购 续航 版本差异 磷酸铁锂", "ok": true, "n_results": 3, "n_dropped": 7}
+{"ts": 1797839936.323522, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.xiaopeng.com/m03_2026.html", "ok": true, "status": 200, "chars": 2992}
+{"ts": 1797839936.344293, "branch": "price_spec", "tool": "web_search", "query": "2026款 小鹏MONA M03 上市 540 640 Ultra SE 价格表", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839936.540811, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/nkchuwu3414685.html", "ok": true, "status": 200, "chars": 4317}
+{"ts": 1797839936.682946, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.xiaopeng.com/m03_2026/configuration.html", "ok": true, "status": 200, "chars": 5912}
+{"ts": 1797839936.7975092, "branch": "price_spec", "tool": "fetch_page", "url": "http://www.news.cn/auto/20261110/cb077b03661149fcb7fc0564d8aa2e5f/c.html", "ok": true, "status": 200, "chars": 3181}
+{"ts": 1797839936.92412, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/nisktzp2130134.html", "ok": true, "status": 200, "chars": 3643}
+{"ts": 1797839937.153368, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/26804003", "ok": false, "status": 405}
+{"ts": 1797839937.226816, "branch": "price_spec", "tool": "fetch_page", "url": "https://chineseevtimes.com/zh/models/xpeng-mona-m03", "ok": true, "status": 200, "chars": 6765}
+{"ts": 1797839937.738973, "branch": "price_spec", "tool": "fetch_page", "url": "https://m.zol.com.cn/article_sitemap/20260625.html", "ok": true, "status": 200, "chars": 139232}
+{"ts": 1797839937.946435, "branch": "price_spec", "tool": "fetch_page", "url": "http://www.zol.com.cn/article_sitemap/20250303.html", "ok": true, "status": 200, "chars": 108331}
+{"ts": 1797839941.526732, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.xiaopeng.com/m03_2026/configuration.html", "ok": true, "status": 200, "chars": 5896}
+{"ts": 1797839942.569748, "branch": "policy", "tool": "web_search", "query": "\"MONA M03\" \"12月\" 2026年12月 小鹏 限时权益", "ok": true, "n_results": 7, "n_dropped": 0}
+{"ts": 1797839944.0201652, "branch": "policy", "tool": "fetch_page", "url": "https://auto.sina.cn/2026-12-11/detail-inkctvir4961321.d.html?vt=4", "ok": true, "status": 200, "chars": 2847}
+{"ts": 1797839944.509506, "branch": "tech_roadmap", "tool": "find_in_page", "url": "https://www.xiaopeng.com/m03_2026/configuration.html", "keyword": "8、", "ok": true, "hits": 1}
+{"ts": 1797839950.663948, "branch": "policy", "tool": "web_search", "query": "\"第三代秦PLUS EV\" 上市 12月16日 限时权益", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839955.760195, "branch": "policy", "tool": "fetch_page", "url": "https://ai.autohome.com.cn/content/c74b8ddd863eb539", "ok": true, "status": 200, "chars": 4952}
+{"ts": 1797839956.5401542, "branch": "tech_roadmap", "tool": "web_search", "query": "\"ERA 5S\" \"CEA\" 大众 插混 首款 5S CEA架构", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839956.8061771, "branch": "tech_roadmap", "tool": "web_search", "query": "\"第三代秦PLUS EV\" \"芯片\" 座舱 高通 车机", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839957.139204, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.vw.com.cn/Home/PressReleaseDetail?id=277", "ok": true, "status": 200, "chars": 2569}
+{"ts": 1797839957.148065, "branch": "tech_roadmap", "tool": "web_search", "query": "\"ERA 5S\" 智能座舱 车机 上市 云 5S 4nm", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839957.446857, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://ai.autohome.com.cn/content/3ab5f37da4e0098b", "ok": true, "status": 200, "chars": 3426}
+{"ts": 1797839957.4785001, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405344445674946725?domain=auto", "ok": true, "status": 200, "chars": 2683}
+{"ts": 1797839957.682027, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/26481365", "ok": true, "status": 200, "chars": 2177}
+{"ts": 1797839957.736973, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27139379", "ok": true, "status": 200, "chars": 2641}
+{"ts": 1797839958.007675, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://ai.autohome.com.cn/content/ffb9d54890a9a392", "ok": true, "status": 200, "chars": 4721}
+{"ts": 1797839958.008199, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://zhuanlan.zhihu.com/p/2105801390887015810", "ok": false, "skipped": true, "error": "host blocked earlier (403)"}
+{"ts": 1797839958.226219, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.sina.cn/news/detail/5334898732696841.html", "ok": true, "status": 200, "chars": 206}
+{"ts": 1797839962.9698, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.spdbi.com/getfile/index/action/images/name/%E6%99%BA%E9%A9%BE%E8%8A%AF%E7%89%87%E8%A1%8C%E4%B8%9A%EF%BC%9A%E6%8A%80%E6%9C%AF%E6%99%AE%E6%83%A0%E5%9B%A0%E9%A3%8E%E8%B5%B7%EF%BC%8C%E5%9B%BD%E4%BA%A7%E6%9B%BF%E4%BB%A3%E6%81%B0%E9%80%A2%E6%97%B6_%E6%B5%A6%E9%93%B6%E5%9B%BD%E9%99%85%E7%A0%94%E7%A9%B6.pdf", "ok": true, "status": 200, "chars": 6444446}
+{"ts": 1797839964.026196, "branch": "policy", "tool": "web_search", "query": "\"ID.ERA 5S\" 上市 限时权益价 置换", "ok": true, "n_results": 3, "n_dropped": 7}
+{"ts": 1797839964.663869, "branch": "policy", "tool": "fetch_page", "url": "https://www.svw-volkswagen.com/idera5x", "ok": false, "status": 200, "chars": 9, "error": "too little text"}
+{"ts": 1797839964.881505, "branch": "price_spec", "tool": "web_search", "query": "2026款 小鹏MONA M03 上市 540 640 Ultra SE 价格表", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839965.389484, "branch": "policy", "tool": "fetch_page", "url": "https://www.csvw.com/csvw-website/news/company-news.html?newsid=14160&brand=undefined&title=%E4%B8%8A%E6%B1%BD%E5%A4%A7%E4%BC%97%E5%AE%98%E7%BD%91%EF%BC%9AID.%20ERA%205S%E5%BC%80%E5%90%AF%E9%A2%84%E5%94%AE%20%E9%99%90%E6%97%B6%E6%9D%83%E7%9B%8A%E4%BB%B711.59%E4%B8%87%E8%B5%B7", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797839965.512508, "branch": "tech_roadmap", "tool": "web_search", "query": "\"ID. AURA L5\" site:vw.com.cn", "ok": true, "n_results": 3, "n_dropped": 0}
+{"ts": 1797839965.773053, "branch": "price_spec", "tool": "fetch_page", "url": "https://cj.sina.cn/articles/view/7879849041/1d5acf45106801fakk?froms=ggmp", "ok": false, "status": 200, "chars": 17, "error": "too little text"}
+{"ts": 1797839966.156977, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.vw.com.cn/Home/PressReleaseDetail?id=280", "ok": true, "status": 200, "chars": 3274}
+{"ts": 1797839966.1675498, "branch": "tech_roadmap", "tool": "web_search", "query": "\"ID. ERA 5S\" site:vw.com.cn", "ok": true, "n_results": 4, "n_dropped": 6}
+{"ts": 1797839966.321569, "branch": "price_spec", "tool": "fetch_page", "url": "https://kuku.baidu.com/landing/tscp_doc/49535f48d181fd33c0a873ced9100b53", "ok": false, "status": 200, "chars": 101, "error": "too little text"}
+{"ts": 1797839966.5786262, "branch": "policy", "tool": "fetch_page", "url": "http://www.bilibili.com/video/BV1LwuB6ZEkE", "ok": true, "status": 200, "chars": 1242}
+{"ts": 1797839966.5856252, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.vw.com.cn/BrandCarModel.html?source=idera5x", "ok": true, "status": 200, "chars": 424}
+{"ts": 1797839966.77415, "branch": "price_spec", "tool": "fetch_page", "url": "https://car.autohome.com.cn/config/series/6998.html", "ok": true, "status": 200, "chars": 790}
+{"ts": 1797839967.012511, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://newsroom.vw.com.cn/Home/PressReleaseDetail?id=277", "ok": true, "status": 200, "chars": 2569}
+{"ts": 1797839967.1993651, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.vw.com.cn", "ok": true, "status": 200, "chars": 1310}
+{"ts": 1797839967.202112, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/nirqrwy6349004.html", "ok": true, "status": 200, "chars": 3688}
+{"ts": 1797839968.269869, "branch": "price_spec", "tool": "fetch_page", "url": "https://auto.news18a.com/6819/2026", "ok": true, "status": 200, "chars": 4509}
+{"ts": 1797839976.955621, "branch": "price_spec", "tool": "fetch_page", "url": "http://www.news.cn/auto/20261110/cb077b03661149fcb7fc0564d8aa2e5f/c.html", "ok": true, "status": 200, "chars": 3181}
+{"ts": 1797839977.8007638, "branch": "price_spec", "tool": "fetch_page", "url": "https://auto.news18a.com/6819/2026", "ok": true, "status": 200, "chars": 4509}
+{"ts": 1797839978.2540128, "branch": "price_spec", "tool": "web_search", "query": "小鹏MONA M03 2026年12月 限时权益价 12月31日", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839978.2540119, "branch": "price_spec", "tool": "web_search", "query": "2026款 小鹏MONA M03 纯电 140kW 160kW Plus Max 磷酸铁锂", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839978.387684, "branch": "price_spec", "tool": "fetch_page", "url": "https://chineseevtimes.com/zh/models/xpeng-mona-m03", "ok": true, "status": 200, "chars": 6765}
+{"ts": 1797839978.917279, "branch": "price_spec", "tool": "fetch_page", "url": "https://kuku.baidu.com/landing/tscp_doc/50c52214466b56febc67a83c94a39ff3", "ok": false, "status": 200, "chars": 101, "error": "too little text"}
+{"ts": 1797839978.9176471, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/25669055", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797839978.9180942, "branch": "price_spec", "tool": "fetch_page", "url": "https://k.sina.cn/article_7879995971_1d5af324306801t1gq.html?oid=vn138%E3%80%908S.LC%E3%80%91.uwrz&vt=4&from=auto", "ok": true, "status": 200, "chars": 3144}
+{"ts": 1797839979.405403, "branch": "price_spec", "tool": "fetch_page", "url": "https://kuku.baidu.com/landing/tscp_doc/8aa077f60c56adf826cd34452774ab7d", "ok": false, "status": 200, "chars": 101, "error": "too little text"}
+{"ts": 1797839979.596587, "branch": "price_spec", "tool": "fetch_page", "url": "https://kuku.baidu.com/landing/tscp_doc/3ce34f1c663958850b505f1a6bcee038", "ok": false, "status": 200, "chars": 101, "error": "too little text"}
+{"ts": 1797839980.0502179, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.xiaopeng.com/appointment.html?carType=l03", "ok": true, "status": 200, "chars": 1017}
+{"ts": 1797839980.101551, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/25136396", "ok": false, "status": 405}
+{"ts": 1797839981.5680158, "branch": "policy", "tool": "web_search", "query": "2026 2027 纯电动乘用车 车辆购置税 GB 36980.1 site:gov.cn", "ok": true, "n_results": 3, "n_dropped": 7}
+{"ts": 1797839982.131247, "branch": "policy", "tool": "fetch_page", "url": "https://guangdong.chinatax.gov.cn/gdsw/zjfg/2025-10/10/content_287010380d67487486b3b760488d6926.shtml", "ok": true, "status": 200, "chars": 1951}
+{"ts": 1797839982.5048041, "branch": "tech_roadmap", "tool": "web_search", "query": "\"ID. ERA 5S\" \"OTA\" 智舱 5S 大众 斑马", "ok": true, "n_results": 7, "n_dropped": 0}
+{"ts": 1797839982.505402, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/25599799", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797839983.195652, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.svw-volkswagen.com/idera5s", "ok": false, "status": 200, "chars": 9, "error": "too little text"}
+{"ts": 1797839984.451162, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.yoojia.com/article/10385629357424065667.html", "ok": true, "status": 200, "chars": 4495}
+{"ts": 1797839985.064683, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://k.sina.cn/article_7880068201_1d5b04c6906802p7uz.html", "ok": true, "status": 200, "chars": 3194}
+{"ts": 1797839985.832054, "branch": "policy", "tool": "fetch_page", "url": "https://guangdong.chinatax.gov.cn/gdsw/zjfg/2025-10/10/content_287010380d67487486b3b760488d6926.shtml", "ok": true, "status": 200, "chars": 1951}
+{"ts": 1797839986.291886, "branch": "price_spec", "tool": "find_in_page", "url": "http://www.news.cn/auto/20261110/cb077b03661149fcb7fc0564d8aa2e5f/c.html", "keyword": "芯片", "ok": true, "hits": 0}
+{"ts": 1797839986.642505, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.xiaopeng.com/appointment.html?carType=m03", "ok": true, "status": 200, "chars": 835}
+{"ts": 1797839986.880437, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.xchuxing.com/article/181858", "ok": true, "status": 200, "chars": 30137}
+{"ts": 1797839989.044011, "branch": "price_spec", "tool": "web_search", "query": "上汽大众 ID.ERA 5S 12月限时权益 2026年12月31日", "ok": true, "n_results": 3, "n_dropped": 7}
+{"ts": 1797839989.153365, "branch": "price_spec", "tool": "web_search", "query": "第三代秦PLUS EV 47.52kWh 505km 上市 12月16日", "ok": true, "n_results": 3, "n_dropped": 7}
+{"ts": 1797839989.350513, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.csvw.com/csvw-website/news/company-news.html", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797839989.538475, "branch": "price_spec", "tool": "fetch_page", "url": "https://post.smzdm.com/p/aqrm22n2", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797839989.61835, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.xchuxing.com/article/181866", "ok": true, "status": 200, "chars": 27561}
+{"ts": 1797839990.0622542, "branch": "price_spec", "tool": "fetch_page", "url": "https://auto.ifeng.com/c/8ymDjDPUKBs", "ok": true, "status": 200, "chars": 2733}
+{"ts": 1797839990.1550689, "branch": "price_spec", "tool": "fetch_page", "url": "https://ai.autohome.com.cn/content/8006ff1a4750230c", "ok": true, "status": 200, "chars": 2908}
+{"ts": 1797839991.4315991, "branch": "policy", "tool": "web_search", "query": "车辆购置税法 税率 百分之十 不包括增值税 site:gov.cn", "ok": true, "n_results": 3, "n_dropped": 7}
+{"ts": 1797839991.775145, "branch": "policy", "tool": "fetch_page", "url": "https://fgk.chinatax.gov.cn/zcfgk/c100009/c5193038/content.html", "ok": true, "status": 200, "chars": 2535}
+{"ts": 1797839993.6545432, "branch": "price_spec", "tool": "fetch_page", "url": "https://auto.ifeng.com/c/8ymDjDPUKBs", "ok": true, "status": 200, "chars": 2733}
+{"ts": 1797839997.296625, "branch": "policy", "tool": "web_search", "query": "\"ID. ERA 5S\" 插混 预售 订金 12月31日", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839997.531329, "branch": "policy", "tool": "fetch_page", "url": "https://www.csvw.com/csvw-website/news/dz-brand-news.html?newsid=14160&brand=vw&title=%E4%B8%8A%E6%B1%BD%E5%A4%A7%E4%BC%97%E5%AE%98%E7%BD%91%EF%BC%9AID.%20ERA%205S%E5%BC%80%E5%90%AF%E9%A2%84%E5%94%AE%20%E9%99%90%E6%97%B6%E6%9D%83%E7%9B%8A%E4%BB%B711.59%E4%B8%87%E8%B5%B7", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797839997.531779, "branch": "policy", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/26178807", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797839997.861025, "branch": "policy", "tool": "fetch_page", "url": "http://www.caam.org.cn/doc_card/chn/8/cate_81/con_5237268.html", "ok": false, "status": 200, "chars": 26, "error": "too little text"}
+{"ts": 1797839999.029469, "branch": "price_spec", "tool": "find_in_page", "url": "http://www.news.cn/auto/20261110/cb077b03661149fcb7fc0564d8aa2e5f/c.html", "keyword": "Pro版增加", "ok": true, "hits": 0}
+{"ts": 1797839999.033461, "branch": "price_spec", "tool": "find_in_page", "url": "https://auto.ifeng.com/c/8ymDjDPUKBs", "keyword": "5S", "ok": true, "hits": 3}
+{"ts": 1797840000.45826, "branch": "price_spec", "tool": "web_search", "query": "2026款 小鹏MONA M03 全系 磷酸铁锂 160kW", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797840000.755699, "branch": "price_spec", "tool": "fetch_page", "url": "https://auto.sina.cn/2026-07-10/detail-inihiwvt8373453.d.html?vt=4", "ok": true, "status": 200, "chars": 1732}
+{"ts": 1797840000.977612, "branch": "price_spec", "tool": "web_search", "query": "ID.AURA L5 上市 一汽 155千瓦 车宽", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797840001.067851, "branch": "price_spec", "tool": "fetch_page", "url": "https://kuku.baidu.com/landing/tscp_doc/0e8f4c4f0c313fa2a95132a0856b6e99", "ok": false, "status": 200, "chars": 101, "error": "too little text"}
+{"ts": 1797840001.068513, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/25956596", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797840001.1411781, "branch": "price_spec", "tool": "fetch_page", "url": "https://m.sohu.com/a/1116591563_120008039?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334", "ok": true, "status": 200, "chars": 1367}
+{"ts": 1797840001.3429298, "branch": "price_spec", "tool": "fetch_page", "url": "https://kuku.baidu.com/landing/tscp_doc/add49ba0bf5e094dec221b9dc47b900f", "ok": false, "status": 200, "chars": 101, "error": "too little text"}
+{"ts": 1797840002.075835, "branch": "price_spec", "tool": "fetch_page", "url": "https://news.m.yiche.com/hao/wenzhang/113873095", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797840003.865509, "branch": "policy", "tool": "web_search", "query": "\"ID.ERA 5S\" 预售 权益 11.59 上汽大众 site:sina.com.cn", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797840004.1888509, "branch": "policy", "tool": "fetch_page", "url": "https://auto.sina.com.cn/newcar/2026-08-11/detail-inimxvui7471875.shtml", "ok": true, "status": 200, "chars": 2737}
+{"ts": 1797840010.148128, "branch": "price_spec", "tool": "find_in_page", "url": "https://chineseevtimes.com/zh/models/xpeng-mona-m03", "keyword": "版本 1", "ok": true, "hits": 1}
+{"ts": 1797840010.150076, "branch": "price_spec", "tool": "find_in_page", "url": "http://www.news.cn/auto/20261110/cb077b03661149fcb7fc0564d8aa2e5f/c.html", "keyword": "按摩", "ok": true, "hits": 2}
+{"ts": 1797840010.214568, "branch": "policy", "tool": "web_search", "query": "\"ID.ERA 5S\" 8月21日 上市 截至 权益", "ok": true, "n_results": 3, "n_dropped": 7}
+{"ts": 1797840010.4434838, "branch": "policy", "tool": "fetch_page", "url": "https://www.csvw.com/csvw-website/news/company-news.html?newsid=14160&brand=undefined&title=%E4%B8%8A%E6%B1%BD%E5%A4%A7%E4%BC%97%E5%AE%98%E7%BD%91%EF%BC%9AID.%20ERA%205S%E5%BC%80%E5%90%AF%E9%A2%84%E5%94%AE%20%E9%99%90%E6%97%B6%E6%9D%83%E7%9B%8A%E4%BB%B711.59%E4%B8%87%E8%B5%B7", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797840012.560008, "branch": "policy", "tool": "fetch_page", "url": "https://www.xchuxing.com/article/174939", "ok": true, "status": 200, "chars": 27594}
+{"ts": 1797840013.069463, "branch": "price_spec", "tool": "web_search", "query": "小鹏MONA M03 540 640 510 610 价格表 11.98 15.18 site:auto.sina.cn", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797840013.4591749, "branch": "price_spec", "tool": "fetch_page", "url": "http://db.auto.sina.cn/5947/price_15_4", "ok": true, "status": 200, "chars": 2689}
+{"ts": 1797840018.0938041, "branch": "price_spec", "tool": "find_in_page", "url": "https://chineseevtimes.com/zh/models/xpeng-mona-m03", "keyword": "版本 6", "ok": true, "hits": 1}
+{"ts": 1797840018.126045, "branch": "policy", "tool": "web_search", "query": "小鹏 MONA M03 减免车辆购置税 车型目录 2026 site:miit.gov.cn", "ok": true, "n_results": 0, "n_dropped": 0}
+{"ts": 1797840018.527832, "branch": "price_spec", "tool": "fetch_page", "url": "http://db.auto.sina.cn/5947/price_15_4", "ok": true, "status": 200, "chars": 2689}
+{"ts": 1797840021.256156, "branch": "policy", "tool": "find_in_page", "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html", "keyword": "第四条", "ok": true, "hits": 1}
+{"ts": 1797840021.410054, "branch": "price_spec", "tool": "web_search", "query": "ID.ERA 5S Pro领航版 芯片 纯视觉", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797840022.211443, "branch": "price_spec", "tool": "fetch_page", "url": "https://m.svw-volkswagen.com/idera5s", "ok": false, "status": 200, "chars": 9, "error": "too little text"}
+{"ts": 1797840024.5375009, "branch": "policy", "tool": "find_in_page", "url": "https://fgk.chinatax.gov.cn/zcfgk/c100009/c5193038/content.html", "keyword": "第四条", "ok": true, "hits": 1}
+{"ts": 1797840026.595628, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.sina.cn/gc/article/nkchuwu3414685.html", "ok": true, "status": 200, "chars": 4068}
+{"ts": 1797840026.6565702, "branch": "price_spec", "tool": "fetch_page", "url": "https://db.m.auto.sohu.com/model_6032/a/1115646977_121674275", "ok": true, "status": 200, "chars": 1059}
+{"ts": 1797840028.3606138, "branch": "price_spec", "tool": "fetch_page", "url": "https://evsofchina.com/zh/news/faw-vw-id-aura-l5-launch-prices-2026", "ok": true, "status": 200, "chars": 3564}
+{"ts": 1797840033.47858, "branch": "price_spec", "tool": "find_in_page", "url": "https://www.ithome.com/1/043/575.htm", "keyword": "国轩", "ok": true, "hits": 1}
+{"ts": 1797840033.481753, "branch": "price_spec", "tool": "find_in_page", "url": "https://evsofchina.com/zh/news/faw-vw-id-aura-l5-launch-prices-2026", "keyword": "155千瓦", "ok": true, "hits": 5}
+{"ts": 1797840033.486086, "branch": "price_spec", "tool": "find_in_page", "url": "https://www.sina.cn/gc/article/nkchuwu3414685.html", "keyword": "Pro领航版\n", "ok": true, "hits": 1}
+{"ts": 1797840033.69889, "branch": "price_spec", "tool": "fetch_page", "url": "https://hpn6.com/2026/12/17/byd-qin-plus-ev-third-gen-rwd-launch-20261217", "ok": true, "status": 200, "chars": 2068}
+{"ts": 1797840041.6075, "branch": "price_spec", "tool": "web_search", "query": "小鹏MONA M03 2026款 540 640 510 610 11.98 12.98 指导价 site:auto.sina.cn", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797840042.787054, "branch": "price_spec", "tool": "fetch_page", "url": "http://db.auto.sina.cn/5947/price_15_4", "ok": true, "status": 200, "chars": 2689}
+{"ts": 1797840049.2648041, "branch": "price_spec", "tool": "find_in_page", "url": "https://chineseevtimes.com/zh/models/xpeng-mona-m03", "keyword": "版本 2", "ok": true, "hits": 1}
+{"ts": 1797840124.684625, "branch": "tech_roadmap", "tool": "find_in_page", "url": "https://news.qq.com/rain/a/20261217A0FAKL00", "keyword": "APA", "ok": true, "hits": 2}
+{"ts": 1797840124.687833, "branch": "tech_roadmap", "tool": "find_in_page", "url": "https://www.iautocloud.com.cn/news/detail.html?id=21662", "keyword": "CEA", "ok": true, "hits": 1}
+{"ts": 1797840124.689829, "branch": "tech_roadmap", "tool": "find_in_page", "url": "https://www.163.com/dy/article/LE9NOBSS0511D91O.html", "keyword": "400V", "ok": true, "hits": 1}
+{"ts": 1797840146.732484, "branch": "policy", "tool": "fetch_page", "url": "https://guangdong.chinatax.gov.cn/gdsw/zjfg/2025-10/10/content_287010380d67487486b3b760488d6926.shtml", "ok": true, "status": 200, "chars": 1951}

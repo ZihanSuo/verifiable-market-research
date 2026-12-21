@@ -1,0 +1,71 @@
+{
+  "dimensions": [
+    {
+      "key": "price_spec",
+      "questions": [
+        "What are the confirmed launch date, trim count, official MSRP and time-limited launch price for each trim of 一汽-大众ID. AURA L5, according to its public launch announcement?",
+        "What are the confirmed launch date, trim count, official MSRP and promotional price for each trim of 比亚迪第三代秦PLUS EV, according to its public launch announcement?",
+        "Which trims of 小鹏MONA M03 were available in December 2026, and what were their official MSRPs and advertised promotional prices?",
+        "What are the trim-level MSRPs, promotional prices and electric-only CLTC ranges of 上汽大众ID.ERA 5S, and which trims overlap with the price range of 一汽-大众ID. AURA L5?",
+        "For each model individually, what do its published specification tables list for body dimensions, wheelbase, battery capacity, battery chemistry, CLTC electric range and electric motor peak power?",
+        "For each model individually, which features distinguish adjacent price tiers, particularly LiDAR, assisted-driving hardware, battery capacity, cockpit equipment and comfort features, and which are optional rather than standard?"
+      ],
+      "entities": [
+        "一汽-大众ID. AURA L5",
+        "比亚迪第三代秦PLUS EV",
+        "小鹏MONA M03",
+        "上汽大众ID.ERA 5S"
+      ]
+    },
+    {
+      "key": "tech_roadmap",
+      "questions": [
+        "What assisted-driving supplier, computing chip, stated TOPS and sensor configuration are publicly disclosed for each trim of 一汽-大众ID. AURA L5?",
+        "What assisted-driving system, computing chip, stated TOPS and sensor configuration are publicly disclosed for each trim of 比亚迪第三代秦PLUS EV?",
+        "What assisted-driving hardware, computing performance, sensor configuration and in-house or supplier-developed software are specified for the December 2026 trims of 小鹏MONA M03?",
+        "For each model individually, which highway, urban and parking assistance functions does the manufacturer claim are available at delivery, and which require a future OTA update, subscription or optional package?",
+        "For each model individually, which vehicle platform and electrical/electronic architecture are explicitly confirmed by public technical disclosures, and what evidence establishes whether 一汽-大众ID. AURA L5 and 上汽大众ID.ERA 5S share Volkswagen Group technology?",
+        "For each model individually, what cockpit processor, operating system and OTA update scope are documented in public specifications or manufacturer technical announcements?"
+      ],
+      "entities": [
+        "一汽-大众ID. AURA L5",
+        "比亚迪第三代秦PLUS EV",
+        "小鹏MONA M03",
+        "上汽大众ID.ERA 5S"
+      ]
+    },
+    {
+      "key": "policy",
+      "questions": [
+        "What NEV purchase-tax reduction rates, per-vehicle caps and effective dates do official national regulations specify for December 2026 and January 2027, and which date determines eligibility?",
+        "What technical eligibility requirements and official catalogue listings determine whether each model qualifies for NEV purchase-tax relief in 2026 and 2027, including any differences between BEVs and PHEVs?",
+        "What subsidy amounts, eligibility conditions and application deadlines apply under the national vehicle scrappage-and-renewal program in late 2026, and has a 2027 continuation been officially announced?",
+        "What subsidy amounts, eligibility conditions and application deadlines apply under the national vehicle replacement program in late 2026, and what changes for 2027 have been officially confirmed?",
+        "For each selected major city individually, what local NEV replacement subsidies or purchase incentives are available in December 2026, and can they be combined with national subsidies or manufacturer discounts?",
+        "For each model individually, when do manufacturer-funded launch discounts, trade-in bonuses and purchase-tax support expire, and what order, payment, invoicing or delivery conditions govern eligibility?"
+      ],
+      "entities": [
+        "一汽-大众ID. AURA L5",
+        "比亚迪第三代秦PLUS EV",
+        "小鹏MONA M03",
+        "上汽大众ID.ERA 5S"
+      ]
+    },
+    {
+      "key": "sentiment",
+      "questions": [
+        "Which strengths and complaints recur in public user discussions of 一汽-大众ID. AURA L5 during the first seven days after reservations open or launch, and which comments come from verified owners versus prospective buyers?",
+        "Which strengths and complaints recur in public user discussions of 比亚迪第三代秦PLUS EV during the first seven days after reservations open or launch, particularly regarding pricing, range and assisted driving?",
+        "What recurring owner feedback about real-world range, assisted driving, cockpit usability and build quality appears in recent 小鹏MONA M03 owner reviews available around December 2026?",
+        "How do launch-period automotive media reviews and user comments assess the price competitiveness of 一汽-大众ID. AURA L5 relative to 比亚迪第三代秦PLUS EV and 小鹏MONA M03 at comparable trim and transaction-price levels?",
+        "For each model individually, are there recurring public concerns about brand credibility, battery suppliers, assisted-driving performance or manufacturing quality, and which concerns are supported by documented owner experiences rather than speculation?",
+        "What reservation, order or delivery figures have manufacturers publicly claimed for 一汽-大众ID. AURA L5 and 比亚迪第三代秦PLUS EV during comparable launch windows, and do independent public sources corroborate the figures or clarify their definitions?"
+      ],
+      "entities": [
+        "一汽-大众ID. AURA L5",
+        "比亚迪第三代秦PLUS EV",
+        "小鹏MONA M03"
+      ]
+    }
+  ]
+}

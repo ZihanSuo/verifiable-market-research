@@ -1,0 +1,222 @@
+{
+  "dimension": "tech_roadmap",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "整车平台",
+      "value": "基于CMP核心模块化整车平台。",
+      "source_url": "https://ai.autohome.com.cn/content/84d9085657f2c074",
+      "quote": "ID. AURA L5基于一汽-大众新一代核心模块化整车平台CMP打造，高集成、轻量化、高安全，原生适配CEA电子电气架构与智能驾驶辅助功能，支持车身、座舱、底盘、动力全维度软件定义能力落地。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "顶配智驾芯片",
+      "value": "580 MAX激光雷达版搭载地平线征程6H，算力420TOPS。",
+      "source_url": "https://news.qq.com/rain/a/20261218A0EAF600",
+      "quote": "智驾方面，580 MAX激光雷达版搭载地平线征程6H芯片，算力为420TOPS，并配备192线高性能激光雷达，点云频率达到288万点/秒。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "顶配激光雷达",
+      "value": "580 MAX激光雷达版配备192线激光雷达。",
+      "source_url": "https://news.qq.com/rain/a/20261218A0EAF600",
+      "quote": "智驾方面，580 MAX激光雷达版搭载地平线征程6H芯片，算力为420TOPS，并配备192线高性能激光雷达，点云频率达到288万点/秒。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "顶配智驾软件方案",
+      "value": "采用酷睿程HS8一段式端到端智能驾驶辅助方案。",
+      "source_url": "https://news.qq.com/rain/a/20261218A0EAF600",
+      "quote": "新车采用酷睿程HS8一段式端到端全场景智能驾驶辅助方案，覆盖城市NOA、高速NOA和智能泊车，实现车位到车位的全链路贯通。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "顶配辅助驾驶功能",
+      "value": "580 Max激光雷达版支持城市及高速NOA领航辅助。",
+      "source_url": "https://auto.sina.cn/2026-12-18/detail-inkenrsy6227287.d.html?vt=4",
+      "quote": "顶配580 Max激光雷达版则搭载192线激光雷达、地平线J6H智驾芯片（算力420TOPS），支持城市与高速NOA领航辅助、跨楼层记忆泊车、循迹倒车等高阶智驾功能。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "座舱芯片",
+      "value": "座舱采用4nm车规级芯片，算力为17万DMIPS。",
+      "source_url": "https://news.qq.com/rain/a/20261218A0EAF600",
+      "quote": "座舱采用4nm车规级芯片，算力达到17万DMIPS，较主流高通8155芯片高出60%，支持端侧大模型、AI自主学习、四音区语音交互、导航Agent、播客Agent和3D车控桌面等功能。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "语音交互",
+      "value": "座舱支持四音区语音交互。",
+      "source_url": "https://news.qq.com/rain/a/20261218A0EAF600",
+      "quote": "座舱采用4nm车规级芯片，算力达到17万DMIPS，较主流高通8155芯片高出60%，支持端侧大模型、AI自主学习、四音区语音交互、导航Agent、播客Agent和3D车控桌面等功能。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "整车平台",
+      "value": "基于e平台3.0 Evo打造。",
+      "source_url": "https://chejiahao.m.autohome.com.cn/pingan/chejiahao/detailinfo/27117688",
+      "quote": "秦PLUS EV本次迭代可谓“脱胎换骨”，新车基于e平台3.0 Evo全新打造，9万级即享后驱架构、后五连杆独立悬架、505公里纯电续航、比肩中级车的大尺寸、全新科技美学设计、高速爆胎辅助稳定控制系统。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "高配智驾系统",
+      "value": "高配车型搭载天神之眼C辅助驾驶系统。",
+      "source_url": "https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkekhnn0980421.shtml",
+      "quote": "高配车型搭载天神之眼C辅助驾驶系统，支持高快领航辅助，可完成自主变道超车、自动上下匝道、大车智慧礼让、大曲率弯道通行、施工锥桶避让等操作，并具备包含遥控泊车、下车泊入在内的全场景智能泊车功能。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "高配辅助驾驶功能",
+      "value": "高配车型支持高快领航辅助。",
+      "source_url": "https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkekhnn0980421.shtml",
+      "quote": "高配车型搭载天神之眼C辅助驾驶系统，支持高快领航辅助，可完成自主变道超车、自动上下匝道、大车智慧礼让、大曲率弯道通行、施工锥桶避让等操作，并具备包含遥控泊车、下车泊入在内的全场景智能泊车功能。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "高配泊车功能",
+      "value": "高配车型具备包括遥控泊车和下车泊入的智能泊车功能。",
+      "source_url": "https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkekhnn0980421.shtml",
+      "quote": "高配车型搭载天神之眼C辅助驾驶系统，支持高快领航辅助，可完成自主变道超车、自动上下匝道、大车智慧礼让、大曲率弯道通行、施工锥桶避让等操作，并具备包含遥控泊车、下车泊入在内的全场景智能泊车功能。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "座舱系统",
+      "value": "全系搭载DiLink 100智能座舱高阶版。",
+      "source_url": "https://chejiahao.m.autohome.com.cn/pingan/chejiahao/detailinfo/27117688",
+      "quote": "此外，第三代秦PLUS EV全系搭载智能座舱高阶版DiLink 100，运行流畅，支持手车互联、无麦K歌、游戏中心等丰富互娱功能。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "OTA能力",
+      "value": "系统支持整车OTA升级。",
+      "source_url": "https://chejiahao.m.autohome.com.cn/pingan/chejiahao/detailinfo/27117688",
+      "quote": "新车还配备带风冷的50W无线充电，充分考虑智能时代用户的需求。系统支持整车OTA升级，功能越用越新，更多玩法静待解锁。",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2025款座舱系统",
+      "value": "搭载AI天玑系统及高通骁龙8155P车机芯片。",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/20686872",
+      "quote": "车机系统方面，搭载了AI天玑系统+高通骁龙8155P车机芯片，支持AI小P、小P看世界、AI保镖、前后排四音区交互、智慧多场景座舱、3D UI人车交互、分屏多任务、手车互联（HUAWEI HiCar/ICCOA/Carlink）、APP远程操控/监测、整车OTA升级、在线影音、车载应用中心等丰富功能。",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "已推送座舱OTA",
+      "value": "第九次大规模OTA已全量推送，新增华为HiCar和ICCOA Carlink车联支持。",
+      "source_url": "https://www.ithome.com/0/866/594.htm",
+      "quote": "IT之家 7 月 8 日消息，小鹏汽车宣布旗下 MONA M03 车型旗下第九次大规模 OTA 更新已全量推送，新增支持 AI 智能座舱升级，支持 HUAWEI HiCar 和 ICCOA Carlink 车联等，同时优化大屏状态栏 UI 和系统稳定性。",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "已推送智驾OTA",
+      "value": "第十次OTA全量推送将Max车型人机共驾速度上限提升至130km/h。",
+      "source_url": "https://m.autohome.com.cn/news/202509/1309416.html",
+      "quote": "此次更新后，“人机共驾”速度上限提升，该升级仅适用Max车型。这项功能可以在辅助驾驶-行车场景-共驾模式中开启，速度上限更新到130km/h。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "厂商宣称智驾芯片",
+      "value": "地平线称该车使用单颗征程6M芯片。",
+      "source_url": "https://www.horizon.auto/news/press/470",
+      "quote": "行云智行系统的智驾软硬件基座来自地平线，搭载单颗征程®6M芯片，由地平线HSD算法模型深度赋能，由酷睿程为上汽大众量身定制开发，打造出Hyper Sense 8 (HS8) 一段式端到端车载解决方案，覆盖感知、决策与轨迹规划全链路，",
+      "source_type": "official"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "智驾算力",
+      "value": "媒体报道征程6M方案算力为128TOPS。",
+      "source_url": "https://news.qq.com/rain/a/20260919A071I100",
+      "quote": "采用单颗地平线征程6M芯片，算力128TOPS，感知以多颗高清摄像头为主，配合毫米波雷达与超声波雷达，未配激光雷达；",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "高阶智驾感知配置",
+      "value": "媒体报道该方案配有11颗摄像头、1颗毫米波雷达和12颗超声波雷达。",
+      "source_url": "https://www.sina.cn/gc/article/nizzmzi9063003.html",
+      "quote": "先看硬指标。大众ID.ERA 5S的智驾方案由大众与地平线联合开发，芯片是地平线J6M，算力128TOPS，感知配置为11颗摄像头、1颗毫米波雷达、12颗超声波雷达。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "激光雷达配置",
+      "value": "报道中的高阶智驾方案未配激光雷达。",
+      "source_url": "https://news.qq.com/rain/a/20260919A071I100",
+      "quote": "采用单颗地平线征程6M芯片，算力128TOPS，感知以多颗高清摄像头为主，配合毫米波雷达与超声波雷达，未配激光雷达；",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "厂商宣称智驾软件供应",
+      "value": "地平线称HSD算法赋能，由酷睿程定制开发HS8方案。",
+      "source_url": "https://www.horizon.auto/news/press/470",
+      "quote": "行云智行系统的智驾软硬件基座来自地平线，搭载单颗征程®6M芯片，由地平线HSD算法模型深度赋能，由酷睿程为上汽大众量身定制开发，打造出Hyper Sense 8 (HS8) 一段式端到端车载解决方案，覆盖感知、决策与轨迹规划全链路，",
+      "source_type": "official"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "车型版本及辅助驾驶功能",
+      "value": "媒体报道Pro领航版和Max版具备城市NOA、高速NOA和智能泊车。",
+      "source_url": "https://news.qq.com/rain/a/20260919A071I100",
+      "quote": "其中拥有完整带城市NOA、高速NOA和智能泊车的，是Pro领航版与Max版，其中Pro领航版限时11.49万元，相当于把合资高阶智驾拉到12万以内。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "座舱芯片",
+      "value": "媒体报道座舱使用4纳米MTK8676芯片。",
+      "source_url": "https://auto.sina.cn/newcar/2026-11-12/detail-iniyntuy8484475.d.html?pos=25",
+      "quote": "与ID。 ERA 5S一样，重点的人机交互部分，它配备了一块15.6英寸的中控屏幕，4纳米制程的MTK8676芯片加持，智能车机系统UI也是底部托盘和背景可切换壁纸的基础样式。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "电子电气架构",
+      "value": "采用CEA电子电气架构，使用中央计算加区域控制方案。",
+      "source_url": "https://news.qq.com/rain/a/20261218A0EAF600",
+      "quote": "新车搭载CEA1.4版本电子电气架构，采用“中央计算+区域控制”方案，全车控制单元精简30%，并通过千兆以太网和5G连接实现跨域协同。",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2025款Max智驾芯片",
+      "value": "Max搭载双英伟达DRIVE Orin X芯片，算力508TOPS。",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/20686872",
+      "quote": "Max版本车型搭载XNGP辅助驾驶系统（图灵AI智驾），搭配双英伟达DRIVE Orin X芯片（算力508TOPS），可实现全场景智能辅助驾驶（高速/城区路段NOA）、AI代驾、智能辅助泊车等L2 +级端到端辅助驾驶功能。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2025款Plus辅助驾驶",
+      "value": "Plus搭载XPILOT，支持自动泊车等基础辅助驾驶功能。",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/20686872",
+      "quote": "在辅助驾驶系统方面，Plus版本车型搭载XPILOT辅助驾驶系统，支持全速域自适应巡航、自动泊车、窄路辅助、前后碰撞预警、车道居中辅助等L2级辅助驾驶功能；",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2025款Max辅助驾驶",
+      "value": "Max支持高速及城区NOA和智能辅助泊车。",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/20686872",
+      "quote": "Max版本车型搭载XNGP辅助驾驶系统（图灵AI智驾），搭配双英伟达DRIVE Orin X芯片（算力508TOPS），可实现全场景智能辅助驾驶（高速/城区路段NOA）、AI代驾、智能辅助泊车等L2 +级端到端辅助驾驶功能。",
+      "source_type": "user_generated"
+    }
+  ],
+  "gaps": []
+}

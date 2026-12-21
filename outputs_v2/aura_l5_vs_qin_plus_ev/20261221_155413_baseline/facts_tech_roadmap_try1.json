@@ -1,0 +1,48 @@
+{
+  "dimension": "tech_roadmap",
+  "facts": [
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "平台配置",
+      "value": "CMP纯电平台，CEA 1.4电子电气架构",
+      "source_url": "https://ai.autohome.com.cn/content/2b50ef22f6bb4f53",
+      "quote": "“平台方面，该车基于CMP纯电平台和CEA 1.4电子电气架构，智驾方案为酷睿程端到端系统。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "座舱芯片",
+      "value": "MT8676高性能座舱芯片",
+      "source_url": "https://www.xiaopeng.com/m03_2026.html",
+      "quote": "“MT8676高性能座舱芯片”",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "辅助驾驶方案",
+      "value": "192线激光雷达与地平线征程6H芯片（420TOPS算力），支持城市与高速NOA",
+      "source_url": "https://auto.sina.cn/2026-12-19/detail-inkeqqka5892406.d.html?vt=4",
+      "quote": "“一汽-大众ID. AURA L5的智能驾驶辅助功能在12.99万元的Max激光雷达版上表现较为完整：192线激光雷达与地平线征程6H芯片（420TOPS算力）组合，支持城市与高速NOA、车位到车位领航。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "平台配置",
+      "value": "CMP纯电平台，CEA 1.4电子电气架构",
+      "source_url": "上一版本中已成功记录",
+      "quote": "",
+      "source_type": "other"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "座舱芯片",
+      "value": "MT8676高性能座舱芯片",
+      "source_url": "上一版本中已成功记录",
+      "quote": "",
+      "source_type": "other"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5：未找到NOA场景的详细描述。"
+  ]
+}

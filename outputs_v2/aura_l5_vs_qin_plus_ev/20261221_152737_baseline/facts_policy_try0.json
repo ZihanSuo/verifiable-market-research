@@ -1,0 +1,44 @@
+{
+  "dimension": "policy",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "购置税政策",
+      "value": "2026年1月1日至2027年12月31日，减税额不超过1.5万元",
+      "source_url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207352/content.html",
+      "quote": "“对购置日期在2026年1月1日至2027年12月31日期间的新能源汽车减半征收车辆购置税，其中，每辆新能源乘用车减税额不超过1.5万元。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "购置税政策",
+      "value": "2026年1月1日至2027年12月31日，减税额不超过1.5万元",
+      "source_url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207352/content.html",
+      "quote": "“对购置日期在2026年1月1日至2027年12月31日期间的新能源汽车减半征收车辆购置税，其中，每辆新能源乘用车减税额不超过1.5万元。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "以旧换新政策",
+      "value": "最高1.5万元",
+      "source_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html",
+      "quote": "“对换购符合上述条件新能源乘用车的，按新车销售价格的8%给予补贴，补贴金额最高1.5万元。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "以旧换新政策",
+      "value": "最高1.5万元",
+      "source_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html",
+      "quote": "“对换购符合上述条件新能源乘用车的，按新车销售价格的8%给予补贴，补贴金额最高1.5万元。”",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "未找到小鹏MONA M03的购置税政策影响",
+    "未找到小鹏MONA M03的以旧换新政策影响",
+    "未找到一汽-大众ID. AURA L5的厂商限时补贴到期信息",
+    "未找到比亚迪第三代秦PLUS EV的厂商限时补贴到期信息",
+    "未找到小鹏MONA M03的厂商限时补贴到期信息"
+  ]
+}

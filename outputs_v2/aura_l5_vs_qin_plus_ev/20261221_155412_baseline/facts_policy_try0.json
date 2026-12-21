@@ -1,0 +1,57 @@
+{
+  "dimension": "policy",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "购置税政策",
+      "value": "2026年减半征收，单车减税额不超过1.5万元",
+      "source_url": "https://www.mof.gov.cn/jrttts/202306/t20230629_3893518.htm",
+      "quote": "“对购置日期在2026年1月1日至2027年12月31日期间的新能源汽车减半征收车辆购置税，其中，每辆新能源乘用车减税额不超过1.5万元。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "购置税政策",
+      "value": "2026年减半征收，单车减税额不超过1.5万元",
+      "source_url": "https://www.mof.gov.cn/jrttts/202306/t20230629_3893518.htm",
+      "quote": "“对购置日期在2026年1月1日至2027年12月31日期间的新能源汽车减半征收车辆购置税，其中，每辆新能源乘用车减税额不超过1.5万元。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "购置税政策",
+      "value": "2026年减半征收，单车减税额不超过1.5万元",
+      "source_url": "https://www.mof.gov.cn/jrttts/202306/t20230629_3893518.htm",
+      "quote": "“对购置日期在2026年1月1日至2027年12月31日期间的新能源汽车减半征收车辆购置税，其中，每辆新能源乘用车减税额不超过1.5万元。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "置换补贴政策",
+      "value": "最高可达16000元",
+      "source_url": "https://ai.autohome.com.cn/qa/4dcd05daf72f651f8b3c92cf",
+      "quote": "“综合来看，一汽-大众置换补贴的真实区间大致在10,000元至16,000元之间。”",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "置换补贴政策",
+      "value": "置换补贴3000元，需在2026年12月31日前开票",
+      "source_url": "https://ai.autohome.com.cn/content/f6960f31c381916d",
+      "quote": "“补贴的前提是在2026年12月31日24时前完成购车开票。”",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "置换补贴政策",
+      "value": "最高可到5000元",
+      "source_url": "https://www.moomoo.com/news/post/59218712",
+      "quote": "“本品牌置换用户可享至高5000元的置换权益。”",
+      "source_type": "user_generated"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5和比亚迪第三代秦PLUS EV的限时补贴政策未能找到具体信息。",
+    "小鹏MONA M03的具体限时补贴到期时间未能找到。"
+  ]
+}

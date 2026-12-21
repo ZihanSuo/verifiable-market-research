@@ -1,0 +1,497 @@
+{
+  "dimension": "sentiment",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "上市时间与市场定位",
+      "value": "12月17日上市，媒体认为其将中型纯电轿车拉入10万元级价格带。",
+      "source_url": "https://finance.ifeng.com/c/8z28j7zgtNR",
+      "quote": "12月17日，一汽-大众ID. AURA L5在深圳上市。新车定位智能掀背家轿，三款配置限时权益价10.99万—12.99万元，将中型纯电轿车拉入10万元级价格带。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "入门版上市定价与权益",
+      "value": "580 Plus指导价11.49万元，扣减5000元焕新礼后权益价10.99万元。",
+      "source_url": "https://chejiahao.m.autohome.com.cn/pingan/chejiahao/detailinfo/27135818",
+      "quote": "从发布信息来看，ID.AURA L5的580 Plus指导价11.49万，减5000元焕新礼，权益价10.99万；580 Pro指导价12.49万，减5000元，11.99万；580 Max指导价13.99万，焕新礼加智享礼共1万，12.99万。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "中配版上市定价与权益",
+      "value": "580 Pro指导价12.49万元，减5000元后权益价11.99万元。",
+      "source_url": "https://chejiahao.m.autohome.com.cn/pingan/chejiahao/detailinfo/27135818",
+      "quote": "从发布信息来看，ID.AURA L5的580 Plus指导价11.49万，减5000元焕新礼，权益价10.99万；580 Pro指导价12.49万，减5000元，11.99万；580 Max指导价13.99万，焕新礼加智享礼共1万，12.99万。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "顶配版上市定价与权益",
+      "value": "580 Max指导价13.99万元，焕新礼加智享礼共1万元，权益价12.99万元。",
+      "source_url": "https://chejiahao.m.autohome.com.cn/pingan/chejiahao/detailinfo/27135818",
+      "quote": "从发布信息来看，ID.AURA L5的580 Plus指导价11.49万，减5000元焕新礼，权益价10.99万；580 Pro指导价12.49万，减5000元，11.99万；580 Max指导价13.99万，焕新礼加智享礼共1万，12.99万。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "媒体正面评价：入门版性价比",
+      "value": "媒体肯定10.99万元入门版提供580km续航和电动大掀背的性价比。",
+      "source_url": "https://ai.autohome.com.cn/content/8a32d7ac1440f104",
+      "quote": "具体细化到版本配置，入门版10.99万元就具备580km续航、电动大掀背、CMP超级家用平台与CEA 1.4电子电气架构的“双C合璧”底座，性价比毋庸置疑。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "媒体正面评价：顶配购买价值",
+      "value": "媒体认为顶配12.99万元比入门版多花2万元即可获得核心辅助驾驶硬件与功能。",
+      "source_url": "https://ai.autohome.com.cn/content/8a32d7ac1440f104",
+      "quote": "但顶配12.99万元只多出2万元，却换来了192线激光雷达、420TOPS算力芯片、端到端全场景辅助驾驶、3000米跨楼层记忆泊车等核心智能配置——这些恰恰是L5“行云智行”卖点的精髓所在。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "媒体评价：同价位竞争格局",
+      "value": "媒体将小鹏MONA M03和比亚迪秦PLUS EV列为10万—13万元纯电轿车市场的直接竞争对手。",
+      "source_url": "https://finance.ifeng.com/c/8z28j7zgtNR",
+      "quote": "另一方面，10万—13万元纯电轿车区间已挤满对手，如小鹏MONA M03、零跑B01以及比亚迪秦PLUS EV等，同集团捷达M6起售价更压至7.98万元。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "媒体质疑：限时价格持续性",
+      "value": "媒体质疑10万元级定位依赖限时优惠，认为应同时关注指导价。",
+      "source_url": "https://chejiahao.m.autohome.com.cn/pingan/chejiahao/detailinfo/27135818",
+      "quote": "所谓\"把中型纯电打进10万级\"，靠的是一张限时券。券有期限，指导价才是账本上的数字。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "媒体质疑：电池供应商与宣传透明度",
+      "value": "媒体指出全系基础电芯供应商为国轩，仅顶配通过限时权益换成宁德时代，质疑配置传播容易造成误解。",
+      "source_url": "https://chejiahao.m.autohome.com.cn/pingan/chejiahao/detailinfo/27135818",
+      "quote": "电芯规格比较独特，ID.AURA L5全系58.5kWh磷酸铁锂，供应商是国轩，只有顶配在限时权益里换成宁德时代。宁德在这个价位是什么地位不必多解释，把它写成\"免费升级\"，说明基座版本的成本压到了哪一步。配置表写得清楚，问题出在传播：发布会的话术会把\"顶配才有\"讲成\"这车有\"。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "电池供应商配置交叉核验",
+      "value": "另一媒体报道Plus和Pro采用国轩高科电芯，Max可选配宁德时代电芯，标示选配价格4000元。",
+      "source_url": "https://www.sohu.com/a/1116240489_121117078",
+      "quote": "电池方面，该车型全系均为58.5kWh电池（CLTC续航为580km），材质为磷酸铁锂，Plus、Pro版本电芯供应商为国轩高科，Max版本为国轩高科（可选配宁德时代，价格为4000元），支持22分钟快速充电和3.3kW外放电技术，电池基于400V架构打造。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "媒体质疑：辅助驾驶配置分层",
+      "value": "媒体指出高阶辅助驾驶硬件集中于Max，Plus和Pro为L2级组合辅助驾驶加APA泊车。",
+      "source_url": "https://chejiahao.m.autohome.com.cn/pingan/chejiahao/detailinfo/27135818",
+      "quote": "在智能驾驶配置上的分层也很直观，其中192线激光雷达、地平线征程6H芯片、420TOPS算力、酷睿程HS8端到端方案，只出现在13.99万的Max上；Plus和Pro是L2级组合辅助驾驶加APA泊车。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "媒体质疑：预售配置兑现",
+      "value": "媒体指出预售阶段提及的双电机四驱版本未进入上市当天的在售清单。",
+      "source_url": "https://chejiahao.m.autohome.com.cn/pingan/chejiahao/detailinfo/27135818",
+      "quote": "值得一提的是，早前传的配置又被收了回去：预售时宣布的双电机四驱，前后各155kW、综合310kW，上市当天的在售清单里没有它。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "媒体质疑：品牌与辅助驾驶承诺兑现",
+      "value": "媒体将城市NOA实际推送进度及优惠退出后的订单表现列为后续观察项，尚非车主故障报告。",
+      "source_url": "https://chejiahao.m.autohome.com.cn/pingan/chejiahao/detailinfo/27135818",
+      "quote": "真正要看的是三个月后：5000元焕新礼收回、价格回到11.49万，订单还能不能站住；城市NOA的实际推送能不能跟上发布会的口径；四驱什么时候真的到店。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称：售后保障与事故担责",
+      "value": "厂商推出整车、原装备件与三电终身质保，并对电池衰减超限及部分辅助驾驶事故等作出担责承诺。",
+      "source_url": "https://finance.ifeng.com/c/8z28j7zgtNR",
+      "quote": "一汽-大众官方同步推出整车、原装备件与三电终身质保，终身免费道路救援，并对自燃、电池衰减超限、智能泊车及首年驾驶辅助事故担责等作出承诺，以缓解用户持有合资电动车的顾虑。",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "媒体质疑：终身质保适用范围",
+      "value": "媒体指出相关质保条款限制首任车主，提醒关注车辆转售时的保障延续问题。",
+      "source_url": "https://chejiahao.m.autohome.com.cn/pingan/chejiahao/detailinfo/27135818",
+      "quote": "条款写明限首任车主。这个价位的车，五年左右换一次是常态，第二任车主接不到这份质保，转手时怎么定价，买卖双方都得重新算一遍。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称：上市阶段累计预订量",
+      "value": "厂商披露自11月16日开启预订以来累计订单突破1.5万辆，口径为预订订单。",
+      "source_url": "https://finance.ifeng.com/c/8z28j7zgtNR",
+      "quote": "官方披露，L5自11月16日预订以来订单突破1.5万辆，其中580 Max激光雷达版最受欢迎。",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称：预订周期与订单定义",
+      "value": "厂商传播口径为约一个月收获超1.5万辆预订订单。",
+      "source_url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405377420265390138?domain=auto",
+      "quote": "凭借着对轿车市场的深入洞察力，以及“听劝、创新、坚守”的全新造车理念，ID. AURA L5自开启预订以来就备受消费者关注，一个月的时间收获超1.5万台订单，并且用户圈层越加年轻化。",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称：最受欢迎预订版本",
+      "value": "厂商披露580 Max激光雷达版最受预订用户欢迎。",
+      "source_url": "https://finance.ifeng.com/c/8z28j7zgtNR",
+      "quote": "官方披露，L5自11月16日预订以来订单突破1.5万辆，其中580 Max激光雷达版最受欢迎。",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称：预订新客占比",
+      "value": "厂商披露首次选择一汽-大众的新用户占预订用户的65%。",
+      "source_url": "https://finance.ifeng.com/c/8z28j7zgtNR",
+      "quote": "预订用户中，35岁以下用户占40%、女性占35%、首次选择一汽-大众的新用户占65%、增换购占80%。",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "媒体评价：交付验证压力",
+      "value": "媒体认为产品竞争力仍需上市后的稳定交付表现验证。",
+      "source_url": "https://finance.ifeng.com/c/8z28j7zgtNR",
+      "quote": "L5的竞争筹码，是把B级尺寸、激光雷达与端到端智驾装进12.99万元，再用终身质保与事故担责打消消费者顾虑。但L5能否“立住”，关键要看上市后能否稳定交付。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "上市时间与指导价",
+      "value": "12月16日上市，505KM超越型和505KM卓越型指导价分别为9.99万元和10.99万元。",
+      "source_url": "https://auto.caijing.com.cn/2026/1216/5197562.shtml",
+      "quote": "12月16日，比亚迪第三代秦PLUS EV正式上市。新车共推出505KM超越型、505KM卓越型两款车型，指导价分别为9.99万元和10.99万元，超级置换补贴后限时优享价为9.69万元至10.69万元。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "限时价格及适用条件",
+      "value": "叠加置换补贴后限时优享价为9.69万元至10.69万元。",
+      "source_url": "https://auto.caijing.com.cn/2026/1216/5197562.shtml",
+      "quote": "新车共推出505KM超越型、505KM卓越型两款车型，指导价分别为9.99万元和10.99万元，超级置换补贴后限时优享价为9.69万元至10.69万元。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体正面评价：价格与底盘配置",
+      "value": "媒体肯定9万元级车型整合后驱、后五连杆独立悬架和505公里续航的配置价值。",
+      "source_url": "https://hao.m.yiche.com/wenzhang/115517906",
+      "quote": "在9万元级别的车型中，市场普遍关注的是「够用」这一标准；而这一代秦PLUS EV则将后驱架构、后五连杆独立悬架、505公里续航以及媲美中级车的车身尺寸全面整合。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体正面评价：平台与底盘升级",
+      "value": "媒体认为由前驱转为后驱并升级五连杆后悬架是本次换代的重要变化。",
+      "source_url": "https://timeline.sohu.com/news/yThKOkeJfH?from=news",
+      "quote": "过去几代秦 PLUS EV 一直采用前置前驱布局，到了第三代，比亚迪直接把去年用在秦 L EV 上的 e 平台 3.0 Evo 拿了过来。电机从车头挪到了车尾，前驱变成了后驱，后悬架也升级成了规格更高的五连杆，CTB 电池车身一体化技术同样没有落下。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体正面评价：家用储物空间",
+      "value": "媒体肯定105升前备厢及排水设计带来的干湿物品分区收纳便利性。",
+      "source_url": "https://timeline.sohu.com/news/yThKOkeJfH?from=news",
+      "quote": "腾出来的前舱，则被比亚迪做成了一个 105 升的前备厢，支持敲击和按键两种开启方式，底部还留有排水孔。下雨天用过的雨伞、去海边玩湿了的鞋子，都可以单独放在这里。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体正面评价：内饰改进",
+      "value": "媒体肯定取消易反光和沾指纹的钢琴烤漆并采用木纹饰板。",
+      "source_url": "https://timeline.sohu.com/news/yThKOkeJfH?from=news",
+      "quote": "之前上那片既反光又沾指纹的钢琴烤漆终于消失了，取而代之的是一块横贯中控台的木纹饰板。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体评价：新老款入门版价格比较",
+      "value": "媒体指出新款505KM超越型较老款510KM进取型贵100元，标称续航少5公里。",
+      "source_url": "https://timeline.sohu.com/news/yThKOkeJfH?from=news",
+      "quote": "老款秦 PLUS EV 智驾版的 510KM 进取型，指导价 9.98 万元。相比之下，新款 505KM 超越型不仅贵了 100 块钱，续航还少了 5 公里。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体质疑：电池容量缩减",
+      "value": "媒体指出新款采用47.52度电池实现505公里标称续航，老款510公里版本采用57.6度电池。",
+      "source_url": "https://timeline.sohu.com/news/yThKOkeJfH?from=news",
+      "quote": "老款秦 PLUS EV 要做到 510 公里的 CLTC 续航，需要一块 57.6 度的刀片电池。而在第三代车型上，比亚迪只用了 47.52 度电，就做到了 505 公里。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体质疑：冬季及高速实际续航",
+      "value": "媒体担忧电池容量减少可能影响北方冬季和长途高速续航，属于推测而非车主实测。",
+      "source_url": "https://timeline.sohu.com/news/yThKOkeJfH?from=news",
+      "quote": "对于日常开车上下班的用户而言，用更高的效率换取更低的购车成本，当然是笔划算的买卖。只是在北方的冬天，或是长时间跑高速时，少掉的这 10 度电，恐怕就没那么容易补回来了。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体负面评价：补能速度",
+      "value": "媒体认为86kW直流快充及30%至80%需要30分钟的补能表现相对保守。",
+      "source_url": "https://timeline.sohu.com/news/yThKOkeJfH?from=news",
+      "quote": "动力和补能方面，比亚迪倒是比较保守。第三代秦 PLUS 搭载一台最大功率 100kW、峰值扭矩 155N·m 的电机，直流快充功率为 86kW，电量从 30% 充至 80% 需要 30 分钟。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体负面评价：主动安全配置分层",
+      "value": "媒体批评AEB自动紧急制动为高配专属配置，建议全系标配。",
+      "source_url": "https://timeline.sohu.com/news/yThKOkeJfH?from=news",
+      "quote": "略显遗憾的是，AEB 自动紧急制动也被划到了高配车型的专属配置里。天窗可以不要，屏幕小一点也无妨，但对于一台主打家用的轿车，我还是希望比亚迪能把主动刹车做成标配。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体评价：高低配购买取舍",
+      "value": "媒体认为高配增加的1万元主要用于舒适性配置和辅助驾驶，不改善充电速度和续航。",
+      "source_url": "https://timeline.sohu.com/news/yThKOkeJfH?from=news",
+      "quote": "即便多花 1 万元买高配，充电速度和续航里程也不会有任何变化。这笔钱，比亚迪主要花在了舒适性配置和辅助驾驶上。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "厂商宣称：高配辅助驾驶功能",
+      "value": "卓越型搭载天神之眼C，支持高速领航辅助和自动泊车。",
+      "source_url": "https://timeline.sohu.com/news/yThKOkeJfH?from=news",
+      "quote": "相比入门的超越型，卓越型的中控屏从 12.8 英寸升级到 15.6 英寸，多了全景天窗、原厂行车记录仪、后排中央扶手和 50W 风冷无线充电，以及支持高速领航辅助和自动泊车的天神之眼 C。",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "现售年款与指导价范围",
+      "value": "2026款于4月2日上市，共6个版本，指导价11.98万元至15.18万元。",
+      "source_url": "https://news.qq.com/rain/a/20260403A065MI00",
+      "quote": "4月2日，2026款小鹏MONA M03正式上市。新车共推出6款版型，官方指导价11.98万元至15.18万元，具体为：540长续航Plus版11.98万元、640超长续航Plus版12.98万元、510长续航Max版12.98万元、610超长续航Max版13.98万元、510长续航Ultra SE版14.18万元、610超长续航Ultra SE版15.18万元。",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "Plus版本指导价",
+      "value": "540长续航Plus版11.98万元，640超长续航Plus版12.98万元。",
+      "source_url": "https://news.qq.com/rain/a/20260403A065MI00",
+      "quote": "具体为：540长续航Plus版11.98万元、640超长续航Plus版12.98万元、510长续航Max版12.98万元、610超长续航Max版13.98万元、510长续航Ultra SE版14.18万元、610超长续航Ultra SE版15.18万元。",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "Max版本指导价",
+      "value": "510长续航Max版12.98万元，610超长续航Max版13.98万元。",
+      "source_url": "https://news.qq.com/rain/a/20260403A065MI00",
+      "quote": "具体为：540长续航Plus版11.98万元、640超长续航Plus版12.98万元、510长续航Max版12.98万元、610超长续航Max版13.98万元、510长续航Ultra SE版14.18万元、610超长续航Ultra SE版15.18万元。",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "Ultra SE版本指导价",
+      "value": "510长续航Ultra SE版14.18万元，610超长续航Ultra SE版15.18万元。",
+      "source_url": "https://news.qq.com/rain/a/20260403A065MI00",
+      "quote": "具体为：540长续航Plus版11.98万元、640超长续航Plus版12.98万元、510长续航Max版12.98万元、610超长续航Max版13.98万元、510长续航Ultra SE版14.18万元、610超长续航Ultra SE版15.18万元。",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "媒体正面评价：辅助驾驶竞争力",
+      "value": "媒体认为辅助驾驶是主要竞争优势，肯定城区跟车、无保护左转和行人避让表现。",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/25427265",
+      "quote": "MONA M03真正的护城河在智驾层面。Max版搭载自研图灵芯片，单颗算力750TOPS，Ultra SE版双芯片协同，有效算力达到1500TOPS。第二代VLA大模型支持车位到车位的全场景领航，城区拥堵跟车、无保护左转、避让行人的表现已经接近第一梯队。",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "媒体正面评价：改款价格",
+      "value": "媒体指出改款起售价维持不变。",
+      "source_url": "https://news.qq.com/rain/a/20260403A039CA00",
+      "quote": "4月2日，小鹏2026款MONA M03正式上市，该车共有六个版本，价格区间为11.98万元-15.18万元，相较老款起售价不变，其中Plus版本和Max版本上市即交付，Ultra SE版本预计8月交付。",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "认证车主口碑：辅助驾驶异常减速",
+      "value": "认证车主报告使用NGP时遇到两次意外猛减速，未完全刹停，属于个案。",
+      "source_url": "https://k.autohome.com.cn/detail/view_01m79z2hqb6mwkae1j6mr00000.html",
+      "quote": "智能化这块用着不太习惯，NGP我用过几次，碰到过两次“幽灵刹车”，就是旁边的车还离你很远，就突然来一脚，虽然频率不算高，但还是挺吓人的。我当时那两次确实是猛减速，但没到完全刹停的程度。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "认证车主口碑：辅助驾驶使用意愿",
+      "value": "车主表示不习惯使用辅助驾驶，仅在高速使用，城市道路自行驾驶。",
+      "source_url": "https://k.autohome.com.cn/detail/view_01m79z2hqb6mwkae1j6mr00000.html",
+      "quote": "辅助驾驶城市高速都支持，我是用着不习惯，就高速会用，城市道路都自己开。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "认证车主口碑：巡航及影像体验",
+      "value": "510长续航Max车主称高速偶尔使用自适应巡航未出错，环视影像夜间存在噪点。",
+      "source_url": "https://k.autohome.com.cn/detail/view_01m79z2hqb6mwkae1j6mr00000.html",
+      "quote": "我选的是510长续航max，360影像车测盲区影像+540透底是我不得不经常用的功能，白天显示基本正常，晚上会有噪点，但不影响全局观看。还有全速自适应巡航偶尔高速用，没出错。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "认证车主口碑：实际续航",
+      "value": "车主自报电耗13.6kwh，电量从100%至20%时高速约330公里，纯市区可达420公里。",
+      "source_url": "https://k.autohome.com.cn/detail/view_01m79z2hqb6mwkae1j6mr00000.html",
+      "quote": "电耗在13.6kwh，实测电量从100%跑到20%，高速能跑330公里左右，纯市区420公里没问题，续航对我来说完全够用了，家里装的充电桩不到两周会冲一次电。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "认证车主口碑：操控与底盘",
+      "value": "车主肯定过弯支撑、侧倾控制和车身稳定性。",
+      "source_url": "https://k.autohome.com.cn/detail/view_01m79z2hqb6mwkae1j6mr00000.html",
+      "quote": "过弯支撑很足，侧倾控制得特别好。我之前开的是老款高尔夫，速度稍微快一点转弯，感觉人都要被甩出去，现在开M03过同样的弯，车身稳得很，信心强了不少。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "认证车主口碑：后排头部空间",
+      "value": "车主报告身高1.78米的乘客坐直时头发会蹭到车顶。",
+      "source_url": "https://k.autohome.com.cn/detail/view_01m79z2hqb6mwkae1j6mr00000.html",
+      "quote": "因为是溜背造型，尾箱开口高度有影响，我男朋友1.78的身高坐后排坐直头发会蹭到车顶。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "认证车主口碑：内饰材质",
+      "value": "车主认为内饰整体不显廉价，但部分塑料件质感仍可提升。",
+      "source_url": "https://k.autohome.com.cn/detail/view_01m79z2hqb6mwkae1j6mr00000.html",
+      "quote": "内饰偏简约风，佛晓紫和外观的三色很搭配，材质谈不上豪华但也不廉价。还有氛围灯的加持，晚上一点也不会枯燥。中控15.6寸中控屏刚刚好，反应速度也ok，就是有些塑料件的质感还能再提升一下。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "认证车主口碑：设计与价格认可",
+      "value": "车主认可车辆外观及相应价格价值，同时认为造型具有审美分歧。",
+      "source_url": "https://k.autohome.com.cn/detail/view_01m79z2hqb6mwkae1j6mr00000.html",
+      "quote": "整体属于那种喜欢的人特别喜欢、get不到的人就觉得奇怪的设计。我个人觉得是10多万价位里最好看的轿车之一了，虽说没有非常惊艳，但还是很值这个价格的。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "车系口碑聚合：续航正向标签",
+      "value": "汽车之家车系口碑中“续航里程大”标签出现27次，未区分年款。",
+      "source_url": "https://k.autohome.com.cn/6998",
+      "quote": "续航里程大 27\n方向盘轻重合理 25\n后排空间小 24\n后备厢空间足够 23\n悬架减震不舒适 17",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "车系口碑聚合：后排空间投诉",
+      "value": "汽车之家车系口碑中“后排空间小”标签出现24次，未区分年款。",
+      "source_url": "https://k.autohome.com.cn/6998",
+      "quote": "续航里程大 27\n方向盘轻重合理 25\n后排空间小 24\n后备厢空间足够 23\n悬架减震不舒适 17",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "车系口碑聚合：悬架舒适性投诉",
+      "value": "汽车之家车系口碑中“悬架减震不舒适”标签出现17次，未区分年款。",
+      "source_url": "https://k.autohome.com.cn/6998",
+      "quote": "续航里程大 27\n方向盘轻重合理 25\n后排空间小 24\n后备厢空间足够 23\n悬架减震不舒适 17",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "车系口碑聚合：储物空间认可",
+      "value": "汽车之家车系口碑中“后备厢空间足够”标签出现23次，未区分年款。",
+      "source_url": "https://k.autohome.com.cn/6998",
+      "quote": "续航里程大 27\n方向盘轻重合理 25\n后排空间小 24\n后备厢空间足够 23\n悬架减震不舒适 17",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "车系口碑聚合：高速续航投诉",
+      "value": "汽车之家车系口碑中“高速续航短”标签出现3次，未区分年款。",
+      "source_url": "https://k.autohome.com.cn/6998",
+      "quote": "底盘太低 7\n电耗大 4\n车尾设计不好看 4\n内饰异味大 4\n高速续航短 3",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "厂商宣称：现售年款上市大定",
+      "value": "厂商披露2026款上市37分钟大定订单突破10000台。",
+      "source_url": "https://news.qq.com/rain/a/20260403A039CA00",
+      "quote": "据官方数据，小鹏2026款MONA M03上市37分钟，大定订单即突破10000台。",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "厂商宣称：首发车型历史大定",
+      "value": "2024年首发车型上市52分钟大定破万，48小时大定超过3万辆。",
+      "source_url": "https://finance.sina.cn/stock/jdts/2025-08-27/detail-infnmkvh7668599.d.html?vt=4",
+      "quote": "2024 年 8 月 27 日，小鹏汽车推出全新子品牌 MONA，其首款车型 MONA M03 以11.98 万元起售价上市。上市 52 分钟，大定破万；48 小时，大定超过 3 万辆。",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "厂商宣称：历史Max及Plus新版型大定",
+      "value": "历史Max、Plus新版型上市1小时大定12566台，其中Max版订单占比83%。",
+      "source_url": "https://www.moomoo.com/news/post/53721760",
+      "quote": "根据官方消息，小鹏MONA M03 Max、Plus新版型，上市1小时大定12566台！超过去年上市同期，其中Max版订单占比83%！",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "第三方销量数据：年度累计市场表现",
+      "value": "盖世汽车销量数据库显示2026年截至11月累计销量100154辆，未区分年款及版本。",
+      "source_url": "https://m.gasgoo.com/qcxl/cxxl/2026/11/2402",
+      "quote": "2026年11月小鹏MONA M03销量\n2026-11\n2026-10\n2026-09\n2026累计\n小鹏MONA M03\n6097\n7160\n5554\n100154",
+      "source_type": "other"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体正面评价：城市灵活性",
+      "value": "媒体肯定4.75米最小转弯半径带来的掉头便利性，认为其灵活程度接近部分小型车。",
+      "source_url": "https://timeline.sohu.com/news/yThKOkeJfH?from=news",
+      "quote": "前轮卸下驱动的责任后，有了更大的转向空间，第三代秦 PLUS EV 的最小转弯半径做到了 4.75 米。这辆接近 4 米 9 的轿车，掉头的灵活程度已经能赶上一些小型车了。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体正面评价：后排乘坐舒适性",
+      "value": "媒体认为后排坐垫加长21毫米改善了大腿承托。",
+      "source_url": "https://timeline.sohu.com/news/yThKOkeJfH?from=news",
+      "quote": "秦 PLUS 在尺寸上的变化倒是不大，长宽高分别为 4840、1900、1498 毫米，轴距比老款增加了 82 毫米，来到 2800 毫米，后排坐垫也随之加长了 21 毫米，对大腿的承托有所改善。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体质疑：网约车品牌形象",
+      "value": "媒体认为秦PLUS系列既有的网约车形象可能影响私人用户购买意愿，属于媒体判断而非车主调查结论。",
+      "source_url": "https://timeline.sohu.com/news/yThKOkeJfH?from=news",
+      "quote": "两年多过去，秦 PLUS 的确成了大街上最常见的几款车之一。只不过，对于不少人来说，上一次坐进一辆秦 PLUS，大概率是因为在手机上叫了辆车。\n如何让这些一上车就报手机尾号的乘客，愿意掏钱买一辆秦 PLUS 自己开，成了比亚迪眼下需要解决的问题。",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "车系质量评价：噪声反馈",
+      "value": "汽车之家19人质量评价中，胎噪声过大和风噪声过大分别位列常见系统故障前两位，未区分年款。",
+      "source_url": "https://k.autohome.com.cn/6998",
+      "quote": "查看19人质量评价\n常见系统故障 TOP5故障类型故障数1胎噪声过大32风噪声过大23雨刷/喷洗器-刮不干净挡风玻璃24方向盘太松15空调风扇/鼓风机噪音过大1",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "第三方销量数据：月度市场表现",
+      "value": "盖世汽车销量数据库显示2026年11月销量6097辆，10月7160辆，09月5554辆。",
+      "source_url": "https://m.gasgoo.com/qcxl/cxxl/2026/11/2402",
+      "quote": "2026年11月小鹏MONA M03销量\n2026-11\n2026-10\n2026-09\n2026累计\n小鹏MONA M03\n6097\n7160\n5554\n100154",
+      "source_type": "media"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5：本轮没有待修复的未通过事实，已通过的事实由代码保留，不重复提交。",
+    "小鹏MONA M03：汽车之家质量评价页面抓取文本中故障次数与下一项排名数字连写，无法提供可独立通过数字校验的胎噪及风噪具体反馈次数，本轮仅保留样本人数和故障排名。"
+  ]
+}

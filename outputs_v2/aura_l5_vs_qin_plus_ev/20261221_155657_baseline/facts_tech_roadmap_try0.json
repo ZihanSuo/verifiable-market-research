@@ -1,0 +1,37 @@
+{
+  "dimension": "tech_roadmap",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "辅助驾驶方案",
+      "value": "该车采用4纳米座舱芯片，算力达到17万DMIPS，支持城市和高速NOA，传感器由大众中国与小鹏联合开发，整体OTA能力强。",
+      "source_url": "https://www.jnexpert.com/article/detail?id=38888",
+      "quote": "在一个集成控制盒里，右脑是一颗 4 纳米座舱芯片，算力达到 17 万 DMIPS，比目前主流的高通 8155 芯片高出 60%；左脑是一颗车规级 MCU，专门负责车身控制和功能安全。物理上合在一个盒子里省下了线束和硬件成本，逻辑上保持隔离，依然守住了传统车企看重的功能安全底线。",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "辅助驾驶方案",
+      "value": "搭载最新自研的4nm智驾芯片“璇玑A3”，支持L3/L4级自动驾驶，算力超过2100TOPS，辅助驾驶车型保有量超过333万辆。",
+      "source_url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=002594&id=12572791",
+      "quote": "本集团于五月发布并量产中国首款4nm智驾芯片“璇玑A3”，支持L3/L4级自动驾驶。三颗芯片协同总算力超2,100TOPS，制程与算力均处行业领先；单位算力功耗较同级低20%。",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "辅助驾驶方案",
+      "value": "该车结合高性能座舱芯片MT8676，车载计算平台支持高性能算法，定位准确，同时具备开放的OTA能力。",
+      "source_url": "https://www.xiaopeng.com/m03_2026.html",
+      "quote": "MT8676高性能座舱芯片",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5：未找到电子电气架构和平台。",
+    "比亚迪第三代秦PLUS EV：未找到电子电气架构和平台。",
+    "小鹏MONA M03：未找到电子电气架构和平台。",
+    "一汽-大众ID. AURA L5：未找到座舱芯片和OTA能力的具体信息。",
+    "比亚迪第三代秦PLUS EV：未找到座舱芯片和OTA能力的具体信息。",
+    "小鹏MONA M03：未找到座舱芯片和OTA能力的具体信息。"
+  ]
+}

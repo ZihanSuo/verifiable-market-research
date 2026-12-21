@@ -1,0 +1,17 @@
+{
+  "dimension": "policy",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称",
+      "value": "2026年1月1日至2027年12月31日期间，新能源汽车减半征收购置税，减税额不超过1.5万元。",
+      "source_url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207352/content.html",
+      "quote": "\"对购置日期在2026年1月1日至2027年12月31日期间的新能源汽车减半征收车辆购置税，其中，每辆新能源乘用车减税额不超过1.5万元。\"",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "比亚迪第三代秦PLUS EV：未找到以旧换新、置换补贴对该车型的影响。",
+    "小鹏MONA M03：未找到其厂商限时补贴的到期时间。"
+  ]
+}

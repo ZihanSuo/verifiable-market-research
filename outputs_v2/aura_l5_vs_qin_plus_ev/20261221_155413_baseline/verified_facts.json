@@ -1,0 +1,146 @@
+[
+  {
+    "entity": "一汽-大众ID. AURA L5",
+    "attribute": "指导价",
+    "value": "10.99-12.99万",
+    "source_url": "https://m.autohome.com.cn/8832",
+    "quote": "\"限时指导价：10.99-12.99万\"",
+    "source_type": "official"
+  },
+  {
+    "entity": "小鹏MONA M03",
+    "attribute": "配置差异",
+    "value": "具体信息需参看官方配置表",
+    "source_url": "https://www.xiaopeng.com/m03_2026.html",
+    "quote": "\"具体信息参看官方产品配置表。\"",
+    "source_type": "official"
+  },
+  {
+    "entity": "比亚迪第三代秦PLUS EV",
+    "attribute": "CLTC续航",
+    "value": "505公里",
+    "source_url": "https://news.qq.com/rain/a/20261216A09YHZ00",
+    "quote": "CLTC续航为505公里。",
+    "source_type": "media"
+  },
+  {
+    "entity": "比亚迪第三代秦PLUS EV",
+    "attribute": "价格区间",
+    "value": "9.69万至10.69万元",
+    "source_url": "https://news.qq.com/rain/a/20261216A09YHZ00",
+    "quote": "限时优享价格区间为9.69万至10.69万元。",
+    "source_type": "media"
+  },
+  {
+    "entity": "比亚迪第三代秦PLUS EV",
+    "attribute": "车身尺寸",
+    "value": "4840mm x 1900mm x 1498mm",
+    "source_url": "https://news.qq.com/rain/a/20261216A09YHZ00",
+    "quote": "代秦PLUS EV的车身尺寸为4840毫米、1900毫米和1498毫米。",
+    "source_type": "media"
+  },
+  {
+    "entity": "比亚迪第三代秦PLUS EV",
+    "attribute": "轴距",
+    "value": "2800mm",
+    "source_url": "https://news.qq.com/rain/a/20261216A09YHZ00",
+    "quote": "轴距为2800毫米",
+    "source_type": "media"
+  },
+  {
+    "entity": "比亚迪第三代秦PLUS EV",
+    "attribute": "平台配置",
+    "value": "CMP纯电平台，CEA 1.4电子电气架构",
+    "source_url": "https://ai.autohome.com.cn/content/2b50ef22f6bb4f53",
+    "quote": "“平台方面，该车基于CMP纯电平台和CEA 1.4电子电气架构，智驾方案为酷睿程端到端系统。”",
+    "source_type": "official"
+  },
+  {
+    "entity": "小鹏MONA M03",
+    "attribute": "座舱芯片",
+    "value": "MT8676高性能座舱芯片",
+    "source_url": "https://www.xiaopeng.com/m03_2026.html",
+    "quote": "“MT8676高性能座舱芯片”",
+    "source_type": "official"
+  },
+  {
+    "entity": "一汽-大众ID. AURA L5",
+    "attribute": "辅助驾驶方案",
+    "value": "192线激光雷达与地平线征程6H芯片（420TOPS算力），支持城市与高速NOA",
+    "source_url": "https://auto.sina.cn/2026-12-19/detail-inkeqqka5892406.d.html?vt=4",
+    "quote": "“一汽-大众ID. AURA L5的智能驾驶辅助功能在12.99万元的Max激光雷达版上表现较为完整：192线激光雷达与地平线征程6H芯片（420TOPS算力）组合，支持城市与高速NOA、车位到车位领航。”",
+    "source_type": "official"
+  },
+  {
+    "entity": "一汽-大众ID. AURA L5",
+    "attribute": "辅助驾驶方案",
+    "value": "顶配580 Max配备192线激光雷达和地平线征程6H芯片，支持城市NOA、高速NOA和自动泊车",
+    "source_url": "https://ai.autohome.com.cn/content/2b50ef22f6bb4f53",
+    "quote": "顶配580 Max配备192线激光雷达和地平线征程6H芯片，支持城市NOA、高速NOA和自动泊车",
+    "source_type": "official"
+  },
+  {
+    "entity": "比亚迪第三代秦PLUS EV",
+    "attribute": "电子电气架构",
+    "value": "该车基于CMP纯电平台和CEA 1.4电子电气架构，智驾方案为酷睿程端到端系统",
+    "source_url": "https://ai.autohome.com.cn/content/2b50ef22f6bb4f53",
+    "quote": "该车基于CMP纯电平台和CEA 1.4电子电气架构，智驾方案为酷睿程端到端系统",
+    "source_type": "official"
+  },
+  {
+    "entity": "一汽-大众ID. AURA L5",
+    "attribute": "厂商宣称",
+    "value": "限时补贴3000元",
+    "source_url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405365994553475802?domain=auto",
+    "quote": "“用户增换购可额外享3,000元专项补贴，其中指定车型增换购还可享首任车主终身免费基础保养。”",
+    "source_type": "official"
+  },
+  {
+    "entity": "比亚迪第三代秦PLUS EV",
+    "attribute": "厂商宣称",
+    "value": "限时补贴3000元",
+    "source_url": "https://cj.sina.cn/articles/view/7879848959/1d5acf3ff06801mrsc",
+    "quote": "“限时9.69万起并非直接降价，而是要同时满足两个条件：用个人或亲友旧车行驶证申请3000元超级置换补贴。”",
+    "source_type": "official"
+  },
+  {
+    "entity": "小鹏MONA M03",
+    "attribute": "置换补贴",
+    "value": "5000元、他品置换补贴3000元",
+    "source_url": "https://dealer.autohome.com.cn/2250346/news_1582058250.html",
+    "quote": "“购车可享置换补贴政策，本品置换补贴5000元，他品置换补贴3000元，同时支持首付0成的贷款方案。”",
+    "source_type": "official"
+  },
+  {
+    "entity": "比亚迪第三代秦PLUS EV",
+    "attribute": "价格",
+    "value": "9.99万元",
+    "source_url": "https://chejiahao.m.autohome.com.cn/info/27147802",
+    "quote": "“新车共推出505KM超越型和505KM卓越型两款配置，指导价分别为9.99万元和10.99万元。”",
+    "source_type": "official"
+  },
+  {
+    "entity": "一汽-大众ID. AURA L5",
+    "attribute": "优点",
+    "value": "空间利用率不错，底盘调校均衡舒适",
+    "source_url": "https://weibo.com/2/detail/5377627197016194?utm_source=auto",
+    "quote": "“✅优点 💰限时权益 10.99 万起中型掀背轿跑，短悬长轴轴距 2820 mm，空间利用率不错，无框车门+电动大掀背，拓展装载能力很强 🔋全系 CLTC 580 km、58.5 kWh 磷酸铁锂，前置 155 kW 电机，底盘调校均衡舒适，前麦弗逊+后多连杆，开起来线性稳，是熟悉的大众好开感。”",
+    "source_type": "user_generated"
+  },
+  {
+    "entity": "一汽-大众ID. AURA L5",
+    "attribute": "槽点",
+    "value": "激光雷达、高阶智驾只给到顶配",
+    "source_url": "https://weibo.com/2/detail/5377627197016194?utm_source=auto",
+    "quote": "“❌不足 📌激光雷达、高阶智驾只给到顶配，中低配硬件不支持后续升级城市 NOA，同价位不少竞品续航参数更亮眼。”",
+    "source_type": "user_generated"
+  },
+  {
+    "entity": "小鹏MONA M03",
+    "attribute": "智驾能力",
+    "value": "小鹏图灵AI智驾，搭载第二代VLA",
+    "source_url": "https://www.xiaopeng.com/m03_2026.html",
+    "quote": "“小鹏图灵AI智驾，搭载第二代VLA。”",
+    "source_type": "official"
+  }
+]

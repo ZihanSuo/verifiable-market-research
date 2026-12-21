@@ -1,0 +1,40 @@
+{
+  "dimension": "price_spec",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "价格与配置",
+      "value": "{\"指导价\": \"11.49万到13.99万元\", \"限时价\": \"10.99万到12.99万元\", \"续航\": \"580km\", \"配置版本\": 3}",
+      "source_url": "https://club.m.autohome.com.cn/bbs/thread/1081e41ba8ac4125/117058873-1.html",
+      "quote": "“新车一共三款配置：580 Plus、580 Pro、580 Max激光雷达版，官方指导价11.49万到13.99万元，限时权益价10.99万到12.99万元。三款车的CLTC续航统一为580公里。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "价格与配置",
+      "value": "{\"指导价\": \"9.99万到10.99万元\", \"限时价\": \"9.69万到10.69万元\", \"续航\": \"505km\", \"配置版本\": 2}",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27125718",
+      "quote": "“第三代秦PLUS EV一共推出了两款配置车型，全系都是505公里的CLTC纯电续航，官方指导价分别是9.99万和10.99万。目前有限时的超级置换补贴政策，符合条件的话，补贴后起售价可以到9.69万。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "价格与续航",
+      "value": "{\"指导价\": \"11.98万到15.58万元\", \"续航\": \"515km, 580km, 620km\", \"配置版本\": 3}",
+      "source_url": "https://car.autohome.com.cn/config/series/6998.html",
+      "quote": "“小鹏MONA M03在8月27日晚正式上市，提供3款车型，售价从11.98万元到15.58万元不等。续航有515公里，580公里，620公里三个版本。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "技术参数",
+      "value": "{\"电机功率\": \"160kW\", \"电池类型\": \"磷酸铁锂电池\", \"续航\": \"具体未找到\", \"尺寸\": \"4785mm\", \"宽度\": \"1896mm\", \"轴距\": \"2815mm\"}",
+      "source_url": "https://car.autohome.com.cn/config/series/6998.html",
+      "quote": "“小鹏MONA M03，电机最大功率160kW，电池类型为磷酸铁锂电池，车身尺寸为长度4785mm，宽度1896mm，轴距2815mm。”",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "小鹏MONA M03的具体续航里程以及电池容量未找到最新资料。"
+  ]
+}

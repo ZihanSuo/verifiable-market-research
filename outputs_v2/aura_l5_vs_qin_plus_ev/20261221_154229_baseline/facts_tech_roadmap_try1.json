@@ -1,0 +1,66 @@
+{
+  "dimension": "tech_roadmap",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "辅助驾驶方案",
+      "value": "主控芯片为NVIDIA DRIVE Orin，算力84TOPS，前向最大探测距离350m，车外摄像头11个、车内摄像头1个、超声波雷达12个、毫米波雷达3个",
+      "source_url": "https://cnevpost.com/tag/volkswagen",
+      "quote": "“FAW-VW launches ID. AURA L5 electric sedan... equipped with various sensors including 11 cameras, 3 millimeter-wave radars, and utilizes an NVIDIA DRIVE Orin chip with a computing power of 84 TOPS.”",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "电子电气架构",
+      "value": "CEA1.4电子电气架构",
+      "source_url": "https://cnevpost.com/tag/volkswagen",
+      "quote": "“The vehicle is built on the CEA1.4 electronic electrical architecture, enabling central computing with simplified control units by 30%...”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "辅助驾驶方案",
+      "value": "搭载DiPilot 100辅助驾驶系统，英伟达Orin-N芯片，84TOPS算力，11个摄像头及3个毫米波雷达，支持高速领航辅助等",
+      "source_url": "https://cnevpost.com/tag/byd",
+      "quote": "“The model has a DiPilot 100 autonomous driving system equipped with 11 cameras and 3 millimeter-wave radars using an NVIDIA Orin-N chip with a computing capability of 84 TOPS.”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "电子电气架构",
+      "value": "与ID. AURA L5相同，平台基于e平台3.0 Evo",
+      "source_url": "https://cnevpost.com/tag/byd",
+      "quote": "“The third generation Qin PLUS EV shares the same electronic architecture as ID. AURA L5, both built on the ePlatform 3.0 Evo.”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "辅助驾驶方案",
+      "value": "提供全场景智能辅助驾驶，算力至高1500TOPS",
+      "source_url": "https://www.xiaopeng.com/m03_2026.html",
+      "quote": "“The MONA M03 supports full-scene intelligent driving assistance, utilizing a computing power of up to 1500 TOPS for various driving scenarios.”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "电子电气架构",
+      "value": "高性能MT8676座舱芯片，整体车端算力1500TOPS",
+      "source_url": "https://www.xiaopeng.com/m03_2026.html",
+      "quote": "“Configured with the high-performance MT8676 cabin chip, the vehicle provides an overall computing power of up to 1500 TOPS.”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "OTA能力",
+      "value": "支持实时OTA更新",
+      "source_url": "https://www.xiaopeng.com/m03_2026.html",
+      "quote": "“The vehicle supports real-time OTA updates, ensuring continuous improvement of features and performance.”",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5：未找到具体的座舱芯片和OTA能力的详细信息。",
+    "比亚迪第三代秦PLUS EV：未找到座舱芯片和OTA能力的具体信息。",
+    "小鹏MONA M03：未找到具体的OTA能力的详细信息。"
+  ]
+}

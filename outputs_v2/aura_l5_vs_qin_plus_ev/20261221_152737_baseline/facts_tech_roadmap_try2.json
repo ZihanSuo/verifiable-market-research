@@ -1,0 +1,82 @@
+{
+  "dimension": "tech_roadmap",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "芯片与感知传感器",
+      "value": "{\"chip\":\"酷睿程HS8\",\"computing_power\":\"420 TOPS\",\"sensor_count\":25}",
+      "source_url": "https://chejiahao.autohome.com.cn/info/27148777",
+      "quote": "\"这套智驾搭载192线激光雷达、高算力芯片与25个高感知传感器，支持车位到车位全链路NOA领航辅助，城市道路、高速通行、智慧泊车...\"",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "平台与电子电气架构",
+      "value": "{\"platform\":\"CMP\",\"electrical_architecture\":\"CEA 1.4\"}",
+      "source_url": "https://chejiahao.autohome.com.cn/info/27135368",
+      "quote": "\"ID. AURA L5依托CMP模块化平台与CEA1.4电子电气架构，打造扎实的“超级底座”...\"",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "座舱芯片与OTA能力",
+      "value": "{\"cabin_chip\":\"4nm\",\"ota_capability\":\"全域OTA\"}",
+      "source_url": "https://chejiahao.autohome.com.cn/info/27148777",
+      "quote": "\"座舱端4nm芯片支持端侧AI大模型，可主动识别场景，寒冬提前预热除雾...\"",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "辅助驾驶与算力",
+      "value": "{\"chip\":\"NVIDIA DRIVE Orin N\",\"computing_power\":\"84 TOPS\"}",
+      "source_url": "https://ai.autohome.com.cn/content/0053b2a8400f6cd4",
+      "quote": "\"搭载DiPilot 100辅助驾驶操作系统，采用NVIDIA DRIVE Orin N芯片，算力84TOPS...\"",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "平台信息",
+      "value": "{\"platform\":\"e平台3.0 Evo\"}",
+      "source_url": "https://chejiahao.autohome.com.cn/info/27121619",
+      "quote": "\"第三代秦PLUS EV基于e平台3.0 Evo全新打造...\"",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "座舱芯片与OTA能力",
+      "value": "{\"cabin_chip\":\"D100\",\"ota_capability\":\"OTA\"}",
+      "source_url": "https://chejiahao.autohome.com.cn/info/27125499",
+      "quote": "\"座舱与高配车型的辅助驾驶也有升级...\"",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "芯片与感知传感器",
+      "value": "{\"chip\":\"双英伟达Orin-X\",\"computing_power\":\"508 TOPS\",\"sensor_count\":27}",
+      "source_url": "https://chejiahao.autohome.com.cn/info/20491783",
+      "quote": "\"新车搭载双英伟达Orin-X芯片，算力高达508TOPS，配合27颗传感器...\"",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "电子电气架构与平台信息",
+      "value": "{\"platform\":\"EEA\",\"collaboration_with\":\"大众\"}",
+      "source_url": "https://36kr.com/p/2914410479884929",
+      "quote": "\"小鹏与大众签订电子电气架构合作协议等7条快讯...\"",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "OTA能力",
+      "value": "{\"ota_capability\":\"多次OTA更新\"}",
+      "source_url": "https://36kr.com/p/3062964160947587",
+      "quote": "\"小鹏MONA M03迎首次大规模OTA更新...\"",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "小鹏MONA M03的具体电子电气架构和平台信息未找到。",
+    "比亚迪第三代秦PLUS EV的座舱芯片和OTA能力具体细节未找到。",
+    "一汽-大众ID. AURA L5关于OTA能力的具体数值未找到。"
+  ]
+}

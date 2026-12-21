@@ -1,0 +1,195 @@
+{
+  "dimension": "price_spec",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "指导价",
+      "value": "11.49万至13.99万元",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27144069",
+      "quote": "“共推580 Plus、580 Pro、580 Max激光雷达版三款配置，官方指导价11.49万至13.99万元。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "限时权益价",
+      "value": "10.99万至12.99万元",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27144069",
+      "quote": "“共推580 Plus、580 Pro、580 Max激光雷达版三款配置，官方指导价11.49万至13.99万元。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "配置版本",
+      "value": "3",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27144069",
+      "quote": "“共推580 Plus、580 Pro、580 Max激光雷达版三款配置，官方指导价11.49万至13.99万元。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "指导价",
+      "value": "9.99万元至10.99万元",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27147802",
+      "quote": "“新车共推出505KM超越型和505KM卓越型两款配置，指导价分别为9.99万元和10.99万元。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "限时权益价",
+      "value": "9.69万元至10.69万元",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27147802",
+      "quote": "“新车共推出505KM超越型和505KM卓越型两款配置，指导价分别为9.99万元和10.99万元。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "配置版本",
+      "value": "2",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27147802",
+      "quote": "“新车共推出505KM超越型和505KM卓越型两款配置，指导价分别为9.99万元和10.99万元。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "指导价",
+      "value": "11.98万至15.18万元",
+      "source_url": "https://m.autohome.com.cn/6998",
+      "quote": "“厂商指导价：11.98-15.18万。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "配置版本",
+      "value": "6",
+      "source_url": "https://m.autohome.com.cn/6998",
+      "quote": "“厂商指导价：11.98-15.18万。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "指导价",
+      "value": "11.99万至14.99万元",
+      "source_url": "https://car.autohome.com.cn/diandongche/series-8651.html",
+      "quote": "“指导价：11.99-14.99万。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "配置版本",
+      "value": "2",
+      "source_url": "https://car.autohome.com.cn/diandongche/series-8651.html",
+      "quote": "“指导价：11.99-14.99万。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "车身尺寸",
+      "value": "4883mm",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27144069",
+      "quote": "“车身尺寸：长4883mm、轴距2820mm。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "轴距",
+      "value": "2820mm",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27144069",
+      "quote": "“车身尺寸：长4883mm、轴距2820mm。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "车身尺寸",
+      "value": "4840mm",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27147802",
+      "quote": "“车身尺寸方面，新车长宽高分别为4840mm、1900mm、1498mm，轴距达到2800mm。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "轴距",
+      "value": "2800mm",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27147802",
+      "quote": "“车身尺寸方面，新车长宽高分别为4840mm、1900mm、1498mm，轴距达到2800mm。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "车身尺寸",
+      "value": "未获取",
+      "source_url": "https://m.autohome.com.cn/6998",
+      "quote": "未找到此信息",
+      "source_type": "government"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "轴距",
+      "value": "未获取",
+      "source_url": "https://m.autohome.com.cn/6998",
+      "quote": "未找到此信息",
+      "source_type": "government"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "车身尺寸",
+      "value": "未获取",
+      "source_url": "https://car.autohome.com.cn/diandongche/series-8651.html",
+      "quote": "未找到此信息",
+      "source_type": "government"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "轴距",
+      "value": "未获取",
+      "source_url": "https://car.autohome.com.cn/diandongche/series-8651.html",
+      "quote": "未找到此信息",
+      "source_type": "government"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "续航",
+      "value": "580km",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27144069",
+      "quote": "“全系CLTC续航580。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "续航",
+      "value": "505km",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27147802",
+      "quote": "“全系CLTC工况续航统一为505公里。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "续航",
+      "value": "640km",
+      "source_url": "https://m.autohome.com.cn/6998",
+      "quote": "“官方续航640KM。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "续航",
+      "value": "未获取",
+      "source_url": "https://car.autohome.com.cn/diandongche/series-8651.html",
+      "quote": "未找到此信息",
+      "source_type": "government"
+    }
+  ],
+  "gaps": [
+    "小鹏MONA M03车身尺寸",
+    "小鹏MONA M03轴距",
+    "上汽大众ID.ERA 5S车身尺寸",
+    "上汽大众ID.ERA 5S轴距",
+    "一汽-大众ID. AURA L5电机功率",
+    "比亚迪第三代秦PLUS EV电机功率",
+    "小鹏MONA M03电机功率",
+    "上汽大众ID.ERA 5S电机功率",
+    "一汽-大众ID. AURA L5电池容量",
+    "比亚迪第三代秦PLUS EV电池容量",
+    "小鹏MONA M03电池容量",
+    "上汽大众ID.ERA 5S电池容量"
+  ]
+}

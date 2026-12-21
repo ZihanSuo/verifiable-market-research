@@ -1,0 +1,82 @@
+[
+  {
+    "entity": "一汽-大众ID. AURA L5",
+    "attribute": "价格",
+    "value": "10.99万到12.99万元",
+    "source_url": "https://chejiahao.m.autohome.com.cn/info/27136810",
+    "quote": "新车共三款配置，官方指导价11.49万到13.99万，权益后10.99万到12.99万，搭的是大众CMP纯电平台",
+    "source_type": "official"
+  },
+  {
+    "entity": "一汽-大众ID. AURA L5",
+    "attribute": "续航",
+    "value": "580公里",
+    "source_url": "https://chejiahao.m.autohome.com.cn/info/27136810",
+    "quote": "动力方面，目前上市车型搭载的是前置永磁同步电机，匹配磷酸铁锂电池组，续航里程580公里。",
+    "source_type": "official"
+  },
+  {
+    "entity": "比亚迪第三代秦PLUS EV",
+    "attribute": "价格",
+    "value": "9.69万到10.69万元",
+    "source_url": "https://chejiahao.m.autohome.com.cn/info/27128080",
+    "quote": "12月16日，第三代秦PLUS EV正式上市，共推出两款车型：505KM超越型，指导价9.99万元，限时优享价9.69万元；505KM卓越型，指导价10.99万元，限时优享价10.69万元。",
+    "source_type": "official"
+  },
+  {
+    "entity": "比亚迪第三代秦PLUS EV",
+    "attribute": "续航",
+    "value": "505KM",
+    "source_url": "https://chejiahao.m.autohome.com.cn/info/27128080",
+    "quote": "505KM超越型，指导价9.99万元，限时优享价9.69万元；505KM卓越型，指导价10.99万元，限时优享价10.69万元。",
+    "source_type": "official"
+  },
+  {
+    "entity": "一汽-大众ID. AURA L5",
+    "attribute": "辅助驾驶",
+    "value": "192线激光雷达、征程6H芯片",
+    "source_url": "https://www.google.com/goto?url=CAESiQEBxCJF13FDiQycbUkCiu1inc90_G4iUzMaE7osdi87GjLWYPTE3pseyPKWPMrB7s8J5FHw95KcTp--4mS1TjXpuoJD_Fc-weI-HbF5zn01g2UiYTx7X8hpBLBGLNMbdqKc3OxWAR9xpaWyMviU4mlxJ2g-0OHUWZYTtbJP6W84qdNbXo52mRQEtg&gsessionid=CUUjRDt0MjPcY-E18IuIm1BRF8NyAzRHs0lKYQtWRvFyIyoUitQsHQ",
+    "quote": "这套智驾搭载192线激光雷达、高算力芯片与25个高感知传感器，支持车位到车位全链路NOA领航辅助，城市道路、高速通行、智慧泊车都能覆盖。",
+    "source_type": "official"
+  },
+  {
+    "entity": "一汽-大众ID. AURA L5",
+    "attribute": "价格区间",
+    "value": "9.99万-10.99万元",
+    "source_url": "https://chejiahao.m.autohome.com.cn/info/27123768",
+    "quote": "新车两个款式，价格分别是9.99、10.99万元，目前有置换补贴价9.69、10.69万元，比起旧车型横跨8.98~17.38万元的价位区间明显缩窄许多。",
+    "source_type": "user_generated"
+  },
+  {
+    "entity": "比亚迪第三代秦PLUS EV",
+    "attribute": "价格区间",
+    "value": "9.99万-10.99万元",
+    "source_url": "https://chejiahao.m.autohome.com.cn/info/27123768",
+    "quote": "“新车两个款式，价格分别是9.99、10.99万元，目前有置换补贴价9.69、10.69万元。”",
+    "source_type": "official"
+  },
+  {
+    "entity": "一汽-大众ID. AURA L5",
+    "attribute": "优点与槽点",
+    "value": "颜值高、空间大",
+    "source_url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405377200525803973?domain=auto",
+    "quote": "限时权益价分别为10.99万元、11.99万元和12.99万元。顶配激光雷达版以12.99万元进入市场，使一款B级尺寸纯电轿车直接切入10万级价格区间，这是此次上市最受关注的信息。",
+    "source_type": "user_generated"
+  },
+  {
+    "entity": "比亚迪第三代秦PLUS EV",
+    "attribute": "优点与槽点",
+    "value": "同级最强底盘",
+    "source_url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405377158305939476?domain=auto",
+    "quote": "新车基于e平台3.0 Evo全新打造，9万级即享后驱架构、后五连杆独立悬架、505公里纯电续航、比肩中级车的大尺寸、全新科技美学设计、高速爆胎辅助稳定控制系统。高配车型还搭载天神之眼C辅助驾驶系统。同级最强底盘实力叠加比亚迪断层领先的三电技术实力，这一代秦PLUS惊喜满满，是年底购车绕不开的黑马车型。",
+    "source_type": "user_generated"
+  },
+  {
+    "entity": "小鹏MONA M03",
+    "attribute": "优点与槽点",
+    "value": "640km超长续航",
+    "source_url": "https://weibo.com/2/detail/comos:nkemixq6531337",
+    "quote": "这台车以11.98万至15.18万元的全国建议零售价在售，提供540km、640km、510km、610km四档CLTC续航，共6个版本。我的核心判断是：预算12万级、看重智能驾驶与城市通勤成本的用户可闭眼入540长续航Plus或640超长续航Plus。",
+    "source_type": "user_generated"
+  }
+]

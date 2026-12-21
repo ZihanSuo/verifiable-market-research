@@ -1,0 +1,72 @@
+{
+  "dimensions": [
+    {
+      "key": "price_spec",
+      "questions": [
+        "How many trims does each model offer at launch, and what are the official MSRP and time-limited promotional price of each trim?",
+        "What are the eligibility conditions and monetary value of manufacturer purchase incentives for each model, excluding government subsidies?",
+        "What are the length, width, height and wheelbase of each model according to official specifications or MIIT filings?",
+        "What battery capacity, battery chemistry, battery supplier, CLTC electric range and peak motor power are specified for each trim?",
+        "Which trims offer LiDAR, advanced driver assistance, upgraded cockpit hardware and premium comfort features, and what is the price increment between adjacent trims?",
+        "Which trims of 一汽-大众ID. AURA L5 and 上汽大众ID.ERA 5S overlap in promotional price, and how do their powertrains, electric ranges and standard equipment differ?"
+      ],
+      "entities": [
+        "一汽-大众ID. AURA L5",
+        "比亚迪第三代秦PLUS EV",
+        "小鹏MONA M03",
+        "上汽大众ID.ERA 5S"
+      ]
+    },
+    {
+      "key": "tech_roadmap",
+      "questions": [
+        "What ADAS computing chips, advertised computing power and camera, radar and LiDAR configurations are specified for each model and trim?",
+        "Which companies supply the ADAS hardware and driving software for each model, and which components are described as developed in-house?",
+        "Which trims support highway NOA, urban NOA and automated parking at launch, and which functions are only promised through future OTA updates according to manufacturer announcements?",
+        "Which vehicle platform and electrical/electronic architecture does each model use, according to publicly available manufacturer technical disclosures?",
+        "What cockpit processor, operating system and voice interaction capabilities are specified for each model?",
+        "Which vehicle domains support OTA updates on each model, and which updates have been publicly documented as delivered rather than announced?"
+      ],
+      "entities": [
+        "一汽-大众ID. AURA L5",
+        "比亚迪第三代秦PLUS EV",
+        "小鹏MONA M03",
+        "上汽大众ID.ERA 5S"
+      ]
+    },
+    {
+      "key": "policy",
+      "questions": [
+        "What NEV purchase tax rates, exemption or reduction caps and effective dates apply in December 2026 and January 2027 under published national regulations?",
+        "What technical eligibility requirements and official catalogue listings determine whether each model qualifies for NEV purchase tax relief in 2026 and 2027?",
+        "What national vehicle scrappage and replacement subsidy amounts, eligibility requirements and application deadlines apply to purchases in December 2026?",
+        "Have national authorities published 2027 vehicle trade-in subsidy rules, and what provisions govern purchases, registrations or applications spanning the year-end transition?",
+        "What additional local vehicle replacement subsidies are available in Beijing, Shanghai, Guangzhou and Shenzhen during the launch period, and can they be combined with national incentives?",
+        "When do manufacturer-funded launch discounts, trade-in bonuses and purchase tax support expire for each model, and what order, invoice or delivery deadlines determine eligibility?"
+      ],
+      "entities": [
+        "一汽-大众ID. AURA L5",
+        "比亚迪第三代秦PLUS EV",
+        "小鹏MONA M03",
+        "上汽大众ID.ERA 5S"
+      ]
+    },
+    {
+      "key": "sentiment",
+      "questions": [
+        "What positive features and recurring complaints appear most frequently in public user discussions during the first seven days after each model's launch or preorder opening?",
+        "How do automotive media and prospective buyers assess the launch pricing of 一汽-大众ID. AURA L5 relative to 比亚迪第三代秦PLUS EV and 小鹏MONA M03 in contemporaneous comparison reviews and comment threads?",
+        "Which trim-specific equipment omissions or price increments attract repeated criticism in public buyer discussions?",
+        "What recurring concerns about brand credibility, ADAS performance, battery suppliers or build quality appear in owner forums, and which are supported by documented owner experiences rather than speculation?",
+        "What public discussions compare 一汽-大众ID. AURA L5 with 上汽大众ID.ERA 5S as purchase alternatives, and what reasons do users give for preferring either powertrain?",
+        "What preorder or launch-order figures has each manufacturer publicly claimed, what reporting periods and order definitions were used, and are there independently published registration or delivery figures for comparison?"
+      ],
+      "entities": [
+        "一汽-大众ID. AURA L5",
+        "比亚迪第三代秦PLUS EV",
+        "小鹏MONA M03",
+        "上汽大众ID.ERA 5S"
+      ]
+    }
+  ]
+}

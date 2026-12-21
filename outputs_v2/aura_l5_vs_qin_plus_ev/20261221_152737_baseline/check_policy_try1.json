@@ -1,0 +1,61 @@
+{
+  "dimension": "policy",
+  "issues": [
+    {
+      "code": "not_fetched",
+      "severity": "severe",
+      "message": "https://www.mof.gov.cn/zhengwuxinxi/caijingshidian/xinhuanet/202306/t20230625_3891974.htm 没有被 fetch_page 成功打开过，不能引用",
+      "fact_index": 0
+    },
+    {
+      "code": "value_not_in_quote",
+      "severity": "severe",
+      "message": "值里的数字 ['50'] 在摘录里没有出现",
+      "fact_index": 0
+    },
+    {
+      "code": "not_fetched",
+      "severity": "severe",
+      "message": "https://www.mof.gov.cn/zhengwuxinxi/caijingshidian/xinhuanet/202306/t20230625_3891974.htm 没有被 fetch_page 成功打开过，不能引用",
+      "fact_index": 1
+    },
+    {
+      "code": "value_not_in_quote",
+      "severity": "severe",
+      "message": "值里的数字 ['50'] 在摘录里没有出现",
+      "fact_index": 1
+    },
+    {
+      "code": "entity_out_of_scope",
+      "severity": "severe",
+      "message": "车型“小鹏MONA M03”不在本维度范围 ['一汽-大众ID. AURA L5', '比亚迪第三代秦PLUS EV'] 内",
+      "fact_index": 2
+    },
+    {
+      "code": "not_fetched",
+      "severity": "severe",
+      "message": "https://www.most.gov.cn/tztg/201701/t20170116_130495.html 没有被 fetch_page 成功打开过，不能引用",
+      "fact_index": 2
+    },
+    {
+      "code": "uncovered_entity",
+      "severity": "severe",
+      "message": "“一汽-大众ID. AURA L5”既没有通过质检的事实，也没有在 gaps 里说明查不到",
+      "fact_index": null
+    },
+    {
+      "code": "uncovered_entity",
+      "severity": "severe",
+      "message": "“比亚迪第三代秦PLUS EV”既没有通过质检的事实，也没有在 gaps 里说明查不到",
+      "fact_index": null
+    }
+  ],
+  "passed_facts": [],
+  "failed_facts": [
+    0,
+    1,
+    2
+  ],
+  "n_severe": 8,
+  "ok": false
+}

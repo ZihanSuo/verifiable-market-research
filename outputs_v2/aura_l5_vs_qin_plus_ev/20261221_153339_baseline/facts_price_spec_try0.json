@@ -1,0 +1,32 @@
+{
+  "dimension": "price_spec",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "指导价/权益价",
+      "value": "指导价区间11.49万-13.99万元；权益价为10.99万-12.99万元；推出580 Plus、580 Pro、580 Max三款配置。",
+      "source_url": "https://club.m.autohome.com.cn/bbs/thread/cbb72f57949a59e1/117055921-1.html",
+      "quote": "ID. AURA L5新车共推出580 Plus、580 Pro、580 Max激光雷达版三款配置，官方指导价区间11.49万-13.99万元，限时权益价为10.99万-12.99万元。",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "电池容量/续航/电机功率",
+      "value": "电池容量72kWh；CLTC续航630km；电机功率226马力（165kW）。",
+      "source_url": "https://car.yiche.com/qinplusdm/",
+      "quote": "电池容量72kWh，CLTC续航最高可达630km，电机功率226马力（165kW）。",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "未找到配置差异信息",
+      "value": "未找到配置差异信息。",
+      "source_url": "未找到可用页面",
+      "quote": "未找到关于各价位版本之间最大配置差异的具体信息。",
+      "source_type": "user_generated"
+    }
+  ],
+  "gaps": [
+    "小鹏MONA M03：未找到各价位版本的最大配置差异信息。"
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "dimension": "sentiment",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "正式上市日期",
+      "value": "12月17日正式上市。",
+      "source_url": "https://www.autohome.com.cn/news/202612/1319080.html",
+      "quote": "12月17日，我们从官方了解到，一汽-大众旗下全新中型车——大众ID. AURA L5正式上市，共推出3款配置，售价区间为11.49-13.99万元，权益后10.99-12.99万。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称的上市预订订单",
+      "value": "厂商宣称预订订单突破1.5万+，并非实际交付数据。",
+      "source_url": "https://www.autohome.com.cn/news/202612/1319080.html",
+      "quote": "根据官方表示，该车预订订单突破1.5万+，其中35岁以下用户占比高达40%，女性用户高达35%，并且拥有65%的新用户。",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "预订门槛及订单含金量质疑",
+      "value": "上市现场论坛作者指出预订门槛仅99元且可以退款，不能等同实际交付。",
+      "source_url": "https://club.autohome.com.cn/bbs/thread-c-8832-117052137-1.html",
+      "quote": "台上还翻了一页订单数，预订订单 15,000 台以上。这个数放在一台还没交付的新车上不算小，但也要看清楚，预订门槛只有 99 元，退了也没成本。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "上市各配置版本价格",
+      "value": "580 Plus、580 Pro、580 Max激光雷达版限时权益价分别为10.99万、11.99万、12.99万。",
+      "source_url": "https://club.autohome.com.cn/bbs/thread-c-8832-117052137-1.html",
+      "quote": "价格是今天最实在的部分。官方指导价 11.49 万、12.49 万、13.99 万，限时权益价 10.99 万、11.99 万、12.99 万，三个版本是 580 Plus、580 Pro、580 Max 激光雷达版，名字里的 580 就是续航。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "上市首日论坛正面价格评价",
+      "value": "论坛作者认为定价将中型纯电家轿的购买门槛压到了A级车区间。",
+      "source_url": "https://club.autohome.com.cn/bbs/thread-c-8832-117052137-1.html",
+      "quote": "这个价位放在今天的中型纯电家轿里，等于把门槛直接压到 A 级车的区间。合资品牌过去在这个段位基本没有能打的产品，现在是用 ID 系列的名字和渠道，去换一个更低的入场价。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "上市首周论坛负面性价比评价",
+      "value": "有用户对比配置后认为定价偏高，配置竞争力不足。",
+      "source_url": "https://club.autohome.com.cn/bbs/thread-c-8832-117052137-1.html",
+      "quote": "我看了看看L5的配置对比了一下，个人觉得它的配置低定价高出一万多元",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "上市前品牌溢价质疑",
+      "value": "预订阶段有用户质疑前驱车型能否继续依靠大众品牌获得溢价。",
+      "source_url": "https://club.autohome.com.cn/bbs/thread-c-8832-116990337-1.html",
+      "quote": "我给个价格，9.9-10.6-11.9。高了必凉。他是前驱的，大众标还能卖高价吗",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "上市前电池供应商品牌争议",
+      "value": "预订阶段有用户认为电池品牌竞争力不足，并以竞品宁德时代电池配置作为压价依据，属于用户观点而非质量实证。",
+      "source_url": "https://club.autohome.com.cn/bbs/thread-c-8832-116990337-1.html",
+      "quote": "电车最重要的是电池，一个二线电池起售价值12万吗，极狐s5全系标配宁德时代电池+激光雷达起售11万多，这款车起售价最高9万，高了直接推沟里，直接上极狐就完了",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称的顶配电芯升级权益",
+      "value": "据上市现场论坛记录，Max版本限时免费升级4000元的宁德时代电芯。",
+      "source_url": "https://club.autohome.com.cn/bbs/thread-c-8832-117052137-1.html",
+      "quote": "Max 版本限时免费升级 4000 元的宁德时代电芯，竹影紫内饰 3000 元限时免费选装。",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "上市首周辅助驾驶配置分层争议",
+      "value": "论坛作者认为高阶辅助驾驶集中在顶配，中配缺少相应硬件，智能驾驶需求用户需要升级至最高配。",
+      "source_url": "https://club.autohome.com.cn/bbs/thread-c-8832-117052137-1.html",
+      "quote": "我最在意的一处，是顶配和中间那档差了整整一万，但多的东西不少，激光雷达、城市 NOA、高速 NOA、循迹倒车、自动泊车全在顶配。中间这档连硬件余地都没留，想要智驾就得一步跨到最高配。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "上市现场掀背实用性评价",
+      "value": "现场体验者肯定尾门开口宽、装载地台低及后排放倒后的空间实用性。",
+      "source_url": "https://club.autohome.com.cn/bbs/thread-c-8832-117052137-1.html",
+      "quote": "尾门全开时我特意绕到后面看，开口是真的宽，地台压得低，搬东西不用举很高，后排放倒之后基本是一张床。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "上市现场后排舒适性正面评价",
+      "value": "现场体验者肯定后排纯平地板、坐垫长度和靠背角度。",
+      "source_url": "https://club.autohome.com.cn/bbs/thread-c-8832-117052137-1.html",
+      "quote": "后排地板纯平，中间坐人不别扭，坐垫长度够，靠背角度也顺，透过车窗能看到外面还在排队看车的人。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "上市首周后排舒适性负面评价",
+      "value": "有论坛回复者质疑后排坐垫偏短，与现场体验作者的评价相反。",
+      "source_url": "https://club.autohome.com.cn/bbs/thread-c-8832-117052137-1.html",
+      "quote": "但凡是一个正常身高的人，都说坐垫很短，尤其是后座，还说坐垫够，请问你身高有1.6米吗？拿一张图就出来忽悠",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "上市首日交付时间透明度",
+      "value": "现场论坛作者表示尚未获得明确交付月份。",
+      "source_url": "https://club.autohome.com.cn/bbs/thread-c-8832-117052137-1.html",
+      "quote": "还没落地的有两件。一是交付时间，官方只说按订单顺序，没给具体月份。二是快充功率和电池容量，官方只给 CLTC 580 公里，多少度电、峰值多少千瓦都没提。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "汽车媒体综合竞争力评价",
+      "value": "汽车之家认为掀背实用性、大众品牌认知和可选激光雷达是产品争取家庭用户的主要优势。",
+      "source_url": "https://www.autohome.com.cn/news/202612/1319080.html",
+      "quote": "大众ID.AURA L5 想要在这片红海中突围，竞争压力不小，但一汽大众拥有深厚的轿车制造底蕴，ID.AURA L5凭借掀背造型带来的实用性、大众品牌认知，加上可选激光雷达带来的智驾升级，贴合国内用户对颜值、家用、智能均衡的需求，有机会在拥挤的细分市场收获关注度。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "媒体认定的同价位竞争关系",
+      "value": "汽车之家将小鹏MONA M03和上汽大众ID.ERA 5S列为定价高度重合的核心竞品。",
+      "source_url": "https://www.autohome.com.cn/news/202612/1319080.html",
+      "quote": "随着今日一汽-大众ID.AURA L5(参数|询价)上市，以纯电大掀背轿跑为核心定位，依托本土化纯电架构，提供可选激光雷达，补齐智能驾驶硬件选项，它将直面定价高度重合的对手，核心竞品包括小鹏MONA M03、上汽大众ID.ERA 5S等车型。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "媒体评价的大众体系内差异化定位",
+      "value": "汽车之家认为同价位的ID.ERA 5S以混动路线覆盖纯电通勤及长途出行场景。",
+      "source_url": "https://www.autohome.com.cn/news/202612/1319080.html",
+      "quote": "其中小鹏MONA M03主打年轻智能轿跑，瞄准偏爱数字化体验的年轻用户；上汽大众ID.ERA 5S则采用混动路线，兼顾纯电通勤与长途出行，依靠大众家轿口碑覆盖多场景家庭用户，两款竞品的产品取向各有侧重。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "正式上市日期",
+      "value": "12月16日正式上市，共推出两款车型。",
+      "source_url": "https://www.163.com/dy/article/LEC3IP3405118O8G.html",
+      "quote": "12 月 16 日，第三代秦 PLUS EV 正式上市，共推出两款车型。\n505KM 超越型，指导价 9.99 万元",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "上市各配置版本指导价",
+      "value": "505KM超越型指导价9.99万元，505KM卓越型指导价10.99万元。",
+      "source_url": "https://www.163.com/dy/article/LEC3IP3405118O8G.html",
+      "quote": "505KM 超越型，指导价 9.99 万元\n505KM 卓越型，指导价 10.99 万元",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "置换补贴后上市价格",
+      "value": "叠加置换补贴后的限时优享价分别为9.69万元和10.69万元。",
+      "source_url": "https://www.163.com/dy/article/LEC3IP3405118O8G.html",
+      "quote": "叠加置换补贴后，两款车型的限时优享价分别为 9.69 万元和 10.69 万元。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体对换代价格及续航的评价",
+      "value": "爱范儿指出新款入门版较老款贵100元，标称续航减少5公里。",
+      "source_url": "https://www.163.com/dy/article/LEC3IP3405118O8G.html",
+      "quote": "老款秦 PLUS EV 智驾版的 510KM 进取型，指导价 9.98 万元。相比之下，新款 505KM 超越型不仅贵了 100 块钱，续航还少了 5 公里。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体评价的底盘升级优势",
+      "value": "爱范儿肯定换代车型升级后驱平台和五连杆后悬架。",
+      "source_url": "https://www.163.com/dy/article/LEC3IP3405118O8G.html",
+      "quote": "过去几代秦 PLUS EV 一直采用前置前驱布局，到了第三代，比亚迪直接把去年用在秦 L EV 上的 e 平台 3.0 Evo 拿了过来。电机从车头挪到了车尾，前驱变成了后驱，后悬架也升级成了规格更高的五连杆，CTB 电池车身一体化技术同样没有落下。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体评价的城市驾驶便利性",
+      "value": "爱范儿认为4.75米最小转弯半径有利于城市掉头。",
+      "source_url": "https://www.163.com/dy/article/LEC3IP3405118O8G.html",
+      "quote": "前轮卸下驱动的责任后，有了更大的转向空间，第三代秦 PLUS EV 的最小转弯半径做到了 4.75 米。这辆接近 4 米 9 的轿车，掉头的灵活程度已经能赶上一些小型车了。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体评价的座舱操作便利性",
+      "value": "爱范儿肯定取消易反光和沾指纹的钢琴烤漆饰板以及改用怀挡。",
+      "source_url": "https://www.163.com/dy/article/LEC3IP3405118O8G.html",
+      "quote": "之前上那片既反光又沾指纹的钢琴烤漆终于消失了，取而代之的是一块横贯中控台的木纹饰板。方向盘换成了两辐式设计，挡把也换成了日常操作更便捷的怀挡。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体关注的电池容量变化",
+      "value": "爱范儿指出电池容量由老款57.6度降至47.52度，标称续航由510公里变为505公里。",
+      "source_url": "https://www.163.com/dy/article/LEC3IP3405118O8G.html",
+      "quote": "老款秦 PLUS EV 要做到 510 公里的 CLTC 续航，需要一块 57.6 度的刀片电池。而在第三代车型上，比亚迪只用了 47.52 度电，就做到了 505 公里。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体对冬季及高速实际续航的担忧",
+      "value": "媒体担心电池容量缩减影响冬季和高速续航，但尚非车主实测结论。",
+      "source_url": "https://www.163.com/dy/article/LEC3IP3405118O8G.html",
+      "quote": "对于日常开车上下班的用户而言，用更高的效率换取更低的购车成本，当然是笔划算的买卖。只是在北方的冬天，或是长时间跑高速时，少掉的这 10 度电，恐怕就没那么容易补回来了。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体对补能速度的负面评价",
+      "value": "爱范儿认为86kW直流快充以及30%至80%需要30分钟的补能表现偏慢。",
+      "source_url": "https://www.ifanr.com/1702212",
+      "quote": "动力和补能方面，比亚迪倒是比较保守。第三代秦 PLUS 搭载一台最大功率 100kW、峰值扭矩 155N·m 的电机，直流快充功率为 86kW，电量从 30% 充至 80% 需要 30 分钟。\n放在比亚迪已经开始大规模普及闪充的今天，这个速度多少显得有些慢了。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体对高配增购价值的评价",
+      "value": "媒体认为高配增加的1万元主要用于舒适配置和辅助驾驶，不改善续航和充电速度。",
+      "source_url": "https://www.ifanr.com/1702212",
+      "quote": "即便多花 1 万元买高配，充电速度和续航里程也不会有任何变化。这笔钱，比亚迪主要花在了舒适性配置和辅助驾驶上。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "厂商宣称的高配辅助驾驶功能",
+      "value": "卓越型配备支持高速领航辅助和自动泊车的天神之眼C。",
+      "source_url": "https://www.ifanr.com/1702212",
+      "quote": "相比入门的超越型，卓越型的中控屏从 12.8 英寸升级到 15.6 英寸，多了全景天窗、原厂行车记录仪、后排中央扶手和 50W 风冷无线充电，以及支持高速领航辅助和自动泊车的天神之眼 C。",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体对入门版主动安全配置的批评",
+      "value": "爱范儿批评自动紧急制动仅在高配提供，认为家用车型应当标配。",
+      "source_url": "https://www.ifanr.com/1702212",
+      "quote": "略显遗憾的是，AEB 自动紧急制动也被划到了高配车型的专属配置里。天窗可以不要，屏幕小一点也无妨，但对于一台主打家用的轿车，我还是希望比亚迪能把主动刹车做成标配。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体评价的品牌形象挑战",
+      "value": "爱范儿认为秦PLUS既有网约车使用形象可能影响私人消费者购买意愿。",
+      "source_url": "https://www.163.com/dy/article/LEC3IP3405118O8G.html",
+      "quote": "两年多过去，秦 PLUS 的确成了大街上最常见的几款车之一。只不过，对于不少人来说，上一次坐进一辆秦 PLUS，大概率是因为在手机上叫了辆车。\n如何让这些一上车就报手机尾号的乘客，愿意掏钱买一辆秦 PLUS 自己开，成了比亚迪眼下需要解决的问题。",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "年度款上市价格基准",
+      "value": "2026款共6款配置，上市售价11.98万至15.18万元，不代表年末实际成交价。",
+      "source_url": "https://www.bitauto.com/article/1003108803482",
+      "quote": "4月2日，2026款小鹏MONA M03（实测 | 参数 | 询价）正式上市，新车共有6款配置，售价区间为11.98万～15.18万元，新款车型在车身颜色、内饰、车机、辅助驾驶等方面都进行了升级，其中Plus、Max版本的四款车型上市即交付，Ultra SE版本两款车型将于今年8月交付。",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "大众新车预订阶段论坛价格参照",
+      "value": "汽车之家论坛作者将小鹏MONA M03的11.98万至15.18万元作为大众新车定价参照。",
+      "source_url": "https://club.autohome.com.cn/bbs/thread-c-8832-116990337-1.html",
+      "quote": "锚点三，外面那桌对手。秦 L EV 指导价 11.98 万到 15.58 万，545km 版本 12.98 万起；小鹏 MONA M03 11.98 万到 15.18 万；深蓝 L07 AI 激光版 14.99 万起，给的是 670km、800V、6C 超充、激光雷达加城区领航。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "同期汽车媒体产品定位评价",
+      "value": "汽车之家将其定位为面向重视数字化体验年轻消费者的智能轿跑。",
+      "source_url": "https://www.autohome.com.cn/news/202612/1319080.html",
+      "quote": "其中小鹏MONA M03主打年轻智能轿跑，瞄准偏爱数字化体验的年轻用户；上汽大众ID.ERA 5S则采用混动路线，兼顾纯电通勤与长途出行，依靠大众家轿口碑覆盖多场景家庭用户，两款竞品的产品取向各有侧重。",
+      "source_type": "media"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5：核实上市日期为2026年12月17日，含上市日在内的首七日为12月17日至23日；目前取得的汽车之家上市讨论主要覆盖12月17日至19日，未覆盖完整七日。",
+    "一汽-大众ID. AURA L5：未获得可引用的懂车帝首周车友圈讨论，无法验证汽车之家出现的价格、品牌溢价、电池和辅助驾驶争议是否跨平台反复出现。",
+    "一汽-大众ID. AURA L5：汽车之家样本以价格推演帖、发布会现场帖及回复为主，不能作为认证车主的长期用车报告，也不足以统计正负面舆情比例。",
+    "一汽-大众ID. AURA L5：未取得认证车主关于电池供应商可靠性、电池衰减、辅助驾驶实际表现、车身装配、异响或其他制造质量问题的可核验证据；论坛的供应商品牌质疑不能认定为产品质量缺陷。",
+    "一汽-大众ID. AURA L5：未获得独立机构核实的锁单、退订、实际交付或上险注册数据，无法核验厂商预订数的实际转化率。",
+    "一汽-大众ID. AURA L5：未找到能够证明与ID.ERA 5S发生实际客户分流、订单转移或渠道协同的公开数据，目前只有媒体对竞争关系及动力路线差异的判断。",
+    "比亚迪第三代秦PLUS EV：核实上市日期为2026年12月16日，含上市日在内的首七日为12月16日至22日；未获得足够的懂车帝、汽车之家、微博或小红书同期预订用户及车主原帖，无法确认反复出现的用户评价。",
+    "比亚迪第三代秦PLUS EV：尚未找到2026年12月可核验的第三代纯电车型车主实际续航、辅助驾驶表现、座舱使用体验和产品质量投诉；现有冬季续航担忧属于媒体推测。",
+    "比亚迪第三代秦PLUS EV：未查到明确针对第三代秦PLUS EV的厂商预订量、上市订单量或独立交付及上险注册数据，不能采用秦家族、DM-i车型或其他车型的订单数字替代。",
+    "小鹏MONA M03：未找到2026年12月可核验的最新限时权益价、终端成交价及各配置版本同期成交差异，年度款上市价仅作为公开价格基准。",
+    "小鹏MONA M03：未获得足够的2026年12月同期车主原帖，无法确认实际续航、冬季能耗、辅助驾驶、座舱易用性及产品质量方面的重复性好评与投诉。",
+    "小鹏MONA M03：检出的部分论坛用车报告涉及旧款车型，且存在辅助驾驶配置被回复者质疑的情况，未将其作为同期可靠车主口碑纳入事实表。",
+    "三款车型：未找到足够的同期用户直接横评或独立媒体逐配置横评，无法确定消费者对三车各版本性价比的普遍排序；指导价、限时权益价和带置换条件的优惠价不能直接视为同口径成交价。",
+    "三款车型：当前可引用资料不足以开展具有代表性的跨平台情绪比例、投诉频次、声量趋势或车主满意度排名。"
+  ]
+}

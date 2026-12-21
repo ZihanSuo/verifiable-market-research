@@ -1,0 +1,41 @@
+{
+  "dimension": "policy",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "政策变化",
+      "value": "2026年1月1日至2027年12月31日期间的新能源汽车减半征收车辆购置税，其中，每辆新能源乘用车减税额不超过1.5万元。",
+      "source_url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207352/content.html",
+      "quote": "对购置日期在2026年1月1日至2027年12月31日期间的新能源汽车减半征收车辆购置税，其中，每辆新能源乘用车减税额不超过1.5万元。",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "限时补贴",
+      "value": "目前购买MONA新车主可享3000元品牌补贴，置换可享5000元品牌补贴。",
+      "source_url": "https://bbs.xiaopeng.com/thread/2859671",
+      "quote": "购买MONA新车主可享3000元品牌补贴，同品牌置换可享5000元品牌补贴。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "限时补贴",
+      "value": "暂无相关信息。",
+      "source_url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207352/content.html",
+      "quote": "为支持新能源汽车产业发展，促进汽车消费，现就延续和优化新能源汽车车辆购置税减免政策有关事项公告如下：",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "限时补贴",
+      "value": "若在2026年12月31日24时前完成购车开票可获3000元超级置换补贴，最终限时优享价9.69万元。",
+      "source_url": "https://cj.sina.cn/articles/view/7879848959/1d5acf3ff06801mrtc?froms=ggmp",
+      "quote": "秦PLUS EV的9.69万元限时价，本质是9.99万元指导价叠加3000元超级置换补贴后的价格。",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5：未找到限时补贴信息。",
+    "政策变化：未找到2026年底到2027年新能源车购置税政策的详细信息。"
+  ]
+}

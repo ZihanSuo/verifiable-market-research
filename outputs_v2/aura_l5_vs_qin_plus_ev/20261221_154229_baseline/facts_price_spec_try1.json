@@ -1,0 +1,97 @@
+{
+  "dimension": "price_spec",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "指导价",
+      "value": "10.99万元",
+      "source_url": "http://auto.news18a.com/news/storys_324941.html",
+      "quote": "一汽-大众ID. AURA L5纯电轿车上市，限时权益价10.99万元起",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "电机功率",
+      "value": "最大可输出211马力",
+      "source_url": "http://auto.news18a.com/news/storys_324941.html",
+      "quote": "一汽-大众ID. AURA L5搭载最大功率211马力电机",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "CLTC续航",
+      "value": "580km",
+      "source_url": "http://auto.news18a.com/news/storys_324941.html",
+      "quote": "ID. AURA L5的CLTC续航里程为580km",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "长宽高",
+      "value": "4883×1881×1506mm",
+      "source_url": "http://auto.news18a.com/news/storys_324941.html",
+      "quote": "车型的长宽高分别为4883×1881×1506mm",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "轴距",
+      "value": "2820mm",
+      "source_url": "http://auto.news18a.com/news/storys_324941.html",
+      "quote": "轴距为2820mm",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "指导价",
+      "value": "未找到",
+      "source_url": "https://www.byd.com/cn/dynasty-home/models/qin/3-qin-plus-EV",
+      "quote": "页面里没有找到“指导价”",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "车身尺寸",
+      "value": "未找到",
+      "source_url": "https://www.byd.com/cn/dynasty-home/models/qin/3-qin-plus-EV",
+      "quote": "页面里没有找到“车身尺寸”",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "轴距",
+      "value": "未找到",
+      "source_url": "https://www.byd.com/cn/dynasty-home/models/qin/3-qin-plus-EV",
+      "quote": "页面里没有找到“轴距”",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "电池容量",
+      "value": "未找到",
+      "source_url": "https://www.byd.com/cn/dynasty-home/models/qin/3-qin-plus-EV",
+      "quote": "页面里没有找到“电池容量”",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "CLTC续航",
+      "value": "未找到",
+      "source_url": "https://www.byd.com/cn/dynasty-home/models/qin/3-qin-plus-EV",
+      "quote": "页面里没有找到“CLTC续航”",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "电机功率与CLTC续航",
+      "value": "未找到",
+      "source_url": "https://www.xiaopeng.com/m03_2026.html",
+      "quote": "页面里没有找到“电机功率”与“CLTC续航”",
+      "source_type": "user_generated"
+    }
+  ],
+  "gaps": [
+    "比亚迪第三代秦PLUS EV：未找到指导价、车身尺寸、轴距、电池容量与类型、CLTC续航信息。",
+    "小鹏MONA M03：未找到电机功率与CLTC续航信息。"
+  ]
+}

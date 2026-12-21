@@ -1,0 +1,33 @@
+{
+  "dimension": "price_spec",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称",
+      "value": "最低限时指导价为10.99万，最高为12.99万",
+      "source_url": "https://m.autohome.com.cn/8832",
+      "quote": "限时指导价：10.99-12.99万",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "车身尺寸、轴距、电池容量、类型、CLTC续航、电机功率",
+      "value": "未找到车身尺寸、轴距、电池容量、类型、CLTC续航、电机功率的相关信息",
+      "source_url": "未找到",
+      "quote": "",
+      "source_type": "government"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "各个价位版本之间的最大配置差异",
+      "value": "未找到各个价位版本的最大配置差异相关信息",
+      "source_url": "未找到",
+      "quote": "",
+      "source_type": "government"
+    }
+  ],
+  "gaps": [
+    "比亚迪第三代秦PLUS EV：未找到车身尺寸、轴距、电池容量、类型、CLTC续航、电机功率的相关信息。",
+    "小鹏MONA M03：未找到各个价位版本之间的最大配置差异相关信息。"
+  ]
+}

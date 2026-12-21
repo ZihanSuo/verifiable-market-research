@@ -1,0 +1,36 @@
+{
+  "dimension": "price_spec",
+  "issues": [
+    {
+      "code": "quote_not_found",
+      "severity": "severe",
+      "message": "摘录在抓到的页面原文里找不到，必须逐字复制",
+      "fact_index": 4
+    },
+    {
+      "code": "quote_too_short",
+      "severity": "severe",
+      "message": "摘录太短，无法核对",
+      "fact_index": 5
+    },
+    {
+      "code": "quote_not_found",
+      "severity": "severe",
+      "message": "摘录在抓到的页面原文里找不到，必须逐字复制",
+      "fact_index": 6
+    }
+  ],
+  "passed_facts": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "failed_facts": [
+    4,
+    5,
+    6
+  ],
+  "n_severe": 3,
+  "ok": false
+}

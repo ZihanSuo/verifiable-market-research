@@ -1,0 +1,102 @@
+[
+  {
+    "attempt": 0,
+    "issues": [
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：AURA L5 at a starting price of RMB 11.49 thousand poses a competitive challenge in the EV market, directly competing wit",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：- With its limited-time introductory price set at RMB 10.99 thousand, the ID.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：AURA L5 has a guidance price of RMB 11.49 thousand.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：This price incorporates a limited time discount of RMB 5,000, which signifies that the effective price for the ID.",
+        "fact_index": null
+      },
+      {
+        "code": "number_not_in_fact",
+        "severity": "severe",
+        "message": "数字 ['15'] 在引用的事实里找不到：From January 1, 2026, to December 31, 2027, new energy vehicles will benefit from a reduced vehicle purchase tax, allowi",
+        "fact_index": null
+      },
+      {
+        "code": "number_not_in_fact",
+        "severity": "severe",
+        "message": "数字 ['9.69'] 在引用的事实里找不到：Competitors such as the 比亚迪第三代秦PLUS EV are perceived to be delivering strong value, emphasizing safety and range at a pr",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：1.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：2.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：3.",
+        "fact_index": null
+      }
+    ],
+    "n_numbers": 18,
+    "n_traced": 9,
+    "ok": false
+  },
+  {
+    "attempt": 1,
+    "issues": [
+      {
+        "code": "number_not_in_fact",
+        "severity": "severe",
+        "message": "数字 ['17'] 在引用的事实里找不到：AURA L5, launched on December 17, 2026, enters the market at a starting price of RMB 11.49 thousand, directly competing ",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：AURA L5 and the 比亚迪第三代秦PLUS EV will benefit from a 50% reduction in vehicle purchase tax for electric vehicles sold betw",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：1.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：2.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：3.",
+        "fact_index": null
+      }
+    ],
+    "n_numbers": 19,
+    "n_traced": 12,
+    "ok": false
+  }
+]

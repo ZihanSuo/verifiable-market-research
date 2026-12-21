@@ -1,0 +1,32 @@
+{
+  "dimension": "policy",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "“厂商宣称”关于购置税政策",
+      "value": "50%",
+      "source_url": "https://www.mof.gov.cn/zhengwuxinxi/caijingshidian/xinhuanet/202306/t20230625_3891974.htm",
+      "quote": "“2026年和2027年，将减半征收。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "“厂商宣称”关于购置税政策",
+      "value": "50%",
+      "source_url": "https://www.mof.gov.cn/zhengwuxinxi/caijingshidian/xinhuanet/202306/t20230625_3891974.htm",
+      "quote": "“对购置日期在2026年1月1日至2027年12月31日期间的新能源汽车减半征收车辆购置税。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "“用户评论”关于补贴政策",
+      "value": "5000元",
+      "source_url": "https://www.most.gov.cn/tztg/201701/t20170116_130495.html",
+      "quote": "“符合申领5000元专项补贴的条件。”",
+      "source_type": "user_generated"
+    }
+  ],
+  "gaps": [
+    "厂商限时补贴到期未找到相关信息"
+  ]
+}

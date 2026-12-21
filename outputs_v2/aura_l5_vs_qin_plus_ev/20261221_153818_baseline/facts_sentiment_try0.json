@@ -1,0 +1,43 @@
+{
+  "dimension": "sentiment",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "用户评价",
+      "value": "未提供数值数据",
+      "source_url": "https://weibo.com/detail/5365919771265476",
+      "quote": "“一汽-大众ID.AURA L5这车还挺有意思的，贴近市场热度和用户需求造，定位智能大掀背超级家庭轿车。它的优势很集中：无框车门+电动大掀背，开口大、装大件方便。”",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "官方评价",
+      "value": "9.69万",
+      "source_url": "https://www.autohome.com.cn/advice/202610/1318003.html",
+      "quote": "“第三代比亚迪秦PLUS EV购车攻略：政策拆解、成本精算与避坑指南...限时超级置换补贴后9.69万起的姿态入市，价格确实击穿了不少人的心理防线。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "用户反馈",
+      "value": "未提供数值数据",
+      "source_url": "https://weibo.com/2/detail/comos:nkcpxzf0058300?utm_source=comos",
+      "quote": "“南方通勤用户：515km版足够，每天50km通勤一周一充无压力 · 北方用户：优先640km顶配版，冬季续航冗余更充足。”",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "用户投诉",
+      "value": "未提供数值数据",
+      "source_url": "https://www.google.com/goto?url=CAESzgA5AIM22-v7BQgHz2OCGAxF5SszR-N57bvK8-8&gsessionid=Z45KSPmTNaSa6MmrnBcVkFVcB8f793sXNsA5uClLSWKBrWiVlS3UqA",
+      "quote": "“多位用户反馈，在满载开空调的市区路况下，纯电续航依然不打折。快充补能效率同样能打。”",
+      "source_type": "user_generated"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5：未找到最新的用户槽点或具体数据。",
+    "比亚迪第三代秦PLUS EV：未找到用户反馈或其他评论。",
+    "小鹏MONA M03：未找到具体的负面评价或槽点。",
+    "上汽大众ID.ERA 5S：未找到具体的用户反馈或评论。"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "dimension": "sentiment",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "价格区间",
+      "value": "9.99万-10.99万元",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27123768",
+      "quote": "新车两个款式，价格分别是9.99、10.99万元，目前有置换补贴价9.69、10.69万元，比起旧车型横跨8.98~17.38万元的价位区间明显缩窄许多。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "价格区间",
+      "value": "9.99万-10.99万元",
+      "source_url": "",
+      "quote": "",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "价格区间",
+      "value": "9.99万-10.99万元",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27123768",
+      "quote": "“新车两个款式，价格分别是9.99、10.99万元，目前有置换补贴价9.69、10.69万元。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "未找到信息",
+      "value": "",
+      "source_url": "",
+      "quote": "小鹏MONA M03的页面未返回具体报价信息，未能提供完整的价格描述。",
+      "source_type": "other"
+    }
+  ],
+  "gaps": [
+    "小鹏MONA M03：未找到价格区间的信息。",
+    "比亚迪第三代秦PLUS EV：未找到用户评价或舆情相关的具体优缺点信息。"
+  ]
+}

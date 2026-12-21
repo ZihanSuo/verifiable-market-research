@@ -1,0 +1,267 @@
+{
+  "case_id": "aura_l5_vs_qin_plus_ev",
+  "architecture": "v2-flow",
+  "models": {
+    "planner": "gpt-4o-mini",
+    "researcher": "gpt-4o-mini",
+    "synthesizer": "gpt-4o-mini"
+  },
+  "seconds": 214.1,
+  "branches": {
+    "price_spec": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 30.4,
+          "n_facts": 3,
+          "n_kept": 0,
+          "n_passed": 1,
+          "n_severe": 2,
+          "issue_codes": [
+            "missing_url"
+          ]
+        },
+        {
+          "attempt": 1,
+          "seconds": 25.0,
+          "n_facts": 3,
+          "n_kept": 1,
+          "n_passed": 1,
+          "n_severe": 3,
+          "issue_codes": [
+            "quote_not_found",
+            "uncovered_entity"
+          ]
+        },
+        {
+          "attempt": 2,
+          "seconds": 54.2,
+          "n_facts": 7,
+          "n_kept": 1,
+          "n_passed": 4,
+          "n_severe": 3,
+          "issue_codes": [
+            "quote_not_found",
+            "quote_too_short"
+          ]
+        }
+      ],
+      "final_ok": false,
+      "facts_passed": 4,
+      "facts_failed": 3
+    },
+    "tech_roadmap": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 34.8,
+          "n_facts": 3,
+          "n_kept": 0,
+          "n_passed": 1,
+          "n_severe": 2,
+          "issue_codes": [
+            "quote_not_found",
+            "value_not_in_quote"
+          ]
+        },
+        {
+          "attempt": 1,
+          "seconds": 96.7,
+          "n_facts": 5,
+          "n_kept": 1,
+          "n_passed": 2,
+          "n_severe": 3,
+          "issue_codes": [
+            "missing_url",
+            "quote_not_found"
+          ]
+        },
+        {
+          "attempt": 2,
+          "seconds": 52.5,
+          "n_facts": 6,
+          "n_kept": 2,
+          "n_passed": 2,
+          "n_severe": 7,
+          "issue_codes": [
+            "missing_url",
+            "quote_too_short",
+            "uncovered_entity",
+            "value_not_in_quote"
+          ]
+        }
+      ],
+      "final_ok": false,
+      "facts_passed": 2,
+      "facts_failed": 4
+    },
+    "policy": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 49.7,
+          "n_facts": 6,
+          "n_kept": 0,
+          "n_passed": 4,
+          "n_severe": 2,
+          "issue_codes": [
+            "quote_not_found",
+            "value_not_in_quote"
+          ]
+        },
+        {
+          "attempt": 1,
+          "seconds": 46.7,
+          "n_facts": 6,
+          "n_kept": 4,
+          "n_passed": 5,
+          "n_severe": 2,
+          "issue_codes": [
+            "quote_not_found",
+            "value_not_in_quote"
+          ]
+        },
+        {
+          "attempt": 2,
+          "seconds": 81.3,
+          "n_facts": 9,
+          "n_kept": 5,
+          "n_passed": 5,
+          "n_severe": 7,
+          "issue_codes": [
+            "quote_not_found",
+            "value_not_in_quote"
+          ]
+        }
+      ],
+      "final_ok": false,
+      "facts_passed": 5,
+      "facts_failed": 4
+    },
+    "sentiment": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 43.7,
+          "n_facts": 5,
+          "n_kept": 0,
+          "n_passed": 2,
+          "n_severe": 4,
+          "issue_codes": [
+            "quote_not_found",
+            "uncovered_entity"
+          ]
+        },
+        {
+          "attempt": 1,
+          "seconds": 51.0,
+          "n_facts": 5,
+          "n_kept": 2,
+          "n_passed": 2,
+          "n_severe": 4,
+          "issue_codes": [
+            "quote_not_found",
+            "uncovered_entity"
+          ]
+        },
+        {
+          "attempt": 2,
+          "seconds": 33.7,
+          "n_facts": 7,
+          "n_kept": 2,
+          "n_passed": 3,
+          "n_severe": 5,
+          "issue_codes": [
+            "not_fetched",
+            "quote_not_found",
+            "quote_too_short",
+            "value_not_in_quote"
+          ]
+        }
+      ],
+      "final_ok": false,
+      "facts_passed": 3,
+      "facts_failed": 4
+    }
+  },
+  "verified_facts": 14,
+  "gaps": {
+    "price_spec": [
+      "小鹏MONA M03：未找到各个价位版本之间的最大配置差异。",
+      "3 facts dropped after failing code checks"
+    ],
+    "tech_roadmap": [
+      "比亚迪第三代秦PLUS EV的电子电气架构信息",
+      "4 facts dropped after failing code checks"
+    ],
+    "policy": [
+      "小鹏MONA M03：未找到2026年12月的具体置换补贴政策。",
+      "4 facts dropped after failing code checks"
+    ],
+    "sentiment": [
+      "比亚迪第三代秦PLUS EV: 未找到用户对其优缺点的具体反馈。",
+      "小鹏MONA M03: 未找到具体关于价格竞争力的用户反馈。",
+      "4 facts dropped after failing code checks"
+    ]
+  },
+  "briefing_rewrites": 1,
+  "briefing_ok": false,
+  "numbers_in_briefing": 15,
+  "numbers_traced": 8,
+  "usage": {
+    "planner": {
+      "total_tokens": 1802,
+      "prompt_tokens": 1267,
+      "cached_prompt_tokens": 1152,
+      "completion_tokens": 535,
+      "reasoning_tokens": 0,
+      "cache_creation_tokens": 0,
+      "successful_requests": 1
+    },
+    "researcher:price_spec": {
+      "total_tokens": 66921,
+      "prompt_tokens": 62300,
+      "cached_prompt_tokens": 43776,
+      "completion_tokens": 4621,
+      "reasoning_tokens": 0,
+      "cache_creation_tokens": 0,
+      "successful_requests": 21
+    },
+    "researcher:tech_roadmap": {
+      "total_tokens": 110719,
+      "prompt_tokens": 104772,
+      "cached_prompt_tokens": 87936,
+      "completion_tokens": 5947,
+      "reasoning_tokens": 0,
+      "cache_creation_tokens": 0,
+      "successful_requests": 29
+    },
+    "researcher:sentiment": {
+      "total_tokens": 85483,
+      "prompt_tokens": 80247,
+      "cached_prompt_tokens": 62080,
+      "completion_tokens": 5236,
+      "reasoning_tokens": 0,
+      "cache_creation_tokens": 0,
+      "successful_requests": 24
+    },
+    "researcher:policy": {
+      "total_tokens": 211917,
+      "prompt_tokens": 206448,
+      "cached_prompt_tokens": 152704,
+      "completion_tokens": 5469,
+      "reasoning_tokens": 0,
+      "cache_creation_tokens": 0,
+      "successful_requests": 30
+    },
+    "synthesizer": {
+      "total_tokens": 5979,
+      "prompt_tokens": 4403,
+      "cached_prompt_tokens": 2048,
+      "completion_tokens": 1576,
+      "reasoning_tokens": 0,
+      "cache_creation_tokens": 0,
+      "successful_requests": 2
+    }
+  }
+}

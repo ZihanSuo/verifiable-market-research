@@ -1,0 +1,256 @@
+{
+  "case_id": "aura_l5_vs_qin_plus_ev",
+  "architecture": "v2-flow",
+  "models": {
+    "planner": "gpt-4o-mini",
+    "researcher": "gpt-4o-mini",
+    "synthesizer": "gpt-4o-mini"
+  },
+  "seconds": 275.6,
+  "branches": {
+    "price_spec": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 52.2,
+          "n_facts": 16,
+          "n_passed": 0,
+          "n_severe": 23,
+          "issue_codes": [
+            "quote_not_found",
+            "value_not_in_quote"
+          ]
+        },
+        {
+          "attempt": 1,
+          "seconds": 53.0,
+          "n_facts": 9,
+          "n_passed": 3,
+          "n_severe": 8,
+          "issue_codes": [
+            "quote_not_found",
+            "value_not_in_quote"
+          ]
+        },
+        {
+          "attempt": 2,
+          "seconds": 75.4,
+          "n_facts": 4,
+          "n_passed": 0,
+          "n_severe": 8,
+          "issue_codes": [
+            "quote_not_found",
+            "uncovered_entity",
+            "value_not_in_quote"
+          ]
+        }
+      ],
+      "final_ok": false,
+      "facts_passed": 0,
+      "facts_failed": 4
+    },
+    "tech_roadmap": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 63.1,
+          "n_facts": 9,
+          "n_passed": 0,
+          "n_severe": 11,
+          "issue_codes": [
+            "not_fetched",
+            "uncovered_entity",
+            "value_not_in_quote"
+          ]
+        },
+        {
+          "attempt": 1,
+          "seconds": 85.0,
+          "n_facts": 7,
+          "n_passed": 0,
+          "n_severe": 8,
+          "issue_codes": [
+            "not_fetched",
+            "uncovered_entity"
+          ]
+        },
+        {
+          "attempt": 2,
+          "seconds": 95.6,
+          "n_facts": 9,
+          "n_passed": 0,
+          "n_severe": 11,
+          "issue_codes": [
+            "not_fetched",
+            "value_not_in_quote"
+          ]
+        }
+      ],
+      "final_ok": false,
+      "facts_passed": 0,
+      "facts_failed": 9
+    },
+    "policy": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 46.9,
+          "n_facts": 4,
+          "n_passed": 0,
+          "n_severe": 4,
+          "issue_codes": [
+            "quote_not_found"
+          ]
+        },
+        {
+          "attempt": 1,
+          "seconds": 56.9,
+          "n_facts": 3,
+          "n_passed": 0,
+          "n_severe": 8,
+          "issue_codes": [
+            "entity_out_of_scope",
+            "not_fetched",
+            "uncovered_entity",
+            "value_not_in_quote"
+          ]
+        },
+        {
+          "attempt": 2,
+          "seconds": 34.9,
+          "n_facts": 2,
+          "n_passed": 0,
+          "n_severe": 2,
+          "issue_codes": [
+            "quote_not_found"
+          ]
+        }
+      ],
+      "final_ok": false,
+      "facts_passed": 0,
+      "facts_failed": 2
+    },
+    "sentiment": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 68.3,
+          "n_facts": 5,
+          "n_passed": 0,
+          "n_severe": 5,
+          "issue_codes": [
+            "not_fetched"
+          ]
+        },
+        {
+          "attempt": 1,
+          "seconds": 65.1,
+          "n_facts": 3,
+          "n_passed": 0,
+          "n_severe": 4,
+          "issue_codes": [
+            "not_fetched",
+            "quote_not_found",
+            "value_not_in_quote"
+          ]
+        },
+        {
+          "attempt": 2,
+          "seconds": 73.6,
+          "n_facts": 7,
+          "n_passed": 3,
+          "n_severe": 4,
+          "issue_codes": [
+            "quote_not_found"
+          ]
+        }
+      ],
+      "final_ok": false,
+      "facts_passed": 3,
+      "facts_failed": 4
+    }
+  },
+  "verified_facts": 3,
+  "gaps": {
+    "price_spec": [
+      "小鹏MONA M03的具体续航里程以及电池容量未找到最新资料。",
+      "4 facts dropped after failing code checks"
+    ],
+    "tech_roadmap": [
+      "小鹏MONA M03的具体电子电气架构和平台信息未找到。",
+      "比亚迪第三代秦PLUS EV的座舱芯片和OTA能力具体细节未找到。",
+      "一汽-大众ID. AURA L5关于OTA能力的具体数值未找到。",
+      "9 facts dropped after failing code checks"
+    ],
+    "policy": [
+      "小鹏MONA M03：未找到关于2026年底到2027年新能源车购置税政策变化影响的相关信息。",
+      "一汽-大众ID. AURA L5 和比亚迪第三代秦PLUS EV 的厂商限时补贴到期时间未查到。",
+      "2 facts dropped after failing code checks"
+    ],
+    "sentiment": [
+      "小鹏MONA M03：未找到有关2026年12月的最新限时价。",
+      "奇瑞小蚂蚁：未找到相关资料。",
+      "4 facts dropped after failing code checks"
+    ]
+  },
+  "briefing_rewrites": 1,
+  "briefing_ok": false,
+  "numbers_in_briefing": 15,
+  "numbers_traced": 9,
+  "usage": {
+    "planner": {
+      "total_tokens": 1881,
+      "prompt_tokens": 1267,
+      "cached_prompt_tokens": 0,
+      "completion_tokens": 614,
+      "reasoning_tokens": 0,
+      "cache_creation_tokens": 0,
+      "successful_requests": 1
+    },
+    "researcher:policy": {
+      "total_tokens": 81223,
+      "prompt_tokens": 75078,
+      "cached_prompt_tokens": 50816,
+      "completion_tokens": 6145,
+      "reasoning_tokens": 0,
+      "cache_creation_tokens": 0,
+      "successful_requests": 17
+    },
+    "researcher:price_spec": {
+      "total_tokens": 112679,
+      "prompt_tokens": 104611,
+      "cached_prompt_tokens": 63744,
+      "completion_tokens": 8068,
+      "reasoning_tokens": 0,
+      "cache_creation_tokens": 0,
+      "successful_requests": 16
+    },
+    "researcher:tech_roadmap": {
+      "total_tokens": 136422,
+      "prompt_tokens": 124844,
+      "cached_prompt_tokens": 74624,
+      "completion_tokens": 11578,
+      "reasoning_tokens": 0,
+      "cache_creation_tokens": 0,
+      "successful_requests": 17
+    },
+    "researcher:sentiment": {
+      "total_tokens": 107578,
+      "prompt_tokens": 97293,
+      "cached_prompt_tokens": 52096,
+      "completion_tokens": 10285,
+      "reasoning_tokens": 0,
+      "cache_creation_tokens": 0,
+      "successful_requests": 17
+    },
+    "synthesizer": {
+      "total_tokens": 4075,
+      "prompt_tokens": 2507,
+      "cached_prompt_tokens": 1024,
+      "completion_tokens": 1568,
+      "reasoning_tokens": 0,
+      "cache_creation_tokens": 0,
+      "successful_requests": 2
+    }
+  }
+}

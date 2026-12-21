@@ -1,0 +1,44 @@
+{
+  "dimension": "policy",
+  "facts": [
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "地方政策影响",
+      "value": "最高可获得2万元的以旧换新补贴，地方政府也推出了相应的补贴政策。",
+      "source_url": "https://news.qq.com/rain/a/20241022A03LVQ00",
+      "quote": "据了解，今年8月，国家提高了新一轮汽车以旧换新补贴标准，最高可获得2万元补贴，各地方政府也推出了相应的补贴政策。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "购置税政策变化",
+      "value": "2026年1月1日至2027年12月31日期间，新能源汽车减半征收车辆购置税，每辆新能源乘用车减税额不超过1.5万元。",
+      "source_url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207352/content.html",
+      "quote": "对购置日期在2026年1月1日至2027年12月31日期间的新能源汽车减半征收车辆购置税，其中，每辆新能源乘用车减税额不超过1.5万元。",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "购置税政策变化",
+      "value": "2026年1月1日至2027年12月31日期间，新能源汽车减半征收车辆购置税，每辆新能源乘用车减税额不超过1.5万元。",
+      "source_url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207352/content.html",
+      "quote": "对购置日期在2026年1月1日至2027年12月31日期间的新能源汽车减半征收车辆购置税，其中，每辆新能源乘用车减税额不超过1.5万元。",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "地方政策影响",
+      "value": "最高可获得2万元的以旧换新补贴，地方政府也推出了相应的补贴政策。",
+      "source_url": "https://www.ndrc.gov.cn/xwdt/ztzl/tddgmsbgxhxfpyjhx/gzdt/202508/t20250820_1399921.html",
+      "quote": "今年8月，国家提高了新一轮汽车以旧换新补贴标准，最高可获得2万元补贴，各地方政府也推出了相应的补贴政策。",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5：未找到以旧换新政策的影响",
+    "比亚迪第三代秦PLUS EV：未找到以旧换新政策的影响",
+    "一汽-大众ID. AURA L5：未找到限时补贴到期的信息",
+    "比亚迪第三代秦PLUS EV：未找到限时补贴到期的信息",
+    "小鹏MONA M03：未找到限时补贴到期的信息"
+  ]
+}

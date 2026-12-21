@@ -1,0 +1,38 @@
+{
+  "dimension": "sentiment",
+  "issues": [
+    {
+      "code": "not_fetched",
+      "severity": "severe",
+      "message": "https://weibo.com/detail/5365919771265476 没有被 fetch_page 成功打开过，不能引用",
+      "fact_index": 0
+    },
+    {
+      "code": "not_fetched",
+      "severity": "severe",
+      "message": "https://www.autohome.com.cn/advice/202610/1318003.html 没有被 fetch_page 成功打开过，不能引用",
+      "fact_index": 1
+    },
+    {
+      "code": "not_fetched",
+      "severity": "severe",
+      "message": "https://weibo.com/2/detail/comos:nkcpxzf0058300?utm_source=comos 没有被 fetch_page 成功打开过，不能引用",
+      "fact_index": 2
+    },
+    {
+      "code": "not_fetched",
+      "severity": "severe",
+      "message": "https://www.google.com/goto?url=CAESzgA5AIM22-v7BQgHz2OCGAxF5SszR-N57bvK8-8&gsessionid=Z45KSPmTNaSa6MmrnBcVkFVcB8f793sXNsA5uClLSWKBrWiVlS3UqA 没有被 fetch_page 成功打开过，不能引用",
+      "fact_index": 3
+    }
+  ],
+  "passed_facts": [],
+  "failed_facts": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "n_severe": 4,
+  "ok": false
+}

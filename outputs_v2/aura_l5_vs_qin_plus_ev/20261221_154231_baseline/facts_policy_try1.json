@@ -1,0 +1,57 @@
+{
+  "dimension": "policy",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "购置税政策",
+      "value": "2026年购置税减半征收",
+      "source_url": "https://m.sohu.com/a/1117685966_118622?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "quote": "2026年购置税改为减半征收、以旧换新补贴与车价挂钩，15万元以下市场显著萎缩；另一方面，10万—13万元纯电轿车区间已挤满对手，如小鹏MONA M03、零跑B01以及比亚迪秦PLUS EV等。",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "车辆配置",
+      "value": "不明",
+      "source_url": "https://m.sohu.com/a/1117685966_118622?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "quote": "座舱采用环抱式布局，全系配备10.25英寸液晶仪表、15.6英寸2.5K中控屏，并提供25.8英寸AR-HUD抬头显示、50W风冷无线充电、2",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "购置税政策",
+      "value": "2026年购置税减半征收",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27148777",
+      "quote": "新车共推出三款配置，限时权益价10.99万‑12.99万元，凭借超级底座、超级有型、超级智能、超级品质四大核心实力",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商限时补贴",
+      "value": "2027年1月1日到期",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27148777",
+      "quote": "新车共推出三款配置，限时权益价10.99万‑12.99万元",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "置换补贴",
+      "value": "3000元 期限至12月31日 24:00",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27128684",
+      "quote": "3000元置换补贴需在2026年12月31日24:00前完成购车开票",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "购置补贴政策",
+      "value": "9.69万和10.69万",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27117967",
+      "quote": "比亚迪第三代秦PLUS EV上市，两款车型，置换补贴价9.69万和10.69万",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5：未找到2026年底到2027年关于新能源车购置税政策的具体变化。",
+    "比亚迪第三代秦PLUS EV：未找到适用的地方政策对其销售影响的具体内容。"
+  ]
+}

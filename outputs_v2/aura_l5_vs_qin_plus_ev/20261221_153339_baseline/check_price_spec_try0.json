@@ -1,0 +1,32 @@
+{
+  "dimension": "price_spec",
+  "issues": [
+    {
+      "code": "not_fetched",
+      "severity": "severe",
+      "message": "https://car.yiche.com/qinplusdm 没有被 fetch_page 成功打开过，不能引用",
+      "fact_index": 1
+    },
+    {
+      "code": "missing_url",
+      "severity": "severe",
+      "message": "没有有效的来源链接",
+      "fact_index": 2
+    },
+    {
+      "code": "uncovered_entity",
+      "severity": "severe",
+      "message": "“比亚迪第三代秦PLUS EV”既没有通过质检的事实，也没有在 gaps 里说明查不到",
+      "fact_index": null
+    }
+  ],
+  "passed_facts": [
+    0
+  ],
+  "failed_facts": [
+    1,
+    2
+  ],
+  "n_severe": 3,
+  "ok": false
+}

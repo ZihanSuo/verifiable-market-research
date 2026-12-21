@@ -1,0 +1,40 @@
+{
+  "dimension": "sentiment",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "优点与槽点",
+      "value": "用户对ID. AURA L5的智能化配置和空间表现评价较高，但有人对其价格和后排空间表示疑虑。",
+      "source_url": "https://m.sohu.com/a/1117685966_118622?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "quote": "新车定位智能掀背家轿，三款配置限时权益价10.99万—12.99万元，将中型纯电轿车拉入10万元级价格带。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "价格竞争力",
+      "value": "很多用户认为第三代秦PLUS EV在9万级满足了高安全性和长续航的需求，价格面临强竞争力。",
+      "source_url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405377544043234584?domain=auto",
+      "quote": "新车基于e平台3.0 Evo全新打造，9万级即享后驱架构、后五连杆独立悬架、505公里纯电续航。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "品牌或质量质疑",
+      "value": "用户对小鹏MONA M03的质量表示一些疑虑，尤其是在智能驾驶和舒适度方面。",
+      "source_url": "https://www.weibo.com/2/detail/comos:nkemixq6531337",
+      "quote": "追求满配AI智驾体验的直接上Max版；对后排颠簸敏感的家庭用户建议试驾后再定。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "舆情反馈",
+      "value": "用户对ID.ERA 5S的反馈中，整体工艺和质量表现出色，但座椅和天窗的提升空间仍被指出。",
+      "source_url": "https://weibo.com/2/detail/comos:nkcpxzh6797229?utm_source=comos",
+      "quote": "根据2026款上汽大众ID.ERA 5S新车商品性评价结果，在客观数据层面，车身工艺、漆膜水平、车内空气质量、静态车内振动和操控系统等方面均表现出色。评审团同时指出座椅和天窗仍有提升空间，并建议增加发动机隔音棉、优化做工细节。这些意见对追求极致品质的用户有参考价值。",
+      "source_type": "user_generated"
+    }
+  ],
+  "gaps": [
+    "上汽大众ID.ERA 5S：未找到关于舆情反馈的其它用户评论总结。"
+  ]
+}

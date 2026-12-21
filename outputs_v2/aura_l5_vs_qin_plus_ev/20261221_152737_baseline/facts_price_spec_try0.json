@@ -1,0 +1,138 @@
+{
+  "dimension": "price_spec",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "指导价",
+      "value": "11.49-13.99万元",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27145181",
+      "quote": "“12月17日一汽-大众ID. AURA L5正式上市，共推出3款配置，官方售价区间11.49-13.99万元，权益后10.99-12.99万元，CLTC续航580km。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "限时权益价",
+      "value": "10.99-12.99万元",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27145181",
+      "quote": "“12月17日一汽-大众ID. AURA L5正式上市，共推出3款配置，官方售价区间11.49-13.99万元，权益后10.99-12.99万元，CLTC续航580km。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "配置版本数量",
+      "value": "3",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27145181",
+      "quote": "“12月17日一汽-大众ID. AURA L5正式上市，共推出3款配置，官方售价区间11.49-13.99万元，权益后10.99-12.99万元，CLTC续航580km。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "CLTC续航",
+      "value": "580km",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27145181",
+      "quote": "“12月17日一汽-大众ID. AURA L5正式上市，共推出3款配置，官方售价区间11.49-13.99万元，权益后10.99-12.99万元，CLTC续航580km。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "车身尺寸",
+      "value": "4883/1915/1506mm",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27145181",
+      "quote": "“12月17日一汽-大众ID. AURA L5正式上市，共推出3款配置，官方售价区间11.49-13.99万元，权益后10.99-12.99万元，CLTC续航580km。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "轴距",
+      "value": "2820mm",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27145181",
+      "quote": "“12月17日一汽-大众ID. AURA L5正式上市，共推出3款配置，官方售价区间11.49-13.99万元，权益后10.99-12.99万元，CLTC续航580km。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "电机功率",
+      "value": "211马力",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27145181",
+      "quote": "“12月17日一汽-大众ID. AURA L5正式上市，共推出3款配置，官方售价区间11.49-13.99万元，权益后10.99-12.99万元，CLTC续航580km。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "指导价",
+      "value": "9.99-10.99万元",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27125718",
+      "quote": "“第三代秦PLUS EV一共推出了两款配置车型，全系都是505公里的CLTC纯电续航，官方指导价分别是9.99万和10.99万。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "限时权益价",
+      "value": "9.69-10.69万元",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27125718",
+      "quote": "“第三代秦PLUS EV一共推出了两款配置车型，全系都是505公里的CLTC纯电续航，官方指导价分别是9.99万和10.99万。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "配置版本数量",
+      "value": "2",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27125718",
+      "quote": "“第三代秦PLUS EV一共推出了两款配置车型，全系都是505公里的CLTC纯电续航，官方指导价分别是9.99万和10.99万。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "CLTC续航",
+      "value": "505km",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27125718",
+      "quote": "“第三代秦PLUS EV一共推出了两款配置车型，全系都是505公里的CLTC纯电续航，官方指导价分别是9.99万和10.99万。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "电池容量",
+      "value": "47.52kWh",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27125718",
+      "quote": "“第三代秦PLUS EV一共推出了两款配置车型，全系都是505公里的CLTC纯电续航，官方指导价分别是9.99万和10.99万。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "指导价",
+      "value": "11.98-15.58万元",
+      "source_url": "https://car.autohome.com.cn/config/spec/77131.html",
+      "quote": "“小鹏MONA M03在8月27日晚正式上市，提供3款车型，售价从11.98万元到15.58万元不等。续航有515公里，580公里，620公里三个版本。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "配置版本数量",
+      "value": "3",
+      "source_url": "https://car.autohome.com.cn/config/spec/77131.html",
+      "quote": "“小鹏MONA M03在8月27日晚正式上市，提供3款车型，售价从11.98万元到15.58万元不等。续航有515公里，580公里，620公里三个版本。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "CLTC续航",
+      "value": "515-620km",
+      "source_url": "https://car.autohome.com.cn/config/spec/77131.html",
+      "quote": "“小鹏MONA M03在8月27日晚正式上市，提供3款车型，售价从11.98万元到15.58万元不等。续航有515公里，580公里，620公里三个版本。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "车身尺寸",
+      "value": "4785mm",
+      "source_url": "https://car.autohome.com.cn/config/spec/77131.html",
+      "quote": "“小鹏MONA M03在8月27日晚正式上市，提供3款车型，售价从11.98万元到15.58万元不等。续航有515公里，580公里，620公里三个版本。”",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5: 未找到电池容量。",
+    "比亚迪第三代秦PLUS EV: 未找到车身尺寸和轴距。",
+    "小鹏MONA M03: 未找到具体的轴距和电池容量类型。"
+  ]
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "attempt": 0,
+    "issues": [
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：- **The flagship is the strongest differentiation opportunity.** The L5 Max combines a RMB 12.99 (10k) promotional price",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：BYD launched the third-generation Qin PLUS EV on December 16, followed by FAW-Volkswagen’s ID.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：The 2026 national scrappage incentive is 12%, capped at RMB 2 (10k), versus 8% capped at RMB 1.5 (10k) for replacement.",
+        "fact_index": null
+      }
+    ],
+    "n_numbers": 54,
+    "n_traced": 48,
+    "ok": false
+  },
+  {
+    "attempt": 1,
+    "issues": [
+      {
+        "code": "number_not_in_fact",
+        "severity": "severe",
+        "message": "数字 ['1.4'] 在引用的事实里找不到：The L5 uses the CMP platform and CEA 1.4 electrical architecture with central computing and zonal control [F64][F87].",
+        "fact_index": null
+      }
+    ],
+    "n_numbers": 55,
+    "n_traced": 54,
+    "ok": false
+  }
+]

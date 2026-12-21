@@ -1,0 +1,50 @@
+[
+  {
+    "entity": "比亚迪第三代秦PLUS EV",
+    "attribute": "厂商宣称",
+    "value": "9.99万元和10.99万元",
+    "source_url": "https://ai.autohome.com.cn/content/0678a71a237bd3f8",
+    "quote": "第三代秦PLUS EV现已正式上市，共推出两款车型配置，官方指导价9.99万-10.99万元。",
+    "source_type": "official"
+  },
+  {
+    "entity": "小鹏MONA M03",
+    "attribute": "厂商宣称",
+    "value": "160kW",
+    "source_url": "https://chejiahao.m.autohome.com.cn/info/26599679",
+    "quote": "小鹏MONA M03电机功率160kW，零百7.4秒。",
+    "source_type": "official"
+  },
+  {
+    "entity": "小鹏MONA M03",
+    "attribute": "省电量",
+    "value": "每月省80度电",
+    "source_url": "https://chejiahao.m.autohome.com.cn/info/26599679",
+    "quote": "通勤每月省80度电，小鹏MONA M03和MG 07谁更省？",
+    "source_type": "user_generated"
+  },
+  {
+    "entity": "一汽-大众ID. AURA L5",
+    "attribute": "补贴金额",
+    "value": "最多2万元",
+    "source_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html",
+    "quote": "“对报废上述符合条件旧车并购买新能源乘用车的，按新车销售价格（价税合计，下同）的12%给予补贴，补贴金额（向上取整至整元，下同）最高2万元。”",
+    "source_type": "official"
+  },
+  {
+    "entity": "比亚迪第三代秦PLUS EV",
+    "attribute": "补贴金额",
+    "value": "最多2万元",
+    "source_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html",
+    "quote": "“对报废上述符合条件旧车并购买新能源乘用车的，按新车销售价格（价税合计，下同）的12%给予补贴，补贴金额（向上取整至整元，下同）最高2万元。”",
+    "source_type": "official"
+  },
+  {
+    "entity": "小鹏MONA M03",
+    "attribute": "专项补贴",
+    "value": "5000元",
+    "source_url": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11138823.html",
+    "quote": "“符合申领5000元专项补贴的条件。”",
+    "source_type": "user_generated"
+  }
+]

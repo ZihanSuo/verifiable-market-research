@@ -1,0 +1,506 @@
+{
+  "dimension": "policy",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "全国通用政策：车辆购置税法定税率",
+      "value": "车辆购置税法定税率为百分之十。",
+      "source_url": "https://fgk.chinatax.gov.cn/zcfgk/c100009/c5193038/content.html",
+      "quote": "第四条 车辆购置税的税率为百分之十。\n 第五条 车辆购置税的应纳税额按照应税车辆的计税价格乘以税率计算。",
+      "source_type": "government"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "全国通用政策：车辆购置税计税基础",
+      "value": "计税价格为实际支付给销售者的全部价款，不包括增值税税款。",
+      "source_url": "https://fgk.chinatax.gov.cn/zcfgk/c100009/c5193038/content.html",
+      "quote": "（一）纳税人购买自用应税车辆的计税价格，为纳税人实际支付给销售者的全部价款，不包括增值税税款；",
+      "source_type": "government"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "全国通用政策：新能源乘用车购置税减征期限及上限",
+      "value": "2026年1月1日至2027年12月31日减半征收，每辆新能源乘用车减税额不超过1.5万元。",
+      "source_url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207352/content.html",
+      "quote": "对购置日期在2026年1月1日至2027年12月31日期间的新能源汽车减半征收车辆购置税，其中，每辆新能源乘用车减税额不超过1.5万元。",
+      "source_type": "government"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "全国通用政策：新能源乘用车购置税减征期限及上限",
+      "value": "2026年1月1日至2027年12月31日减半征收，每辆新能源乘用车减税额不超过1.5万元。",
+      "source_url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207352/content.html",
+      "quote": "对购置日期在2026年1月1日至2027年12月31日期间的新能源汽车减半征收车辆购置税，其中，每辆新能源乘用车减税额不超过1.5万元。",
+      "source_type": "government"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "全国通用政策：新能源乘用车购置税减征期限及上限",
+      "value": "2026年1月1日至2027年12月31日减半征收，每辆新能源乘用车减税额不超过1.5万元。",
+      "source_url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207352/content.html",
+      "quote": "对购置日期在2026年1月1日至2027年12月31日期间的新能源汽车减半征收车辆购置税，其中，每辆新能源乘用车减税额不超过1.5万元。",
+      "source_type": "government"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "全国通用政策：新能源乘用车购置税减征期限及上限",
+      "value": "2026年1月1日至2027年12月31日减半征收，每辆新能源乘用车减税额不超过1.5万元。",
+      "source_url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207352/content.html",
+      "quote": "对购置日期在2026年1月1日至2027年12月31日期间的新能源汽车减半征收车辆购置税，其中，每辆新能源乘用车减税额不超过1.5万元。",
+      "source_type": "government"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "全国通用政策：跨年购置税适用日期认定",
+      "value": "以机动车销售统一发票等有效凭证的开具日期确定购置日期。",
+      "source_url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207352/content.html",
+      "quote": "购置日期按照机动车销售统一发票或海关关税专用缴款书等有效凭证的开具日期确定。",
+      "source_type": "government"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "全国通用政策：插电式混合动力购置税减免适用范围",
+      "value": "符合新能源汽车产品技术要求的插电式混合动力汽车属于购置税减免适用范围。",
+      "source_url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207352/content.html",
+      "quote": "享受车辆购置税减免政策的新能源汽车，是指符合新能源汽车产品技术要求的纯电动汽车、插电式混合动力（含增程式）汽车、燃料电池汽车。",
+      "source_type": "government"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "纯电动乘用车购置税减免技术门槛：电耗",
+      "value": "百公里电能消耗量不得高于GB 36980.1—2025对应车型的限值。",
+      "source_url": "http://shanghai.chinatax.gov.cn/gate/big5/shanghai.chinatax.gov.cn/tax/zcfw/zcfgk/node94/202510/t477936.html",
+      "quote": "純電動乘用車百公里電能消耗量應不高於《電動汽車能量消耗量限值 第1部分：乘用車》（GB 36980.1—2025）對應車型的電能消耗量限值。",
+      "source_type": "government"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "纯电动乘用车购置税减免技术门槛：电耗",
+      "value": "百公里电能消耗量不得高于GB 36980.1—2025对应车型的限值。",
+      "source_url": "http://shanghai.chinatax.gov.cn/gate/big5/shanghai.chinatax.gov.cn/tax/zcfw/zcfgk/node94/202510/t477936.html",
+      "quote": "純電動乘用車百公里電能消耗量應不高於《電動汽車能量消耗量限值 第1部分：乘用車》（GB 36980.1—2025）對應車型的電能消耗量限值。",
+      "source_type": "government"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "纯电动乘用车购置税减免技术门槛：电耗",
+      "value": "百公里电能消耗量不得高于GB 36980.1—2025对应车型的限值。",
+      "source_url": "http://shanghai.chinatax.gov.cn/gate/big5/shanghai.chinatax.gov.cn/tax/zcfw/zcfgk/node94/202510/t477936.html",
+      "quote": "純電動乘用車百公里電能消耗量應不高於《電動汽車能量消耗量限值 第1部分：乘用車》（GB 36980.1—2025）對應車型的電能消耗量限值。",
+      "source_type": "government"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "插混乘用车购置税减免技术门槛：等效全电里程",
+      "value": "有条件的等效全电里程不得低于100公里。",
+      "source_url": "http://shanghai.chinatax.gov.cn/gate/big5/shanghai.chinatax.gov.cn/tax/zcfw/zcfgk/node94/202510/t477936.html",
+      "quote": "（一）插電式（含增程式）混合動力乘用車純電動續駛里程應滿足有條件的等效全電里程不低於100公里。",
+      "source_type": "government"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "插混乘用车购置税减免技术门槛：电量保持模式燃料消耗量",
+      "value": "整备质量2510kg以下须小于对应燃料消耗量限值的70%，2510kg及以上须小于75%。",
+      "source_url": "http://shanghai.chinatax.gov.cn/gate/big5/shanghai.chinatax.gov.cn/tax/zcfw/zcfgk/node94/202510/t477936.html",
+      "quote": "插電式（含增程式）混合動力乘用車電量保持模式試驗的燃料消耗量（不含電能轉化的燃料消耗量）與《乘用車燃料消耗量限值》（GB 19578—2024）中對應車型的燃料消耗量限值相比：整備品質為2510kg以下的乘用車，應小于70%；整備品質為2510kg及以上的乘用車，應小于75%；",
+      "source_type": "government"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "插混乘用车购置税减免技术门槛：电量消耗模式电耗",
+      "value": "整备质量2510kg以下须小于对应电耗限值的140%，2510kg及以上须小于145%。",
+      "source_url": "http://shanghai.chinatax.gov.cn/gate/big5/shanghai.chinatax.gov.cn/tax/zcfw/zcfgk/node94/202510/t477936.html",
+      "quote": "插電式（含增程式）混合動力乘用車電量消耗模式試驗的電能消耗量與《電動汽車能量消耗量限值 第1部分：乘用車》（GB 36980.1—2025）中對應車型的電能消耗量限值相比：整備品質為2510kg以下的乘用車，應小于140%；整備品質為2510kg及以上的乘用車，應小于145%；",
+      "source_type": "government"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "全国通用政策：购置税减免目录生效条件",
+      "value": "自2026年1月1日起，须在有效减免税目录发布后购买已列入目录的新能源汽车。",
+      "source_url": "http://shanghai.chinatax.gov.cn/gate/big5/shanghai.chinatax.gov.cn/tax/zcfw/zcfgk/node94/202510/t477936.html",
+      "quote": "五、2026年1月1日（含）起，在2026年及以後生效的《減免稅目錄》發佈後，購置列入《減免稅目錄》的新能源汽車，可按規定享受車輛購置稅減免政策。",
+      "source_type": "government"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "全国通用政策：购置税减免车辆电子信息标识",
+      "value": "列入目录的新能源汽车须在车辆电子信息中将是否符合减免车辆购置税条件标注为是。",
+      "source_url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207352/content.html",
+      "quote": "对已列入《目录》的新能源汽车，新能源汽车生产企业或进口新能源汽车经销商（以下简称汽车企业）在上传《机动车整车出厂合格证》或进口机动车《车辆电子信息单》（以下简称车辆电子信息）时，在“是否符合减免车辆购置税条件”字段标注“是”（即减免税标识）；",
+      "source_type": "government"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "全国通用政策：既有减免税目录车型过渡规则",
+      "value": "2025年12月31日前已经列入目录且符合新技术要求的车型自动转入2026年第1期目录。",
+      "source_url": "http://shanghai.chinatax.gov.cn/gate/big5/shanghai.chinatax.gov.cn/tax/zcfw/zcfgk/node94/202510/t477936.html",
+      "quote": "2025年12月31日前已列入《減免稅目錄》且符合本公告技術要求的車型，自動轉入2026年第1期《減免稅目錄》，不符合要求的車型將從《減免稅目錄》中撤銷。",
+      "source_type": "government"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "2026年全国通用政策：新能源乘用车报废更新补贴标准",
+      "value": "按新车价税合计销售价格的12%补贴，最高2万元。",
+      "source_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html",
+      "quote": "对报废上述符合条件旧车并购买新能源乘用车的，按新车销售价格（价税合计，下同）的12%给予补贴，补贴金额（向上取整至整元，下同）最高2万元；",
+      "source_type": "government"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "2026年全国通用政策：新能源乘用车置换更新补贴标准",
+      "value": "按新车销售价格的8%补贴，最高1.5万元。",
+      "source_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html",
+      "quote": "对换购符合上述条件新能源乘用车的，按新车销售价格的8%给予补贴，补贴金额最高1.5万元；",
+      "source_type": "government"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2026年全国通用政策：报废更新旧车注册日期门槛",
+      "value": "汽油乘用车须于2013年6月30日前、柴油及其他燃料乘用车须于2015年6月30日前、新能源乘用车须于2019年12月31日前注册登记，均含当日。",
+      "source_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html",
+      "quote": "2026年，对个人消费者报废2013年6月30日（含当日，下同）前注册登记的汽油乘用车、2015年6月30日前注册登记的柴油及其他燃料乘用车，或2019年12月31日前注册登记的新能源乘用车，并购买纳入工业和信息化部《减免车辆购置税的新能源汽车车型目录》的新能源乘用车或2.0升及以下排量的燃油乘用车，给予一次性补贴。",
+      "source_type": "government"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "2026年全国通用政策：置换更新新车目录要求",
+      "value": "个人消费者须售卖转让本人名下乘用车并购买纳入减免车辆购置税目录的新能源乘用车，方符合新能源置换补贴车型条件。",
+      "source_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html",
+      "quote": "第四条 2026年，对个人消费者通过售卖方式转让登记在本人名下的乘用车，并购买纳入工业和信息化部《减免车辆购置税的新能源汽车车型目录》的新能源乘用车或2.0升及以下排量的燃油乘用车，给予一次性补贴。",
+      "source_type": "government"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "2026年全国通用政策：报废更新旧车持有及车主要求",
+      "value": "新旧车所有人须为同一个人，报废旧车须于2025年1月8日前登记在申请人名下。",
+      "source_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html",
+      "quote": "参与申请补贴的报废汽车所有人和新购置乘用车所有人应为同一个人消费者；其所报废的符合条件的旧车，应当于2025年1月8日前登记在申请人名下。",
+      "source_type": "government"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "2026年全国通用政策：置换更新旧车持有及车主要求",
+      "value": "新旧车所有人须为同一个人，转让旧车须于2025年1月8日前登记在申请人名下。",
+      "source_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html",
+      "quote": "参与申请补贴的乘用车旧车所有人和新购置乘用车所有人应为同一个人消费者。所转让的乘用车旧车，应当于2025年1月8日前登记在申请人名下；",
+      "source_type": "government"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2026年全国通用政策：新车开票及登记地域限制",
+      "value": "新车销售统一发票与机动车登记证书须在同一省级地区开具或办理。",
+      "source_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html",
+      "quote": "所新购置的符合条件的乘用车，其《机动车销售统一发票》和《机动车登记证书》应在同一省级地区开具或办理。",
+      "source_type": "government"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "2026年全国通用政策：报废更新与置换更新互斥限制",
+      "value": "2026年每位个人消费者只能选择享受一次报废更新补贴或一次置换更新补贴。",
+      "source_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html",
+      "quote": "第十条 2026年汽车以旧换新政策实施期间，每位个人消费者只能选择享受一次汽车报废更新补贴或一次汽车置换更新补贴。",
+      "source_type": "government"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "2026年全国通用政策：报废更新申请渠道",
+      "value": "通过全国汽车流通信息管理系统网站或汽车以旧换新小程序申请报废更新补贴。",
+      "source_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html",
+      "quote": "拟申请汽车报废更新补贴的个人消费者，应通过登录全国汽车流通信息管理系统网站或“汽车以旧换新”小程序（以下简称全国汽车以旧换新平台），进入“汽车报废更新补贴申请入口”，",
+      "source_type": "government"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "2026年全国通用政策：置换更新申请渠道",
+      "value": "通过补贴受理地汽车置换更新信息平台申请置换更新补贴。",
+      "source_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html",
+      "quote": "第五条 拟申请汽车置换更新补贴的个人消费者，应通过登录补贴受理地汽车置换更新信息平台，填报个人身份信息、",
+      "source_type": "government"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "北京通用政策：2026年汽车以旧换新申报截止时间",
+      "value": "申报延长至2027年1月10日24时，年度补贴资金使用完毕除外。",
+      "source_url": "https://sw.beijing.gov.cn/tzgg/202610/t20261029_4923157.html",
+      "quote": "一、现将北京市2026年汽车以旧换新补贴申报截止时间由2026年11月30日24时延长至2027年1月10日24时，年度补贴资金使用完毕除外。",
+      "source_type": "government"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "北京通用政策：2026年汽车以旧换新材料补正截止时间",
+      "value": "补正材料须于2027年1月20日24时前提交。",
+      "source_url": "https://sw.beijing.gov.cn/tzgg/202610/t20261029_4923157.html",
+      "quote": "如需更改补正相关信息的，应于2027年1月20日24时前完成更改并提交。逾期未提交补贴申请或补正相关信息的，不予补贴。",
+      "source_type": "government"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "北京通用政策：报废更新跨年凭证限制",
+      "value": "报废回收证明、注销证明、新车发票及登记证书均须在2026年1月1日至2026年12月31日期间取得。",
+      "source_url": "https://sw.beijing.gov.cn/tzgg/202610/t20261029_4923157.html",
+      "quote": "二、汽车报废更新补贴申请人提交的《报废机动车回收证明》《机动车注销证明》《机动车销售统一发票》《机动车登记证书》均应在2026年1月1日至2026年12月31日期间取得。",
+      "source_type": "government"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "北京通用政策：置换更新跨年开票及注册限制",
+      "value": "新旧车开票、旧车转让登记和新车注册登记均须在2026年1月1日至2026年12月31日期间完成。",
+      "source_url": "https://sw.beijing.gov.cn/tzgg/202610/t20261029_4923157.html",
+      "quote": "三、汽车置换更新补贴申请人提交的《二手车销售统一发票》和《机动车销售统一发票》所载明的开票日期，以及转让的乘用车《机动车登记证书》所载明的最近一次转让登记日期和新购置乘用车《机动车登记证书》所载明的注册登记日期，均应在2026年1月1日至2026年12月31日期间。",
+      "source_type": "government"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "上海通用政策：汽车以旧换新补贴资格取得方式",
+      "value": "须通过公证摇号取得资格，即时摇号于2026年12月31日24时截止。",
+      "source_url": "https://www.shanghai.gov.cn/nw17239/20261203/fe4d3e3581b746b2b4210b0292ddc901.html",
+      "quote": "一、2026年我市按照“个人消费者报名、公证摇号、中签获取资格”方式，开展汽车报废更新和置换更新补贴活动。未经公证摇号取得资格的个人消费者，其补贴申请不予受理。即时摇号截止时间为2026年12月31日24时。",
+      "source_type": "government"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "上海通用政策：2026年汽车以旧换新申报截止时间",
+      "value": "补贴申请截止时间为2027年1月10日24时。",
+      "source_url": "https://www.shanghai.gov.cn/nw17239/20261203/fe4d3e3581b746b2b4210b0292ddc901.html",
+      "quote": "二、2026年我市汽车以旧换新补贴申请截止时间为2027年1月10日24时。",
+      "source_type": "government"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "上海通用政策：2026年汽车以旧换新材料补正截止时间",
+      "value": "补正相关信息须于2027年1月20日24时前通过原渠道提交。",
+      "source_url": "https://www.shanghai.gov.cn/nw17239/20261203/fe4d3e3581b746b2b4210b0292ddc901.html",
+      "quote": "如需更改补正相关信息的，应于2027年1月20日24时前通过原渠道补充提供相关信息。",
+      "source_type": "government"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "上海通用政策：报废更新跨年凭证限制",
+      "value": "报废回收证明、注销证明、新车发票及登记证书均须在2026年1月1日至2026年12月31日之间取得。",
+      "source_url": "https://www.shanghai.gov.cn/nw17239/20261203/fe4d3e3581b746b2b4210b0292ddc901.html",
+      "quote": "三、汽车报废更新补贴申请人提交的《报废机动车回收证明》《机动车注销证明》《机动车销售统一发票》《机动车登记证书》，均应在2026年1月1日至2026年12月31日之间取得。",
+      "source_type": "government"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "上海通用政策：置换更新跨年开票及注册限制",
+      "value": "新旧车开票、旧车转让登记及新车注册登记均须在2026年1月1日至2026年12月31日之间完成。",
+      "source_url": "https://www.shanghai.gov.cn/nw17239/20261203/fe4d3e3581b746b2b4210b0292ddc901.html",
+      "quote": "四、汽车置换更新补贴申请人提交的《二手车销售统一发票》和《机动车销售统一发票》所载明的开票日期，以及转让的乘用车旧车《机动车登记证书》所载明的最近一次转让登记日期和新购置乘用车《机动车登记证书》所载明的注册登记日期，均应在2026年1月1日至2026年12月31日之间取得。",
+      "source_type": "government"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "上海通用政策：置换旧车与其他汽车补贴的重复申领限制",
+      "value": "旧车在申请人名下不得已作为旧车申领过上海其他汽车补贴。",
+      "source_url": "https://www.shanghai.gov.cn/gwk/search/content/a144767a3d6b42f2a8e9933c0c49f7bf",
+      "quote": "所转让的乘用车旧车，应当于2025年1月8日前登记在申请人名下（以最近一次登记在申请人名下的日期为准），且在本人名下未作为旧车申领过我市其他汽车补贴政策。",
+      "source_type": "government"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "广州通用政策：2026年汽车以旧换新申报截止时间",
+      "value": "报废更新和置换更新补贴申请均于2027年1月10日24时截止。",
+      "source_url": "http://sw.gz.gov.cn/xxgk/tzgg/tz/content/post_11133592.html",
+      "quote": "一、广州市2026年汽车以旧换新补贴（含报废更新、置换更新）申请提交截止时间为2027年1月10日24时。",
+      "source_type": "government"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "广州通用政策：2026年汽车以旧换新补正截止时间",
+      "value": "须于2027年1月20日24时前完成材料补正并再次提交。",
+      "source_url": "http://sw.gz.gov.cn/xxgk/tzgg/tz/content/post_11133592.html",
+      "quote": "如已提交申请但需补正相关材料，应于2027年1月20日24时前完成补正并再次提交。",
+      "source_type": "government"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "广州通用政策：报废更新跨年凭证限制",
+      "value": "报废回收证明、注销证明、新车发票及登记证书均须在2026年1月1日至2026年12月31日期间取得。",
+      "source_url": "http://sw.gz.gov.cn/xxgk/tzgg/tz/content/post_11133592.html",
+      "quote": "个人消费者申请汽车报废更新补贴，其所提交的《报废机动车回收证明》《机动车注销证明》《机动车销售统一发票》《机动车登记证书》，均应在2026年1月1日至2026年12月31日期间取得。",
+      "source_type": "government"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "广州通用政策：置换更新跨年开票及注册限制",
+      "value": "新旧车开票、旧车转让登记和新车注册登记均须在2026年1月1日至2026年12月31日期间完成。",
+      "source_url": "http://sw.gz.gov.cn/xxgk/tzgg/tz/content/post_11133592.html",
+      "quote": "个人消费者申请汽车置换更新补贴，其提交的《二手车销售统一发票》和《机动车销售统一发票》所载明的开票日期，以及转让的乘用车旧车《机动车登记证书》所载明的最近一次转让登记日期和新购置乘用车《机动车登记证书》所载明的注册登记日期，均应在2026年1月1日至2026年12月31日期间。",
+      "source_type": "government"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "广州通用政策：地方购车补贴叠加限制",
+      "value": "同一辆新车不得叠加申请广东优品购或其他购车补贴。",
+      "source_url": "https://sw.gz.gov.cn/xxgk/tzgg/tz/content/post_10839685.html",
+      "quote": "4.2026年汽车以旧换新政策实施期间，每位个人消费者只能选择享受一次汽车报废更新补贴或一次汽车置换更新补贴，不能叠加享受报废更新和置换更新补贴，同一辆新车不得叠加申请“广东优品购”或其他购车补贴。",
+      "source_type": "government"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "上市日期及限时权益价格（媒体报道）",
+      "value": "12月17日上市，权益后售价10.99-12.99万。",
+      "source_url": "https://www.autohome.com.cn/news/202612/1319080.html",
+      "quote": "12月17日，我们从官方了解到，一汽-大众旗下全新中型车——大众ID. AURA L5正式上市，共推出3款配置，售价区间为11.49-13.99万元，权益后10.99-12.99万。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "上市限时权益有效期（媒体转述）",
+      "value": "上市限时权益有效期至2027年1月31日。",
+      "source_url": "https://k.sina.com.cn/article_7880068201_1d5b04c6906802p4oz.html",
+      "quote": "一汽-大众ID. AURA L5于12月17日正式上市，限时权益价10.99万元起，该限时权益有效期至2027年1月31日。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "上市分版本限时权益价格（媒体转述）",
+      "value": "Plus版限时权益价10.99万元，Pro版11.99万元，Max激光雷达版12.99万元。",
+      "source_url": "https://k.sina.com.cn/article_7880068201_1d5b04c6906802p4oz.html",
+      "quote": "三档价格：Plus版指导价11.49万元、限时权益价10.99万元；Pro版指导价12.49万元、限时权益价11.99万元；Max激光雷达版指导价13.99万元、限时权益价12.99万元。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "上市首任车主服务权益（媒体转述）",
+      "value": "上市权益包包含首任车主整车终身质保、原装备件终身质保及终身免费道路救援。",
+      "source_url": "https://k.sina.com.cn/article_7880068201_1d5b04c6906802p4oz.html",
+      "quote": "权益内容：同步推出“343”权益包，即三终身（首任车主整车终身质保含三电、原装备件终身质保、终身免费道路救援）、",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "上市置换补贴后限时价格（媒体转述）",
+      "value": "限时超级优享价为9.69万元和10.69万元，均包含3000元超级置换补贴。",
+      "source_url": "https://www.sina.cn/gc/article/nkeptfi9474802.html",
+      "quote": "差价来源：两款车的“限时超级优享价”分别为9.69万元和10.69万元，比指导价低的正是一笔3000元超级置换补贴。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "上市超级置换补贴开票截止时间（媒体转述）",
+      "value": "享受3000元置换补贴须在12月31日24:00前完成购车开票。",
+      "source_url": "https://www.sina.cn/gc/article/nkeptfi9474802.html",
+      "quote": "9.69万元并不是第三代秦PLUS EV的直接起售价，而是在9.99万元指导价基础上叠加旧车置换补贴3000元后的限时价格，并且要用本人或亲友旧车的行驶证申请、在12月31日24:00前完成购车开票才能享受。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "厂家超级置换补贴旧车归属条件（媒体转述）",
+      "value": "3000元超级置换补贴可使用本人或亲友旧车行驶证申请，旧车不必在购车人名下。",
+      "source_url": "https://www.sina.cn/gc/article/nkeptfi9474802.html",
+      "quote": "名下有旧车可置换：需使用个人或亲友旧车的行驶证申请3000元超级置换补贴，旧车不必登记在购车人名下。",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "年末购车权益定金截止条件（媒体转述）",
+      "value": "2026年12月31日前支付5000元定金，可享限时金融及配置升级权益。",
+      "source_url": "https://k.sina.cn/article_7879995971_1d5af324306801t1gq.html?vt=4&from=auto",
+      "quote": "2026年12月31日前支付5000元定金购买小鹏MONA(配置|询价) M03，可享限时0首付2年0息、至高8400元贴息，并叠加至高价值1.21万元的升级礼，含前排14点云朵按摩座椅、20扬声器高级定制音响和主动降噪等限时免费升级。",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "年末金融贴息权益（媒体转述）",
+      "value": "金融方案提供0首付、至高2年0息及至高8400元贴息。",
+      "source_url": "https://k.sina.cn/article_7879995971_1d5af324306801t1gq.html?vt=4&from=auto",
+      "quote": "金融方案上，0首付与至高2年0息可并行选择，至高贴息8400元，也可以根据自身情况选择3至5年低息方案。",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "年末置换补贴与金融权益互斥条件（媒体转述）",
+      "value": "本品置换减5000元尾款、他品置换减2000元尾款加30000积分、金融方案三选一。",
+      "source_url": "https://k.sina.cn/article_7879995971_1d5af324306801t1gq.html?vt=4&from=auto",
+      "quote": "购车礼三选一：本品置换享5000元尾款减免；他品置换享2000元尾款减免外加30000积分；或选择2年0息/3至5年低息金融方案。",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "年末配置升级权益（媒体转述）",
+      "value": "限时配置升级礼标称价值至高1.21万元。",
+      "source_url": "https://k.sina.cn/article_7879995971_1d5af324306801t1gq.html?vt=4&from=auto",
+      "quote": "并叠加至高价值1.21万元的升级礼，含前排14点云朵按摩座椅、20扬声器高级定制音响和主动降噪等限时免费升级。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "上市限时权益价格（媒体报道）",
+      "value": "8月21日上市，上市限时权益价为8.99万元-11.99万元。",
+      "source_url": "https://www.sohu.com/a/1065748592_347781",
+      "quote": "8月21日，上汽大众ID. ERA 5S在成都车展迎来上市，共推出Pure版、Neo版、Pro版、Pro领航版、Max版五款车型，官方指导价11.99万元-14.99万元，上市限时权益价为8.99万元-11.99万元。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "年末家族购车权益截止时间（媒体转述）",
+      "value": "上汽大众ID. ERA家族年末购车权益于12月31日截止。",
+      "source_url": "https://ai.autohome.com.cn/content/796b1a817f64183f",
+      "quote": "上汽大众ID. ERA家族年末购车权益至12月31日截止，全系首任车主享整车终身质保及高阶智驾险。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "年末下订定金抵扣权益（媒体转述）",
+      "value": "12月下订可享1,000元定金抵扣5,000元尾款。",
+      "source_url": "https://ai.autohome.com.cn/content/796b1a817f64183f",
+      "quote": "12月下订现金权益层层加码：1,000元定金抵扣5,000元尾款的冠军回馈礼、8,000元“1,800万家轿感恩礼”、",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "年末超级增换礼（媒体转述）",
+      "value": "超级增换礼为8,000元。",
+      "source_url": "https://ai.autohome.com.cn/content/796b1a817f64183f",
+      "quote": "8,000元“1,800万家轿感恩礼”、8,000元超级增换礼、5,000元购置税补贴礼、5,000元保险补贴礼，",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "年末厂家购置税补贴（媒体转述）",
+      "value": "厂家购置税补贴礼为5,000元。",
+      "source_url": "https://ai.autohome.com.cn/content/796b1a817f64183f",
+      "quote": "8,000元超级增换礼、5,000元购置税补贴礼、5,000元保险补贴礼，叠加0首付起、5年低息超长贷金融方案及终身免费基础流量。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "年末厂家保险补贴（媒体转述）",
+      "value": "厂家保险补贴礼为5,000元。",
+      "source_url": "https://ai.autohome.com.cn/content/796b1a817f64183f",
+      "quote": "8,000元超级增换礼、5,000元购置税补贴礼、5,000元保险补贴礼，叠加0首付起、5年低息超长贷金融方案及终身免费基础流量。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "年末厂家家轿感恩礼（媒体转述）",
+      "value": "1,800万家轿感恩礼为8,000元。",
+      "source_url": "https://ai.autohome.com.cn/content/796b1a817f64183f",
+      "quote": "12月下订现金权益层层加码：1,000元定金抵扣5,000元尾款的冠军回馈礼、8,000元“1,800万家轿感恩礼”、8,000元超级增换礼、",
+      "source_type": "media"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5：未取得工信部有效减免税目录中对应车辆型号、目录批次及具体配置条目，不能将纯电动力形式直接认定为已获减税资格。",
+    "比亚迪第三代秦PLUS EV：未取得第三代车型对应的工信部减免税目录原始条目，不能沿用上一代秦PLUS EV的入目录情况。",
+    "小鹏MONA M03：未核实在售各配置对应的工信部减免税目录型号、批次及新技术标准实施后的有效状态。",
+    "上汽大众ID.ERA 5S：未取得各版本工信部减免税目录原始条目及有条件的等效全电里程、规定模式油耗和电耗认证数据，无法逐版本确认插混减税资格。",
+    "四款车型：未找到正式发布的2027年全国汽车报废更新、置换更新补贴实施细则，不能假设2026年补贴金额、比例及资格条件自动延续。",
+    "四款车型：未找到国家层面针对2026年12月下单、2027年开票或注册车辆的特殊补贴衔接文件；北京、上海、广州公布的2026年政策均要求相关交易及登记凭证在年内取得，次年申报期限不等于允许跨年开票或注册。",
+    "四款车型：未从全国实施细则中核实全国统一的最终申报及补正截止日期，已核实北京、上海、广州分别公布的执行期限。",
+    "四款车型：未核实北京2026年12月上市窗口内全市统一、独立于国家以旧换新政策的新能源购车现金补贴及各区额外消费券的金额、剩余额度和叠加规则。",
+    "四款车型：未核实上海2026年12月上市窗口内独立于国家以旧换新政策的市级或区级新能源购车现金补贴金额及完整叠加规则。",
+    "四款车型：未核实广州2026年12月独立地方购车补贴的具体在售车型适用范围、金额及剩余名额；已查到当地对同一新车重复申请其他购车补贴的限制。",
+    "一汽-大众ID. AURA L5：未取得厂家原始限时权益细则，2027年1月31日截止日期仅有媒体转述，未确认按下订、支付定金、锁单、开票还是交付认定。",
+    "一汽-大众ID. AURA L5：未核实独立厂家置换奖金、购置税兜底金额及跨年交付补偿承诺。",
+    "比亚迪第三代秦PLUS EV：未取得厂家原始活动细则，3000元超级置换补贴、亲友旧车资格与开票截止条件仅有媒体转述，未核实能否与国家置换补贴同时享受。",
+    "比亚迪第三代秦PLUS EV：未核实独立厂家购置税支持、金融权益及跨年交付保价承诺。",
+    "小鹏MONA M03：未取得厂家12月购车权益公告原文，定金、金融、置换及升级权益仅有媒体转述，未确认是否另有开票、锁单或交付截止日期。",
+    "小鹏MONA M03：未核实2026年12月独立厂家购置税支持金额及跨年交付补偿政策。",
+    "上汽大众ID.ERA 5S：未取得厂家年末权益原始细则，购置税补贴、增换礼及现金权益仅有媒体转述，未确认各版本适用条件、旧车归属限制及最晚开票交付日期。",
+    "上汽大众ID.ERA 5S：未核实8月上市权益与12月年末权益是否为同一优惠方案，不宜将上市权益价与年末各项补贴再次重复扣减。",
+    "四款车型：未取得厂商与各地主管部门共同确认的政府补贴、厂家置换奖金、金融贴息以及购置税支持完整叠加矩阵，不能将各项名义最高权益直接相加。"
+  ]
+}

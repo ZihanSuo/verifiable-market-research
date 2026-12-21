@@ -1,0 +1,26 @@
+[
+  {
+    "entity": "一汽-大众ID. AURA L5",
+    "attribute": "厂商宣称",
+    "value": "10.99",
+    "source_url": "https://chejiahao.autohome.com.cn/info/27136810",
+    "quote": "新车共三款配置，官方指导价11.49万到13.99万，权益后10.99万到12.99万，搭的是大众CMP纯电平台，还塞进了CEA 1.4电子电气架构和酷睿程的智能驾驶辅助方案，这套组合放在这个价位段，竞争力确实有点东西。",
+    "source_type": "official"
+  },
+  {
+    "entity": "比亚迪第三代秦PLUS EV",
+    "attribute": "厂商宣称",
+    "value": "9.69",
+    "source_url": "https://chejiahao.autohome.com.cn/info/27142313",
+    "quote": "12月16日，比亚迪第三代秦PLUS EV正式上市，推出两个款型，续航均为505公里，限时价9.69万-10.69万元。",
+    "source_type": "official"
+  },
+  {
+    "entity": "一汽-大众ID. AURA L5",
+    "attribute": "厂商宣称",
+    "value": "",
+    "source_url": "https://chejiahao.autohome.com.cn/info/27146031",
+    "quote": "自11月16日开启预订以来，新车订单已突破15000台，其中35岁以下用户占40%，女性用户占35%，第一次选择一汽-大众的新用户则占了65%。",
+    "source_type": "official"
+  }
+]

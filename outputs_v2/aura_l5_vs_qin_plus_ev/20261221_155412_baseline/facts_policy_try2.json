@@ -1,0 +1,80 @@
+{
+  "dimension": "policy",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "购置税政策",
+      "value": "2026年减半征收，单车减税额不超过1.5万元",
+      "source_url": "https://www.mof.gov.cn/jrttts/202306/t20230629_3893518.htm",
+      "quote": "“对购置日期在2026年1月1日至2027年12月31日期间的新能源汽车减半征收车辆购置税，其中，每辆新能源乘用车减税额不超过1.5万元。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "购置税政策",
+      "value": "2026年减半征收，单车减税额不超过1.5万元",
+      "source_url": "https://www.mof.gov.cn/jrttts/202306/t20230629_3893518.htm",
+      "quote": "“对购置日期在2026年1月1日至2027年12月31日期间的新能源汽车减半征收车辆购置税，其中，每辆新能源乘用车减税额不超过1.5万元。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "购置税政策",
+      "value": "2026年减半征收，单车减税额不超过1.5万元",
+      "source_url": "https://www.mof.gov.cn/jrttts/202306/t20230629_3893518.htm",
+      "quote": "“对购置日期在2026年1月1日至2027年12月31日期间的新能源汽车减半征收车辆购置税，其中，每辆新能源乘用车减税额不超过1.5万元。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "置换补贴政策",
+      "value": "最高可达16000元",
+      "source_url": "https://ai.autohome.com.cn/qa/4dcd05daf72f651f8b3c92cf",
+      "quote": "“综合来看，一汽-大众置换补贴的真实区间大致在10,000元至16,000元之间。”",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "置换补贴政策",
+      "value": "最高可享受补贴5000元",
+      "source_url": "https://dealer.autohome.com.cn/2250346/news_1582058250.html",
+      "quote": "“购车可享置换补贴政策，本品置换补贴5000元，他品置换补贴3000元。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "置换补贴政策",
+      "value": "最高可享受补贴3000元",
+      "source_url": "https://auto.sina.cn/2026-12-20/detail-inketzea3644864.d.html?vt=4",
+      "quote": "“确认边界：限时权益价与地方补贴、金融方案、置换补贴能否同时享受，各地门店执行可能有差异…”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "置换补贴政策",
+      "value": "10392元",
+      "source_url": "https://www.sohu.com/a/1116933527_120191760",
+      "quote": "“然后国补，置换补贴是10392，报废补贴是15588…”",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "置换补贴政策",
+      "value": "最高可享受补贴3000元",
+      "source_url": "https://auto.sina.cn/2026-12-20/detail-inketzea3644864.d.html?vt=4",
+      "quote": "“如果你名下有旧车，并且旧车是一汽或大众旗下的车型，那还给2000的补贴…”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "置换补贴政策",
+      "value": "最高可享受补贴5000元",
+      "source_url": "https://www.sina.cn/gc/article/nkeptfi9474802.html",
+      "quote": "“名下有旧车可置换：需使用个人或亲友旧车的行驶证申请3000元超级置换补贴…”",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "小鹏MONA M03：未找到2026年12月的具体置换补贴政策。"
+  ]
+}

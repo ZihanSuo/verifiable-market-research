@@ -1,0 +1,48 @@
+{
+  "dimension": "policy",
+  "issues": [
+    {
+      "code": "entity_out_of_scope",
+      "severity": "severe",
+      "message": "车型“新能源汽车购置税政策”不在本维度范围 ['一汽-大众ID. AURA L5', '比亚迪第三代秦PLUS EV', '小鹏MONA M03', '上汽大众ID.ERA 5S'] 内",
+      "fact_index": 3
+    },
+    {
+      "code": "not_fetched",
+      "severity": "severe",
+      "message": "https://www.mof.gov.cn/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html 没有被 fetch_page 成功打开过，不能引用",
+      "fact_index": 3
+    },
+    {
+      "code": "missing_url",
+      "severity": "severe",
+      "message": "没有有效的来源链接",
+      "fact_index": 4
+    },
+    {
+      "code": "missing_url",
+      "severity": "severe",
+      "message": "没有有效的来源链接",
+      "fact_index": 5
+    },
+    {
+      "code": "missing_url",
+      "severity": "severe",
+      "message": "没有有效的来源链接",
+      "fact_index": 6
+    }
+  ],
+  "passed_facts": [
+    0,
+    1,
+    2
+  ],
+  "failed_facts": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "n_severe": 5,
+  "ok": false
+}

@@ -1,0 +1,34 @@
+{
+  "dimension": "sentiment",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称",
+      "value": "10.99万元",
+      "source_url": "https://news.qq.com/rain/a/20261219A08KQB00",
+      "quote": "“ID.AURA序列的核心竞争力，在于把合资品质与本土智能配置打包，打入主流家用车的价格腹地，打破了‘合资电车贵且配置低’的固有认知。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "厂商宣称",
+      "value": "9.69万元",
+      "source_url": "https://news.qq.com/rain/a/20261218A0CZ0A00",
+      "quote": "“9.69万元是叠加3000元置换补贴之后的价格，车主需要凭旧车行驶证申请。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "厂商宣称",
+      "value": "11.98万至15.18万元",
+      "source_url": "https://news.qq.com/rain/a/20260402A07DYA00",
+      "quote": "“整体而言，新款MONA M03是一款产品力均衡、定位清晰、符合主流用户需求的紧凑型纯电轿车，在同价位中具备较高选择价值。”",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5：未找到用户评价的优点与槽点。",
+    "比亚迪第三代秦PLUS EV：未找到用户评价的优点与槽点。",
+    "小鹏MONA M03：未找到用户评价的优点与槽点。"
+  ]
+}

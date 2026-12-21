@@ -1,0 +1,33 @@
+{
+  "dimension": "price_spec",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "限时权益价与续航",
+      "value": "10.99万, 12.99万, 580km",
+      "source_url": "https://club.m.autohome.com.cn/bbs/thread/ac1bb62af972a711/117083595-1.html",
+      "quote": "“12月17日，一汽-大众ID.AURA L5在深圳上市，限时权益价10.99万到12.99万元，全系CLTC续航580公里。顶配12.99万元对应的配置包括192线激光雷达、地平线征程6H芯片与酷睿程HS8一段式端到端方案。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "续航",
+      "value": "505km",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27124679",
+      "quote": "“时取消了短续航版本，两款车CLTC续航统一为505公里，电池容量有所下调，续航基本持平。后驱布局让前舱空间得到了一定的优化。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "价格与配置数量",
+      "value": "11.98万, 15.18万",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/25131346",
+      "quote": "“新款小鹏MONA M03到底改了什么？6款配置，11.98万-15.18万。充电体验质变。”",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "比亚迪第三代秦PLUS EV的电机功率查询未果。",
+    "小鹏MONA M03的电池容量与续航信息尚未详细确认。"
+  ]
+}

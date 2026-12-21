@@ -1,0 +1,204 @@
+{"ts": 1797838433.9756632, "branch": "sentiment", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 优点 槽点 site:dongchedi.com", "ok": false, "error": "Client error '429 Too Many Requests' for url 'https://google.serper.dev/search'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"}
+{"ts": 1797838434.563267, "branch": "sentiment", "tool": "web_search", "query": "一汽-大众ID. AURA L5 优点 槽点 site:dongchedi.com", "ok": true, "n_results": 0}
+{"ts": 1797838434.5999548, "branch": "price_spec", "tool": "web_search", "query": "小鹏MONA M03 价格 配置 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838435.132053, "branch": "price_spec", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 价格 配置 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838435.1526752, "branch": "price_spec", "tool": "web_search", "query": "一汽-大众ID. AURA L5 价格 配置 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838435.287101, "branch": "sentiment", "tool": "web_search", "query": "小鹏MONA M03 优点 槽点 site:dongchedi.com", "ok": true, "n_results": 0}
+{"ts": 1797838436.166601, "branch": "policy", "tool": "web_search", "query": "一汽-大众ID. AURA L5 限时补贴 site:gov.cn", "ok": true, "n_results": 0}
+{"ts": 1797838436.980937, "branch": "policy", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 限时补贴 site:gov.cn", "ok": true, "n_results": 0}
+{"ts": 1797838437.113832, "branch": "policy", "tool": "web_search", "query": "2027年新能源车购置税政策 site:gov.cn", "ok": true, "n_results": 5}
+{"ts": 1797838437.523932, "branch": "policy", "tool": "web_search", "query": "新能源车以旧换新 置换补贴政策 site:gov.cn", "ok": true, "n_results": 5}
+{"ts": 1797838438.102989, "branch": "policy", "tool": "web_search", "query": "小鹏MONA M03 限时补贴 site:gov.cn", "ok": true, "n_results": 0}
+{"ts": 1797838438.147871, "branch": "policy", "tool": "web_search", "query": "2026年新能源车购置税政策 site:gov.cn", "ok": true, "n_results": 5}
+{"ts": 1797838440.650492, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27135309", "ok": false, "status": 567}
+{"ts": 1797838440.8306391, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27123768", "ok": true, "status": 200, "chars": 1494}
+{"ts": 1797838440.985305, "branch": "tech_roadmap", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 辅助驾驶方案 芯片 传感器 site:cnevpost.com", "ok": true, "n_results": 0}
+{"ts": 1797838441.135796, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 电子电气架构 平台 site:cnevpost.com", "ok": true, "n_results": 5}
+{"ts": 1797838441.1910222, "branch": "tech_roadmap", "tool": "web_search", "query": "一汽-大众ID. AURA L5 辅助驾驶方案 芯片 传感器 site:cnevpost.com", "ok": true, "n_results": 0}
+{"ts": 1797838441.256002, "branch": "tech_roadmap", "tool": "web_search", "query": "一汽-大众ID. AURA L5 座舱芯片 OTA能力 site:cnevpost.com", "ok": true, "n_results": 0}
+{"ts": 1797838441.5723789, "branch": "tech_roadmap", "tool": "web_search", "query": "一汽-大众ID. AURA L5 电子电气架构 平台 site:cnevpost.com", "ok": true, "n_results": 0}
+{"ts": 1797838441.763335, "branch": "tech_roadmap", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 座舱芯片 OTA能力 site:cnevpost.com", "ok": true, "n_results": 0}
+{"ts": 1797838441.844445, "branch": "sentiment", "tool": "web_search", "query": "小鹏MONA M03 用户评价 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838441.853976, "branch": "tech_roadmap", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 电子电气架构 平台 site:cnevpost.com", "ok": true, "n_results": 5}
+{"ts": 1797838442.572083, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 辅助驾驶方案 芯片 传感器 site:cnevpost.com", "ok": true, "n_results": 5}
+{"ts": 1797838443.107691, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 座舱芯片 OTA能力 site:cnevpost.com", "ok": true, "n_results": 0}
+{"ts": 1797838443.3179, "branch": "sentiment", "tool": "web_search", "query": "一汽-大众ID. AURA L5 用户评价 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838444.020837, "branch": "sentiment", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 用户评价 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838445.040627, "branch": "policy", "tool": "fetch_page", "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html", "ok": true, "status": 200, "chars": 4134}
+{"ts": 1797838445.083045, "branch": "policy", "tool": "fetch_page", "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_3fbdd57f4f1b4ab78c2d9457f3517569.html", "ok": true, "status": 200, "chars": 3604}
+{"ts": 1797838445.126199, "branch": "policy", "tool": "fetch_page", "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html", "ok": true, "status": 200, "chars": 4134}
+{"ts": 1797838445.2045429, "branch": "policy", "tool": "fetch_page", "url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207352/content.html", "ok": true, "status": 200, "chars": 2094}
+{"ts": 1797838445.2085, "branch": "policy", "tool": "fetch_page", "url": "http://m.mof.gov.cn/czxw/202306/t20230625_3891974.htm", "ok": true, "status": 200, "chars": 1530}
+{"ts": 1797838446.129287, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.google.com/goto?url=CAEScQHEIkXXwvCyfhYmZNs-W-kyv6zuDZWao_H3rOuGF0yJHtiMdkzneKulWAVnhpbWxA1nzW8ssxvTXLJZrBpnud9zf_SYJrP1_fSgi0CHReC4UzmfvRFGXbQ6WTcSxCYPB4CyUjhNaiNr4ZIWgnHaZjiz&gsessionid=0vZJtTHp67-u1sg_uqY2n5jXKD0XiK9Qu9MlOsEHk8Hbp0kySQqG_A", "ok": true, "status": 200, "chars": 790}
+{"ts": 1797838449.470092, "branch": "sentiment", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27146031", "ok": true, "status": 200, "chars": 2603}
+{"ts": 1797838449.4753761, "branch": "sentiment", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27121450", "ok": false, "status": 567}
+{"ts": 1797838449.5347872, "branch": "sentiment", "tool": "fetch_page", "url": "https://k.m.autohome.com.cn/6998", "ok": true, "status": 200, "chars": 585}
+{"ts": 1797838451.267209, "branch": "policy", "tool": "find_in_page", "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html", "keyword": "2026年汽车以旧换新补贴", "ok": true, "hits": 5}
+{"ts": 1797838451.269427, "branch": "policy", "tool": "find_in_page", "url": "http://m.mof.gov.cn/czxw/202306/t20230625_3891974.htm", "keyword": "新能源汽车减半征收", "ok": true, "hits": 0}
+{"ts": 1797838451.271595, "branch": "policy", "tool": "find_in_page", "url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207352/content.html", "keyword": "新能源汽车减半征收车辆购置税", "ok": true, "hits": 1}
+{"ts": 1797838451.279526, "branch": "policy", "tool": "find_in_page", "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_3fbdd57f4f1b4ab78c2d9457f3517569.html", "keyword": "2026年汽车以旧换新补贴", "ok": true, "hits": 3}
+{"ts": 1797838452.298548, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27135552?reply=reply", "ok": false, "status": 567}
+{"ts": 1797838452.403391, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27128080", "ok": true, "status": 200, "chars": 3866}
+{"ts": 1797838453.435932, "branch": "sentiment", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27141789", "ok": false, "status": 567}
+{"ts": 1797838453.446956, "branch": "sentiment", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27139379", "ok": false, "status": 567}
+{"ts": 1797838453.465785, "branch": "sentiment", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/24444921", "ok": false, "status": 567}
+{"ts": 1797838454.4082718, "branch": "tech_roadmap", "tool": "web_search", "query": "一汽-大众ID. AURA L5 电子电气架构 平台 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838454.672066, "branch": "tech_roadmap", "tool": "web_search", "query": "一汽-大众ID. AURA L5 座舱芯片 OTA能力 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838454.9016168, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 电子电气架构 平台 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838454.917496, "branch": "tech_roadmap", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 座舱芯片 OTA能力 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838454.952681, "branch": "tech_roadmap", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 辅助驾驶方案 芯片 传感器 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838455.6155589, "branch": "tech_roadmap", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 电子电气架构 平台 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838455.908675, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 辅助驾驶方案 芯片 传感器 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838455.971217, "branch": "tech_roadmap", "tool": "web_search", "query": "一汽-大众ID. AURA L5 辅助驾驶方案 芯片 传感器 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838456.0580192, "branch": "policy", "tool": "find_in_page", "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html", "keyword": "2026年汽车以旧换新补贴实施细则", "ok": true, "hits": 4}
+{"ts": 1797838456.060729, "branch": "policy", "tool": "find_in_page", "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_3fbdd57f4f1b4ab78c2d9457f3517569.html", "keyword": "2026年汽车以旧换新补贴实施细则", "ok": true, "hits": 1}
+{"ts": 1797838456.062677, "branch": "policy", "tool": "find_in_page", "url": "http://m.mof.gov.cn/czxw/202306/t20230625_3891974.htm", "keyword": "新能源汽车车辆购置税政策", "ok": true, "hits": 0}
+{"ts": 1797838457.3918421, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 座舱芯片 OTA能力 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838459.835041, "branch": "sentiment", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 口碑 site:weibo.com", "ok": true, "n_results": 5}
+{"ts": 1797838460.0471628, "branch": "sentiment", "tool": "web_search", "query": "小鹏MONA M03 口碑 site:weibo.com", "ok": true, "n_results": 5}
+{"ts": 1797838460.0855758, "branch": "price_spec", "tool": "fetch_page", "url": "https://ai.autohome.com.cn/content/dfa7588ad7aaad3a", "ok": true, "status": 200, "chars": 4179}
+{"ts": 1797838460.18189, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27135552?reply=reply", "ok": true, "status": 200, "chars": 1813}
+{"ts": 1797838460.310889, "branch": "sentiment", "tool": "web_search", "query": "一汽-大众ID. AURA L5 口碑 site:weibo.com", "ok": true, "n_results": 5}
+{"ts": 1797838465.005881, "branch": "sentiment", "tool": "fetch_page", "url": "https://weibo.com/2/detail/comos:nkcpxzf0058300?utm_source=comos", "ok": true, "status": 200, "chars": 2148}
+{"ts": 1797838465.0912142, "branch": "sentiment", "tool": "fetch_page", "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405377200525803973?domain=auto", "ok": true, "status": 200, "chars": 3055}
+{"ts": 1797838465.119957, "branch": "sentiment", "tool": "fetch_page", "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405378163927810124?domain=auto", "ok": true, "status": 200, "chars": 2524}
+{"ts": 1797838470.106806, "branch": "tech_roadmap", "tool": "web_search", "query": "一汽-大众ID. AURA L5 辅助驾驶方案 芯片 传感器 site:36kr.com", "ok": true, "n_results": 0}
+{"ts": 1797838470.297767, "branch": "tech_roadmap", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 辅助驾驶方案 芯片 传感器 site:36kr.com", "ok": true, "n_results": 1}
+{"ts": 1797838470.453207, "branch": "tech_roadmap", "tool": "web_search", "query": "一汽-大众ID. AURA L5 座舱芯片 OTA能力 site:36kr.com", "ok": true, "n_results": 0}
+{"ts": 1797838471.009623, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 辅助驾驶方案 芯片 传感器 site:36kr.com", "ok": true, "n_results": 5}
+{"ts": 1797838471.016481, "branch": "tech_roadmap", "tool": "web_search", "query": "一汽-大众ID. AURA L5 电子电气架构 平台 site:36kr.com", "ok": true, "n_results": 1}
+{"ts": 1797838471.218049, "branch": "tech_roadmap", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 电子电气架构 平台 site:36kr.com", "ok": true, "n_results": 3}
+{"ts": 1797838471.519897, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 电子电气架构 平台 site:36kr.com", "ok": true, "n_results": 5}
+{"ts": 1797838472.103418, "branch": "tech_roadmap", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 座舱芯片 OTA能力 site:36kr.com", "ok": true, "n_results": 3}
+{"ts": 1797838473.0633621, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 座舱芯片 OTA能力 site:36kr.com", "ok": true, "n_results": 5}
+{"ts": 1797838487.871074, "branch": "sentiment", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 口碑 site:dongchedi.com", "ok": true, "n_results": 0}
+{"ts": 1797838487.9428768, "branch": "sentiment", "tool": "web_search", "query": "一汽-大众ID. AURA L5 口碑 site:dongchedi.com", "ok": true, "n_results": 0}
+{"ts": 1797838489.0108411, "branch": "policy", "tool": "web_search", "query": "一汽-大众ID. AURA L5 置换补贴 site:gov.cn", "ok": true, "n_results": 0}
+{"ts": 1797838489.010858, "branch": "policy", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 置换补贴 site:gov.cn", "ok": true, "n_results": 1}
+{"ts": 1797838489.050863, "branch": "sentiment", "tool": "web_search", "query": "小鹏MONA M03 口碑 site:dongchedi.com", "ok": true, "n_results": 1}
+{"ts": 1797838489.398474, "branch": "policy", "tool": "web_search", "query": "2026年底到2027年 一汽-大众ID. AURA L5 新能源车购置税政策 site:gov.cn", "ok": true, "n_results": 4}
+{"ts": 1797838489.561672, "branch": "policy", "tool": "web_search", "query": "2026年底到2027年 比亚迪第三代秦PLUS EV 新能源车购置税政策 site:gov.cn", "ok": true, "n_results": 0}
+{"ts": 1797838489.561697, "branch": "policy", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV限时补贴 site:gov.cn", "ok": true, "n_results": 0}
+{"ts": 1797838489.648969, "branch": "policy", "tool": "web_search", "query": "小鹏MONA M03 置换补贴 site:gov.cn", "ok": true, "n_results": 5}
+{"ts": 1797838489.77993, "branch": "policy", "tool": "web_search", "query": "一汽-大众ID. AURA L5限时补贴 site:gov.cn", "ok": true, "n_results": 0}
+{"ts": 1797838489.894434, "branch": "policy", "tool": "web_search", "query": "2026年底到2027年 小鹏MONA M03 新能源车购置税政策 site:gov.cn", "ok": true, "n_results": 4}
+{"ts": 1797838492.4367092, "branch": "policy", "tool": "web_search", "query": "小鹏MONA M03限时补贴 site:gov.cn", "ok": true, "n_results": 5}
+{"ts": 1797838494.421294, "branch": "sentiment", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838494.60002, "branch": "sentiment", "tool": "web_search", "query": "小鹏MONA M03 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838494.871068, "branch": "sentiment", "tool": "web_search", "query": "一汽-大众ID. AURA L5 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838498.9514, "branch": "policy", "tool": "fetch_page", "url": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11138823.html", "ok": true, "status": 200, "chars": 3941}
+{"ts": 1797838499.062132, "branch": "policy", "tool": "fetch_page", "url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207352/content.html", "ok": true, "status": 200, "chars": 2094}
+{"ts": 1797838500.701256, "branch": "sentiment", "tool": "web_search", "query": "小鹏MONA M03 定价 site:weibo.com", "ok": true, "n_results": 5}
+{"ts": 1797838500.748716, "branch": "sentiment", "tool": "web_search", "query": "一汽-大众ID. AURA L5 定价 site:weibo.com", "ok": true, "n_results": 5}
+{"ts": 1797838501.1468449, "branch": "sentiment", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 定价 site:weibo.com", "ok": true, "n_results": 5}
+{"ts": 1797838501.498601, "branch": "policy", "tool": "fetch_page", "url": "https://www.mofcom.gov.cn/dl/yjhx-static/file/instruction-pc.pdf", "ok": true, "status": 200, "chars": 1085320}
+{"ts": 1797838501.542922, "branch": "policy", "tool": "fetch_page", "url": "https://www.mofcom.gov.cn/dl/yjhx-static/file/instruction-pc.pdf", "ok": true, "status": 200, "chars": 1085320}
+{"ts": 1797838505.872952, "branch": "policy", "tool": "find_in_page", "url": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11138823.html", "keyword": "5000元专项补贴", "ok": true, "hits": 1}
+{"ts": 1797838505.881558, "branch": "policy", "tool": "find_in_page", "url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207352/content.html", "keyword": "减半征收车辆购置税", "ok": true, "hits": 1}
+{"ts": 1797838505.885716, "branch": "policy", "tool": "find_in_page", "url": "https://www.mofcom.gov.cn/dl/yjhx-static/file/instruction-pc.pdf", "keyword": "补贴申请方式", "ok": true, "hits": 0}
+{"ts": 1797838506.557197, "branch": "price_spec", "tool": "web_search", "query": "一汽-大众ID. AURA L5 价格与配置 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838506.879447, "branch": "price_spec", "tool": "web_search", "query": "小鹏MONA M03 价格与配置 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838506.914159, "branch": "sentiment", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 舆情 site:xiaohongshu.com", "ok": true, "n_results": 0}
+{"ts": 1797838507.062114, "branch": "sentiment", "tool": "web_search", "query": "一汽-大众ID. AURA L5 舆情 site:xiaohongshu.com", "ok": true, "n_results": 0}
+{"ts": 1797838507.27299, "branch": "price_spec", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 价格与配置 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838508.301074, "branch": "sentiment", "tool": "web_search", "query": "小鹏MONA M03 舆情 site:xiaohongshu.com", "ok": true, "n_results": 0}
+{"ts": 1797838511.648011, "branch": "tech_roadmap", "tool": "web_search", "query": "一汽-大众ID. AURA L5 座舱芯片 OTA能力 site:cnevpost.com", "ok": true, "n_results": 0}
+{"ts": 1797838511.701668, "branch": "tech_roadmap", "tool": "web_search", "query": "一汽-大众ID. AURA L5 智能驾驶 方案 site:cnevpost.com", "ok": true, "n_results": 1}
+{"ts": 1797838511.825713, "branch": "tech_roadmap", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 电子电气架构 site:cnevpost.com", "ok": true, "n_results": 0}
+{"ts": 1797838512.24453, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 智能驾驶 方案 site:cnevpost.com", "ok": true, "n_results": 5}
+{"ts": 1797838512.297107, "branch": "tech_roadmap", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 座舱芯片 OTA能力 site:cnevpost.com", "ok": true, "n_results": 0}
+{"ts": 1797838512.335382, "branch": "tech_roadmap", "tool": "web_search", "query": "一汽-大众ID. AURA L5 电子电气架构 site:cnevpost.com", "ok": true, "n_results": 0}
+{"ts": 1797838512.6531782, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 电子电气架构 site:cnevpost.com", "ok": true, "n_results": 1}
+{"ts": 1797838513.089377, "branch": "tech_roadmap", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 智能驾驶 方案 site:cnevpost.com", "ok": true, "n_results": 2}
+{"ts": 1797838513.6965382, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 座舱芯片 OTA能力 site:cnevpost.com", "ok": true, "n_results": 0}
+{"ts": 1797838516.137524, "branch": "price_spec", "tool": "fetch_page", "url": "https://car.autohome.com.cn/config/series/6998.html", "ok": true, "status": 200, "chars": 790}
+{"ts": 1797838516.165378, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27147802", "ok": true, "status": 200, "chars": 1379}
+{"ts": 1797838516.183423, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27147802", "ok": true, "status": 200, "chars": 1379}
+{"ts": 1797838516.301435, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27144213", "ok": true, "status": 200, "chars": 2182}
+{"ts": 1797838516.968309, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.google.com/goto?url=CAESbwHEIkXX1pek1yaig5EY_NefsQWrRIu3X4MOYIzIjnkpG6PVH-kVKAbCnwZsB11oAwb9cuzGLBqt5-3FXAIrafGzg6MzDftHkognCBSFzbQpXP8KRAG0XgwgWmny-g&gsessionid=-7zw7ZbxYKuxK9yw3tvg9KmdiehhHrVC835qBTjvtFnQxm37HAyaGQ", "ok": false, "status": 400}
+{"ts": 1797838517.127402, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.google.com/goto?url=CAESbQHEIkXX76pYY0c2ibUcO862pwithf2ObKuBfaduiqpfSi2BROgQnc4DM4GnESZ1TBkvIOzoeN5Yjv-zGYQkqYiijHiDWbyhNf-q7IYGfVBc_2BQyUjg5PGFAnvlWWF4CHpnRxzVEc73mmY0020&gsessionid=dP4tbuJRO8g_1IhruL2vhyGerI7avdFazdixgM3lhv2LLqYidU4S8w", "ok": false, "status": 567}
+{"ts": 1797838524.949253, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 辅助驾驶方案 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838524.949253, "branch": "tech_roadmap", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 座舱芯片 OTA能力 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838524.9493902, "branch": "tech_roadmap", "tool": "web_search", "query": "一汽-大众ID. AURA L5 电子电气架构 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838525.01927, "branch": "tech_roadmap", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 电子电气架构 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838525.044353, "branch": "tech_roadmap", "tool": "web_search", "query": "一汽-大众ID. AURA L5 座舱芯片 OTA能力 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838525.2719748, "branch": "tech_roadmap", "tool": "web_search", "query": "一汽-大众ID. AURA L5 辅助驾驶方案 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838525.4043462, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 电子电气架构 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838526.6812181, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.google.com/goto?url=CAESbQHEIkXX1pek1yaig5EY_NefsQWrRIu3X4MOYIzIjnkpG6PVH-kVKAbCnwZsB11oAwb9cuzGLBqt5-3FXAIrafGzg6MzDftHkognCBSFzbQpXP8KRAG0XgwgWmny-g&gsessionid=-7zw7ZbxYKuxK9yw3tvg9KmdiehhHrVC835qBTjvtFnQxm37HAyaGQ", "ok": false, "status": 400}
+{"ts": 1797838527.942765, "branch": "tech_roadmap", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 辅助驾驶方案 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838528.683239, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 座舱芯片 OTA能力 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838531.995258, "branch": "price_spec", "tool": "web_search", "query": "小鹏MONA M03 价格与配置 site:yiche.com", "ok": true, "n_results": 5}
+{"ts": 1797838534.707934, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 OTA能力 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838535.3680158, "branch": "sentiment", "tool": "web_search", "query": "一汽-大众ID. AURA L5 优点 槽点 site:dongchedi.com", "ok": true, "n_results": 0}
+{"ts": 1797838535.4255612, "branch": "sentiment", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 优点 槽点 site:dongchedi.com", "ok": true, "n_results": 0}
+{"ts": 1797838535.5182369, "branch": "sentiment", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 价格 竞争力 site:dongchedi.com", "ok": true, "n_results": 0}
+{"ts": 1797838535.963746, "branch": "sentiment", "tool": "web_search", "query": "小鹏MONA M03 优点 槽点 site:dongchedi.com", "ok": true, "n_results": 0}
+{"ts": 1797838536.07429, "branch": "sentiment", "tool": "web_search", "query": "一汽-大众ID. AURA L5 价格 竞争力 site:dongchedi.com", "ok": true, "n_results": 0}
+{"ts": 1797838536.1357598, "branch": "sentiment", "tool": "web_search", "query": "小鹏MONA M03 价格 竞争力 site:dongchedi.com", "ok": true, "n_results": 0}
+{"ts": 1797838540.455956, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.google.com/goto?url=CAESbwHEIkXX2MIr3AAJkHyiLOkraSOJjIWUhotKlmr3eu39IMAb-ImOF3DHdFzpOOTMv_MSniDuvhaLywbVVTzbq_k6MpexgqPYC5aJ3C6RzDiEo0xIqxfwiOcNjQVegLzNuhjgHuFuPE5WvP1SIIGO&gsessionid=oaCKKD848rxRxa5aKZndtkXLpZyXwvM3Dd3cFyVd9UEAABADfTwtZQ", "ok": false, "status": 400}
+{"ts": 1797838540.550922, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.google.com/goto?url=CAESbgHEIkXXEi7KZodK13CKPBj8pliZhShgPlm805FceFtsEIFtnG3Fugp_13nUSZDfXfkbv2RQ5DzSa_Jg1eOHoPPcBG__u3fBVYSEOJZRg66x7hQOiRzlVd77useggQFUaLowFeFkvmPglotBx5AU&gsessionid=oaCKKD848rxRxa5aKZndtkXLpZyXwvM3Dd3cFyVd9UEAABADfTwtZQ", "ok": false, "status": 200, "chars": 101, "error": "too little text"}
+{"ts": 1797838544.9099112, "branch": "sentiment", "tool": "web_search", "query": "一汽-大众ID. AURA L5 优点 槽点 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838545.127989, "branch": "sentiment", "tool": "web_search", "query": "一汽-大众ID. AURA L5 价格 竞争力 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838545.2759922, "branch": "sentiment", "tool": "web_search", "query": "小鹏MONA M03 价格 竞争力 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838545.313482, "branch": "sentiment", "tool": "web_search", "query": "小鹏MONA M03 优点 槽点 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838545.576403, "branch": "sentiment", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 优点 槽点 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838545.645963, "branch": "sentiment", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 价格 竞争力 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838553.505075, "branch": "sentiment", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/26726610", "ok": false, "status": 567}
+{"ts": 1797838553.5049942, "branch": "sentiment", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27146031", "ok": false, "status": 567}
+{"ts": 1797838553.5052931, "branch": "sentiment", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27142313", "ok": false, "status": 567}
+{"ts": 1797838553.505402, "branch": "sentiment", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27142313", "ok": false, "status": 567}
+{"ts": 1797838553.513655, "branch": "sentiment", "tool": "fetch_page", "url": "https://ai.autohome.com.cn/content/dc2b8ebe4064b271", "ok": true, "status": 200, "chars": 3514}
+{"ts": 1797838554.430494, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.google.com/goto?url=CAESbQHEIkXXdHNoVRuZKqS7nqKaRcuYzEdG6z8SHbFiFfePkbo_u_EgwptFNBxJTEr4hI58wLPBQMWTmBzZhiAFBBd9ssSni-NfGyoq&gsessionid=a68ZRs2LUYPTeZzqRwtYTLuamG47_T66b35pKttikRhl2cJ2xIPf8Q&max_chars=500}},{", "ok": false, "status": 400}
+{"ts": 1797838567.094949, "branch": "tech_roadmap", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 辅助驾驶方案 芯片 传感器 电子电气架构 site:cnevpost.com", "ok": true, "n_results": 0}
+{"ts": 1797838567.403602, "branch": "tech_roadmap", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 电子电气架构 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838567.4190369, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 电子电气架构 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838567.585705, "branch": "sentiment", "tool": "web_search", "query": "一汽-大众ID. AURA L5 价格 竞争力 site:weibo.com", "ok": true, "n_results": 5}
+{"ts": 1797838567.68848, "branch": "sentiment", "tool": "web_search", "query": "小鹏MONA M03 优点 槽点 site:weibo.com", "ok": true, "n_results": 5}
+{"ts": 1797838567.922303, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 辅助驾驶方案 芯片 传感器 电子电气架构 site:cnevpost.com", "ok": true, "n_results": 3}
+{"ts": 1797838568.2021608, "branch": "sentiment", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 价格 竞争力 site:weibo.com", "ok": true, "n_results": 5}
+{"ts": 1797838568.2109382, "branch": "sentiment", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 优点 槽点 site:weibo.com", "ok": true, "n_results": 5}
+{"ts": 1797838568.504341, "branch": "sentiment", "tool": "web_search", "query": "小鹏MONA M03 价格 竞争力 site:weibo.com", "ok": true, "n_results": 5}
+{"ts": 1797838568.51251, "branch": "tech_roadmap", "tool": "web_search", "query": "一汽-大众ID. AURA L5 电子电气架构 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838568.648107, "branch": "sentiment", "tool": "web_search", "query": "一汽-大众ID. AURA L5 优点 槽点 site:weibo.com", "ok": true, "n_results": 5}
+{"ts": 1797838569.094501, "branch": "price_spec", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 价格与配置 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838569.4794712, "branch": "tech_roadmap", "tool": "web_search", "query": "一汽-大众ID. AURA L5 辅助驾驶方案 芯片 传感器 电子电气架构 site:cnevpost.com", "ok": true, "n_results": 0}
+{"ts": 1797838569.480027, "branch": "price_spec", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 各价位版本配置差异 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838571.285627, "branch": "price_spec", "tool": "web_search", "query": "小鹏MONA M03 价格与配置 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838571.2864242, "branch": "price_spec", "tool": "web_search", "query": "一汽-大众ID. AURA L5 价格与配置 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838575.278792, "branch": "sentiment", "tool": "fetch_page", "url": "https://weibo.com/detail/5315809463503453", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797838575.279125, "branch": "sentiment", "tool": "fetch_page", "url": "https://weibo.com/detail/5365919771265476", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797838575.2824051, "branch": "sentiment", "tool": "fetch_page", "url": "https://weibo.com/2/detail/5377627197016194?utm_source=auto", "ok": true, "status": 200, "chars": 2458}
+{"ts": 1797838575.328968, "branch": "sentiment", "tool": "fetch_page", "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405376909311082916?domain=auto", "ok": true, "status": 200, "chars": 1989}
+{"ts": 1797838575.343476, "branch": "sentiment", "tool": "fetch_page", "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405377544043234584?domain=auto", "ok": true, "status": 200, "chars": 2721}
+{"ts": 1797838575.425002, "branch": "sentiment", "tool": "fetch_page", "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405376699952398548?domain=auto", "ok": true, "status": 200, "chars": 2748}
+{"ts": 1797838578.067513, "branch": "tech_roadmap", "tool": "web_search", "query": "一汽-大众ID. AURA L5 辅助驾驶方案 芯片 传感器 电子电气架构 site:electrive.com", "ok": true, "n_results": 0}
+{"ts": 1797838578.534153, "branch": "tech_roadmap", "tool": "web_search", "query": "一汽-大众ID. AURA L5 电子电气架构 site:36kr.com", "ok": true, "n_results": 1}
+{"ts": 1797838578.608219, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 辅助驾驶方案 芯片 传感器 电子电气架构 site:electrive.com", "ok": true, "n_results": 0}
+{"ts": 1797838578.666506, "branch": "tech_roadmap", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 辅助驾驶方案 芯片 传感器 电子电气架构 site:electrive.com", "ok": true, "n_results": 0}
+{"ts": 1797838578.744906, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 电子电气架构 site:36kr.com", "ok": true, "n_results": 5}
+{"ts": 1797838578.8254569, "branch": "tech_roadmap", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 电子电气架构 site:36kr.com", "ok": true, "n_results": 4}
+{"ts": 1797838582.154899, "branch": "sentiment", "tool": "fetch_page", "url": "https://weibo.com/detail/5346901576331908", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797838582.154915, "branch": "sentiment", "tool": "fetch_page", "url": "https://weibo.com/detail/5347505321078911", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797838582.1549308, "branch": "sentiment", "tool": "fetch_page", "url": "https://weibo.com/detail/5348106461823882", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797838582.155073, "branch": "sentiment", "tool": "fetch_page", "url": "https://weibo.com/detail/5347515647379630", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797838582.1576571, "branch": "sentiment", "tool": "fetch_page", "url": "https://weibo.com/detail/5346564089962364", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797838582.165714, "branch": "sentiment", "tool": "fetch_page", "url": "https://weibo.com/detail/5346314090294115", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797838583.176908, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27136810", "ok": false, "status": 567}
+{"ts": 1797838583.183408, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27128080", "ok": true, "status": 200, "chars": 3866}
+{"ts": 1797838583.315725, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27147802", "ok": true, "status": 200, "chars": 1379}
+{"ts": 1797838583.736958, "branch": "price_spec", "tool": "fetch_page", "url": "https://m.autohome.com.cn/6998", "ok": true, "status": 200, "chars": 1374}
+{"ts": 1797838583.784632, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.google.com/goto?url=CAESbQHEIkXX6P-7F4I9JHwJ4xhX_jj8gaogElM3VndpXfijstGkTWjW0P5zMluD78_SIpfzPFJvmtMR_9q3-E8i-Sl_2Uf-GjvJgfsekyuyKB_jrYtD2pdGsgX5E2cR0MLcFU1_EATF_pML6XHH-EjmB11q&gsessionid=FWsHfK7rI1f1YqmOXp3Nb8e4pgNsLtTFQ7cb6jXXrqwD_afxs9goHQ", "ok": false, "status": 400}
+{"ts": 1797838584.602784, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.google.com/goto?url=CAEShwEBxCJF1zH-UAvznbDE-mZ-Cbkt1PnMtwoN727SFejhB5P1UcIy5onY0U6iJTPMsN9utjjxpfACA2kbWfB7HPfnlvebvP_VRv2tS4iiYrTn2fL5xN70gVP5A316yKILeVjQrbbeNw36pxhEfo2MXD8wBLQk_Yv-ZeLjoCjkpd0BeNpD3xZ1HtA&gsessionid=T3-JrOB8NHekuTsaKe6SkBwNhz_Tb47axhU-O5OOUsubHfka_xXtOA", "ok": true, "status": 200, "chars": 2465}
+{"ts": 1797838584.6030998, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.google.com/goto?url=CAEShwEBxCJF1zH-UAvznbDE-mZ-Cbkt1PnMtwoN727SFejhB5P1UcIy5onY0U6iJTPMsN9utjjxpfACA2kbWfB7HPfnlvebvP_VRv2tS4iiYrTn2fL5xN70gVP5A316yKILeVjQrbbeNw36pxhEfo2MXD8wBLQk_Yv-ZeLjoCjkpd0BeNpD3xZ1HtA&gsessionid=T3-JrOB8NHekuTsaKe6SkBwNhz_Tb47axhU-O5OOUsubHfka_xXtOA", "ok": true, "status": 200, "chars": 2465}
+{"ts": 1797838585.8015208, "branch": "tech_roadmap", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 辅助驾驶方案 芯片 传感器 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838586.2689831, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 辅助驾驶方案 芯片 传感器 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838586.270535, "branch": "tech_roadmap", "tool": "web_search", "query": "一汽-大众ID. AURA L5 辅助驾驶方案 芯片 传感器 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838589.6758258, "branch": "sentiment", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 用户评论 site:xiaohongshu.com", "ok": true, "n_results": 0}
+{"ts": 1797838589.7357912, "branch": "sentiment", "tool": "web_search", "query": "一汽-大众ID. AURA L5 价格 竞争力 site:xiaohongshu.com", "ok": true, "n_results": 0}
+{"ts": 1797838589.895018, "branch": "sentiment", "tool": "web_search", "query": "小鹏MONA M03 价格 竞争力 site:xiaohongshu.com", "ok": true, "n_results": 0}
+{"ts": 1797838590.9267771, "branch": "sentiment", "tool": "web_search", "query": "一汽-大众ID. AURA L5 用户评论 site:xiaohongshu.com", "ok": true, "n_results": 0}
+{"ts": 1797838591.882816, "branch": "sentiment", "tool": "web_search", "query": "小鹏MONA M03 用户评论 site:xiaohongshu.com", "ok": true, "n_results": 0}
+{"ts": 1797838592.6331341, "branch": "sentiment", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 价格 竞争力 site:xiaohongshu.com", "ok": true, "n_results": 0}
+{"ts": 1797838602.386125, "branch": "sentiment", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 用户评论 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838602.419583, "branch": "sentiment", "tool": "web_search", "query": "一汽-大众ID. AURA L5 用户评论 site:autohome.com.cn", "ok": true, "n_results": 5}
+{"ts": 1797838602.911293, "branch": "sentiment", "tool": "web_search", "query": "小鹏MONA M03 用户评论 site:autohome.com.cn", "ok": true, "n_results": 5}

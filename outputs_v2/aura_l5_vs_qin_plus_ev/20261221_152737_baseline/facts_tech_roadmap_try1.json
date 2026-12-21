@@ -1,0 +1,65 @@
+{
+  "dimension": "tech_roadmap",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称",
+      "value": "CMP、电气架构：CEA 1.4",
+      "source_url": "https://ai.autohome.com.cn/content/e2a05be5dfb76e62",
+      "quote": "新车基于CMP纯电平台，搭载CEA 1.4电子电气架构和酷睿程智能驾驶辅助方案，配192线激光雷达与征程6H芯片；座舱提供15.6英寸中控屏、AR-HUD及舒适座椅。",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称",
+      "value": "车位到车位智驾能力",
+      "source_url": "https://ai.autohome.com.cn/content/3",
+      "quote": "搭载192线激光雷达和地平线征程6H芯片，可以实现车位到车位的智驾能力。",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "厂商宣称",
+      "value": "高快领航辅助、天神之眼C",
+      "source_url": "https://ai.autohome.com.cn/content/0053b2a8400f6cd4",
+      "quote": "第三代秦PLUS EV上市，享受多种创新驾驶辅助功能，如自动紧急靠边停车、大曲率弯道自主通行、自主超车与变道；全场景智能泊车。",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "厂商宣称",
+      "value": "D100芯片",
+      "source_url": "https://www.google.com/goto?url=CAESbQHEIkXX1acCFWCqE7gfSHPAaAm2VnahsT_qsVxxR8RWRiMPP2GrlxRSEocRJN95Ms5KSYai_B8OW--4G3PF3MTlTgnjN-HFK3xGC3rhHI40jL_4qfjq-IIM4bdXrm9i-vKyMWWbpGYjzjRtpcfT8A",
+      "quote": "第三代秦PLUS EV搭载DiLink智能网联系统，配备D100芯片，反应速度在同级里属于轻快水准。",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "厂商宣称",
+      "value": "L2级辅助驾驶、毫米波雷达、超声波雷达、摄像头",
+      "source_url": "https://m.36kr.com/p/4056609350440840",
+      "quote": "小鹏MONA M03针对智驾推出多种组合方案，标配2颗毫米波雷达、12颗超声波雷达、7颗摄像头，Max版则能够实现“全国都好用”的高阶智驾。",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "厂商宣称",
+      "value": "高阶智驾能力",
+      "source_url": "https://m.36kr.com/p/2970470750048263",
+      "quote": "MONA M03在高配版搭载了鹰眼方案，能够提供高阶智驾功能。",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "厂商宣称",
+      "value": "电气架构：X-EEA3.0",
+      "source_url": "https://m.36kr.com/p/2925740789521798",
+      "quote": "小鹏MONA M03将采用X-EEA3.0电子电气架构，旨在通过OTA不断进化。",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "小鹏MONA M03的电子电气架构具体细节未找到。",
+    "比亚迪第三代秦PLUS EV的2026年OTA能力未得到确切信息。"
+  ]
+}

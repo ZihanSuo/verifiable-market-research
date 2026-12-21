@@ -1,0 +1,37 @@
+{
+  "dimension": "sentiment",
+  "issues": [
+    {
+      "code": "value_not_in_quote",
+      "severity": "severe",
+      "message": "值里的数字 ['579.99'] 在摘录里没有出现",
+      "fact_index": 0
+    },
+    {
+      "code": "quote_not_found",
+      "severity": "severe",
+      "message": "摘录在抓到的页面原文里找不到，必须逐字复制",
+      "fact_index": 1
+    },
+    {
+      "code": "quote_not_found",
+      "severity": "severe",
+      "message": "摘录在抓到的页面原文里找不到，必须逐字复制",
+      "fact_index": 2
+    },
+    {
+      "code": "value_not_in_quote",
+      "severity": "severe",
+      "message": "值里的数字 ['11.98', '15.18', '515', '620', '640'] 在摘录里没有出现",
+      "fact_index": 2
+    }
+  ],
+  "passed_facts": [],
+  "failed_facts": [
+    0,
+    1,
+    2
+  ],
+  "n_severe": 4,
+  "ok": false
+}

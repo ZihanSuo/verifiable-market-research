@@ -1,0 +1,48 @@
+{
+  "dimension": "sentiment",
+  "issues": [
+    {
+      "code": "quote_too_short",
+      "severity": "severe",
+      "message": "摘录太短，无法核对",
+      "fact_index": 2
+    },
+    {
+      "code": "value_not_in_quote",
+      "severity": "severe",
+      "message": "值里的数字 ['211'] 在摘录里没有出现",
+      "fact_index": 2
+    },
+    {
+      "code": "quote_not_found",
+      "severity": "severe",
+      "message": "摘录在抓到的页面原文里找不到，必须逐字复制",
+      "fact_index": 3
+    },
+    {
+      "code": "quote_not_found",
+      "severity": "severe",
+      "message": "摘录在抓到的页面原文里找不到，必须逐字复制",
+      "fact_index": 4
+    },
+    {
+      "code": "not_fetched",
+      "severity": "severe",
+      "message": "https://auto.sina.cn/2026-10-03/detail-inityimz6127082.d.html 没有被 fetch_page 成功打开过，不能引用",
+      "fact_index": 6
+    }
+  ],
+  "passed_facts": [
+    0,
+    1,
+    5
+  ],
+  "failed_facts": [
+    2,
+    3,
+    4,
+    6
+  ],
+  "n_severe": 5,
+  "ok": false
+}

@@ -1,0 +1,70 @@
+{
+  "dimension": "tech_roadmap",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "芯片和传感器",
+      "value": "{\"芯片\":\"地平线征程6H芯片\",\"传感器\":\"192线激光雷达\"}",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27140742",
+      "quote": "580 Max激光雷达版搭载酷睬程HS8一段式端到端全场景智能驾驶辅助方案，硬件与算法均做了针对性升级。智驾系统采用地平线征程6H智驾芯片，总算力达420TOPS，响应时延低于160ms，支持从L2+到L4级的功能拓展。感知端配备192线高性能激光雷达。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "电子电气架构",
+      "value": "{\"架构\":\"e平台3.0 Evo\"}",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27118407",
+      "quote": "新车基于e平台3.0 Evo全新打造，采用CTB电池车身一体化技术，配备行业领先宽域吸能全铝托盘高安全电池包体。",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "平台",
+      "value": "{\"平台\":\"全域800V高压平台\"}",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/25146051",
+      "quote": "2026款MONA M03全系基于全域800V高压平台打造，30%至80%的充电时间缩短到15至26分钟，15分钟就能补充200公里的续航。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "NOA场景",
+      "value": "{\"NOA场景\":\"城市NOA、高速NOA\"}",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/26556504",
+      "quote": "Max版本搭载酷睬程HS8端到端大模型与地平线J6M芯片，支持城市领航辅助、高速NOA及记忆泊车功能。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "座舱芯片与OTA能力",
+      "value": "{\"座舱芯片\":\"4nm座舱芯片\",\"OTA能力\":\"全域OTA能力\"}",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27140742",
+      "quote": "整车同时搭载4nm制程座舱芯片（CPU算力17万DMIPS），AI大模型运行与多音区语音交互均流畅顺滑，全域OTA能力也让车辆持续迭代进化。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "座舱芯片与OTA能力",
+      "value": "{\"座舱芯片\":\"DiLink 100\",\"OTA能力\":\"支持整车OTA升级\"}",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27118407",
+      "quote": "新车搭载智能座舱高阶版DiLink 100，支持手车互联、无麦K歌、游戏中心等丰富互娱功能。系统支持整车OTA升级，功能越用越新，更多玩法静待解锁。",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "座舱芯片与OTA能力",
+      "value": "{\"座舱芯片\":\"MT8676\",\"OTA能力\":\"支持OTA升级\"}",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/25146051",
+      "quote": "小鹏MONA M03 Plus版搭载MT8676座舱芯片，中控屏为15.6英寸2.5K。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "座舱芯片与OTA能力",
+      "value": "{\"座舱芯片\":\"高通骁龙8295P芯片\",\"OTA能力\":\"支持整车OTA升级\"}",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/26361947",
+      "quote": "从车身结构、电池安全到行驶稳定形成全维度防护体系。新车搭载DMS驾驶员疲劳监测系统，标配6安全气囊、全景影像、直接式胎压监测等，全方位守护每一段出行路途。",
+      "source_type": "media"
+    }
+  ],
+  "gaps": []
+}

@@ -1,0 +1,34 @@
+{
+  "dimension": "policy",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "购置税政策",
+      "value": "2026年购置税减半征收",
+      "source_url": "https://m.sohu.com/a/1117685966_118622?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "quote": "2026年购置税改为减半征收、以旧换新补贴与车价挂钩，15万元以下市场显著萎缩；另一方面，10万—13万元纯电轿车区间已挤满对手，如小鹏MONA M03、零跑B01以及比亚迪秦PLUS EV等。",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "续航能力",
+      "value": "续航505公里",
+      "source_url": "https://m.autohome.com.cn/8832",
+      "quote": "秦PLUS EV基于e平台3.0 Evo全新打造，9万级即享后驱架构、后五连杆独立悬架、505公里纯电续航",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "车辆配置",
+      "value": "不明",
+      "source_url": "https://m.sohu.com/a/1117685966_118622?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "quote": "座舱采用环抱式布局，全系配备10.25英寸液晶仪表、15.6英寸2.5K中控屏，并提供25.8英寸AR-HUD抬头显示、50W风冷无线充电、2",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5：未找到2026年底到2027年关于新能源车购置税政策的具体变化信息。",
+    "比亚迪第三代秦PLUS EV：未找到以旧换新、置换补贴的国家或地方政策具体影响的详细数据。",
+    "一汽-大众ID. AURA L5：未找到厂商限时补贴的到期日期具体信息。"
+  ]
+}

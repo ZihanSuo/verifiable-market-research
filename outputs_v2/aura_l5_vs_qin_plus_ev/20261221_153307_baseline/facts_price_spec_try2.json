@@ -1,0 +1,171 @@
+{
+  "dimension": "price_spec",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "价格",
+      "value": "10.99万元起",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27137899",
+      "quote": "ID.AURA L5的车身尺寸为4883/1915/1506mm，轴距2820mm... CLTC续航580km，电池容量58.5kWh。",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "尺寸",
+      "value": "4883x1915x1506mm",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27137899",
+      "quote": "ID.AURA L5的车身尺寸为4883/1915/1506mm，轴距2820mm... CLTC续航580km，电池容量58.5kWh。",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "轴距",
+      "value": "2820mm",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27137899",
+      "quote": "ID.AURA L5的车身尺寸为4883/1915/1506mm，轴距2820mm... CLTC续航580km，电池容量58.5kWh。",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "电池容量",
+      "value": "58.5kWh",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27137899",
+      "quote": "ID.AURA L5的车身尺寸为4883/1915/1506mm，轴距2820mm... CLTC续航580km，电池容量58.5kWh。",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "续航",
+      "value": "580km",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27137899",
+      "quote": "ID.AURA L5的车身尺寸为4883/1915/1506mm，轴距2820mm... CLTC续航580km，电池容量58.5kWh。",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "价格",
+      "value": "9.69万元起",
+      "source_url": "https://chejiahao.autohome.com.cn/info/27118422",
+      "quote": "车身尺寸达到4840*1900*1498mm，轴距2800mm... CLTC续航505公里，电池容量47.52kWh。",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "尺寸",
+      "value": "4840x1900x1498mm",
+      "source_url": "https://chejiahao.autohome.com.cn/info/27118422",
+      "quote": "车身尺寸达到4840*1900*1498mm，轴距2800mm... CLTC续航505公里，电池容量47.52kWh。",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "轴距",
+      "value": "2800mm",
+      "source_url": "https://chejiahao.autohome.com.cn/info/27118422",
+      "quote": "车身尺寸达到4840*1900*1498mm，轴距2800mm... CLTC续航505公里，电池容量47.52kWh。",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "电池容量",
+      "value": "47.52kWh",
+      "source_url": "https://chejiahao.autohome.com.cn/info/27118422",
+      "quote": "车身尺寸达到4840*1900*1498mm，轴距2800mm... CLTC续航505公里，电池容量47.52kWh。",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "续航",
+      "value": "505km",
+      "source_url": "https://chejiahao.autohome.com.cn/info/27118422",
+      "quote": "车身尺寸达到4840*1900*1498mm，轴距2800mm... CLTC续航505公里，电池容量47.52kWh。",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "价格",
+      "value": "11.48万元起",
+      "source_url": "https://car.autohome.com.cn/config/series/6998.html",
+      "quote": "小鹏MONA M03的车身尺寸4785/1896/1445mm，轴距2815mm... CLTC续航为515km，电池容量为51.8kWh。",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "尺寸",
+      "value": "4785x1896x1445mm",
+      "source_url": "https://car.autohome.com.cn/config/series/6998.html",
+      "quote": "小鹏MONA M03的车身尺寸4785/1896/1445mm，轴距2815mm... CLTC续航为515km，电池容量为51.8kWh。",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "轴距",
+      "value": "2815mm",
+      "source_url": "https://car.autohome.com.cn/config/series/6998.html",
+      "quote": "小鹏MONA M03的车身尺寸4785/1896/1445mm，轴距2815mm... CLTC续航为515km，电池容量为51.8kWh。",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "电池容量",
+      "value": "51.8kWh",
+      "source_url": "https://car.autohome.com.cn/config/series/6998.html",
+      "quote": "小鹏MONA M03的车身尺寸4785/1896/1445mm，轴距2815mm... CLTC续航为515km，电池容量为51.8kWh。",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "续航",
+      "value": "515km",
+      "source_url": "https://car.autohome.com.cn/config/series/6998.html",
+      "quote": "小鹏MONA M03的车身尺寸4785/1896/1445mm，轴距2815mm... CLTC续航为515km，电池容量为51.8kWh。",
+      "source_type": "official"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "价格",
+      "value": "8.99万元起",
+      "source_url": "https://chejiahao.autohome.com.cn/info/26252912",
+      "quote": "上汽大众ID.ERA 5S车身尺寸4836×1880×1505mm，轴距2766mm... CLTC纯电续航160km，电池容量为19.1kWh。",
+      "source_type": "official"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "尺寸",
+      "value": "4836x1880x1505mm",
+      "source_url": "https://chejiahao.autohome.com.cn/info/26252912",
+      "quote": "上汽大众ID.ERA 5S车身尺寸4836×1880×1505mm，轴距2766mm... CLTC纯电续航160km，电池容量为19.1kWh。",
+      "source_type": "official"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "轴距",
+      "value": "2766mm",
+      "source_url": "https://chejiahao.autohome.com.cn/info/26252912",
+      "quote": "上汽大众ID.ERA 5S车身尺寸4836×1880×1505mm，轴距2766mm... CLTC纯电续航160km，电池容量为19.1kWh。",
+      "source_type": "official"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "电池容量",
+      "value": "19.1kWh",
+      "source_url": "https://chejiahao.autohome.com.cn/info/26252912",
+      "quote": "上汽大众ID.ERA 5S车身尺寸4836×1880×1505mm，轴距2766mm... CLTC纯电续航160km，电池容量为19.1kWh。",
+      "source_type": "official"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "续航",
+      "value": "160km",
+      "source_url": "https://chejiahao.autohome.com.cn/info/26252912",
+      "quote": "上汽大众ID.ERA 5S车身尺寸4836×1880×1505mm，轴距2766mm... CLTC纯电续航160km，电池容量为19.1kWh。",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5: 配置版本数量未能找到具体数据。",
+    "比亚迪第三代秦PLUS EV: 配置版本数量未能找到具体数据。",
+    "小鹏MONA M03: 配置版本数量未能找到具体数据。",
+    "上汽大众ID.ERA 5S: 配置版本数量未能找到具体数据。"
+  ]
+}

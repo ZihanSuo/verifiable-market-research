@@ -1,0 +1,34 @@
+{
+  "dimension": "sentiment",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称",
+      "value": "10.99、12.99",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27146031",
+      "quote": "\"一汽-大众ID. AURA L5在深圳上市，定位“智能掀背超级家轿”，本次共推出三款配置，限时权益价10.99万元至12.99万元，直接把一台中型纯电轿车，打进了10万级价格带。...经过0.58黄金轴长比的整车姿态，ID. AURA L5的后备厢常规容积达683L，后排放倒能拓展至1650L，...整体看下来，ID.AURA L5的诚意主要体现在价格和配置的匹配度上——中型车的尺寸、实用的掀背尾门、够用的续航...\"",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "厂商宣称",
+      "value": "9.69、10.69",
+      "source_url": "https://www.google.com/goto?url=CAESjAEBxCJF18E1sQ0gRsMmybiQEiqKjVFSKRNueileVf1qSa9PZcJDlqwTuAAGwhzPZVd2iXb9yMZR2EXnQu_x4eg0e1ZIQotoQXMFdetLb5p4FdtRmKt4EqE7Wds_LTU-lbeMZ_cu8ayPQInpY2xiYeIUyMiKl6pugMEVYlZiWxp3zINKCyTZdcufnaRqxQ&gsessionid=dR3yzVMzUJ1NwhHWDaCQ-Sl5z8FjpjfRAZ41ehh94VgquUaZmrxTxg",
+      "quote": "\"全新一代的比亚迪秦PLUS EV提供两款配置，分别为超越型和卓越型，超级置换补贴价分别为9.69万和10.69万，价格优势还是不错的。\"",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "用户评论",
+      "value": "10.98",
+      "source_url": "https://www.google.com/goto?url=CAESfQHEIkXXec_AVpAF4CaXWqwhe-289mRvDk8iEn1rdyTu_CQt0e55xrjEnMzcpMe3paO5U-zTFKCSOLDbxW-7yKZieq9r7OjIgrDk6YZbQi8wY7BgSh_JY4VLgWBUPJTVsAPs28dvlC737YSq9sP5tTnPNdqDHMElGwQIfbsC&gsessionid=hUOpzABogMiSjfFqc3AC1HBpW5FECBVORhUgEBnXQIAfaJ3L7fkdbQ",
+      "quote": "\"小鹏MONA M03以一个孤注一掷的价格杀入了主流价位段，发售当晚大定破万，发生48小时大定两万，开售首月交付破万。...小鹏MONA M03很有竞争力，各方面都不错，不过也有一些遗憾，高阶智驾不是全系标配...\"",
+      "source_type": "user_generated"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5：未找到上市以来用户与媒体讨论最多的优点与槽点。",
+    "比亚迪第三代秦PLUS EV：未找到上市以来用户与媒体讨论最多的优点与槽点。",
+    "小鹏MONA M03：未找到上市以来用户与媒体讨论最多的优点与槽点。"
+  ]
+}

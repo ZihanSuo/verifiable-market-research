@@ -1,0 +1,55 @@
+{
+  "dimension": "price_spec",
+  "issues": [
+    {
+      "code": "not_fetched",
+      "severity": "severe",
+      "message": "https://auto.sina.cn/2026-12-19/detail-inkesant8864508.d.html?vt=4 没有被 fetch_page 成功打开过，不能引用",
+      "fact_index": 0
+    },
+    {
+      "code": "value_not_in_quote",
+      "severity": "severe",
+      "message": "值里的数字 ['3'] 在摘录里没有出现",
+      "fact_index": 0
+    },
+    {
+      "code": "not_fetched",
+      "severity": "severe",
+      "message": "https://auto.sina.cn/newcar/2026-12-16/detail-inkehukv9309903.d.html 没有被 fetch_page 成功打开过，不能引用",
+      "fact_index": 1
+    },
+    {
+      "code": "not_fetched",
+      "severity": "severe",
+      "message": "https://www.google.com/goto?url=CAESgAEBxCJF11c70ADd8vgnkRKeZAzw8QSGMyvTlihDnKhjShL9egkvRxi_tC58HxJXwaUwatJiFs6U_3VYrnKeRUgW8LGJyztInZ859cLyAuMKYUrJTRg0xKXDp3yQlehkZCSDBBsKwBAxd4I_ZQSwpijpM20hqsD3WKewRar9UoIi2Q 没有被 fetch_page 成功打开过，不能引用",
+      "fact_index": 2
+    },
+    {
+      "code": "value_not_in_quote",
+      "severity": "severe",
+      "message": "值里的数字 ['11.98', '15.18'] 在摘录里没有出现",
+      "fact_index": 2
+    },
+    {
+      "code": "uncovered_entity",
+      "severity": "severe",
+      "message": "“一汽-大众ID. AURA L5”既没有通过质检的事实，也没有在 gaps 里说明查不到",
+      "fact_index": null
+    },
+    {
+      "code": "uncovered_entity",
+      "severity": "severe",
+      "message": "“比亚迪第三代秦PLUS EV”既没有通过质检的事实，也没有在 gaps 里说明查不到",
+      "fact_index": null
+    }
+  ],
+  "passed_facts": [],
+  "failed_facts": [
+    0,
+    1,
+    2
+  ],
+  "n_severe": 7,
+  "ok": false
+}

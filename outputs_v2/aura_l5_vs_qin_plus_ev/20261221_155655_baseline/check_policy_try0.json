@@ -1,0 +1,72 @@
+{
+  "dimension": "policy",
+  "issues": [
+    {
+      "code": "entity_out_of_scope",
+      "severity": "severe",
+      "message": "车型“政策与补贴环境”不在本维度范围 ['一汽-大众ID. AURA L5', '比亚迪第三代秦PLUS EV', '小鹏MONA M03'] 内",
+      "fact_index": 0
+    },
+    {
+      "code": "quote_not_found",
+      "severity": "severe",
+      "message": "摘录在抓到的页面原文里找不到，必须逐字复制",
+      "fact_index": 0
+    },
+    {
+      "code": "quote_not_found",
+      "severity": "severe",
+      "message": "摘录在抓到的页面原文里找不到，必须逐字复制",
+      "fact_index": 1
+    },
+    {
+      "code": "quote_not_found",
+      "severity": "severe",
+      "message": "摘录在抓到的页面原文里找不到，必须逐字复制",
+      "fact_index": 2
+    },
+    {
+      "code": "value_not_in_quote",
+      "severity": "severe",
+      "message": "值里的数字 ['2026'] 在摘录里没有出现",
+      "fact_index": 4
+    },
+    {
+      "code": "value_not_in_quote",
+      "severity": "severe",
+      "message": "值里的数字 ['2026'] 在摘录里没有出现",
+      "fact_index": 5
+    },
+    {
+      "code": "value_not_in_quote",
+      "severity": "severe",
+      "message": "值里的数字 ['2026'] 在摘录里没有出现",
+      "fact_index": 6
+    },
+    {
+      "code": "uncovered_entity",
+      "severity": "severe",
+      "message": "“一汽-大众ID. AURA L5”既没有通过质检的事实，也没有在 gaps 里说明查不到",
+      "fact_index": null
+    },
+    {
+      "code": "uncovered_entity",
+      "severity": "severe",
+      "message": "“比亚迪第三代秦PLUS EV”既没有通过质检的事实，也没有在 gaps 里说明查不到",
+      "fact_index": null
+    }
+  ],
+  "passed_facts": [
+    3
+  ],
+  "failed_facts": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6
+  ],
+  "n_severe": 9,
+  "ok": false
+}

@@ -1,0 +1,65 @@
+{
+  "dimension": "tech_roadmap",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "辅助驾驶方案",
+      "value": "主控芯片为地平线征程6H，算力420TOPS，前向最大探测距离300米，激光雷达192线、车外摄像头11个、超声波雷达12个、毫米波雷达1个",
+      "source_url": "https://auto.sina.cn/2026-12-19/detail-inkeqqka5892406.d.html?vt=4",
+      "quote": "\"Max版搭载192线激光雷达、地平线征程6H芯片（420TOPS算力）...支持城市与高速NOA、车位到车位领航辅助，...感知硬件：Max版配备192线高性能激光雷达，探测距离近300米，配合11颗摄像头、12颗超声波雷达、1颗毫米波雷达，共25个感知硬件实现360°环境覆盖。\"",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "电子电气架构",
+      "value": "CEA 1.4电子电气架构",
+      "source_url": "https://timeline.sohu.com/news/B9RJ1RUl4O?from=news",
+      "quote": "\"它原生适配了CEA 1.4电子电气架构。\"",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "辅助驾驶方案",
+      "value": "构建于天神之眼C，英伟达Orin芯片，算力未公布，支持城市NOA、高速NOA、智能泊车",
+      "source_url": "https://ai.autohome.com.cn/content/2b50ef22f6bb4f53",
+      "quote": "\"智驾方案为酷睿程端到端系统...可选装天神之眼B激光雷达版，实现城市NOA。\"",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "电子电气架构",
+      "value": "CMP平台、CEA 1.4电子电气架构",
+      "source_url": "https://ai.autohome.com.cn/content/2b50ef22f6bb4f53",
+      "quote": "\"该车基于CMP纯电平台和CEA 1.4电子电气架构。\"",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "辅助驾驶方案",
+      "value": "提供全场景智能辅助驾驶，算力1500TOPS",
+      "source_url": "https://www.xiaopeng.com/m03_2026.html",
+      "quote": "\"小鹏MONA M03支持全场景智能辅助驾驶，利用高达1500 TOPS的算力。\"",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "电子电气架构",
+      "value": "MT8676座舱芯片",
+      "source_url": "https://www.xiaopeng.com/m03_2026.html",
+      "quote": "\"配置高性能MT8676座舱芯片。\"",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "OTA能力",
+      "value": "支持实时OTA更新",
+      "source_url": "https://bbs.xiaopeng.com/thread/2901093",
+      "quote": "\"我荣幸地成为小鹏Mona M03的首批车主，并体验了首次OTA升级...此次升级都做得非常到位。\"",
+      "source_type": "user_generated"
+    }
+  ],
+  "gaps": [
+    "比亚迪第三代秦PLUS EV的具体算力未能查找到。",
+    "小鹏MONA M03的电子电气架构具体细节未能查找到。"
+  ]
+}

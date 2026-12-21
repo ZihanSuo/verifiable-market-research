@@ -1,0 +1,24 @@
+{
+  "dimension": "policy",
+  "issues": [
+    {
+      "code": "quote_not_found",
+      "severity": "severe",
+      "message": "摘录在抓到的页面原文里找不到，必须逐字复制",
+      "fact_index": 0
+    },
+    {
+      "code": "quote_not_found",
+      "severity": "severe",
+      "message": "摘录在抓到的页面原文里找不到，必须逐字复制",
+      "fact_index": 1
+    }
+  ],
+  "passed_facts": [],
+  "failed_facts": [
+    0,
+    1
+  ],
+  "n_severe": 2,
+  "ok": false
+}

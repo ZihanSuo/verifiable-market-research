@@ -1,0 +1,860 @@
+{
+  "dimension": "price_spec",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "正式上市日期",
+      "value": "2026年12月17日",
+      "source_url": "https://evsofchina.com/zh/news/faw-vw-id-aura-l5-launch-prices-2026",
+      "quote": "一汽-大众ID. AURA L5于2026年12月17日上市，是ID. AURA序列首款纯电轿车，推出580 Plus、580 Pro、580 Max激光雷达版三款配置。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "上市版本及数量",
+      "value": "共三款配置，分别为580 Plus、580 Pro、580 Max激光雷达版。",
+      "source_url": "https://evsofchina.com/zh/news/faw-vw-id-aura-l5-launch-prices-2026",
+      "quote": "一汽-大众ID. AURA L5于2026年12月17日上市，是ID. AURA序列首款纯电轿车，推出580 Plus、580 Pro、580 Max激光雷达版三款配置。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "580 Plus官方指导价",
+      "value": "11.49万元",
+      "source_url": "https://evsofchina.com/zh/news/faw-vw-id-aura-l5-launch-prices-2026",
+      "quote": "580 Plus指导价11.49万元、限时权益价10.99万元；580 Pro指导价12.49万元、权益价11.99万元。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "580 Plus上市限时权益价",
+      "value": "10.99万元",
+      "source_url": "https://evsofchina.com/zh/news/faw-vw-id-aura-l5-launch-prices-2026",
+      "quote": "580 Plus指导价11.49万元、限时权益价10.99万元；580 Pro指导价12.49万元、权益价11.99万元。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "580 Pro官方指导价",
+      "value": "12.49万元",
+      "source_url": "https://evsofchina.com/zh/news/faw-vw-id-aura-l5-launch-prices-2026",
+      "quote": "580 Pro指导价12.49万元、权益价11.99万元；580 Max激光雷达版指导价13.99万元、权益价12.99万元。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "580 Pro上市限时权益价",
+      "value": "11.99万元",
+      "source_url": "https://evsofchina.com/zh/news/faw-vw-id-aura-l5-launch-prices-2026",
+      "quote": "580 Pro指导价12.49万元、权益价11.99万元；580 Max激光雷达版指导价13.99万元、权益价12.99万元。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "580 Max激光雷达版官方指导价",
+      "value": "13.99万元",
+      "source_url": "https://evsofchina.com/zh/news/faw-vw-id-aura-l5-launch-prices-2026",
+      "quote": "580 Pro指导价12.49万元、权益价11.99万元；580 Max激光雷达版指导价13.99万元、权益价12.99万元。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "580 Max激光雷达版上市限时权益价",
+      "value": "12.99万元",
+      "source_url": "https://evsofchina.com/zh/news/faw-vw-id-aura-l5-launch-prices-2026",
+      "quote": "580 Pro指导价12.49万元、权益价11.99万元；580 Max激光雷达版指导价13.99万元、权益价12.99万元。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "车身长宽高",
+      "value": "4883/1881（1915）/1506毫米，公开报道列出两种车宽。",
+      "source_url": "https://www.ithome.com/1/043/575.htm",
+      "quote": "车身尺寸方面，新车长宽高分别为 4883/1881（1915）/1506 毫米，轴距为 2820 毫米，空间得房率为 84.4%。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "轴距",
+      "value": "2820毫米",
+      "source_url": "https://www.ithome.com/1/043/575.htm",
+      "quote": "车身尺寸方面，新车长宽高分别为 4883/1881（1915）/1506 毫米，轴距为 2820 毫米，空间得房率为 84.4%。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "全系各版本动力电池容量",
+      "value": "全系58.5kWh",
+      "source_url": "https://www.ithome.com/1/043/575.htm",
+      "quote": "新车全系搭载 58.5kWh 国轩高科磷酸铁锂电池（顶配可选宁德时代），CLTC 续航里程为 580 公里，并配备后多连杆独立悬架和定制减振器。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "全系各版本电池化学体系",
+      "value": "全系磷酸铁锂电池",
+      "source_url": "https://www.ithome.com/1/043/575.htm",
+      "quote": "新车全系搭载 58.5kWh 国轩高科磷酸铁锂电池（顶配可选宁德时代），CLTC 续航里程为 580 公里，并配备后多连杆独立悬架和定制减振器。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "全系各版本动力电池供应商",
+      "value": "全系国轩高科，顶配可选宁德时代。",
+      "source_url": "https://www.ithome.com/1/043/575.htm",
+      "quote": "新车全系搭载 58.5kWh 国轩高科磷酸铁锂电池（顶配可选宁德时代），CLTC 续航里程为 580 公里，并配备后多连杆独立悬架和定制减振器。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "全系各版本CLTC纯电续航",
+      "value": "全系580公里",
+      "source_url": "https://www.ithome.com/1/043/575.htm",
+      "quote": "新车全系搭载 58.5kWh 国轩高科磷酸铁锂电池（顶配可选宁德时代），CLTC 续航里程为 580 公里，并配备后多连杆独立悬架和定制减振器。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "上市各版本驱动电机最大功率",
+      "value": "上市车型仅有单电机版本，最大功率155千瓦。",
+      "source_url": "https://www.ithome.com/1/043/575.htm",
+      "quote": "动力方面，ID. AURA L5 提供单电机和双电机四驱版本，但目前上市车型仅有单电机版本，驱动电机最大功率为 155 千瓦，扭矩 255Nm。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "上市各版本驱动电机扭矩",
+      "value": "255Nm",
+      "source_url": "https://www.ithome.com/1/043/575.htm",
+      "quote": "动力方面，ID. AURA L5 提供单电机和双电机四驱版本，但目前上市车型仅有单电机版本，驱动电机最大功率为 155 千瓦，扭矩 255Nm。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "580 Plus座舱及基础配置",
+      "value": "配备17英寸轮毂、电动尾门、主驾6向电动座椅、50W无线充电、10.25英寸仪表及15.6英寸2.5K中控屏。",
+      "source_url": "https://www.ithome.com/1/043/575.htm",
+      "quote": "入门的 580 Plus 配备 17 英寸轮毂、电动尾门、主驾 6 向电动调节座椅、50W 风冷无线充电、10.25 英寸液晶仪表与 15.6 英寸 2.5K 中控屏，支持 L2 级辅助驾驶与 APA 自动泊车。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称：580 Plus辅助驾驶功能",
+      "value": "支持L2级辅助驾驶与APA自动泊车。",
+      "source_url": "https://www.ithome.com/1/043/575.htm",
+      "quote": "入门的 580 Plus 配备 17 英寸轮毂、电动尾门、主驾 6 向电动调节座椅、50W 风冷无线充电、10.25 英寸液晶仪表与 15.6 英寸 2.5K 中控屏，支持 L2 级辅助驾驶与 APA 自动泊车。",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "580 Pro相对入门版舒适配置升级",
+      "value": "增加隔热全景天幕、18英寸轮毂、257色氛围灯、前排座椅加热通风及方向盘加热。",
+      "source_url": "https://www.ithome.com/1/043/575.htm",
+      "quote": "580 Pro 中配车型进一步升级三层镀银 Low-E 隔热全景天幕、18 英寸星驰轮毂、前后贯穿灯带与 VW 发光徽标、257 色云境氛围灯，前排座椅支持加热通风，方向盘带加热功能。",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "580 Max激光雷达版辅助驾驶硬件升级",
+      "value": "搭载192线激光雷达与地平线征程6H芯片，辅助驾驶算力420TOPS。",
+      "source_url": "https://www.ithome.com/1/043/575.htm",
+      "quote": "顶配 580 Max 车型为激光雷达版本，搭载 192 线激光雷达与地平线征程 6H 芯片，辅助驾驶算力达 420TOPS，采用酷睿程 HS8 端到端大模型方案，",
+      "source_type": "media"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称：580 Max激光雷达版辅助驾驶功能",
+      "value": "采用酷睿程HS8方案，支持城市NOA、高速NOA及智能泊车。",
+      "source_url": "https://news.qq.com/rain/a/20261218A0B6JT00",
+      "quote": "新车搭载192线激光雷达、地平线征程6H芯片，辅助驾驶算力达到420TOPS，并采用酷睿程HS8端到端全场景智能驾驶辅助方案，支持城市NOA、高速NOA以及多种智能泊车功能。",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "各版本配置分层依据",
+      "value": "三款续航相同，差异主要集中在外观、座舱舒适配置及辅助驾驶系统。",
+      "source_url": "https://news.qq.com/rain/a/20261218A0B6JT00",
+      "quote": "具体来看，ID. AURA L5此次推出的三个版本均提供580km CLTC纯电续航，主要差异集中在外观设计、座舱舒适配置以及智能驾驶辅助系统方面。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "正式上市日期",
+      "value": "12月16日",
+      "source_url": "https://ai.autohome.com.cn/content/8006ff1a4750230c",
+      "quote": "12月16日，比亚迪第三代秦PLUS EV正式上市，作为比亚迪王朝网“走量车型”之一，新车这次也没有太多复杂选项，2款配置车型，限时超级优享价9.69万元和10.69万元。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "上市权益生效日期",
+      "value": "2026年12月16日",
+      "source_url": "https://ai.autohome.com.cn/content/0053b2a8400f6cd4",
+      "quote": "本次上市权益活动时间为 2026 年 12 月 16 日（含当日）至 2026 年 12 月 31 日 24:00 前完成购车开票，具体以当地经销商政策为准：",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "上市版本及数量",
+      "value": "两个版本，分别为505KM超越型和505KM卓越型。",
+      "source_url": "https://ai.autohome.com.cn/content/0053b2a8400f6cd4",
+      "quote": "车系推出 505KM 超越型和 505KM 卓越型两个版本，指导价分别为 9.99 万元和 10.99 万元，限时优享价 9.69 万元和 10.69 万元。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "505KM超越型官方指导价",
+      "value": "9.99万元",
+      "source_url": "https://ai.autohome.com.cn/content/0053b2a8400f6cd4",
+      "quote": "车系推出 505KM 超越型和 505KM 卓越型两个版本，指导价分别为 9.99 万元和 10.99 万元，限时优享价 9.69 万元和 10.69 万元。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "505KM卓越型官方指导价",
+      "value": "10.99万元",
+      "source_url": "https://ai.autohome.com.cn/content/0053b2a8400f6cd4",
+      "quote": "车系推出 505KM 超越型和 505KM 卓越型两个版本，指导价分别为 9.99 万元和 10.99 万元，限时优享价 9.69 万元和 10.69 万元。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "505KM超越型上市限时优享价",
+      "value": "9.69万元",
+      "source_url": "https://ai.autohome.com.cn/content/0053b2a8400f6cd4",
+      "quote": "车系推出 505KM 超越型和 505KM 卓越型两个版本，指导价分别为 9.99 万元和 10.99 万元，限时优享价 9.69 万元和 10.69 万元。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "505KM卓越型上市限时优享价",
+      "value": "10.69万元",
+      "source_url": "https://ai.autohome.com.cn/content/0053b2a8400f6cd4",
+      "quote": "车系推出 505KM 超越型和 505KM 卓越型两个版本，指导价分别为 9.99 万元和 10.99 万元，限时优享价 9.69 万元和 10.69 万元。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "限时优享价置换补贴条件",
+      "value": "需在12月31日24点前开票，并凭个人或亲友旧车行驶证申请3000元超级置换补贴。",
+      "source_url": "https://hpn6.com/2026/12/17/byd-qin-plus-ev-third-gen-rwd-launch-20261217",
+      "quote": "如果在 12 月 31 日 24 点前开票，再用个人或亲友的旧车行驶证申请 3000 元超级置换补贴，就是海报上的限时优享价 9.69 万和 10.69 万元。",
+      "source_type": "other"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "车身长宽高",
+      "value": "4840mm/1900mm/1498mm",
+      "source_url": "https://db.m.auto.sohu.com/model_6032/a/1115646977_121674275",
+      "quote": "侧面延续了秦PLUS家族的溜背式设计，长宽高分别为4840mm/1900mm/1498mm，轴距2800mm，车身尺寸更大。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "轴距",
+      "value": "2800mm",
+      "source_url": "https://db.m.auto.sohu.com/model_6032/a/1115646977_121674275",
+      "quote": "侧面延续了秦PLUS家族的溜背式设计，长宽高分别为4840mm/1900mm/1498mm，轴距2800mm，车身尺寸更大。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "全系各版本动力电池容量",
+      "value": "全系47.52kWh",
+      "source_url": "https://www.xchuxing.com/article/181866",
+      "quote": "纯电续航上，比亚迪第三代秦 PLUS EV 全系搭载 47.52kWh 电池组，CLTC 纯电续航 505km。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "全系各版本电池化学体系",
+      "value": "标配磷酸铁锂电池",
+      "source_url": "https://ai.autohome.com.cn/content/8006ff1a4750230c",
+      "quote": "新车基于e平台3.0 Evo打造而来，采用后置后驱动力布局，底盘搭载前麦弗逊后五连杆独立悬架，后置电机最大功率100kW，标配47.52kWh磷酸铁锂电池组，CLTC纯电续航505km。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "动力电池单体供应商",
+      "value": "贵阳弗迪电池有限公司",
+      "source_url": "https://db.m.auto.sohu.com/model_6032/a/1115646977_121674275",
+      "quote": "储能装置为磷酸铁锂蓄电池，电池单体由贵阳弗迪电池有限公司生产，电池总成由襄阳弗迪电池有限公司生产。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "动力电池总成供应商",
+      "value": "襄阳弗迪电池有限公司",
+      "source_url": "https://db.m.auto.sohu.com/model_6032/a/1115646977_121674275",
+      "quote": "储能装置为磷酸铁锂蓄电池，电池单体由贵阳弗迪电池有限公司生产，电池总成由襄阳弗迪电池有限公司生产。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "全系各版本CLTC纯电续航",
+      "value": "全系505km",
+      "source_url": "https://www.xchuxing.com/article/181866",
+      "quote": "纯电续航上，比亚迪第三代秦 PLUS EV 全系搭载 47.52kWh 电池组，CLTC 纯电续航 505km。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "驱动电机峰值功率",
+      "value": "100kW",
+      "source_url": "https://db.m.auto.sohu.com/model_6032/a/1115646977_121674275",
+      "quote": "动力方面，该车搭载永磁同步驱动电机，型号为 TZ164XYD，由抚州比亚迪实业有限公司生产，峰值功率 100 kW，额定功率 40 kW；",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "驱动电机额定功率",
+      "value": "40kW",
+      "source_url": "https://db.m.auto.sohu.com/model_6032/a/1115646977_121674275",
+      "quote": "动力方面，该车搭载永磁同步驱动电机，型号为 TZ164XYD，由抚州比亚迪实业有限公司生产，峰值功率 100 kW，额定功率 40 kW；",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "动力布局及底盘",
+      "value": "后置后驱，前麦弗逊、后五连杆独立悬架。",
+      "source_url": "https://ai.autohome.com.cn/content/8006ff1a4750230c",
+      "quote": "新车基于e平台3.0 Evo打造而来，采用后置后驱动力布局，底盘搭载前麦弗逊后五连杆独立悬架，后置电机最大功率100kW，标配47.52kWh磷酸铁锂电池组，CLTC纯电续航505km。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "两个版本动力配置及价差",
+      "value": "两款电池、电机和续航相同，1万元差价主要来自配置。",
+      "source_url": "https://hpn6.com/2026/12/17/byd-qin-plus-ev-third-gen-rwd-launch-20261217",
+      "quote": "两款车续航、电池、电机完全一样，1 万元差价几乎全在配置上。超越型配的是 12.8 英寸中控屏，只有定速巡航。",
+      "source_type": "other"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "超越型座舱及巡航配置",
+      "value": "12.8英寸中控屏及定速巡航。",
+      "source_url": "https://hpn6.com/2026/12/17/byd-qin-plus-ev-third-gen-rwd-launch-20261217",
+      "quote": "两款车续航、电池、电机完全一样，1 万元差价几乎全在配置上。超越型配的是 12.8 英寸中控屏，只有定速巡航。",
+      "source_type": "other"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "卓越型座舱及舒适配置升级",
+      "value": "升级15.6英寸中控屏，增加全景天窗和50W无线充电。",
+      "source_url": "https://hpn6.com/2026/12/17/byd-qin-plus-ev-third-gen-rwd-launch-20261217",
+      "quote": "卓越型换成 15.6 英寸中控屏，多了全景天窗、50W 无线充电，关键是多了天神之眼 C 辅助驾驶：支持高速和快速路领航，能自主变道超车、上下匝道，还有遥控泊车、下车泊入这类泊车功能。",
+      "source_type": "other"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "厂商宣称：卓越型辅助驾驶升级",
+      "value": "天神之眼C支持高速和快速路领航、自主变道、上下匝道及遥控泊车。",
+      "source_url": "https://hpn6.com/2026/12/17/byd-qin-plus-ev-third-gen-rwd-launch-20261217",
+      "quote": "卓越型换成 15.6 英寸中控屏，多了全景天窗、50W 无线充电，关键是多了天神之眼 C 辅助驾驶：支持高速和快速路领航，能自主变道超车、上下匝道，还有遥控泊车、下车泊入这类泊车功能。",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "卓越型相对超越型新增配置数量",
+      "value": "增加38项配置，涉及辅助驾驶硬件、感知传感器和座舱配套。",
+      "source_url": "https://ai.autohome.com.cn/content/0053b2a8400f6cd4",
+      "quote": "卓越型指导价 10.99 万元、限时优享价 10.69 万元，相比超越型增加 38 项配置，辅助驾驶硬件、感知传感器和座舱配套更为完整。",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "在售车型数量",
+      "value": "2026款共6款在售车型。",
+      "source_url": "http://db.auto.sina.cn/5947/price_15_4",
+      "quote": "厂商指导价\n 11.98万-15.18万\n 全国\n 共6款在售车型\n 全部车型\n 2026款",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "官方指导价区间",
+      "value": "11.98万至15.18万元",
+      "source_url": "http://db.auto.sina.cn/5947/price_15_4",
+      "quote": "厂商指导价\n 11.98万-15.18万\n 全国\n 共6款在售车型\n 全部车型\n 2026款",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "540长续航Plus官方指导价",
+      "value": "11.98万元",
+      "source_url": "http://db.auto.sina.cn/5947/price_15_4",
+      "quote": "2026款小鹏MONA M03 540 长续航 Plus\n指导价：11.98万元\n市场价：10.98万起",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "640超长续航Plus官方指导价",
+      "value": "12.98万元",
+      "source_url": "http://db.auto.sina.cn/5947/price_15_4",
+      "quote": "2026款小鹏MONA M03 640 超长续航 Plus\n指导价：12.98万元\n市场价：11.98万起",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "510长续航Max官方指导价",
+      "value": "12.98万元",
+      "source_url": "http://db.auto.sina.cn/5947/price_15_4",
+      "quote": "2026款小鹏MONA M03 510 长续航 Max\n指导价：12.98万元\n市场价：12.28万起",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "610超长续航Max官方指导价",
+      "value": "13.98万元",
+      "source_url": "http://db.auto.sina.cn/5947/price_15_4",
+      "quote": "2026款小鹏MONA M03 610 超长续航 Max\n指导价：13.98万元\n市场价：12.98万起",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "510长续航Ultra SE官方指导价",
+      "value": "14.18万元",
+      "source_url": "http://db.auto.sina.cn/5947/price_15_4",
+      "quote": "2026款小鹏MONA M03 510 长续航 Ultra SE\n指导价：14.18万元\n市场价：13.18万起",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "610超长续航Ultra SE官方指导价",
+      "value": "15.18万元",
+      "source_url": "https://www.xiaopeng.com/appointment.html?carType=m03",
+      "quote": "至高贴息金额以2026款小鹏MONA M03 610超长续航Ultra SE全国建议零售价15.18万元、0首付、0息、融资期限2年为基准",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "厂商宣称：12月金融权益",
+      "value": "2026年12月31日前支付5000元定金，可享限时0首付2年0息、至高8400元贴息。",
+      "source_url": "https://k.sina.cn/article_7879995971_1d5af324306801t1gq.html?oid=vn138%E3%80%908S.LC%E3%80%91.uwrz&vt=4&from=auto",
+      "quote": "2026年12月31日前支付5000元定金购买小鹏MONA(配置|询价) M03，可享限时0首付2年0息、至高8400元贴息，并叠加至高价值1.21万元的升级礼，含前排14点云朵按摩座椅、20扬声器高级定制音响和主动降噪等限时免费升级。",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "厂商宣称：12月限时配置升级礼",
+      "value": "至高价值1.21万元，包含前排14点按摩座椅、20扬声器音响及主动降噪等限时免费升级。",
+      "source_url": "https://k.sina.cn/article_7879995971_1d5af324306801t1gq.html?oid=vn138%E3%80%908S.LC%E3%80%91.uwrz&vt=4&from=auto",
+      "quote": "2026年12月31日前支付5000元定金购买小鹏MONA(配置|询价) M03，可享限时0首付2年0息、至高8400元贴息，并叠加至高价值1.21万元的升级礼，含前排14点云朵按摩座椅、20扬声器高级定制音响和主动降噪等限时免费升级。",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "厂商宣称：金融权益互斥条件",
+      "value": "4类金融方案均不与每年1000度电卡（3年）及30000积分权益叠加。",
+      "source_url": "https://www.xiaopeng.com/appointment.html?carType=m03",
+      "quote": "金融权益：具体金融方案，以官方金融公告为准，除2年0息或3-5年低息息金金融方案外，客户还可选择3年期前2年0息或融易购Plus金融方案，4类金融方案都不与每年1000度电卡（3年）及30000积分权益叠加；",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "车身长宽高",
+      "value": "长4,785mm、宽1,896mm、高1,445mm。",
+      "source_url": "https://chineseevtimes.com/zh/models/xpeng-mona-m03",
+      "quote": "车长为 4,785 mm，车宽 1,896 mm，车高 1,445 mm，轴距 2,815 mm。行李厢容积 600 L。",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "轴距",
+      "value": "2,815mm",
+      "source_url": "https://chineseevtimes.com/zh/models/xpeng-mona-m03",
+      "quote": "车长为 4,785 mm，车宽 1,896 mm，车高 1,445 mm，轴距 2,815 mm。行李厢容积 600 L。",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "540长续航Plus动力电池容量",
+      "value": "51.8kWh",
+      "source_url": "https://chineseevtimes.com/zh/models/xpeng-mona-m03",
+      "quote": "版本 1$16,900（¥119,800）纯电动540 km—51.8 kWh",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "540长续航Plus CLTC纯电续航",
+      "value": "540km",
+      "source_url": "https://chineseevtimes.com/zh/models/xpeng-mona-m03",
+      "quote": "版本 1$16,900（¥119,800）纯电动540 km—51.8 kWh",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "640超长续航Plus动力电池容量",
+      "value": "62.2kWh",
+      "source_url": "https://chineseevtimes.com/zh/models/xpeng-mona-m03",
+      "quote": "版本 2$18,300（¥129,800）纯电动640 km—62.2 kWh",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "640超长续航Plus CLTC纯电续航",
+      "value": "640km",
+      "source_url": "https://chineseevtimes.com/zh/models/xpeng-mona-m03",
+      "quote": "版本 2$18,300（¥129,800）纯电动640 km—62.2 kWh",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "510长续航Max动力电池容量",
+      "value": "51.8kWh",
+      "source_url": "https://chineseevtimes.com/zh/models/xpeng-mona-m03",
+      "quote": "版本 3$18,300（¥129,800）纯电动510 km—51.8 kWh",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "510长续航Max CLTC纯电续航",
+      "value": "510km",
+      "source_url": "https://chineseevtimes.com/zh/models/xpeng-mona-m03",
+      "quote": "版本 3$18,300（¥129,800）纯电动510 km—51.8 kWh",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "610超长续航Max动力电池容量",
+      "value": "61.6kWh",
+      "source_url": "https://chineseevtimes.com/zh/models/xpeng-mona-m03",
+      "quote": "版本 4$19,700（¥139,800）纯电动610 km—61.6 kWh",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "610超长续航Max CLTC纯电续航",
+      "value": "610km",
+      "source_url": "https://chineseevtimes.com/zh/models/xpeng-mona-m03",
+      "quote": "版本 4$19,700（¥139,800）纯电动610 km—61.6 kWh",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "510长续航Ultra SE动力电池容量",
+      "value": "51.8kWh",
+      "source_url": "https://chineseevtimes.com/zh/models/xpeng-mona-m03",
+      "quote": "版本 5$20,000（¥141,800）纯电动510 km—51.8 kWh",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "510长续航Ultra SE CLTC纯电续航",
+      "value": "510km",
+      "source_url": "https://chineseevtimes.com/zh/models/xpeng-mona-m03",
+      "quote": "版本 5$20,000（¥141,800）纯电动510 km—51.8 kWh",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "610超长续航Ultra SE动力电池容量",
+      "value": "61.6kWh",
+      "source_url": "https://chineseevtimes.com/zh/models/xpeng-mona-m03",
+      "quote": "版本 6$21,400（¥151,800）纯电动610 km—61.6 kWh",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "610超长续航Ultra SE CLTC纯电续航",
+      "value": "610km",
+      "source_url": "https://chineseevtimes.com/zh/models/xpeng-mona-m03",
+      "quote": "版本 6$21,400（¥151,800）纯电动610 km—61.6 kWh",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "全系各版本电池化学体系",
+      "value": "2026款采用磷酸铁锂电池。",
+      "source_url": "https://auto.sina.cn/2026-07-10/detail-inihiwvt8373453.d.html?vt=4",
+      "quote": "2026款M03全系标配800V高压平台，搭载弗迪/亿纬动力磷酸铁锂电池，提供510/540/610/640km四档CLTC续航版本，覆盖通勤、长途多种需求。",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "全系各版本电动机功率",
+      "value": "2026款在售车型列于160kW电动机组别。",
+      "source_url": "https://auto.news18a.com/6819/2026",
+      "quote": "小鹏M03·车型列表\n在售2026款\n2026款 电动机：160kW\n指导价\n经销商报价\n2026款 540 长续航Plus版新能源",
+      "source_type": "media"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "Max与Ultra SE辅助驾驶硬件差异",
+      "value": "Max版单颗图灵芯片750TOPS，Ultra SE版双芯片1500TOPS。",
+      "source_url": "https://auto.sina.cn/2026-07-10/detail-inihhvkf8471764.d.html?vt=4",
+      "quote": "年轻用户最看重三点：颜值（轿跑造型）、智能化（VLA 2.0，Max版搭载单颗图灵芯片750TOPS，Ultra SE版双芯片1500TOPS）、底盘（CDC自适应阻尼）。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "正式上市日期",
+      "value": "2026年8月21日",
+      "source_url": "https://www.sina.cn/gc/article/nkchuwu3414685.html",
+      "quote": "上汽大众ID.ERA 5S于2026年8月21日上市，限时权益价8.99万-11.99万元，共5款配置。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "上市版本及数量",
+      "value": "共5款配置，分别为Pure、Neo、Pro、Pro领航、Max。",
+      "source_url": "https://www.sina.cn/gc/article/nkchuwu3414685.html",
+      "quote": "上汽大众ID.ERA 5S，2026年8月21日成都车展上市，定位德系超混智能家轿，限时权益价8.99万至11.99万元，共Pure、Neo、Pro、Pro领航、Max五款配置。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "Pure官方指导价",
+      "value": "11.99万元",
+      "source_url": "http://www.news.cn/auto/20261110/cb077b03661149fcb7fc0564d8aa2e5f/c.html",
+      "quote": "Pure版为11.99万元，Neo版为12.99万元，Pro版为13.99万元，Pro领航版为14.49万元，Max版为14.99万元。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "Neo官方指导价",
+      "value": "12.99万元",
+      "source_url": "http://www.news.cn/auto/20261110/cb077b03661149fcb7fc0564d8aa2e5f/c.html",
+      "quote": "Pure版为11.99万元，Neo版为12.99万元，Pro版为13.99万元，Pro领航版为14.49万元，Max版为14.99万元。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "Pro官方指导价",
+      "value": "13.99万元",
+      "source_url": "http://www.news.cn/auto/20261110/cb077b03661149fcb7fc0564d8aa2e5f/c.html",
+      "quote": "Pure版为11.99万元，Neo版为12.99万元，Pro版为13.99万元，Pro领航版为14.49万元，Max版为14.99万元。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "Pro领航版官方指导价",
+      "value": "14.49万元",
+      "source_url": "http://www.news.cn/auto/20261110/cb077b03661149fcb7fc0564d8aa2e5f/c.html",
+      "quote": "Pure版为11.99万元，Neo版为12.99万元，Pro版为13.99万元，Pro领航版为14.49万元，Max版为14.99万元。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "Max官方指导价",
+      "value": "14.99万元",
+      "source_url": "http://www.news.cn/auto/20261110/cb077b03661149fcb7fc0564d8aa2e5f/c.html",
+      "quote": "Pure版为11.99万元，Neo版为12.99万元，Pro版为13.99万元，Pro领航版为14.49万元，Max版为14.99万元。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "Pure上市限时权益价",
+      "value": "8.99万元",
+      "source_url": "https://www.ithome.com/0/992/487.htm",
+      "quote": "Pure 官方指导价格为 11.99 万元，限时权益价为 8.99 万元",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "Neo上市限时权益价",
+      "value": "9.99万元",
+      "source_url": "https://www.ithome.com/0/992/487.htm",
+      "quote": "Neo 版官方指导价格为 12.99 万元，限时权益价为 9.99 万元",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "Pro上市限时权益价",
+      "value": "10.99万元",
+      "source_url": "https://www.ithome.com/0/992/487.htm",
+      "quote": "Pro 版官方指导价格为 13.99 万元，限时权益价为 10.99 万元",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "Pro领航版上市限时权益价",
+      "value": "11.49万元",
+      "source_url": "https://www.ithome.com/0/992/487.htm",
+      "quote": "Pro 领航版（NOA）官方指导价格为 14.49 万元，限时权益价为 11.49 万元",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "Max上市限时权益价",
+      "value": "11.99万元",
+      "source_url": "https://www.ithome.com/0/992/487.htm",
+      "quote": "Max 版（NOA）官方指导价格为 14.99 万元，限时权益价为 11.99 万元",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "上市权益原始适用期限限制",
+      "value": "上市权益中的8000元感恩礼原要求9月30日前下定。",
+      "source_url": "http://www.news.cn/auto/20261110/cb077b03661149fcb7fc0564d8aa2e5f/c.html",
+      "quote": "2026年8月上市时曾公布8.99万元至11.99万元的权益价，它由五轮政策叠加3万元形成：订金膨胀礼（1000元订金抵5000元尾款）、超级增换礼8000元、保险补贴礼5000元、购置税补贴礼5000元、1800万家轿感恩礼8000元；其中感恩礼需在9月30日前下定。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "厂商宣称：12月现金权益上限",
+      "value": "至高30000元现金权益。",
+      "source_url": "https://auto.ifeng.com/c/8ymDjDPUKBs",
+      "quote": "ID. ERA 5S\n城市NOA下探11万元级\n至高30000元现金权益\n作为德系超混智能家轿，ID. ERA 5S率先把城市NOA带进11万元级市场，",
+      "source_type": "official"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "厂商宣称：12月现金权益组成",
+      "value": "包括1000元定金抵5000元尾款、8000元感恩礼、8000元增换礼、5000元购置税补贴和5000元保险补贴。",
+      "source_url": "https://auto.ifeng.com/c/8ymDjDPUKBs",
+      "quote": "12月下订，现金权益层层加码：1000元定金抵扣5000元尾款的冠军回馈礼、8000元“1800万家轿感恩礼”、8000元超级增换礼、5000元购置税补贴礼、5000元保险补贴礼，叠加0首付起5年低息超长贷的金融方案及终身免费基础流量。",
+      "source_type": "official"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "厂商宣称：年终购车权益截止日期",
+      "value": "12月31日",
+      "source_url": "https://auto.ifeng.com/c/8ymDjDPUKBs",
+      "quote": "即日起至12月31日，上汽大众ID. ERA家族年终购车福利来袭。全系享首任车主终身质保权益；更有至高30000元现金权益、至高20000元免费配置升级、至高5年0息金融方案、保值回购以及高阶辅助驾驶系统无忧保障等。",
+      "source_type": "official"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "车身长宽高",
+      "value": "长4836mm、宽1880mm、高1505mm。",
+      "source_url": "https://www.ithome.com/0/992/487.htm",
+      "quote": "IT之家此前报道，该车长 4836mm、宽 1880mm、高 1505mm，轴距为 2766mm。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "轴距",
+      "value": "2766mm",
+      "source_url": "https://www.ithome.com/0/992/487.htm",
+      "quote": "IT之家此前报道，该车长 4836mm、宽 1880mm、高 1505mm，轴距为 2766mm。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "全系各版本动力电池容量",
+      "value": "五款配置均为19.1kWh。",
+      "source_url": "https://www.sina.cn/gc/article/nkchuwu3414685.html",
+      "quote": "电池为瑞浦兰钧磷酸铁锂，容量19.1kWh，CLTC纯电续航160km，WLTC纯电续航120km，快充30%-80%仅需15分钟，对外放电功率3.5kW。这些是五款配置完全一致的底层素质，差异主要体现在智能座舱、智驾硬件和舒适性配置上。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "全系各版本电池化学体系",
+      "value": "五款配置均采用磷酸铁锂电池。",
+      "source_url": "https://www.sina.cn/gc/article/nkchuwu3414685.html",
+      "quote": "电池为瑞浦兰钧磷酸铁锂，容量19.1kWh，CLTC纯电续航160km，WLTC纯电续航120km，快充30%-80%仅需15分钟，对外放电功率3.5kW。这些是五款配置完全一致的底层素质，差异主要体现在智能座舱、智驾硬件和舒适性配置上。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "全系各版本动力电池供应商",
+      "value": "瑞浦兰钧",
+      "source_url": "https://www.sina.cn/gc/article/nkchuwu3414685.html",
+      "quote": "电池为瑞浦兰钧磷酸铁锂，容量19.1kWh，CLTC纯电续航160km，WLTC纯电续航120km，快充30%-80%仅需15分钟，对外放电功率3.5kW。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "全系各版本CLTC纯电续航",
+      "value": "五款配置均为160km。",
+      "source_url": "https://www.sina.cn/gc/article/nkchuwu3414685.html",
+      "quote": "电池为瑞浦兰钧磷酸铁锂，容量19.1kWh，CLTC纯电续航160km，WLTC纯电续航120km，快充30%-80%仅需15分钟，对外放电功率3.5kW。这些是五款配置完全一致的底层素质，差异主要体现在智能座舱、智驾硬件和舒适性配置上。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "驱动电机峰值功率",
+      "value": "130kW",
+      "source_url": "https://www.ithome.com/0/992/487.htm",
+      "quote": "新车搭载 1.5L 插电混动系统，其中发动机最大净功率为 80kW，驱动电机峰值功率为 130kW；CLTC 纯电续航超 160km，标称 2000km 综合续航、2.82L 亏电油耗。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "发动机排量及最大净功率",
+      "value": "1.5L发动机，最大净功率80kW。",
+      "source_url": "https://www.ithome.com/0/992/487.htm",
+      "quote": "新车搭载 1.5L 插电混动系统，其中发动机最大净功率为 80kW，驱动电机峰值功率为 130kW；CLTC 纯电续航超 160km，标称 2000km 综合续航、2.82L 亏电油耗。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "全系混动架构及变速箱",
+      "value": "1.5L自然吸气发动机配前置单电机，匹配1挡DHT变速箱。",
+      "source_url": "https://www.sina.cn/gc/article/nkchuwu3414685.html",
+      "quote": "ID.ERA 5S全系搭载1.5L自然吸气发动机（109马力）加前置单电机（177马力）的插电式混合动力系统，匹配1挡DHT变速箱，前悬麦弗逊、后悬多连杆独立悬架。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "厂商宣称：综合续航",
+      "value": "超过2000公里",
+      "source_url": "http://www.news.cn/auto/20261110/cb077b03661149fcb7fc0564d8aa2e5f/c.html",
+      "quote": "官方公布的综合续航超过2000公里，CLTC纯电续航为160公里。中汽中心全域能效技术验证中，综合续驶里程实测达到2033.8公里，纯电续航实测达到207.5公里，并取得整车一级能效证书。",
+      "source_type": "official"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "厂商宣称：CLTC亏电油耗",
+      "value": "2.82升每100公里",
+      "source_url": "http://www.news.cn/auto/20261110/cb077b03661149fcb7fc0564d8aa2e5f/c.html",
+      "quote": "亏电油耗方面，大众ID. ERA 5S的CLTC数据为2.82升每100公里。中汽中心验证的综合燃油消耗量为1.25升每100公里，这一数字已经摊入纯电行驶里程，不能与亏电油耗直接混用。",
+      "source_type": "official"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "Pure基础座舱配置",
+      "value": "15.6英寸2.5K中控屏、手机互联及四轮独立悬架。",
+      "source_url": "http://www.news.cn/auto/20261110/cb077b03661149fcb7fc0564d8aa2e5f/c.html",
+      "quote": "Pure版以11.99万元的指导价提供15.6英寸2.5K中控屏、手机互联和四轮独立悬架，适合预算明确、对辅助驾驶需求不强的用户。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "Neo相对Pure配置升级",
+      "value": "增加L2级驾驶辅助和540度全景影像。",
+      "source_url": "http://www.news.cn/auto/20261110/cb077b03661149fcb7fc0564d8aa2e5f/c.html",
+      "quote": "Neo版增加L2级驾驶辅助和540度全景影像，兼顾日常安全和实用性，适合大多数只把车辆当作通勤工具、但希望基础配置完整的家庭。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "Pro舒适配置升级",
+      "value": "重点增加座椅加热、通风、按摩和全景天幕。",
+      "source_url": "http://www.news.cn/auto/20261110/cb077b03661149fcb7fc0564d8aa2e5f/c.html",
+      "quote": "Pro版的重点是座椅加热、通风、按摩和全景天幕等舒适配置，适合更在意乘坐感受的用户。",
+      "source_type": "media"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "厂商宣称：Pro领航版辅助驾驶升级",
+      "value": "新增城市NOA、高速NOA和智能泊车辅助。",
+      "source_url": "http://www.news.cn/auto/20261110/cb077b03661149fcb7fc0564d8aa2e5f/c.html",
+      "quote": "Pro领航版的核心新增项是城市NOA、高速NOA和智能泊车辅助，适合希望在城市拥堵和长途路段获得辅助驾驶支持的用户。",
+      "source_type": "official"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "厂商宣称：城市NOA适用版本",
+      "value": "仅Pro领航版和Max版提供城市NOA。",
+      "source_url": "http://www.news.cn/auto/20261110/cb077b03661149fcb7fc0564d8aa2e5f/c.html",
+      "quote": "把价格、续航、安全、空间和版本放在一起看，结论会比一句“便宜不便宜”更可靠。",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5：未找到上市限时权益价的完整适用条件、截止期限及各项补贴拆分，不能将权益价视为无条件成交价。",
+    "一汽-大众ID. AURA L5：公开报道同时列出1881毫米和1915毫米两种车宽，未找到逐版本对应关系及测量口径说明。",
+    "一汽-大众ID. AURA L5：未找到顶配宁德时代电池的选装价格及供应商选装限制。",
+    "一汽-大众ID. AURA L5：未找到可直接引用的相邻版本最大价差原文，已分别记录各版本指导价及配置升级，不自行计算差额。",
+    "比亚迪第三代秦PLUS EV：已查到弗迪电芯与电池总成供应商，但未找到厂商逐版本供应商配置表，不能排除其他生产批次存在供应商差异。",
+    "比亚迪第三代秦PLUS EV：未核实卓越型辅助驾驶芯片具体型号、算力、摄像头及雷达数量。",
+    "小鹏MONA M03：截至2026年12月17日未找到厂商逐版本现金优惠后的统一限时售价；新浪车型库市场价属于市场报价，不能替代厂商宣传价。已单列金融及配置升级权益。",
+    "小鹏MONA M03：电池容量来自第三方车型数据库，未取得厂商逐版本电池配置原表；电机功率来自在售车型组别，未取得六款车型各自独立的功率参数页。",
+    "小鹏MONA M03：未完整核实Plus、Max、Ultra SE各版本辅助驾驶硬件、激光雷达配置、座舱芯片和舒适配置的逐项差异，亦未找到所有同续航版本价差的直接原文。",
+    "上汽大众ID.ERA 5S：12月年终政策确认至高30000元现金权益，但未找到12月17日厂商重新发布的逐版本权益后价格表；上市限时权益价与12月现金权益应分开使用，不能默认所有购车者满足全部补贴条件。",
+    "上汽大众ID.ERA 5S：部分新浪导购的Pro领航版及Max版权益价格与上市价格报道不一致，未将其作为逐版本权益价依据。",
+    "上汽大众ID.ERA 5S：未核实Pro领航版和Max版辅助驾驶芯片型号、算力、激光雷达配置及二者完整硬件差异，Max相对Pro领航版的具体新增舒适装备亦缺少可靠逐项对照。",
+    "上汽大众ID.ERA 5S：未找到可直接引用的各相邻版本最大指导价差原文，已记录逐版本指导价和主要配置升级。"
+  ]
+}

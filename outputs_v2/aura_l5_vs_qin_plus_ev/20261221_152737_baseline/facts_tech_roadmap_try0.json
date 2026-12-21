@@ -1,0 +1,82 @@
+{
+  "dimension": "tech_roadmap",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "辅助驾驶方案、电子电气架构",
+      "value": "192, null, null, null, 6",
+      "source_url": "https://ai.autohome.com.cn/content/e2a05be5dfb76e62",
+      "quote": "“依托CMP纯电平台，搭载CEA 1.4电子电气架构和酷睿程智能驾驶辅助方案，配192线激光雷达与征程6H芯片”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "辅助驾驶方案、电子电气架构",
+      "value": "null, null, null, null, null",
+      "source_url": "https://ai.autohome.com.cn/content/0053b2a8400f6cd4",
+      "quote": "“配置中，入门超越型适合看重空间、续航和舒适配置、对辅助驾驶无要求的用户；卓越型增加天神之眼C三目辅助驾驶及高快领航等功能，适合需要L2级辅助”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "辅助驾驶方案、电子电气架构",
+      "value": "750, 1500, null, null, null",
+      "source_url": "https://chejiahao.autohome.com.cn/info/25146051",
+      "quote": "“Max版搭载一颗小鹏自研的图灵芯片，算力高达750TOPS，配备小鹏第一代VLA；Ultra SE版本则采用了两颗图灵芯片，有效算力能达到1500TOPS，搭载面向”",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "电子电气架构",
+      "value": "null, null, null, null, null",
+      "source_url": "https://www.google.com/goto?url=CAEShwEBxCJF11tiPRDlm1BqJjKQVDJlQE8nVg6vPBUeL5spHtwZykMdEPyiaGOycT-gYjz86iKcVu3dK4hkibuCzT5WEcNa55iNBa38RmAK-QzD9Q_xRDS0I98F8L_BT9NDaguMN7CXgnJa1-eZWGWazDfI65sBJPNurPl4nJYX0sXWMnSvS3G-Gy8",
+      "quote": "“ID. AURA L5作为一汽-大众首款搭载CEA 1.4电子电气架构的车型，采用“中央计算+区域控制”架构，将全车控制单元精简了30%。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "电子电气架构",
+      "value": "null, null, null, null, null",
+      "source_url": "https://chejiahao.autohome.com.cn/info/27118407",
+      "quote": "“第三代秦PLUS EV基于e平台3.0 Evo全新打造，其搭载有智能网联系统，配备D100芯片，反应速度在同级里属于轻快水准。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "电子电气架构",
+      "value": "null, null, null, null, null",
+      "source_url": "https://chejiahao.autohome.com.cn/info/15438205",
+      "quote": "“小鹏MONA M03采用X-EEA3.0电子电气架构的扶摇架构打造，功能分区清晰直观”",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "座舱芯片及OTA能力",
+      "value": "null, null, null, null, null",
+      "source_url": "https://www.google.com/goto?url=CAESeQHEIkXXhHvRtg62LdbR9CplcZ-WjbBl5SA-MqQa03DrMwh6YpopjN__fcI_0u3BXIPeLYX3pYi4lePlKa9XnjRNk2wryIeNTu_0tw6mjBdp6Gj--4NHBZtNym5ICVxLKxjs1JjwsnQ8af6qnG8&gsessionid=M0HPcz012cMJ1Ofia3oeoD7A3ck969BzLee32Np38cm3LN9opQZ5yg",
+      "quote": "“ID.AURA L5配备4nm座舱芯片，支持多音区语音、全域OTA升级。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "座舱芯片及OTA能力",
+      "value": "null, null, null, null, null",
+      "source_url": "https://chejiahao.autohome.com.cn/info/27118407",
+      "quote": "新的秦PLUS EV座舱提供了OTA能力，支持持续升级功能",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "座舱芯片及OTA能力",
+      "value": "null, null, null, null, null",
+      "source_url": "https://www.google.com/goto?url=CAESdgHEIkXXdNuKJfvmCxH_Ifamm7BnvISubttGayjqDUJJQquCUxtRUHtzMMtsJEcGImO9hMqxzImiJ2N7WqJp8ECfkMhGxKacJGhIfIZY2hsLYVrm2EZTXNHrE7RCroSNMCUi2davelG4h_Hxxq_ult6TT71Ne1Q&gsessionid=gMUMiuJI2xrSmVlwDigz3JfbYiVYJHXrJ5-om0_3294kCMpylU-Low",
+      "quote": "“首次大规模OTA更新后，小鹏MONA M03包含智能座舱与其他多项体验的升级。”",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5的具体传感器型号及数量未找到",
+    "一汽-大众ID. AURA L5的算力具体数值未找到",
+    "比亚迪第三代秦PLUS EV的具体OTA能力信息未找到"
+  ]
+}

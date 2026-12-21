@@ -1,0 +1,58 @@
+{
+  "dimension": "tech_roadmap",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "电子电气架构",
+      "value": "CEA1.4电子电气架构",
+      "source_url": "https://ai.autohome.com.cn/content/ed156994a93789ed",
+      "quote": "“搭载4nm座舱芯片，硬件支持持续OTA迭代...CEA1.4架构采用中央计算+区域控制模式，整车控制单元精简30%...”",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "辅助驾驶方案",
+      "value": "主控芯片为NVIDIA DRIVE Orin N，算力84TOPS，前向最大探测距离350m，车外摄像头11个、车内摄像头1个、超声波雷达12个、毫米波雷达3个",
+      "source_url": "https://ai.autohome.com.cn/content/ed156994a93789ed",
+      "quote": "“辅助驾驶部分，试驾的高配卓越型搭载DiPilot 100辅助驾驶系统...支持高快领航辅助、全场景智能泊车...”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "电子电气架构",
+      "value": "与ID. AURA L5相同，三电、底盘一致",
+      "source_url": "https://ai.autohome.com.cn/content/ed156994a93789ed",
+      "quote": "“...两车三电、底盘一致，差价主要集中在舒适配置和辅助驾驶硬件上。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "辅助驾驶方案",
+      "value": "搭载DiPilot 100辅助驾驶系统，英伟达Orin-N芯片，84TOPS算力，11个摄像头及3个毫米波雷达，支持高速领航辅助等",
+      "source_url": "https://ai.autohome.com.cn/content/ed156994a93789ed",
+      "quote": "“卓越型：升级15.6英寸中控屏，搭载DiPilot 100辅助驾驶系统...支持高速快速路领航辅助、自主变道...”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "电子电气架构",
+      "value": "高性能MT8676座舱芯片，至高1500TOPS车端算力",
+      "source_url": "https://www.xiaopeng.com/m03_2026.html",
+      "quote": "“小鹏图灵AI芯片，新增主驾头枕音响，支持导航/通话/辅助驾驶提示...”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "辅助驾驶方案",
+      "value": "提供全场景智能辅助驾驶，算力至高1500TOPS",
+      "source_url": "https://www.xiaopeng.com/m03_2026.html",
+      "quote": "“支持导航/通话/辅助驾驶提示，既保障通话隐私，又不影响车内音乐播放。”",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5：未找到关于其辅助驾驶的具体支持场景。",
+    "比亚迪第三代秦PLUS EV：未找到具体的NOA场景支持详情。",
+    "小鹏MONA M03：未找到具体的NOA场景支持详情。"
+  ]
+}

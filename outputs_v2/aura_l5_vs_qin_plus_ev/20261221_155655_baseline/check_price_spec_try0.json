@@ -1,0 +1,53 @@
+{
+  "dimension": "price_spec",
+  "issues": [
+    {
+      "code": "value_not_in_quote",
+      "severity": "severe",
+      "message": "值里的数字 ['3'] 在摘录里没有出现",
+      "fact_index": 4
+    },
+    {
+      "code": "quote_not_found",
+      "severity": "severe",
+      "message": "摘录在抓到的页面原文里找不到，必须逐字复制",
+      "fact_index": 5
+    },
+    {
+      "code": "value_not_in_quote",
+      "severity": "severe",
+      "message": "值里的数字 ['2'] 在摘录里没有出现",
+      "fact_index": 5
+    },
+    {
+      "code": "quote_not_found",
+      "severity": "severe",
+      "message": "摘录在抓到的页面原文里找不到，必须逐字复制",
+      "fact_index": 11
+    },
+    {
+      "code": "value_not_in_quote",
+      "severity": "severe",
+      "message": "值里的数字 ['610'] 在摘录里没有出现",
+      "fact_index": 11
+    }
+  ],
+  "passed_facts": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "failed_facts": [
+    4,
+    5,
+    11
+  ],
+  "n_severe": 5,
+  "ok": false
+}

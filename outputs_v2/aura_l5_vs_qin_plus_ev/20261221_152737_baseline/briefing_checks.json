@@ -1,0 +1,90 @@
+[
+  {
+    "attempt": 0,
+    "issues": [
+      {
+        "code": "number_not_in_fact",
+        "severity": "severe",
+        "message": "数字 ['17'] 在引用的事实里找不到：AURA L5 launched on December 17, 2026, targets a competitive price segment with actual pricing starting at RMB 10.99万 af",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：AURA L5 is available in three configurations, with official prices ranging from RMB 11.49万 to 13.99万.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：AURA L5 is built on the Volkswagen Group's CMP electric platform and incorporates the CEA 1.4 electronic architecture, s",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：AURA L5 receiving over 15,000 pre-orders within a month of its November pre-launch availability.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：1.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：2.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：3.",
+        "fact_index": null
+      }
+    ],
+    "n_numbers": 17,
+    "n_traced": 9,
+    "ok": false
+  },
+  {
+    "attempt": 1,
+    "issues": [
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：AURA L5 launched on December 17, 2026, at an aggressive pricing strategy aimed to compete directly against similar elect",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：The demographics indicate that 40% of orders are from users under 35, and 35% are female, showcasing the AURA L5's appea",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：1.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：2.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：3.",
+        "fact_index": null
+      }
+    ],
+    "n_numbers": 15,
+    "n_traced": 9,
+    "ok": false
+  }
+]

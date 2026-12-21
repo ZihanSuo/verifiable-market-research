@@ -1,0 +1,68 @@
+{
+  "dimensions": [
+    {
+      "key": "price_spec",
+      "questions": [
+        "一汽-大众ID. AURA L5 和比亚迪第三代秦PLUS EV 的指导价和限时权益价分别是多少？",
+        "每个车型各自有几个配置版本？",
+        "上汽大众ID.ERA 5S 的车身尺寸、轴距、电池容量与类型、CLTC续航变化如何？",
+        "比亚迪第三代秦PLUS EV 各价位版本之间最大的配置差异是什么？",
+        "小鹏MONA M03 的电机功率是多少？"
+      ],
+      "entities": [
+        "一汽-大众ID. AURA L5",
+        "比亚迪第三代秦PLUS EV",
+        "小鹏MONA M03",
+        "上汽大众ID.ERA 5S"
+      ]
+    },
+    {
+      "key": "tech_roadmap",
+      "questions": [
+        "一汽-大众ID. AURA L5 的辅助驾驶方案使用了哪些芯片和传感器？",
+        "比亚迪第三代秦PLUS EV 的电子电气架构是什么？",
+        "小鹏MONA M03 的平台使用了什么架构？",
+        "上汽大众ID.ERA 5S 支持哪些NOA场景？",
+        "各车型的座舱芯片与OTA能力各自如何？"
+      ],
+      "entities": [
+        "一汽-大众ID. AURA L5",
+        "比亚迪第三代秦PLUS EV",
+        "小鹏MONA M03",
+        "上汽大众ID.ERA 5S"
+      ]
+    },
+    {
+      "key": "policy",
+      "questions": [
+        "2026年底到2027年新能源车购置税政策有哪些变化？",
+        "以旧换新政策对一汽-大众ID. AURA L5 和比亚迪第三代秦PLUS EV 的影响是什么？",
+        "各款车型的厂商限时补贴到期时间是什么？",
+        "地方政策对小鹏MONA M03的补贴情况如何？",
+        "是否有影响上汽大众ID.ERA 5S 的置换补贴政策？"
+      ],
+      "entities": [
+        "一汽-大众ID. AURA L5",
+        "比亚迪第三代秦PLUS EV",
+        "小鹏MONA M03",
+        "上汽大众ID.ERA 5S"
+      ]
+    },
+    {
+      "key": "sentiment",
+      "questions": [
+        "用户和媒体对一汽-大众ID. AURA L5 最大的优点与槽点是什么？",
+        "比亚迪第三代秦PLUS EV 在价格上是否被认为有竞争力？",
+        "小鹏MONA M03 的质疑主要集中在什么方面（品牌、智驾等）？",
+        "上汽大众ID.ERA 5S 的上市后用户反馈如何？",
+        "一汽-大众ID. AURA L5 和比亚迪第三代秦PLUS EV 有哪些集中出现的用户讨论？"
+      ],
+      "entities": [
+        "一汽-大众ID. AURA L5",
+        "比亚迪第三代秦PLUS EV",
+        "小鹏MONA M03",
+        "上汽大众ID.ERA 5S"
+      ]
+    }
+  ]
+}

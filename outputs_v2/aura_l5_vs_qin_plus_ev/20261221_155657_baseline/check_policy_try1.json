@@ -1,0 +1,27 @@
+{
+  "dimension": "policy",
+  "issues": [
+    {
+      "code": "value_not_in_quote",
+      "severity": "severe",
+      "message": "值里的数字 ['12', '2026', '24', '31'] 在摘录里没有出现",
+      "fact_index": 3
+    },
+    {
+      "code": "uncovered_entity",
+      "severity": "severe",
+      "message": "“比亚迪第三代秦PLUS EV”既没有通过质检的事实，也没有在 gaps 里说明查不到",
+      "fact_index": null
+    }
+  ],
+  "passed_facts": [
+    0,
+    1,
+    2
+  ],
+  "failed_facts": [
+    3
+  ],
+  "n_severe": 2,
+  "ok": false
+}

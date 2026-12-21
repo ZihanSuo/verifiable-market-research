@@ -1,0 +1,57 @@
+{
+  "dimension": "tech_roadmap",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称",
+      "value": "192",
+      "source_url": "https://ai.autohome.com.cn/content/e2a05be5dfb76e62",
+      "quote": "新车基于CMP纯电平台，搭载CEA 1.4电子电气架构和酷睿程智能驾驶辅助方案，配192线激光雷达与征程6H芯片；座舱提供15.6英寸中控屏、AR-HUD及舒适座椅。",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "厂商宣称",
+      "value": "e平台3.0",
+      "source_url": "https://chejiahao.autohome.com.cn/info/27132148",
+      "quote": "新车搭载e平台3.0 Evo架构，运用CTB电池车身一体化工艺，搭配刀片电池与全铝吸能电池托盘，兼顾车身刚性与座舱空间释放。",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "厂商宣称",
+      "value": "X-EEA3.0",
+      "source_url": "https://chejiahao.autohome.com.cn/info/15438205",
+      "quote": "小鹏MONA M03将采用XNGP（全场景智能辅助驾驶）和X-EEA3.0电子电气架构的扶摇架构打造，集成多种智能驾驶方案，覆盖基础及更高级的自动驾驶技术。",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称",
+      "value": "17万",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27148777",
+      "quote": "座舱芯片（CPU算力17万DMIPS），AI大模型运行与多音区语音交互均流畅顺滑，全域OTA能力也让车辆持续迭代进化。",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "厂商宣称",
+      "value": "天神之眼C",
+      "source_url": "https://chejiahao.autohome.com.cn/info/27118407",
+      "quote": "第三代秦PLUS EV的高配版本搭载天神之眼C 智驾系统，支持高速领航、自主变道、全场景智能泊车等一系列功能。",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "厂商宣称",
+      "value": "OTA更新",
+      "source_url": "https://ai.autohome.com.cn/content/60187d812e7b1d92",
+      "quote": "小鹏MONA M03的OTA更新能力决定了车辆在未来几年能否保持更新，具备丰富的手机APP远程功能，覆盖了充电管理、空调控制等。",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "比亚迪第三代秦PLUS EV：未找到关于具体传感器和芯片的详细信息。",
+    "小鹏MONA M03：未找到具体算力的明确数值以及OTA能力的详细数据。"
+  ]
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "attempt": 0,
+    "issues": [
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：AURA L5 is strategically priced at RMB 10.99万元, providing competitive positioning against rivals like 比亚迪第三代秦PLUS EV and",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：Comparatively, 比亚迪第三代秦PLUS EV is listed at a promotional price of RMB 9.69万元 after a 3000元 trade-in subsidy is applied, ",
+        "fact_index": null
+      },
+      {
+        "code": "number_not_in_fact",
+        "severity": "severe",
+        "message": "数字 ['1.3'] 在引用的事实里找不到：AURA L5 by RMB 1.30万元 (RMB 10.99万元 - RMB 9.69万元) [F1][F7].",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：1.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：2.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：Investigating potential partnerships for trade-in programs to improve the value proposition against the 3000元 trade-in s",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：3.",
+        "fact_index": null
+      }
+    ],
+    "n_numbers": 20,
+    "n_traced": 12,
+    "ok": false
+  },
+  {
+    "attempt": 1,
+    "issues": [
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：AURA L5 is competitively priced at RMB 10.99万元, positioning it well against competitors like 比亚迪第三代秦PLUS EV and 小鹏MONA M",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：- The model uses the CEA 1.4 electronic architecture, which is also employed by its competitor, the 比亚迪第三代秦PLUS EV, focu",
+        "fact_index": null
+      },
+      {
+        "code": "number_not_in_fact",
+        "severity": "severe",
+        "message": "数字 ['50'] 在引用的事实里找不到：A policy is in place that reduces the vehicle purchase tax for new energy vehicles purchased between January 1, 2026, an",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：The competitive price of RMB 10.99万元 for the AURA L5 makes it a suitable applicant in this segment, but it still falls s",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：1.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：2.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：3.",
+        "fact_index": null
+      }
+    ],
+    "n_numbers": 20,
+    "n_traced": 13,
+    "ok": false
+  }
+]

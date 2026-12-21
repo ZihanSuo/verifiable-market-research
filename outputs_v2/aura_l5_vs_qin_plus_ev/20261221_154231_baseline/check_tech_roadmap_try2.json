@@ -1,0 +1,35 @@
+{
+  "dimension": "tech_roadmap",
+  "issues": [
+    {
+      "code": "missing_url",
+      "severity": "severe",
+      "message": "没有有效的来源链接",
+      "fact_index": 2
+    },
+    {
+      "code": "missing_url",
+      "severity": "severe",
+      "message": "没有有效的来源链接",
+      "fact_index": 3
+    },
+    {
+      "code": "missing_url",
+      "severity": "severe",
+      "message": "没有有效的来源链接",
+      "fact_index": 5
+    }
+  ],
+  "passed_facts": [
+    0,
+    1,
+    4
+  ],
+  "failed_facts": [
+    2,
+    3,
+    5
+  ],
+  "n_severe": 3,
+  "ok": false
+}

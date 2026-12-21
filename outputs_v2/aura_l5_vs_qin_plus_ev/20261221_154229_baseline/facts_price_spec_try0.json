@@ -1,0 +1,41 @@
+{
+  "dimension": "price_spec",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称",
+      "value": "指导价：10.99万元<br>电机功率：最大可输出211马力<br>CLTC续航：580km<br>长宽高：4883×1881×1506mm<br>轴距：2820mm",
+      "source_url": "http://auto.news18a.com/news/storys_324941.html",
+      "quote": "一汽-大众ID. AURA L5纯电轿车上市，限时权益价10.99万元起",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "配置差异",
+      "value": "激光雷达：顶配版搭载192线激光雷达<br>电池类型：磷酸铁锂电池",
+      "source_url": "https://m.sohu.com/a/1117685966_118622?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "quote": "ID. AURA L5基于大众专为中国市场打造的CMP平台，顶配版搭载192线激光雷达与地平线征程6H芯片（420 TOPS），配合酷睿程HS8一段式端到端方案，覆盖城区、高速领航辅助与智能泊车。",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "所有项",
+      "value": "未找到2026年12月的指导价、车身尺寸、轴距、电池容量与类型、CLTC续航和电机功率等信息",
+      "source_url": "https://www.byd.com/cn/dynasty-home/models/qin/3-qin-plus-EV",
+      "quote": "（无关内容，未能找到有效信息）",
+      "source_type": "government"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "电机功率与续航信息",
+      "value": "最大电机功率信息和CLTC续航信息缺失",
+      "source_url": "https://www.xiaopeng.com/m03_2026.html",
+      "quote": "辅助驾驶提示灯仅Max版本搭载。数据来源于小鹏实验室，系在特定条件下基于M03特定版本试验车辆，利用小鹏超充桩实验得出的CLTC表显续航里程，实际效果受车辆状态，适配的充电产品以及使用环境等因素有所差异。",
+      "source_type": "government"
+    }
+  ],
+  "gaps": [
+    "比亚迪第三代秦PLUS EV: 未找到指导价、车身尺寸、轴距、电池容量与类型、CLTC续航和电机功率。",
+    "小鹏MONA M03: 指导价、车身尺寸、轴距、电池容量和类型、CLTC续航等信息未找到。"
+  ]
+}

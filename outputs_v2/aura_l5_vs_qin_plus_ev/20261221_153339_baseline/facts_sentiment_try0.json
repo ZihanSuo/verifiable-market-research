@@ -1,0 +1,32 @@
+{
+  "dimension": "sentiment",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "指导价、续航里程、电动机",
+      "value": "11.49, 13.99, 580, 211",
+      "source_url": "https://car.autohome.com.cn/diandongche/series-8832.html",
+      "quote": "“指导价：11.49-13.99万，续航里程：580公里，电动机：211马力。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "超级置换补贴价",
+      "value": "9.69, 10.69",
+      "source_url": "https://www.autohome.com.cn/info/27143768",
+      "quote": "“全新一代的比亚迪秦PLUS EV提供两款配置，超级置换补贴价分别为9.69万和10.69万，价格优势还是不错的。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "品牌、智驾、电池供应商等信息",
+      "value": "",
+      "source_url": "",
+      "quote": "",
+      "source_type": "user_generated"
+    }
+  ],
+  "gaps": [
+    "小鹏MONA M03 的品牌、智驾和电池供应商等信息：未找到相关讨论。"
+  ]
+}

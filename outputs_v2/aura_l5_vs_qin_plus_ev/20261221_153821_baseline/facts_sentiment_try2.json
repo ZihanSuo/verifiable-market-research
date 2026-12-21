@@ -1,0 +1,48 @@
+{
+  "dimension": "sentiment",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "价格区间",
+      "value": "9.99万-10.99万元",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27123768",
+      "quote": "新车两个款式，价格分别是9.99、10.99万元，目前有置换补贴价9.69、10.69万元，比起旧车型横跨8.98~17.38万元的价位区间明显缩窄许多。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "价格区间",
+      "value": "9.99万-10.99万元",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27123768",
+      "quote": "“新车两个款式，价格分别是9.99、10.99万元，目前有置换补贴价9.69、10.69万元。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "优点与槽点",
+      "value": "颜值高、空间大",
+      "source_url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405377200525803973?domain=auto",
+      "quote": "限时权益价分别为10.99万元、11.99万元和12.99万元。顶配激光雷达版以12.99万元进入市场，使一款B级尺寸纯电轿车直接切入10万级价格区间，这是此次上市最受关注的信息。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "优点与槽点",
+      "value": "同级最强底盘",
+      "source_url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405377158305939476?domain=auto",
+      "quote": "新车基于e平台3.0 Evo全新打造，9万级即享后驱架构、后五连杆独立悬架、505公里纯电续航、比肩中级车的大尺寸、全新科技美学设计、高速爆胎辅助稳定控制系统。高配车型还搭载天神之眼C辅助驾驶系统。同级最强底盘实力叠加比亚迪断层领先的三电技术实力，这一代秦PLUS惊喜满满，是年底购车绕不开的黑马车型。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "优点与槽点",
+      "value": "640km超长续航",
+      "source_url": "https://weibo.com/2/detail/comos:nkemixq6531337",
+      "quote": "这台车以11.98万至15.18万元的全国建议零售价在售，提供540km、640km、510km、610km四档CLTC续航，共6个版本。我的核心判断是：预算12万级、看重智能驾驶与城市通勤成本的用户可闭眼入540长续航Plus或640超长续航Plus。",
+      "source_type": "user_generated"
+    }
+  ],
+  "gaps": [
+    "小鹏MONA M03的具体市场竞争力评价信息未找到，需进一步查找以补全该部分。"
+  ]
+}

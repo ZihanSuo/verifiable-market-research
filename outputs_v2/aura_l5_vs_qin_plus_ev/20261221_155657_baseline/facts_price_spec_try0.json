@@ -1,0 +1,59 @@
+{
+  "dimension": "price_spec",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "指导价",
+      "value": "10.99万—12.99万元",
+      "source_url": "https://k.sina.com.cn/article_5119716713_13128ad6900101ohxc.html",
+      "quote": "新车定位智能掀背家轿，三款配置限时权益价10.99万—12.99万元，将中型纯电轿车拉入10万元级价格带。",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "指导价",
+      "value": "9.99万元起",
+      "source_url": "https://k.sina.com.cn/article_5119716713_13128ad6900101ohxc.html",
+      "quote": "505KM 超越型（入门）9.99 万元，505KM 卓越型（高配）10.99 万元，贵 1 万元。",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "续航",
+      "value": "515-620km",
+      "source_url": "https://k.sina.com.cn/article_7879923053_1d5ae156d01901mt2w.html",
+      "quote": "CLTC综合续航515-620km。",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "电机功率",
+      "value": "160kW（218马力）",
+      "source_url": "https://k.sina.com.cn/article_7879923053_1d5ae156d01901mt2w.html",
+      "quote": "电机功率160kW（218马力），零百加速7.4秒",
+      "source_type": "official"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "指导价",
+      "value": "11.99万—14.99万元",
+      "source_url": "https://k.sina.com.cn/article_7879996689_1d5af351106801f2iq.html",
+      "quote": "常规指导价为11.99万—14.99万元（Pure/Neo/Pro/Max四档）。",
+      "source_type": "official"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "续航",
+      "value": "CLTC纯电续航160km",
+      "source_url": "https://k.sina.com.cn/article_7879776492_1d5abd8ec06801gt0f.html",
+      "quote": "CLTC纯电续航160km，WLTC纯电续航120km。",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "比亚迪第三代秦PLUS EV：未找到电池容量与电机功率的具体信息。",
+    "小鹏MONA M03：未找到车身尺寸与轴距的具体信息。",
+    "一汽-大众ID. AURA L5：未找到电池容量与电机功率的具体信息。",
+    "上汽大众ID.ERA 5S：未找到电池容量与电机功率的具体信息。"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "dimension": "tech_roadmap",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "电子电气架构",
+      "value": "{\"chips\": \"地平线征程6H\", \"computing_power\": 420, \"sensors\": 25}",
+      "source_url": "https://chejiahao.autohome.com.cn/info/27140742",
+      "quote": "“这套智驾搭载192线激光雷达、高算力芯片与25个高感知传感器，支持车位到车位全链路NOA领航辅助，城市道路、高速通行、智慧泊车都能...”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "电子电气架构",
+      "value": "{\"OTA\": \"6次大规模OTA更新\", \"chips\": \"小鹏自研图灵芯片\"}",
+      "source_url": "https://ai.autohome.com.cn/content/60187d812e7b1d92",
+      "quote": "“小鹏MONA M03作为入门车型，不同版本之 ...”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "电子电气架构",
+      "value": "不确定",
+      "source_url": "未找到",
+      "quote": "小鹏MONA M03：未找到有关电子电气架构及平台的信息。",
+      "source_type": "government"
+    }
+  ],
+  "gaps": [
+    "比亚迪第三代秦PLUS EV：未找到关于电子电气架构及平台的信息。"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "dimension": "price_spec",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "价格",
+      "value": "10.99万到12.99万元",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27136810",
+      "quote": "“新车共三款配置，官方指导价11.49万到13.99万，权益后10.99万到12.99万，搭的是大众CMP纯电平台” 。“动力方面，目前上市车型搭载的是前置永磁同步电机，匹配磷酸铁锂电池组，续航里程580公里。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "续航",
+      "value": "580公里",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27136810",
+      "quote": "“新车共三款配置，官方指导价11.49万到13.99万，权益后10.99万到12.99万，搭的是大众CMP纯电平台” 。“动力方面，目前上市车型搭载的是前置永磁同步电机，匹配磷酸铁锂电池组，续航里程580公里。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "配置版本",
+      "value": "3款",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27136810",
+      "quote": "“新车共三款配置，官方指导价11.49万到13.99万，权益后10.99万到12.99万，搭的是大众CMP纯电平台” 。“动力方面，目前上市车型搭载的是前置永磁同步电机，匹配磷酸铁锂电池组，续航里程580公里。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "价格",
+      "value": "9.69万到10.69万元",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27128080",
+      "quote": "“12月16日，第三代秦PLUS EV正式上市，共推出两款车型：505KM超越型，指导价9.99万元，限时优享价9.69万元；505KM卓越型，指导价10.99万元，限时优享价10.69万元。” 。“这次换代，第三代秦PLUS EV直接用上了比亚迪e平台3.0 Evo，搭载CTB电池车身一体化技术、多合一后驱动力总成。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "电池类型",
+      "value": "磷酸铁锂",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27128080",
+      "quote": "“12月16日，第三代秦PLUS EV正式上市，共推出两款车型：505KM超越型，指导价9.99万元，限时优享价9.69万元；505KM卓越型，指导价10.99万元，限时优享价10.69万元。” 。“这次换代，第三代秦PLUS EV直接用上了比亚迪e平台3.0 Evo，搭载CTB电池车身一体化技术、多合一后驱动力总成。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "续航",
+      "value": "505KM",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27128080",
+      "quote": "“12月16日，第三代秦PLUS EV正式上市，共推出两款车型：505KM超越型，指导价9.99万元，限时优享价9.69万元；505KM卓越型，指导价10.99万元，限时优享价10.69万元。” 。“这次换代，第三代秦PLUS EV直接用上了比亚迪e平台3.0 Evo，搭载CTB电池车身一体化技术、多合一后驱动力总成。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "配置版本",
+      "value": "2款",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27128080",
+      "quote": "“12月16日，第三代秦PLUS EV正式上市，共推出两款车型：505KM超越型，指导价9.99万元，限时优享价9.69万元；505KM卓越型，指导价10.99万元，限时优享价10.69万元。” 。“这次换代，第三代秦PLUS EV直接用上了比亚迪e平台3.0 Evo，搭载CTB电池车身一体化技术、多合一后驱动力总成。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "价格",
+      "value": "11.98万到15.58万元",
+      "source_url": "https://www.autohome.com.cn/config/series/6998.html",
+      "quote": "“在8月27日，小鹏MONA M03正式上市，售价区间为11.98-15.58万元” 。 “新车分为多个配置车型，如：基础版、620 超长续航版和 Max版。”",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "版本数量",
+      "value": "多个",
+      "source_url": "https://www.autohome.com.cn/config/series/6998.html",
+      "quote": "“在8月27日，小鹏MONA M03正式上市，售价区间为11.98-15.58万元” 。 “新车分为多个配置车型，如：基础版、620 超长续航版和 Max版。”",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5、比亚迪第三代秦PLUS EV、小鹏MONA M03 的详细配置对比，包括电机功率、车身尺寸和对应的具体规格。",
+    "小鹏MONA M03的续航等详细配置信息更明确版本。",
+    "小鹏MONA M03的具体版本间的配置差异。"
+  ]
+}

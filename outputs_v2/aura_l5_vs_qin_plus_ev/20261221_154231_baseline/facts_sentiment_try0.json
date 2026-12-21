@@ -1,0 +1,33 @@
+{
+  "dimension": "sentiment",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "价格",
+      "value": "10.99万元",
+      "source_url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405377408626196562?domain=auto",
+      "quote": "“580 Plus限时权益价10.99万元、580 Pro限时权益价11.99万元、580 MAX激光雷达版限时权益价12.99万元，把中型纯电轿车带入10万级时代，同时配套多重上市权益，给到用户实打实的购车福利。”<br>“很多消费者陷入两难：低价车型配置缩水、空间局促，高配车型门槛高企，很难兼顾预算与产品体验。”",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "竞争力",
+      "value": "9.69万元",
+      "source_url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405377544043234584?domain=auto",
+      "quote": "“秦PLUS EV本次迭代可谓‘脱胎换骨’，新车基于e平台3.0 Evo全新打造，9万级即享后驱架构、后五连杆独立悬架、505公里纯电续航、比肩中级车的大尺寸。”<br>“高配车型还搭载天神之眼C辅助驾驶系统。同级最强底盘实力叠加比亚迪断层领先的三电技术实力。”",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "品牌形象",
+      "value": "N/A",
+      "source_url": "https://www.xiaopeng.com/m03_2026.html",
+      "quote": "“低质心479mm低趴宽体姿态，运动轿跑的黄金比例。全车焕新运动包围，风刃式后保险杠设计，全融合主动式进气格栅，尺寸增大25%，降温更快，提升续航。”<br>“关注品牌、智能驾驶、电池供应商及整体质量方面的质疑。”",
+      "source_type": "user_generated"
+    }
+  ],
+  "gaps": [
+    "比亚迪第三代秦PLUS EV：未能找到有关其价格竞争力的具体用户评论。",
+    "小鹏MONA M03：未找到关于质量和电池供应商较为明确的用户评价。"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "dimension": "policy",
+  "issues": [
+    {
+      "code": "value_not_in_quote",
+      "severity": "severe",
+      "message": "值里的数字 ['2026', '2027'] 在摘录里没有出现",
+      "fact_index": 5
+    },
+    {
+      "code": "value_not_in_quote",
+      "severity": "severe",
+      "message": "值里的数字 ['12', '2026'] 在摘录里没有出现",
+      "fact_index": 19
+    }
+  ],
+  "passed_facts": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "failed_facts": [
+    5,
+    19
+  ],
+  "n_severe": 2,
+  "ok": false
+}

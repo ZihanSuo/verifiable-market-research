@@ -1,0 +1,217 @@
+{"ts": 1797838965.18152, "branch": "sentiment", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV site:dongchedi.com", "ok": true, "n_results": 0, "n_dropped": 0}
+{"ts": 1797838965.966848, "branch": "sentiment", "tool": "web_search", "query": "一汽-大众ID. AURA L5 site:dongchedi.com", "ok": true, "n_results": 0, "n_dropped": 0}
+{"ts": 1797838966.087671, "branch": "sentiment", "tool": "web_search", "query": "小鹏MONA M03 site:dongchedi.com", "ok": true, "n_results": 1, "n_dropped": 0}
+{"ts": 1797838966.4494138, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.dongchedi.com/video/7616636963705700889", "ok": false, "status": 200, "chars": 3, "error": "too little text"}
+{"ts": 1797838966.745392, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 site:cnevpost.com", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797838966.76242, "branch": "price_spec", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV site:autohome.com.cn", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797838966.8689039, "branch": "price_spec", "tool": "web_search", "query": "一汽-大众ID. AURA L5 site:autohome.com.cn", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797838966.963281, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27117967", "ok": true, "status": 200, "chars": 417}
+{"ts": 1797838967.2160609, "branch": "tech_roadmap", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV site:cnevpost.com", "ok": true, "n_results": 2, "n_dropped": 5}
+{"ts": 1797838967.380542, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27148777", "ok": true, "status": 200, "chars": 1393}
+{"ts": 1797838967.508081, "branch": "tech_roadmap", "tool": "web_search", "query": "一汽-大众ID. AURA L5 site:cnevpost.com", "ok": true, "n_results": 3, "n_dropped": 7}
+{"ts": 1797838967.794376, "branch": "price_spec", "tool": "web_search", "query": "小鹏MONA M03 site:autohome.com.cn", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797838967.966659, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://cnevpost.com/2024/06/13/regulatory-filing-xpeng-mona-m03-core-specs", "ok": true, "status": 200, "chars": 6875}
+{"ts": 1797838968.134797, "branch": "price_spec", "tool": "web_search", "query": "一汽-大众ID. AURA L5 site:autohome.com.cn", "ok": true, "n_results": 0, "n_dropped": 10}
+{"ts": 1797838968.140553, "branch": "price_spec", "tool": "fetch_page", "url": "https://car.autohome.com.cn/diandongche/series-6998-0-3-0-0-0-0-1.html", "ok": true, "status": 200, "chars": 4238}
+{"ts": 1797838968.824862, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://cnevpost.com/2026/10/23/byd-3rd-gen-qin-plus-launch-oct-27", "ok": true, "status": 200, "chars": 7310}
+{"ts": 1797838969.1512609, "branch": "policy", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV site:gov.cn", "ok": true, "n_results": 1, "n_dropped": 3}
+{"ts": 1797838969.161736, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://cnevpost.com/2026/10/14/faw-vw-teases-new-model-2nd-id-aura", "ok": true, "status": 200, "chars": 6578}
+{"ts": 1797838969.416043, "branch": "policy", "tool": "web_search", "query": "一汽-大众ID. AURA L5 site:gov.cn", "ok": true, "n_results": 1, "n_dropped": 1}
+{"ts": 1797838969.468259, "branch": "policy", "tool": "fetch_page", "url": "https://www.shanwei.gov.cn/swdpb/yaowen/tzgg/content/post_818533.html", "ok": true, "status": 200, "chars": 3039}
+{"ts": 1797838969.660953, "branch": "policy", "tool": "fetch_page", "url": "https://hunan.gov.cn/zqt/zcsd/202611/34104266/files/77c658ced24f47b780ae0dc1b2fa5d7f.doc", "ok": false, "error": "[SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1028)"}
+{"ts": 1797838970.196213, "branch": "policy", "tool": "web_search", "query": "一汽-大众ID. AURA L5 site:gov.cn", "ok": true, "n_results": 1, "n_dropped": 1}
+{"ts": 1797838972.1373088, "branch": "sentiment", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV site:autohome.com.cn", "ok": true, "n_results": 0, "n_dropped": 10}
+{"ts": 1797838972.74084, "branch": "price_spec", "tool": "web_search", "query": "小鹏MONA M03", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797838973.046043, "branch": "sentiment", "tool": "web_search", "query": "一汽-大众ID. AURA L5 site:autohome.com.cn", "ok": true, "n_results": 0, "n_dropped": 10}
+{"ts": 1797838973.189471, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.xiaopeng.com/m03_2026.html", "ok": true, "status": 200, "chars": 2961}
+{"ts": 1797838973.5223758, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.xiaopeng.com/m03/configuration.html?fromto=GWDHSJ", "ok": true, "status": 200, "chars": 5912}
+{"ts": 1797838973.643425, "branch": "sentiment", "tool": "web_search", "query": "小鹏MONA M03 site:autohome.com.cn", "ok": true, "n_results": 3, "n_dropped": 7}
+{"ts": 1797838974.096114, "branch": "sentiment", "tool": "fetch_page", "url": "https://car.autohome.com.cn/config/series/6998.html", "ok": true, "status": 200, "chars": 790}
+{"ts": 1797838974.158877, "branch": "price_spec", "tool": "web_search", "query": "一汽-大众ID. AURA L5", "ok": true, "n_results": 9, "n_dropped": 0}
+{"ts": 1797838974.4411058, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27132080", "ok": false, "status": 567}
+{"ts": 1797838975.169716, "branch": "price_spec", "tool": "fetch_page", "url": "http://auto.news18a.com/news/storys_324941.html", "ok": true, "status": 200, "chars": 2442}
+{"ts": 1797838975.417265, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27135368", "ok": true, "status": 200, "chars": 761}
+{"ts": 1797838976.998952, "branch": "tech_roadmap", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV site:electrive.com", "ok": true, "n_results": 0, "n_dropped": 0}
+{"ts": 1797838977.0488188, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 site:electrive.com", "ok": true, "n_results": 0, "n_dropped": 0}
+{"ts": 1797838977.067775, "branch": "tech_roadmap", "tool": "web_search", "query": "一汽-大众ID. AURA L5 site:electrive.com", "ok": true, "n_results": 0, "n_dropped": 0}
+{"ts": 1797838978.331564, "branch": "policy", "tool": "fetch_page", "url": "https://hunan.gov.cn/zqt/zcsd/202611/34104266/files/77c658ced24f47b780ae0dc1b2fa5d7f.doc", "ok": false, "error": "[SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1028)"}
+{"ts": 1797838979.31293, "branch": "sentiment", "tool": "web_search", "query": "一汽-大众ID. AURA L5", "ok": true, "n_results": 9, "n_dropped": 0}
+{"ts": 1797838979.3436742, "branch": "sentiment", "tool": "web_search", "query": "小鹏MONA M03", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797838979.5164769, "branch": "sentiment", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/27132080", "ok": false, "status": 567}
+{"ts": 1797838979.702145, "branch": "sentiment", "tool": "fetch_page", "url": "http://auto.news18a.com/news/storys_324941.html", "ok": true, "status": 200, "chars": 2442}
+{"ts": 1797838979.790974, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.xiaopeng.com/m03_2026.html", "ok": true, "status": 200, "chars": 2992}
+{"ts": 1797838980.474495, "branch": "sentiment", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV", "ok": true, "n_results": 9, "n_dropped": 0}
+{"ts": 1797838980.6699898, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.byd.com/cn/dynasty-home/models/qin/3-qin-plus-EV", "ok": true, "status": 200, "chars": 2625}
+{"ts": 1797838984.377662, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 site:autohome.com.cn", "ok": true, "n_results": 3, "n_dropped": 7}
+{"ts": 1797838984.544718, "branch": "tech_roadmap", "tool": "web_search", "query": "一汽-大众ID. AURA L5 site:autohome.com.cn", "ok": true, "n_results": 0, "n_dropped": 10}
+{"ts": 1797838984.7552938, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://car.autohome.com.cn/config/series/6998.html", "ok": true, "status": 200, "chars": 790}
+{"ts": 1797838984.8720498, "branch": "policy", "tool": "web_search", "query": "一汽-大众ID. AURA L5", "ok": true, "n_results": 9, "n_dropped": 0}
+{"ts": 1797838984.8905358, "branch": "policy", "tool": "web_search", "query": "一汽-大众ID. AURA L5", "ok": true, "n_results": 9, "n_dropped": 0}
+{"ts": 1797838985.062449, "branch": "policy", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV", "ok": true, "n_results": 9, "n_dropped": 0}
+{"ts": 1797838985.199393, "branch": "policy", "tool": "fetch_page", "url": "https://vw.faw-vw.com?mz_ca=2407170&mz_sp=8kUVE", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797838985.2227242, "branch": "policy", "tool": "fetch_page", "url": "https://www.byd.com/cn/dynasty-home/models/qin/3-qin-plus-EV", "ok": true, "status": 200, "chars": 2625}
+{"ts": 1797838985.258955, "branch": "policy", "tool": "fetch_page", "url": "https://vw.faw-vw.com?mz_ca=2407170&mz_sp=8kUVE", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797838985.552078, "branch": "policy", "tool": "fetch_page", "url": "https://m.sohu.com/a/1117685966_118622?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334", "ok": true, "status": 200, "chars": 1455}
+{"ts": 1797838985.552684, "branch": "policy", "tool": "fetch_page", "url": "https://m.sohu.com/a/1117685966_118622?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334", "ok": true, "status": 200, "chars": 1455}
+{"ts": 1797838985.5797691, "branch": "policy", "tool": "fetch_page", "url": "https://finance.sina.cn/chanjing/gdxw/2026-12-20/detail-inkeumsm9700836.d.html?oid=%E2%9D%A0%F0%9F%82%B7%ED%95%B4%EC%84%A0%ED%8B%B0%EC%97%A0DB%F0%9F%8F%BF%E2%AC%91@upinda%F0%9F%86%80%E2%8E%99&vt=4&cid=76478&node_id=76478", "ok": true, "status": 200, "chars": 620}
+{"ts": 1797838985.8511229, "branch": "tech_roadmap", "tool": "web_search", "query": "比亚迪秦PLUS EV site:autohome.com.cn", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797838985.9074738, "branch": "policy", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27117967", "ok": true, "status": 200, "chars": 417}
+{"ts": 1797838985.920609, "branch": "sentiment", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV", "ok": true, "n_results": 9, "n_dropped": 0}
+{"ts": 1797838985.923962, "branch": "sentiment", "tool": "web_search", "query": "一汽-大众ID. AURA L5", "ok": true, "n_results": 9, "n_dropped": 0}
+{"ts": 1797838985.963169, "branch": "sentiment", "tool": "web_search", "query": "小鹏MONA M03", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797838985.963798, "branch": "policy", "tool": "fetch_page", "url": "https://auto.sina.cn/2026-12-19/detail-inkeqqmc2483574.d.html?vt=4", "ok": true, "status": 200, "chars": 1073}
+{"ts": 1797838986.040385, "branch": "policy", "tool": "fetch_page", "url": "https://auto.sina.cn/2026-12-19/detail-inkeqqmc2483574.d.html?vt=4", "ok": true, "status": 200, "chars": 1073}
+{"ts": 1797838986.171625, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.byd.com/cn/dynasty-home/models/qin/3-qin-plus-EV", "ok": true, "status": 200, "chars": 2625}
+{"ts": 1797838986.225045, "branch": "sentiment", "tool": "fetch_page", "url": "https://vw.faw-vw.com?mz_ca=2407170&mz_sp=8kUVE", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797838986.398622, "branch": "sentiment", "tool": "fetch_page", "url": "https://m.sohu.com/a/1117685966_118622?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334", "ok": true, "status": 200, "chars": 1455}
+{"ts": 1797838986.417258, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.xiaopeng.com/m03_2026.html", "ok": true, "status": 200, "chars": 2961}
+{"ts": 1797838986.577805, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://m.autohome.com.cn/5964", "ok": true, "status": 200, "chars": 1399}
+{"ts": 1797838986.736875, "branch": "policy", "tool": "fetch_page", "url": "https://m.autohome.com.cn/8832", "ok": true, "status": 200, "chars": 1391}
+{"ts": 1797838986.956925, "branch": "policy", "tool": "fetch_page", "url": "https://m.autohome.com.cn/8832", "ok": true, "status": 200, "chars": 1391}
+{"ts": 1797838992.268424, "branch": "sentiment", "tool": "web_search", "query": "一汽-大众ID. AURA L5 site:weibo.com", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797838992.282518, "branch": "tech_roadmap", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV", "ok": true, "n_results": 9, "n_dropped": 0}
+{"ts": 1797838992.312174, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03", "ok": true, "n_results": 9, "n_dropped": 0}
+{"ts": 1797838992.394791, "branch": "tech_roadmap", "tool": "web_search", "query": "一汽-大众ID. AURA L5", "ok": true, "n_results": 9, "n_dropped": 0}
+{"ts": 1797838992.5893319, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.byd.com/cn/dynasty-home/models/qin/3-qin-plus-EV", "ok": true, "status": 200, "chars": 2625}
+{"ts": 1797838992.639356, "branch": "sentiment", "tool": "fetch_page", "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405377408626196562?domain=auto", "ok": true, "status": 200, "chars": 2815}
+{"ts": 1797838992.717895, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://vw.faw-vw.com?mz_ca=2407170&mz_sp=8kUVE", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797838992.7891252, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://www.xiaopeng.com/m03_2026.html", "ok": true, "status": 200, "chars": 2992}
+{"ts": 1797838992.859812, "branch": "tech_roadmap", "tool": "fetch_page", "url": "https://m.sohu.com/a/1117685966_118622?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334", "ok": true, "status": 200, "chars": 1455}
+{"ts": 1797838993.050741, "branch": "sentiment", "tool": "web_search", "query": "小鹏MONA M03 site:weibo.com", "ok": true, "n_results": 0, "n_dropped": 10}
+{"ts": 1797838993.900845, "branch": "sentiment", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV site:weibo.com", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797838994.0638132, "branch": "price_spec", "tool": "find_in_page", "url": "http://auto.news18a.com/news/storys_324941.html", "keyword": "版本", "ok": true, "hits": 0}
+{"ts": 1797838994.069428, "branch": "price_spec", "tool": "find_in_page", "url": "https://car.autohome.com.cn/diandongche/series-6998-0-3-0-0-0-0-1.html", "keyword": "指导价", "ok": true, "hits": 3}
+{"ts": 1797838994.080498, "branch": "price_spec", "tool": "find_in_page", "url": "http://auto.news18a.com/news/storys_324941.html", "keyword": "指导价", "ok": true, "hits": 0}
+{"ts": 1797838994.0865989, "branch": "price_spec", "tool": "find_in_page", "url": "https://www.xiaopeng.com/m03/configuration.html?fromto=GWDHSJ", "keyword": "版本", "ok": true, "hits": 5}
+{"ts": 1797838994.098046, "branch": "price_spec", "tool": "find_in_page", "url": "https://car.autohome.com.cn/diandongche/series-6998-0-3-0-0-0-0-1.html", "keyword": "补贴后", "ok": true, "hits": 0}
+{"ts": 1797838994.2996821, "branch": "sentiment", "tool": "fetch_page", "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405377544043234584?domain=auto", "ok": true, "status": 200, "chars": 2721}
+{"ts": 1797838997.765402, "branch": "price_spec", "tool": "find_in_page", "url": "https://car.autohome.com.cn/diandongche/series-6998-0-3-0-0-0-0-1.html", "keyword": "版本数量", "ok": true, "hits": 0}
+{"ts": 1797838997.770388, "branch": "price_spec", "tool": "find_in_page", "url": "http://auto.news18a.com/news/storys_324941.html", "keyword": "补贴", "ok": true, "hits": 0}
+{"ts": 1797839000.194803, "branch": "sentiment", "tool": "web_search", "query": "小鹏MONA M03 site:xiaohongshu.com", "ok": true, "n_results": 0, "n_dropped": 0}
+{"ts": 1797839000.381842, "branch": "sentiment", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV site:xiaohongshu.com", "ok": true, "n_results": 0, "n_dropped": 0}
+{"ts": 1797839000.655448, "branch": "sentiment", "tool": "web_search", "query": "一汽-大众ID. AURA L5 site:xiaohongshu.com", "ok": true, "n_results": 0, "n_dropped": 0}
+{"ts": 1797839001.539614, "branch": "price_spec", "tool": "find_in_page", "url": "https://chejiahao.m.autohome.com.cn/info/27117967", "keyword": "指导价", "ok": true, "hits": 0}
+{"ts": 1797839001.541615, "branch": "price_spec", "tool": "find_in_page", "url": "https://chejiahao.m.autohome.com.cn/info/27135368", "keyword": "指导价", "ok": true, "hits": 0}
+{"ts": 1797839001.5435112, "branch": "price_spec", "tool": "find_in_page", "url": "https://chejiahao.m.autohome.com.cn/info/27148777", "keyword": "指导价", "ok": true, "hits": 0}
+{"ts": 1797839004.385877, "branch": "price_spec", "tool": "find_in_page", "url": "https://www.xiaopeng.com/m03_2026.html", "keyword": "版本", "ok": true, "hits": 3}
+{"ts": 1797839004.3877928, "branch": "price_spec", "tool": "find_in_page", "url": "https://car.autohome.com.cn/diandongche/series-6998-0-3-0-0-0-0-1.html", "keyword": "补贴", "ok": true, "hits": 0}
+{"ts": 1797839006.0566368, "branch": "sentiment", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV site:weibo.com", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797839006.3873122, "branch": "sentiment", "tool": "fetch_page", "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405378163927810124?domain=auto", "ok": true, "status": 200, "chars": 2551}
+{"ts": 1797839006.6119921, "branch": "sentiment", "tool": "web_search", "query": "一汽-大众ID. AURA L5 site:weibo.com", "ok": true, "n_results": 3, "n_dropped": 7}
+{"ts": 1797839006.923743, "branch": "sentiment", "tool": "fetch_page", "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405377408626196562?domain=auto", "ok": true, "status": 200, "chars": 2815}
+{"ts": 1797839007.323336, "branch": "price_spec", "tool": "find_in_page", "url": "https://chejiahao.m.autohome.com.cn/info/27117967", "keyword": "版本", "ok": true, "hits": 0}
+{"ts": 1797839009.135176, "branch": "policy", "tool": "web_search", "query": "一汽-大众ID. AURA L5 site:gov.cn", "ok": true, "n_results": 1, "n_dropped": 1}
+{"ts": 1797839009.283665, "branch": "policy", "tool": "fetch_page", "url": "https://hunan.gov.cn/zqt/zcsd/202611/34104266/files/77c658ced24f47b780ae0dc1b2fa5d7f.doc", "ok": false, "error": "[SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1028)"}
+{"ts": 1797839009.723562, "branch": "policy", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV site:gov.cn", "ok": true, "n_results": 1, "n_dropped": 3}
+{"ts": 1797839010.301527, "branch": "price_spec", "tool": "find_in_page", "url": "https://www.xiaopeng.com/m03/configuration.html?fromto=GWDHSJ", "keyword": "", "ok": true, "hits": 5}
+{"ts": 1797839010.426411, "branch": "policy", "tool": "fetch_page", "url": "https://www.cnipa.gov.cn/tjxx/zltjjb/201603/P020160323522820930598.pdf", "ok": true, "status": 200, "chars": 1539718}
+{"ts": 1797839012.132437, "branch": "sentiment", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV", "ok": true, "n_results": 9, "n_dropped": 0}
+{"ts": 1797839012.302041, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.byd.com/cn/dynasty-home/models/qin/3-qin-plus-EV", "ok": true, "status": 200, "chars": 2625}
+{"ts": 1797839012.767276, "branch": "sentiment", "tool": "web_search", "query": "一汽-大众ID. AURA L5", "ok": true, "n_results": 6, "n_dropped": 0}
+{"ts": 1797839013.127989, "branch": "sentiment", "tool": "fetch_page", "url": "https://baike.baidu.com/en/item/ID.%20AURA%20L5/7068066", "ok": true, "status": 200, "chars": 5325}
+{"ts": 1797839015.774287, "branch": "policy", "tool": "web_search", "query": "一汽-大众ID. AURA L5", "ok": true, "n_results": 6, "n_dropped": 0}
+{"ts": 1797839016.130856, "branch": "policy", "tool": "fetch_page", "url": "https://baike.baidu.com/en/item/ID.%20AURA%20L5/7068066", "ok": true, "status": 200, "chars": 5325}
+{"ts": 1797839016.231884, "branch": "policy", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV", "ok": true, "n_results": 9, "n_dropped": 0}
+{"ts": 1797839016.409015, "branch": "policy", "tool": "fetch_page", "url": "https://www.byd.com/cn/dynasty-home/models/qin/3-qin-plus-EV", "ok": true, "status": 200, "chars": 2625}
+{"ts": 1797839016.476565, "branch": "policy", "tool": "fetch_page", "url": "https://www.faw-vw.com/en/home", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797839016.7259939, "branch": "policy", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27117967", "ok": true, "status": 200, "chars": 417}
+{"ts": 1797839017.1070879, "branch": "policy", "tool": "fetch_page", "url": "https://auto.news18a.com/7196_7193/duibi.html", "ok": true, "status": 200, "chars": 1789}
+{"ts": 1797839018.264931, "branch": "tech_roadmap", "tool": "find_in_page", "url": "https://car.autohome.com.cn/config/series/6998.html", "keyword": "座舱芯片  OTA能力", "ok": true, "hits": 0}
+{"ts": 1797839018.266664, "branch": "tech_roadmap", "tool": "find_in_page", "url": "https://www.xiaopeng.com/m03_2026.html", "keyword": "座舱芯片  OTA能力", "ok": true, "hits": 0}
+{"ts": 1797839021.852853, "branch": "policy", "tool": "web_search", "query": "一汽-大众ID. AURA L5 site:mof.gov.cn", "ok": true, "n_results": 0, "n_dropped": 0}
+{"ts": 1797839022.0686889, "branch": "policy", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV site:mof.gov.cn", "ok": true, "n_results": 0, "n_dropped": 0}
+{"ts": 1797839022.120109, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 座舱芯片 OTA能力 site:cnevpost.com", "ok": true, "n_results": 0, "n_dropped": 0}
+{"ts": 1797839023.340789, "branch": "price_spec", "tool": "web_search", "query": "小鹏MONA M03 一汽-大众ID. AURA L5 site:xiaopeng.com", "ok": true, "n_results": 1, "n_dropped": 4}
+{"ts": 1797839023.511297, "branch": "price_spec", "tool": "web_search", "query": "一汽-大众ID. AURA L5 site:autohome.com.cn", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797839023.7112892, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.xiaopeng.com/m03_2026.html", "ok": true, "status": 200, "chars": 2961}
+{"ts": 1797839023.7247272, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27148777", "ok": true, "status": 200, "chars": 1393}
+{"ts": 1797839025.03054, "branch": "price_spec", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV site:autohome.com.cn", "ok": true, "n_results": 3, "n_dropped": 7}
+{"ts": 1797839025.207424, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27117967", "ok": true, "status": 200, "chars": 417}
+{"ts": 1797839026.922691, "branch": "policy", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV", "ok": true, "n_results": 9, "n_dropped": 0}
+{"ts": 1797839027.1226099, "branch": "policy", "tool": "fetch_page", "url": "https://www.byd.com/cn/dynasty-home/models/qin/3-qin-plus-EV", "ok": true, "status": 200, "chars": 2625}
+{"ts": 1797839027.298818, "branch": "policy", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27117967", "ok": true, "status": 200, "chars": 417}
+{"ts": 1797839027.341632, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 座舱芯片 OTA能力 site:36kr.com", "ok": true, "n_results": 3, "n_dropped": 2}
+{"ts": 1797839028.800462, "branch": "price_spec", "tool": "find_in_page", "url": "https://chejiahao.m.autohome.com.cn/info/27148777", "keyword": "指导价", "ok": true, "hits": 0}
+{"ts": 1797839028.802114, "branch": "price_spec", "tool": "find_in_page", "url": "https://chejiahao.m.autohome.com.cn/info/27117967", "keyword": "电池容量", "ok": true, "hits": 0}
+{"ts": 1797839028.8042822, "branch": "price_spec", "tool": "find_in_page", "url": "https://www.xiaopeng.com/m03_2026.html", "keyword": "最大配置", "ok": true, "hits": 0}
+{"ts": 1797839030.749969, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 site:electrive.com", "ok": true, "n_results": 0, "n_dropped": 0}
+{"ts": 1797839033.417216, "branch": "policy", "tool": "web_search", "query": "一汽-大众ID. AURA L5 site:m.autohome.com.cn", "ok": true, "n_results": 3, "n_dropped": 7}
+{"ts": 1797839033.6317708, "branch": "policy", "tool": "fetch_page", "url": "https://live.m.autohome.com.cn/live/975066", "ok": false, "status": 200, "chars": 69, "error": "too little text"}
+{"ts": 1797839033.8194098, "branch": "policy", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27148777", "ok": true, "status": 200, "chars": 1393}
+{"ts": 1797839034.156254, "branch": "policy", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27141789", "ok": true, "status": 200, "chars": 1763}
+{"ts": 1797839034.2973812, "branch": "price_spec", "tool": "web_search", "query": "一汽-大众ID. AURA L5 site:dongchedi.com", "ok": true, "n_results": 0, "n_dropped": 0}
+{"ts": 1797839034.528071, "branch": "price_spec", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV site:dongchedi.com", "ok": true, "n_results": 0, "n_dropped": 0}
+{"ts": 1797839034.9674098, "branch": "policy", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV site:m.autohome.com.cn", "ok": true, "n_results": 3, "n_dropped": 7}
+{"ts": 1797839035.117197, "branch": "policy", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27117967", "ok": true, "status": 200, "chars": 417}
+{"ts": 1797839035.130014, "branch": "sentiment", "tool": "find_in_page", "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405377544043234584?domain=auto", "keyword": "新车基于e平台3.0 Evo全新打造", "ok": true, "hits": 1}
+{"ts": 1797839035.132123, "branch": "sentiment", "tool": "find_in_page", "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405377408626196562?domain=auto", "keyword": "580 Pro限时权益价", "ok": true, "hits": 1}
+{"ts": 1797839035.133776, "branch": "sentiment", "tool": "find_in_page", "url": "https://www.xiaopeng.com/m03_2026.html", "keyword": "关注品牌、智能驾驶、电池供应商", "ok": true, "hits": 0}
+{"ts": 1797839035.531878, "branch": "policy", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27128684", "ok": true, "status": 200, "chars": 4350}
+{"ts": 1797839036.0677729, "branch": "price_spec", "tool": "web_search", "query": "小鹏MONA M03 site:xiaopeng.com", "ok": true, "n_results": 4, "n_dropped": 6}
+{"ts": 1797839036.39226, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.xiaopeng.com/m03_2026.html", "ok": true, "status": 200, "chars": 2961}
+{"ts": 1797839039.055777, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 site:autohome.com.cn", "ok": true, "n_results": 3, "n_dropped": 2}
+{"ts": 1797839039.959649, "branch": "sentiment", "tool": "find_in_page", "url": "https://www.xiaopeng.com/m03_2026.html", "keyword": "品牌、智能驾驶、电池供应商", "ok": true, "hits": 0}
+{"ts": 1797839039.9607198, "branch": "sentiment", "tool": "find_in_page", "url": "https://www.byd.com/cn/dynasty-home/models/qin/3-qin-plus-EV", "keyword": "9.69万元", "ok": true, "hits": 0}
+{"ts": 1797839039.963648, "branch": "sentiment", "tool": "find_in_page", "url": "http://auto.news18a.com/news/storys_324941.html", "keyword": "580 Pro限时权益价", "ok": true, "hits": 0}
+{"ts": 1797839044.0600262, "branch": "sentiment", "tool": "find_in_page", "url": "https://www.byd.com/cn/dynasty-home/models/qin/3-qin-plus-EV", "keyword": "新车基于e平台3.0 Evo全新打造", "ok": true, "hits": 0}
+{"ts": 1797839044.060565, "branch": "sentiment", "tool": "find_in_page", "url": "https://car.autohome.com.cn/config/series/6998.html", "keyword": "580 Pro限时权益价", "ok": true, "hits": 0}
+{"ts": 1797839044.1483378, "branch": "price_spec", "tool": "web_search", "query": "小鹏MONA M03", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797839044.222272, "branch": "price_spec", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV", "ok": true, "n_results": 9, "n_dropped": 0}
+{"ts": 1797839044.4076328, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.byd.com/cn/dynasty-home/models/qin/3-qin-plus-EV", "ok": true, "status": 200, "chars": 2625}
+{"ts": 1797839044.55675, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.xiaopeng.com/m03_2026.html", "ok": true, "status": 200, "chars": 2992}
+{"ts": 1797839045.67189, "branch": "price_spec", "tool": "web_search", "query": "一汽-大众ID. AURA L5", "ok": true, "n_results": 9, "n_dropped": 0}
+{"ts": 1797839045.825535, "branch": "price_spec", "tool": "fetch_page", "url": "https://m.sohu.com/a/1117685966_118622?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334", "ok": true, "status": 200, "chars": 1455}
+{"ts": 1797839046.049088, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 智驾 site:cnevpost.com", "ok": true, "n_results": 3, "n_dropped": 2}
+{"ts": 1797839050.24417, "branch": "price_spec", "tool": "find_in_page", "url": "https://www.byd.com/cn/dynasty-home/models/qin/3-qin-plus-EV", "keyword": "电池容量", "ok": true, "hits": 0}
+{"ts": 1797839050.24591, "branch": "price_spec", "tool": "find_in_page", "url": "https://m.sohu.com/a/1117685966_118622?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334", "keyword": "指导价", "ok": true, "hits": 0}
+{"ts": 1797839050.2529879, "branch": "price_spec", "tool": "find_in_page", "url": "https://www.xiaopeng.com/m03_2026.html", "keyword": "配置", "ok": true, "hits": 4}
+{"ts": 1797839050.883381, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 技术 site:36kr.com", "ok": true, "n_results": 3, "n_dropped": 2}
+{"ts": 1797839055.1645498, "branch": "policy", "tool": "find_in_page", "url": "https://chejiahao.m.autohome.com.cn/info/27117967", "keyword": "购置税政策", "ok": true, "hits": 0}
+{"ts": 1797839055.166774, "branch": "policy", "tool": "find_in_page", "url": "https://www.byd.com/cn/dynasty-home/models/qin/3-qin-plus-EV", "keyword": "置换补贴", "ok": true, "hits": 0}
+{"ts": 1797839055.1696692, "branch": "policy", "tool": "find_in_page", "url": "https://chejiahao.m.autohome.com.cn/info/27148777", "keyword": "限时补贴", "ok": true, "hits": 0}
+{"ts": 1797839055.185794, "branch": "policy", "tool": "find_in_page", "url": "https://www.byd.com/cn/dynasty-home/models/qin/3-qin-plus-EV", "keyword": "购置补贴政策", "ok": true, "hits": 0}
+{"ts": 1797839055.809052, "branch": "price_spec", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV site:yiche.com", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797839056.2172952, "branch": "price_spec", "tool": "web_search", "query": "一汽-大众ID. AURA L5 site:yiche.com", "ok": true, "n_results": 3, "n_dropped": 7}
+{"ts": 1797839056.304033, "branch": "price_spec", "tool": "fetch_page", "url": "https://news.m.yiche.com/hao/wenzhang/115530473", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797839056.986791, "branch": "price_spec", "tool": "fetch_page", "url": "https://vc.yiche.com/vplay/14902715.html", "ok": true, "status": 200, "chars": 1876}
+{"ts": 1797839057.643062, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 技术细节 site:autohome.com.cn", "ok": true, "n_results": 5, "n_dropped": 0}
+{"ts": 1797839060.260735, "branch": "sentiment", "tool": "find_in_page", "url": "https://www.xiaopeng.com/m03_2026.html", "keyword": "品牌、智能驾驶、电池供应商及整体质量", "ok": true, "hits": 0}
+{"ts": 1797839060.266002, "branch": "sentiment", "tool": "find_in_page", "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405377544043234584?domain=auto", "keyword": "竞争力", "ok": true, "hits": 0}
+{"ts": 1797839061.4972749, "branch": "policy", "tool": "web_search", "query": "一汽-大众ID. AURA L5 厂商限时补贴到期 site:gov.cn", "ok": true, "n_results": 0, "n_dropped": 0}
+{"ts": 1797839062.252921, "branch": "policy", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 购置补贴政策 site:gov.cn", "ok": true, "n_results": 3, "n_dropped": 0}
+{"ts": 1797839062.253012, "branch": "policy", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 置换补贴 site:gov.cn", "ok": true, "n_results": 1, "n_dropped": 0}
+{"ts": 1797839062.636945, "branch": "policy", "tool": "web_search", "query": "一汽-大众ID. AURA L5 购置税政策 2027 site:gov.cn", "ok": true, "n_results": 3, "n_dropped": 0}
+{"ts": 1797839062.675974, "branch": "tech_roadmap", "tool": "web_search", "query": "小鹏MONA M03 site:cnevpost.com", "ok": true, "n_results": 3, "n_dropped": 2}
+{"ts": 1797839063.004927, "branch": "price_spec", "tool": "web_search", "query": "一汽-大众ID. AURA L5 site:autohome.com.cn", "ok": true, "n_results": 3, "n_dropped": 7}
+{"ts": 1797839063.176956, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27148777", "ok": true, "status": 200, "chars": 1393}
+{"ts": 1797839063.414206, "branch": "price_spec", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV site:autohome.com.cn", "ok": true, "n_results": 3, "n_dropped": 7}
+{"ts": 1797839063.6689, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27117967", "ok": true, "status": 200, "chars": 417}
+{"ts": 1797839066.460214, "branch": "sentiment", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV site:weibo.com", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797839066.764699, "branch": "sentiment", "tool": "fetch_page", "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405378163927810124?domain=auto", "ok": true, "status": 200, "chars": 2549}
+{"ts": 1797839066.806037, "branch": "price_spec", "tool": "find_in_page", "url": "https://chejiahao.m.autohome.com.cn/info/27148777", "keyword": "三款配置", "ok": true, "hits": 1}
+{"ts": 1797839067.917304, "branch": "sentiment", "tool": "web_search", "query": "小鹏MONA M03 site:xiaopeng.com", "ok": true, "n_results": 4, "n_dropped": 6}
+{"ts": 1797839068.289855, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.xiaopeng.com/m03_2026.html", "ok": true, "status": 200, "chars": 2961}
+{"ts": 1797839069.6548, "branch": "policy", "tool": "fetch_page", "url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207352/content.html", "ok": true, "status": 200, "chars": 2094}
+{"ts": 1797839069.767783, "branch": "policy", "tool": "fetch_page", "url": "https://www.shanwei.gov.cn/swdpb/yaowen/tzgg/content/post_818533.html", "ok": true, "status": 200, "chars": 3039}
+{"ts": 1797839071.2293508, "branch": "sentiment", "tool": "find_in_page", "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405378163927810124?domain=auto", "keyword": "价格", "ok": true, "hits": 2}
+{"ts": 1797839072.087739, "branch": "policy", "tool": "fetch_page", "url": "https://www.mofcom.gov.cn/dl/yjhx-static/file/instruction-pc.pdf", "ok": true, "status": 200, "chars": 1085320}
+{"ts": 1797839075.8216808, "branch": "sentiment", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV site:dongchedi.com", "ok": true, "n_results": 0, "n_dropped": 0}
+{"ts": 1797839076.022631, "branch": "policy", "tool": "find_in_page", "url": "https://www.shanwei.gov.cn/swdpb/yaowen/tzgg/content/post_818533.html", "keyword": "新能源汽车综合补贴", "ok": true, "hits": 0}
+{"ts": 1797839076.0234802, "branch": "policy", "tool": "find_in_page", "url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207352/content.html", "keyword": "新能源汽车免征", "ok": true, "hits": 1}
+{"ts": 1797839076.5133922, "branch": "sentiment", "tool": "web_search", "query": "小鹏MONA M03 site:dongchedi.com", "ok": true, "n_results": 1, "n_dropped": 0}
+{"ts": 1797839076.9057522, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.dongchedi.com/video/7616636963705700889", "ok": false, "status": 200, "chars": 3, "error": "too little text"}
+{"ts": 1797839077.543657, "branch": "tech_roadmap", "tool": "find_in_page", "url": "https://cnevpost.com/2026/10/23/byd-3rd-gen-qin-plus-launch-oct-27", "keyword": "电子电气架构", "ok": true, "hits": 0}
+{"ts": 1797839077.54549, "branch": "tech_roadmap", "tool": "find_in_page", "url": "https://cnevpost.com/2026/10/14/faw-vw-teases-new-model-2nd-id-aura", "keyword": "地平线征程6H", "ok": true, "hits": 0}
+{"ts": 1797839077.547067, "branch": "tech_roadmap", "tool": "find_in_page", "url": "https://cnevpost.com/2024/06/13/regulatory-filing-xpeng-mona-m03-core-specs", "keyword": "座舱芯片", "ok": true, "hits": 0}
+{"ts": 1797839081.607451, "branch": "sentiment", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV", "ok": true, "n_results": 9, "n_dropped": 0}
+{"ts": 1797839081.607489, "branch": "sentiment", "tool": "web_search", "query": "小鹏MONA M03", "ok": true, "n_results": 9, "n_dropped": 0}
+{"ts": 1797839081.784489, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.byd.com/cn/dynasty-home/models/qin/3-qin-plus-EV", "ok": true, "status": 200, "chars": 2625}
+{"ts": 1797839081.9722428, "branch": "sentiment", "tool": "fetch_page", "url": "https://www.xiaopeng.com/m03_2026.html", "ok": true, "status": 200, "chars": 2992}
+{"ts": 1797839082.448355, "branch": "tech_roadmap", "tool": "find_in_page", "url": "https://www.byd.com/cn/dynasty-home/models/qin/3-qin-plus-EV", "keyword": "电子电气架构", "ok": true, "hits": 0}
+{"ts": 1797839082.449929, "branch": "tech_roadmap", "tool": "find_in_page", "url": "https://www.xiaopeng.com/m03_2026.html", "keyword": "座舱芯片", "ok": true, "hits": 1}
+{"ts": 1797839087.569612, "branch": "sentiment", "tool": "web_search", "query": "小鹏MONA M03 site:autohome.com.cn", "ok": true, "n_results": 3, "n_dropped": 7}
+{"ts": 1797839087.819577, "branch": "sentiment", "tool": "fetch_page", "url": "https://car.autohome.com.cn/config/series/6998.html", "ok": true, "status": 200, "chars": 790}
+{"ts": 1797839088.1146839, "branch": "sentiment", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV site:autohome.com.cn", "ok": true, "n_results": 3, "n_dropped": 7}
+{"ts": 1797839088.330121, "branch": "sentiment", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27136779", "ok": true, "status": 200, "chars": 913}
+{"ts": 1797839091.215395, "branch": "sentiment", "tool": "find_in_page", "url": "https://chejiahao.m.autohome.com.cn/info/27136779", "keyword": "9.69万", "ok": true, "hits": 2}
+{"ts": 1797839091.217061, "branch": "sentiment", "tool": "find_in_page", "url": "https://car.autohome.com.cn/config/series/6998.html", "keyword": "品牌 智驾 电池 质量", "ok": true, "hits": 0}

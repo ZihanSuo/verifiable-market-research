@@ -1,0 +1,41 @@
+{
+  "dimension": "price_spec",
+  "issues": [
+    {
+      "code": "value_not_in_quote",
+      "severity": "severe",
+      "message": "值里的数字 ['3'] 在摘录里没有出现",
+      "fact_index": 1
+    },
+    {
+      "code": "missing_url",
+      "severity": "severe",
+      "message": "没有有效的来源链接",
+      "fact_index": 3
+    },
+    {
+      "code": "missing_url",
+      "severity": "severe",
+      "message": "没有有效的来源链接",
+      "fact_index": 4
+    },
+    {
+      "code": "missing_url",
+      "severity": "severe",
+      "message": "没有有效的来源链接",
+      "fact_index": 5
+    }
+  ],
+  "passed_facts": [
+    0,
+    2
+  ],
+  "failed_facts": [
+    1,
+    3,
+    4,
+    5
+  ],
+  "n_severe": 4,
+  "ok": false
+}

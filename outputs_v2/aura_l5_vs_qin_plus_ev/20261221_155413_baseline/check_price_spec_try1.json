@@ -1,0 +1,15 @@
+{
+  "dimension": "price_spec",
+  "issues": [],
+  "passed_facts": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "failed_facts": [],
+  "n_severe": 0,
+  "ok": true
+}

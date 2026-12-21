@@ -1,0 +1,50 @@
+{
+  "dimension": "sentiment",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "限时权益价",
+      "value": "10.99万至12.99万元",
+      "source_url": "https://chejiahao.autohome.com.cn/info/27136810",
+      "quote": "新车定位智能掀背超级家轿，共推出580Plus、580Pro、580Max激光雷达版三款配置，限时权益价10.99万至12.99万元",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "订单数量",
+      "value": "15000台",
+      "source_url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405377572925473338?domain=auto",
+      "quote": "中型纯电家轿直接杀进十万价位段，预订刚满一个月订单直接冲破15000台",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "指导价",
+      "value": "9.99万至10.99万元",
+      "source_url": "https://www.google.com/goto?url=CAESeQHEIkXXJj5Gw3Pxgh_Ww0ByqgHBhzwbG0yADUixu1lIW3yL4YsHYHFgby2B8U6yM6YFAwOJY3kc2ju5mI6T5bnq5GGXVla48F7repyKnGc97yOerGvfSKS1CEnQscR8CgrbfsoenYMs-YHXRmc3l6-4z9FygvYO8bw&gsessionid=en0FWR0EfyUq_EEfRT1ODC6hbped0vrKWxPGiaF4J9DJNGYJ6dUUaQ",
+      "quote": "第三代秦PLUS EV上市，只有两个版本，指导价9.99万至10.99万元，叠加置换补贴再减3000元",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "用户评分",
+      "value": "4.42",
+      "source_url": "https://www.google.com/goto?url=CAESeQHEIkXXBBZopnPMFbmbHOZv5ZkkfeWj2RTWndn5_kppsEDtQYx0xsg4GlYn7yWLsU4JGozjyitEIn6AlFFsdVQ9G6U-NrA2SQYjPl73w_rSVF0f_ztUDbsz-w41rNWf-Bfb7HjCqG8MyahZnNCG5ehMfRl01dKQGks&gsessionid=duGs5BzqXVOgJkeclr_CDqlOMiJ0ZhceVJKVe1whFOqAZbTRKsIBHg",
+      "quote": "小鹏MONA M03的用户评分为4.42",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "Max版本占比",
+      "value": "80%",
+      "source_url": "https://www.google.com/goto?url=CAESjAEBxCJF18E1sQ0gRsMmybiQEiqKjVFSKRNueileVf1qSa9PZcJDlqwTuAAGwhzPZVd2iXb9yMZR2EXnQu_x4eg0e1ZIQotoQXMFdetLb5p4FdtRmKt4EqE7Wds_LTU-lbeMZ_cu8ayPQInpY2xiYeIUyMiKl6pugMEVYlZiWxp3zINKCyTZdcufnaRqxQ&gsessionid=dR3yzVMzUJ1NwhHWDaCQ-Sl5z8FjpjfRAZ41ehh94VgquUaZmrxTxg",
+      "quote": "小鹏在去年推出新版MONA M03时提到，Max版本在全系订单中的占比超过80%",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5：未找到上市以来用户和媒体的槽点及集中质疑信息。",
+    "比亚迪第三代秦PLUS EV：未找到上市以来用户和媒体的槽点及集中质疑信息。",
+    "小鹏MONA M03：未找到上市以来用户和媒体的槽点及集中质疑信息，未找到相关讨论。"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "dimension": "price_spec",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "指导价",
+      "value": "10.99万元",
+      "source_url": "http://auto.news18a.com/news/storys_324941.html",
+      "quote": "一汽-大众ID. AURA L5纯电轿车上市，限时权益价10.99万元起",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "指导价",
+      "value": "10.99万元",
+      "source_url": "https://car.autohome.com.cn/config/series/6998.html",
+      "quote": "一汽-大众ID. AURA L5的指导价为10.99万元",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5 的电机功率",
+    "一汽-大众ID. AURA L5 的 CLTC续航",
+    "一汽-大众ID. AURA L5 的车身尺寸",
+    "一汽-大众ID. AURA L5 的轴距",
+    "比亚迪第三代秦PLUS EV 的指导价",
+    "比亚迪第三代秦PLUS EV 的车身尺寸",
+    "比亚迪第三代秦PLUS EV 的轴距",
+    "比亚迪第三代秦PLUS EV 的电池容量",
+    "比亚迪第三代秦PLUS EV 的 CLTC续航",
+    "小鹏MONA M03 的电机功率与CLTC续航"
+  ]
+}

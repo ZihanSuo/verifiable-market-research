@@ -1,0 +1,107 @@
+[
+  {
+    "attempt": 0,
+    "issues": [
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：AURA L5 competes on standard range rather than entry price.** Its 580 km CLTC range across all trims exceeds the third-g",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：- **The top trim faces direct pressure from XPeng.** The L5 Max promotional price nearly matches the MONA M03 Max entry ",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：The L5 launched on December 17, 2026, immediately after the third-generation Qin PLUS EV on December 16, 2026.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：The L5 entry list-price premium over the Qin is 11.49 − 9.99 = 1.50万元.",
+        "fact_index": null
+      },
+      {
+        "code": "number_not_in_fact",
+        "severity": "severe",
+        "message": "数字 ['47.52', '58.5'] 在引用的事实里找不到：[F2][F16] Its larger battery and longer rated range provide a tangible justification: 58.5 kWh versus 47.52 kWh, both LF",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：XPeng instead offers a choice between longer range and advanced assistance at the same 12.98万元 list price.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：The L5 combines Volkswagen’s CMP electric platform with CEA 1.4 electrical architecture.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：Its Max trim uses a Horizon Journey 6H processor rated at 420 TOPS, 192-line lidar and CARIZON HS8.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：XPeng reports 750 TOPS for Max and 1500 TOPS for Ultra SE, alongside VLA-based software.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：Eligible NEVs purchased during 2026–2027 receive a purchase-tax reduction of 50%, capped at 1.5万元 per vehicle.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：National scrappage and replacement subsidies are mutually exclusive: 12% capped at 2万元 or 8% capped at 1.5万元, respective",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：BYD’s 3000元 replacement offer requires invoicing by December 31, 2026.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：The ID.ERA 5S launch package included an incentive requiring orders by September 30.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：Volkswagen reportedly claims more than 15000 cumulative L5 orders since November 16.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：The Qin’s upper-trim list price is below the L5 entry list price by 11.49 − 10.99 = 0.50万元.",
+        "fact_index": null
+      }
+    ],
+    "n_numbers": 58,
+    "n_traced": 26,
+    "ok": false
+  },
+  {
+    "attempt": 1,
+    "issues": [],
+    "n_numbers": 53,
+    "n_traced": 53,
+    "ok": true
+  }
+]

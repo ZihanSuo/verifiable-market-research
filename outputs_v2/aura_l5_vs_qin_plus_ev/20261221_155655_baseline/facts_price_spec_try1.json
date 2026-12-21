@@ -1,0 +1,104 @@
+{
+  "dimension": "price_spec",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "指导价",
+      "value": "11.49万元",
+      "source_url": "https://auto.sina.cn/2026-12-20/detail-inketzea3644864.d.html?vt=4",
+      "quote": "指导价11.49万元，按上市发布口径是在限时权益期内下定并叠加5000元限时补贴后的价格，并非无条件直降。",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "限时价",
+      "value": "10.99万元",
+      "source_url": "https://auto.sina.cn/2026-12-20/detail-inketzea3644864.d.html?vt=4",
+      "quote": "10.99万元的限时权益价对应ID. AURA L5 580 Plus。",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "指导价",
+      "value": "9.99万元及10.99万元",
+      "source_url": "https://ai.autohome.com.cn/content/f7abbc43ca889a30",
+      "quote": "指导价分别是9.99万元以及10.99万元，限时优享价分别是9.69万元以及10.69万元。",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "限时价",
+      "value": "9.69万元及10.69万元",
+      "source_url": "https://ai.autohome.com.cn/content/f7abbc43ca889a30",
+      "quote": "限时优享价分别是9.69万元以及10.69万元。",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "车身尺寸",
+      "value": "4840/1900/1498mm",
+      "source_url": "https://ai.autohome.com.cn/content/277e4c0fe14e6a1b",
+      "quote": "车身三围来到4840/1900/1498mm，轴距2800mm。",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "轴距",
+      "value": "2800mm",
+      "source_url": "https://ai.autohome.com.cn/content/277e4c0fe14e6a1b",
+      "quote": "轴距增至2800mm。",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "电池容量",
+      "value": "N/A",
+      "source_url": "https://auto.sina.cn/2026-12-17/detail-inkemupz0379785.d.html?vt=4",
+      "quote": "电池本身则全系采用宁德时代磷酸铁锂、CLTC续航580公里。",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "电池容量",
+      "value": "N/A",
+      "source_url": "https://www.xiaopeng.com/m03/configuration.html?fromto=GWDHSJ",
+      "quote": "磷酸铁锂电池（IP68级防尘防水）",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "续航",
+      "value": "580公里",
+      "source_url": "https://auto.sina.cn/2026-12-17/detail-inkemupz0379785.d.html?vt=4",
+      "quote": "CLTC续航580公里。",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "配置版本",
+      "value": "三个版本",
+      "source_url": "https://ai.autohome.com.cn/content/ba3004906aa9a3d6",
+      "quote": "上市，一共三个版本，限时权益",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "配置版本",
+      "value": "两款配置版本",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/27128684",
+      "quote": "两款车型续航均为505公里。",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "续航",
+      "value": "最大为610公里",
+      "source_url": "https://cj.sina.cn/articles/view/7879995971/1d5af324306801tdk8?froms=ggmp",
+      "quote": "540长续航Plus，610超长续航Max。",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "比亚迪第三代秦PLUS EV：未找到各价位版本之间最大的配置差异。"
+  ]
+}

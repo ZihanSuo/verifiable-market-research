@@ -1,0 +1,82 @@
+{
+  "dimension": "sentiment",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "优点",
+      "value": "底盘扎实、品质高",
+      "source_url": "https://k.sina.cn/article_7880069023_1d5b04f9f06802ff87.html?vt=4&from=auto",
+      "quote": "底盘扎实是大众的传统强项，L5定位中型掀背纯电家轿，底盘调校延续了德系车的稳健风格，高速巡航和过弯支撑性在同价位中属于第一梯队。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "价格竞争力",
+      "value": "主打“德系体系+中国智能+中型尺寸”的组合拳，打破了合资电车贵且配置低的固有认知",
+      "source_url": "https://news.qq.com/rain/a/20261219A08KQB00",
+      "quote": "ID.AURA序列的核心竞争力，在于把合资品质与本土智能配置打包，打入主流家用车的价格腹地，打破了“合资电车贵且配置低”的固有认知。",
+      "source_type": "media"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "槽点",
+      "value": "补贴后价格不理想，需置换旧车才可享受优惠",
+      "source_url": "https://m.sohu.com/a/1116612030_120558317",
+      "quote": "9.69万元是叠加3000元置换补贴之后的价格，车主需要凭旧车行驶证申请。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "价格竞争力",
+      "value": "10万元这个价位，这套组合此前几乎没有出现过",
+      "source_url": "https://m.sohu.com/a/1116612030_120558317",
+      "quote": "在10万元这个价位，这套组合此前几乎没有出现过。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "优点",
+      "value": "智驾表现成熟，空间合理",
+      "source_url": "https://weibo.com/2/detail/comos:nkcpxzf0058300?utm_source=comos",
+      "quote": "多数车主对智驾表现给出正面评价，尤其是高速路段的车道保持和自动变道，被反复提到“比预期成熟”。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "槽点",
+      "value": "后排空间不足，冬季续航下降",
+      "source_url": "https://weibo.com/2/detail/comos:nkcpxzf0058300?utm_source=comos",
+      "quote": "后排腿部空间和头部空间是车主反馈最集中的槽点。身高175cm以上的乘客坐后排，膝盖离前排座椅靠背余量有限，溜背造型也压缩了后排头部空间。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "槽点",
+      "value": "用户反馈认为智能驾驶的体验尚需提升，尤其在软件迭代和实际使用中需要验证。",
+      "source_url": "https://auto.sina.cn/2026-12-18/detail-inkenmma6334778.d.html?vt=4",
+      "quote": "大众ID. AURA L5上市：智能掀背超级家轿配置与市场反馈解读。",
+      "source_type": "user_generated"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "优点",
+      "value": "配备后驱和五连杆独立悬架，提升了行驶稳定性和舒适性。",
+      "source_url": "https://chejiahao.m.autohome.com.cn/pingan/chejiahao/detailinfo/27148337",
+      "quote": "这一代车型在平台、底盘、空间、内饰以及智能安全层面完成大范围调整，也把后驱、五连杆悬架这套以往更高价位才会出现的硬件，带到十万级纯电轿车市场。",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "价格竞争力",
+      "value": "在10-20万的纯电轿车市场中，具备明显价格优势。",
+      "source_url": "https://chejiahao.m.autohome.com.cn/info/25129349",
+      "quote": "在10-20万纯电轿车市场，新款MONA M03具备明显优势，同时也面临同质化与价格竞争压力。",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5：未找到用户反馈关于软件体验和智能驾驶的详细描述。",
+    "比亚迪第三代秦PLUS EV：未找到用户反馈具体的槽点评价。",
+    "小鹏MONA M03：未找到用户反馈关于在竞争对手面前的强项和槽点的具体讨论。"
+  ]
+}

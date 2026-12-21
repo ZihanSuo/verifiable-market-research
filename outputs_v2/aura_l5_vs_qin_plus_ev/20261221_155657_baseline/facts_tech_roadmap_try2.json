@@ -1,0 +1,73 @@
+{
+  "dimension": "tech_roadmap",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "辅助驾驶方案",
+      "value": "该车采用4纳米座舱芯片，算力达到17万DMIPS，支持城市和高速NOA，传感器由大众中国与小鹏联合开发，整体OTA能力强。",
+      "source_url": "https://www.jnexpert.com/article/detail?id=38888",
+      "quote": "在一个集成控制盒里，右脑是一颗 4 纳米座舱芯片，算力达到 17 万 DMIPS，比目前主流的高通 8155 芯片高出 60%；左脑是一颗车规级 MCU，专门负责车身控制和功能安全。物理上合在一个盒子里省下了线束和硬件成本，逻辑上保持隔离，依然守住了传统车企看重的功能安全底线。",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "辅助驾驶方案",
+      "value": "该车结合高性能座舱芯片MT8676，车载计算平台支持高性能算法，定位准确，同时具备开放的OTA能力。",
+      "source_url": "https://www.xiaopeng.com/m03_2026.html",
+      "quote": "MT8676高性能座舱芯片",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "OTA能力",
+      "value": "该车支持整车OTA升级，系统功能会随着使用而不断更新。",
+      "source_url": "https://antutu.com/doc/138838",
+      "quote": "系统支持整车OTA升级，功能越用越新。",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "辅助驾驶方案",
+      "value": "该车搭载天神之眼C辅助驾驶系统，执行辅助驾驶时要求驾驶员保持注意力并随时接管。",
+      "source_url": "https://ai.autohome.com.cn/content/3d52ae529f9130aa",
+      "quote": "第三代秦PLUS EV在部分车型搭载天神之眼C辅助驾驶系统，辅助驾驶还需驾驶员保持注意力并随时接管。",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "电气架构和平台",
+      "value": "该车基于CMP平台和CEA 1.4电子电气架构，搭载155kW电机，支持L2级助驾。",
+      "source_url": "https://ai.autohome.com.cn/content/2b50ef22f6bb4f53",
+      "quote": "该车基于CMP纯电平台和CEA 1.4电子电气架构，智驾方案为酷睿程端到端系统。",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "辅助驾驶方案",
+      "value": "该车搭载192线激光雷达和地平线征程6H芯片（420TOPS算力），支持城市与高速NOA。",
+      "source_url": "https://auto.sina.cn/2026-12-19/detail-inkeqqka5892406.d.html?vt=4",
+      "quote": "ID. AURA L5搭载192线高性能激光雷达、地平线征程6H芯片，算力达420TOPS，支持城市与高速NOA、车位到车位领航。",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "电气架构和平台",
+      "value": "该车基于CMP平台和CEA 1.4电子电气架构，支持高阶智驾功能。",
+      "source_url": "https://auto.sina.cn/2026-12-18/detail-inkenrsy6227287.d.html?vt=4",
+      "quote": "ID. AURA L5基于CMP平台与CEA 1.4电子电气架构打造。",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "座舱芯片和OTA能力",
+      "value": "该车搭载高效能座舱芯片，支持高效的OTA功能。",
+      "source_url": "https://cnevpost.com/2026/03/30/xpeng-sets-apr-2-launch-for-2026-mona-m03",
+      "quote": "小鹏MONA M03具备高效能座舱芯片，支持高效的OTA功能。",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "比亚迪第三代秦PLUS EV：未找到关于其座舱芯片的具体信息。",
+    "小鹏MONA M03：未找到关于其辅助驾驶方案（所用芯片、算力、传感器等）的具体信息。"
+  ]
+}
