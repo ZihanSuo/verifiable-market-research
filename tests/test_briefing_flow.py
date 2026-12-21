@@ -14,8 +14,9 @@ import pytest
 
 from src.briefing_flow import mcp_server
 from src.briefing_flow.checks import check_briefing, check_table, load_fetched_urls, numbers_in
-from src.briefing_flow.flow import REQUIRED_SECTIONS, BriefingFlow, PlanScopeError, RunPaths, validate_plan
+from src.briefing_flow.flow import BriefingFlow, PlanScopeError, RunPaths, validate_plan
 from src.briefing_flow.models import BriefingBrief, Fact, FactTable, PlannedDimension, ResearchPlan
+from tests.car import REQUIRED_SECTIONS
 
 REPO = Path(__file__).resolve().parents[1]
 BRIEF_PATH = REPO / "briefs" / "v2" / "aura_l5_vs_qin_plus_ev.json"

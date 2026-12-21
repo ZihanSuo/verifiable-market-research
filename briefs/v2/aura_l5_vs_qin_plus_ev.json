@@ -1,15 +1,15 @@
 {
   "case_id": "aura_l5_vs_qin_plus_ev",
+  "extends": "profiles/cn_auto.json",
   "target": "一汽-大众ID. AURA L5",
   "launch_date": "2026-12-17",
   "competitors": [
     "比亚迪第三代秦PLUS EV",
     "小鹏MONA M03"
   ],
-  "vw_reference": [
+  "references": [
     "上汽大众ID.ERA 5S"
   ],
-  "audience": "Volkswagen Group China product strategy team (Group ICV Intelligence)",
   "output_language": "en",
   "notes": "研究者是没有内部资料的外部分析者，只用公开信息。ID. AURA L5 与第三代秦PLUS EV 只差一天上市（12月16日、17日）。ID.ERA 5S 是大众体系内同价位的插混车型，用来看内部协同或内部竞争。官方宣称（订单数、功能描述）要标明是厂商口径。",
   "dimensions": [

@@ -4,7 +4,7 @@ v1 的问题：任务一个接一个跑，后面的任务把前面所有输出�
 前面写错的数字会被后面直接沿用；价格、技术、政策这些互不依赖的部分也被迫排队。
 
 v2 的五步：
-1. plan        规划员把每个维度要查的问题列出来；车型范围由 brief 固定，代码校验不许越界
+1. plan        规划员把每个维度要查的问题列出来；对比范围由 brief 固定，代码校验不许越界
 2. research    4个研究员并行，各自只看到自己的维度，交结构化事实表
 3. （分支内）   每张事实表单独过代码质检，没过的分支带着问题清单返工，其他分支不重跑
 4. synthesize  分析师只拿通过质检的事实写简报，没有搜索工具
@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import sys
 import threading
 import time
@@ -29,24 +30,15 @@ import yaml
 from crewai.flow.flow import Flow, listen, start
 from pydantic import BaseModel, Field
 
-from .checks import (REC_HEADING, SEVERE, TableCheck, check_briefing, check_recommendations, check_table,
+from .checks import (SEVERE, TableCheck, check_briefing, check_recommendations, check_table,
                      load_fetched_urls, verified_facts)
-from .compare import METRICS, build_comparison, computed_facts, insert_tables, metric_instructions
+from .compare import build_comparison, computed_facts, insert_tables, metric_instructions
 from .models import BriefingBrief, Dimension, Fact, FactTable, PlannedDimension, ResearchPlan
 from .search import QUOTA
 
 PKG_DIR = Path(__file__).resolve().parent
 REPO_ROOT = PKG_DIR.parents[1]
 CONFIG_DIR = PKG_DIR / "config"
-REQUIRED_SECTIONS = [
-    "Key Takeaways",
-    "Price and Specs",
-    "Technology",
-    "Policy Context",
-    "Market Reaction and Sales",
-    "Data Gaps",
-    REC_HEADING,
-]
 
 
 # ---------------------------------------------------------------- 配置
@@ -69,6 +61,21 @@ def resolve_models(profile: str | None = None) -> dict[str, str]:
 
 def read_prompt(name: str) -> str:
     return (CONFIG_DIR / "prompts" / f"{name}.md").read_text(encoding="utf-8")
+
+
+def render_prompt(name: str, brief: BriefingBrief) -> str:
+    """把 brief 里的行业内容填进提示词。核对规则写在模板里，brief 改不了。
+
+    漏填的占位符直接报错，不让半成品提示词发给模型。"""
+    w = brief.wording
+    fills = {
+        "industry": brief.industry, "object": w.object, "object_en": w.object_en, "price": w.price, "target": brief.target,
+        "version_fields": w.version_fields, "version_label_example": f"{w.version_label_example}，" if w.version_label_example else "",
+        "price_pages": w.price_pages, "analyst_role": brief.analyst_role, "audience": brief.audience, "task_en": brief.task_en,
+        "money_label": brief.money.label, "sections": "\n".join(f"## {s}" for s in brief.sections),
+    }
+    text = re.sub(r"\{\{(\w+)\}\}", lambda m: fills[m.group(1)], read_prompt(name))
+    return text
 
 
 # ---------------------------------------------------------------- 运行上下文
@@ -146,11 +153,11 @@ def make_planner(models: dict[str, str], usage: Usage) -> Planner:
     def run(brief: BriefingBrief) -> ResearchPlan:
         from crewai import Agent
 
-        agent = Agent(role="研究规划员", goal="把 brief 拆成可检索的具体问题", backstory=read_prompt("planner"),
+        agent = Agent(role="研究规划员", goal="把 brief 拆成可检索的具体问题", backstory=render_prompt("planner", brief),
                       llm=_llm(models["planner"]), verbose=False)
         msg = (
             f"Brief：\n{brief.model_dump_json(indent=2)}\n\n"
-            f"可用车型名（只能原样使用）：{brief.entities}\n"
+            f"可用{brief.wording.object}名（只能原样使用）：{brief.entities}\n"
             f"维度 key 必须是：{[d.key for d in brief.dimensions]}"
         )
         out = _kickoff(agent, "planner", usage, msg, response_format=ResearchPlan)
@@ -181,18 +188,18 @@ def make_researcher(models: dict[str, str], usage: Usage, paths: RunPaths) -> Re
             },
         )
         agent = Agent(role=f"研究员：{dim.name}", goal="交一张每条都能被代码核对的事实表",
-                      backstory=read_prompt("researcher"), llm=_llm(models["researcher"]),
+                      backstory=render_prompt("researcher", brief), llm=_llm(models["researcher"]),
                       max_iter=25, verbose=False)
         agent.tools = restore_tool_names(agent.get_mcp_tools([server]))
         msg = (
-            f"维度：{dim.name}（key={dim.key}）\n车型范围：{planned.entities}\n"
+            f"维度：{dim.name}（key={dim.key}）\n{brief.wording.object}范围：{planned.entities}\n"
             f"优先站点：{dim.site_hints}\n背景：{brief.notes}\n\n要回答的问题：\n"
             + "\n".join(f"- {q}" for q in planned.questions)
         )
         if dim.need_lineup:
-            msg += "\n\n" + read_prompt("lineup")
+            msg += "\n\n" + render_prompt("lineup", brief)
         if dim.need_metrics:
-            msg += "\n\n" + metric_instructions(dim.need_metrics)
+            msg += "\n\n" + metric_instructions(brief, dim.need_metrics)
         if feedback:
             msg += f"\n\n上一版事实表没通过代码质检。只处理下面列出的问题，已通过的事实代码会保留：\n{feedback}"
         # 不用 response_format：带工具时 CrewAI 会另起一次模型调用把文字转成表格，那次调用看不到网页，
@@ -215,16 +222,17 @@ def make_synthesizer(models: dict[str, str], usage: Usage) -> Synthesizer:
     def run(brief: BriefingBrief, facts: list[Fact], gaps: dict[str, list[str]], feedback: str) -> str:
         from crewai import Agent
 
-        agent = Agent(role="Senior analyst, ICV Intelligence", goal="Write a fact-traceable management briefing",
-                      backstory=read_prompt("synthesizer"), llm=_llm(models["synthesizer"]), verbose=False)
+        agent = Agent(role="Senior analyst", goal="Write a fact-traceable management briefing",
+                      backstory=render_prompt("synthesizer", brief), llm=_llm(models["synthesizer"]), verbose=False)
         fact_lines = "\n".join(
             f"[F{i + 1}] {'' if f.kind == 'fact' else f.kind.upper() + ' | '}{f.entity} | {f.attribute} | {f.value} | {f.source_type} | {f.source_url}\n      quote: {f.quote}"
             for i, f in enumerate(facts)
         )
         gap_lines = "\n".join(f"- {k}: {g}" for k, gs in gaps.items() for g in gs) or "（无）"
         msg = (
-            f"Target vehicle: {brief.target} (launched {brief.launch_date})\n"
-            f"Competitors: {brief.competitors}\nVW reference models: {brief.vw_reference}\n"
+            f"Target {brief.wording.object_en}: {brief.target}{f' (launched {brief.launch_date})' if brief.launch_date else ''}\n"
+            f"Competitors: {brief.competitors}\nThe reader's own reference {brief.wording.object_en}s: {brief.references}\n"
+            f"English names: {brief.names_en}\n"
             f"Audience: {brief.audience}\nContext: {brief.notes}\n\n"
             f"VERIFIED FACTS:\n{fact_lines}\n\nKNOWN GAPS:\n{gap_lines}"
         )
@@ -246,7 +254,7 @@ class PlanScopeError(ValueError):
 
 
 def validate_plan(brief: BriefingBrief, plan: ResearchPlan) -> ResearchPlan:
-    """规划不许越界：维度必须对上 brief，车型只能用 brief 里的原名。越界的车型直接剔除并记录。"""
+    """规划不许越界：维度必须对上 brief，对象只能用 brief 里的原名。越界的直接剔除。"""
     allowed = set(brief.entities)
     keys = {d.key for d in brief.dimensions}
     by_key = {p.key: p for p in plan.dimensions if p.key in keys}
@@ -257,8 +265,8 @@ def validate_plan(brief: BriefingBrief, plan: ResearchPlan) -> ResearchPlan:
     for d in brief.dimensions:
         p = by_key[d.key]
         ents = [e for e in p.entities if e in allowed] or [brief.target]
-        if d.need_lineup or any(METRICS[m].per_entity for m in d.need_metrics):
-            ents = brief.entities  # 对比表要每款车都有，规划员不能漏
+        if d.need_lineup or any(brief.metric(m).per_entity for m in d.need_metrics):
+            ents = brief.entities  # 对比表要每个对象都有，规划员不能漏
         cleaned.append(PlannedDimension(key=d.key, questions=p.questions or d.questions, entities=ents))
     return ResearchPlan(dimensions=cleaned)
 
@@ -338,18 +346,17 @@ def search_quota_hit(audit: Path, since: float) -> bool:
     return any(r["ts"] >= since for r in recs)
 
 
-def load_branch(paths: RunPaths, key: str, entities: list[str], need_lineup: bool = False,
-                need_metrics: list[str] | None = None) -> tuple[BranchResult, int] | None:
+def load_branch(paths: RunPaths, brief: BriefingBrief, dim: Dimension, entities: list[str]) -> tuple[BranchResult, int] | None:
     """读出一个分支已落盘的最后一版事实表，用当前规则重新质检。返回（分支结果, 最后一轮编号）。
 
     不直接采信旧的 check 文件：质检规则可能在中断期间改过。"""
+    key = dim.key
     tries = {int(p.stem.rsplit("_try", 1)[1]) for p in paths.root.glob(f"facts_{key}_try*.json")}
     if not tries:
         return None
     last = max(tries)
     table = FactTable.model_validate(paths.read_json(f"facts_{key}_try{last}.json"))
-    check = check_table(table, entities, load_fetched_urls(paths.audit, branch=key), paths.pages, need_lineup,
-                        need_metrics)
+    check = check_table(table, entities, load_fetched_urls(paths.audit, branch=key), paths.pages, brief, dim)
     attempts = paths.read_json(f"attempts_{key}.json")
     if attempts is None:  # 加断点续跑之前的运行没有这个文件，从质检文件里还原，耗时查不到
         attempts = []
@@ -372,7 +379,7 @@ def run_branch(brief: BriefingBrief, dim: Dimension, planned: PlannedDimension, 
     table = FactTable(dimension=dim.key)
     check = TableCheck(dimension=dim.key)
     first = 0
-    saved = load_branch(paths, dim.key, planned.entities, dim.need_lineup, dim.need_metrics) if resume else None
+    saved = load_branch(paths, brief, dim, planned.entities) if resume else None
     if saved:
         prev, last = saved
         if prev.check.ok:
@@ -397,7 +404,7 @@ def run_branch(brief: BriefingBrief, dim: Dimension, planned: PlannedDimension, 
         n_kept = len(kept)
         table = merge_kept(kept, new_table)
         fetched = load_fetched_urls(paths.audit, branch=dim.key)
-        check = check_table(table, planned.entities, fetched, paths.pages, dim.need_lineup, dim.need_metrics)
+        check = check_table(table, planned.entities, fetched, paths.pages, brief, dim)
         attempts.append({
             "attempt": attempt, "seconds": round(time.time() - t0, 1), "n_facts": len(table.facts),
             "n_kept": n_kept, "n_passed": len(check.passed_facts), "n_severe": check.n_severe,
@@ -519,13 +526,13 @@ class BriefingFlow(Flow[BriefingState]):
             else:
                 md = self.synthesizer(self.brief, facts, self.state.gaps, feedback)
                 draft.write_text(md, encoding="utf-8")
-            chk = check_briefing(md, facts, REQUIRED_SECTIONS, comp.text)
+            chk = check_briefing(md, facts, self.brief.required_sections, comp.text)
             chk.issues.extend(check_recommendations(md, facts))
             checks.append({"attempt": attempt, **chk.to_dict()})
             if chk.ok:
                 break
             feedback = chk.feedback()
-        md = insert_tables(md, comp)
+        md = insert_tables(md, comp, self.brief)
         self._comparison = comp
         self.state.briefing = md
         self.state.briefing_ok = checks[-1]["ok"]
@@ -582,7 +589,7 @@ def resume_status(brief: BriefingBrief, paths: RunPaths, settings: dict) -> list
     lines = []
     dims = {d.key: d for d in brief.dimensions}
     for p in validate_plan(brief, ResearchPlan.model_validate(plan)).dimensions:
-        saved = load_branch(paths, p.key, p.entities, dims[p.key].need_lineup, dims[p.key].need_metrics)
+        saved = load_branch(paths, brief, dims[p.key], p.entities)
         if saved is None:
             lines.append(f"{p.key}：没有落盘的事实表，重新调研")
             continue

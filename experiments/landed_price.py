@@ -13,7 +13,7 @@ import json
 from pathlib import Path
 
 from src.briefing_flow.checks import numbers_in
-from src.briefing_flow.compare import purchase_tax, subsidy
+from src.briefing_flow.calculators import purchase_tax, subsidy
 from src.briefing_flow.models import Fact
 
 

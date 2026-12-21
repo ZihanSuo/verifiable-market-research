@@ -68,7 +68,7 @@ def main() -> None:
         raise
     print(json.dumps(summary, ensure_ascii=False, indent=2))
     from .export import export_run
-    print("Word：", export_run(run_dir, f"{brief.names_en.get(brief.target, brief.target)}: launch briefing"))
+    print("Word：", export_run(run_dir, brief.title))
 
 
 if __name__ == "__main__":

@@ -6,8 +6,9 @@ import pytest
 
 from src.briefing_flow import mcp_server
 from src.briefing_flow.checks import check_briefing, check_table, load_fetched_urls
-from src.briefing_flow.flow import REQUIRED_SECTIONS, RunPaths, run_branch
-from src.briefing_flow.models import BriefingBrief, Fact, FactTable, PlannedDimension
+from src.briefing_flow.flow import RunPaths, run_branch
+from src.briefing_flow.models import BriefingBrief, Dimension, Fact, FactTable, PlannedDimension
+from tests.car import CAR, REQUIRED_SECTIONS
 from tests.test_briefing_flow import BRIEF_PATH, PAGE_HTML, URL, _fact, _md, _Resp
 
 A, B = "一汽-大众ID. AURA L5", "比亚迪第三代秦PLUS EV"
@@ -27,7 +28,7 @@ def env(tmp_path, monkeypatch):
 
 def _codes(env, facts, gaps=(), need=True, ents=(A,)):
     t = FactTable(dimension="price_spec", facts=facts, gaps=list(gaps))
-    return {i.code for i in check_table(t, list(ents), load_fetched_urls(env.audit), env.pages, need_lineup=need).issues}
+    return {i.code for i in check_table(t, list(ents), load_fetched_urls(env.audit), env.pages, CAR, Dimension(key="d", name="d", need_lineup=need)).issues}
 
 
 def test_old_fact_files_still_load():

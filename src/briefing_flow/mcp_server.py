@@ -152,7 +152,7 @@ def _search(query: str, site: str, num: int) -> list[dict]:
 
 
 def web_search(query: str, site: str | None = "", num: int | None = 8) -> str:
-    """只搜索，不打开网页。site 可选，例如 dongchedi.com、gov.cn。只返回标题和链接。
+    """只搜索，不打开网页。site 可选，例如 gov.cn。只返回标题和链接。
 
     标题不能当证据。要引用某个页面，必须先用 fetch_page 打开它。一般情况请直接用 search_and_open。
     """
@@ -179,7 +179,7 @@ def matching_lines(text: str, keywords: list[str], limit: int = 1500) -> str:
 def search_and_open(query: str, keywords: str, site: str | None = "", pages: int | None = 3) -> str:
     """搜索并真正打开前几个结果，返回每个页面里含关键词的原文。首选工具。
 
-    query 写车型名加要查的内容。keywords 用空格分隔，写希望在正文里出现的词，例如“指导价 万元 续航”。
+    query 写研究对象的名字加要查的内容。keywords 用空格分隔，写希望在正文里出现的词，用网页的语言写。
     返回的每一行都是页面原文，可以直接逐字复制当 quote，source_url 用该段上方的 URL。
     """
     try:

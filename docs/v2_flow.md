@@ -107,7 +107,24 @@ brief 里可以写 `market`，不写就是中国、中文：
 ```
 
 国家和语言只影响排序。`only_language` 只留这种语言的网页，只有 Tavily 支持。
-提示词和对比表目前是按汽车和大众的场景写的，换行业还要另外改。
+
+## 换行业
+
+行业内容全部写在 brief 里，不用改代码。提示词模板里的核对规则（逐字摘录、数字要有出处、查不到写进缺口、建议要有依据）是固定的，brief 改不了，因为代码按这些规则核对。
+
+| 字段 | 填什么 |
+|---|---|
+| `industry`、`analyst_role`、`audience`、`task_en` | 研究员和分析师的身份，报告给谁看，写什么 |
+| `wording` | 研究对象叫什么，用哪种价格，版本名包含哪几项，去哪类页面核对 |
+| `money` | 货币单位。`wan` 按万元读，`plain` 按原数字读 |
+| `metrics` | 要对比的指标。每项写怎么查（`how`）、怎么读（`unit`）、怎么摆（`display`） |
+| `sections` | 中间几节的标题。Key Takeaways、Data Gaps、Recommendations 固定有 |
+| `calculator` | 可选的专用计算。目前只有中国新能源车到手价 |
+
+同一行业的配置可以放进一个文件，用 `"extends": "profiles/cn_auto.json"` 引用，brief 自己写了的字段优先。
+字段写错在启动时就会报出来，不会花到模型的钱。可以先加 `--dry-run` 看。
+
+现成的例子：汽车 `briefs/v2/aura_l5_vs_qin_plus_ev.json`，泰国彩妆 `briefs/v2/flowerknows_thailand.json`。**彩妆这份只做过离线测试，还没有真跑过。**
 
 ## 断点续跑
 

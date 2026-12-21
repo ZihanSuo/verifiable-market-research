@@ -6,14 +6,23 @@ import pytest
 from docx import Document
 
 from src.briefing_flow.checks import check_briefing, check_metric, check_recommendations, check_table
-from src.briefing_flow.compare import POLICY, build_comparison, computed_facts, insert_tables, read_number
+from src.briefing_flow.calculators import CnNevPricePaid
+from src.briefing_flow.compare import build_comparison, computed_facts, insert_tables
+from src.briefing_flow.compare import read_number as _read
 from src.briefing_flow.export import to_docx
-from src.briefing_flow.flow import REQUIRED_SECTIONS, BriefingFlow, validate_plan
+from src.briefing_flow.flow import BriefingFlow, validate_plan
 from src.briefing_flow.models import BriefingBrief, Dimension, Fact, FactTable, PlannedDimension, ResearchPlan
+from tests.car import CAR, REQUIRED_SECTIONS
 
 A, B = "甲车", "乙车"
-BRIEF = BriefingBrief(case_id="c", target=A, launch_date="2026-01-01", competitors=[B], names_en={A: "Car A", B: "Car B"},
-                      dimensions=[Dimension(key="k", name="k")])
+POLICY = CnNevPricePaid.POLICY
+# 借用汽车 brief 的指标和用词，只换车型，数字是编的
+BRIEF = CAR.model_copy(update=dict(case_id="c", target=A, competitors=[B], references=[], names_en={A: "Car A", B: "Car B"},
+                                   dimensions=[Dimension(key="k", name="k", need_lineup=True)]))
+
+
+def read_number(f):
+    return _read(f, BRIEF)
 
 
 def F(entity=A, attribute="a", value="v", **kw) -> Fact:
@@ -75,7 +84,7 @@ def test_tables_show_values_citations_and_gaps():
     assert "| CLTC electric range | 580 km [F12] | Not verified |" in comp.price_tables
     assert "Top, 45.20 [F8][F11]" in comp.price_tables
     assert "| Car A | 1,200 [F13] | 900 [F14] |" in comp.sales_table and "No verified monthly data for Car B." in comp.sales_table
-    md = insert_tables("## Price and Specs\nText.\n\n## Market Reaction and Sales\nMore.", comp)
+    md = insert_tables("## Price and Specs\nText.\n\n## Market Reaction and Sales\nMore.", comp, BRIEF)
     assert md.index("Core comparison") < md.index("Text.") < md.index("Units per month") < md.index("More.")
 
 
@@ -97,15 +106,15 @@ def test_computed_number_can_be_cited_and_version_table_covers_lineup():
     (F(kind="computed"), "computed_by_model"), (F(kind="lineup", attribute="低配", value="9万", label_en="Base 520"), "bad_label"),
 ])
 def test_unusable_tags_are_rejected(fact, code):
-    assert code in {i.code for i in check_metric(fact, 0)}
+    assert code in {i.code for i in check_metric(fact, 0, BRIEF)}
 
 
 def test_missing_metric_and_version_name(tmp_path):
     t = FactTable(dimension="d", facts=[F(kind="lineup", attribute="低配", value="9万"), F(metric="offer_price", attribute="低配版", value="8万")])
-    codes = [i.code for i in check_table(t, [A], set(), tmp_path, need_metrics=["range_ev", "vat_rate"]).issues]
+    codes = [i.code for i in check_table(t, [A], set(), tmp_path, brief=BRIEF, dim=Dimension(key="k", name="k", need_metrics=["range_ev", "vat_rate"])).issues]
     assert "unknown_version" in codes and codes.count("missing_metric") == 2
     t.gaps = [f"{A}：未找到CLTC纯电续航", "未找到汽车增值税税率"]
-    assert "missing_metric" not in [i.code for i in check_table(t, [A], set(), tmp_path, need_metrics=["range_ev", "vat_rate"]).issues]
+    assert "missing_metric" not in [i.code for i in check_table(t, [A], set(), tmp_path, brief=BRIEF, dim=Dimension(key="k", name="k", need_metrics=["range_ev", "vat_rate"])).issues]
 
 
 def test_null_optional_fields_do_not_void_the_table():
@@ -145,6 +154,7 @@ def test_flow_inserts_tables_and_exports_word(tmp_path):
         return "\n".join(f"## {s}\n" for s in REQUIRED_SECTIONS) + GOOD
 
     b = BRIEF.model_copy(deep=True)
+    b.dimensions = [Dimension(key="k", name="k")]
     flow = BriefingFlow(b, tmp_path / "run", synthesizer=synth, settings={"max_branch_retries": 0, "max_briefing_rewrites": 0, "max_parallel": 1},
                         planner=lambda b: ResearchPlan(dimensions=[PlannedDimension(key="k", questions=["q"], entities=[A, B])]),
                         researcher=lambda *a: FactTable(dimension="k"))

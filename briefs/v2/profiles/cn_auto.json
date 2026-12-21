@@ -1,0 +1,121 @@
+{
+  "industry": "中国汽车行业",
+  "analyst_role": "a senior analyst on Volkswagen Group China's ICV Intelligence team",
+  "task_en": "a one-page management briefing on a newly launched vehicle",
+  "report_title": "{target}: launch briefing",
+  "audience": "Volkswagen Group China product strategy team (Group ICV Intelligence)",
+  "wording": {
+    "object": "车型",
+    "object_en": "vehicle",
+    "price": "厂商指导价",
+    "price_en": "List price",
+    "version_fields": "年款、动力、驱动、座位数",
+    "version_label_example": "例如“增程 Max后驱版 5座”写成 \"EREV Max RWD 5-seat\"",
+    "price_pages": "汽车网站的报价页或参数配置页"
+  },
+  "money": {
+    "label": "RMB 10k",
+    "unit": "wan",
+    "decimals": 2
+  },
+  "sections": [
+    "Price and Specs",
+    "Technology",
+    "Policy Context",
+    "Market Reaction and Sales"
+  ],
+  "comparison_section": "Price and Specs",
+  "series_section": "Market Reaction and Sales",
+  "calculator": "cn_nev_price_paid",
+  "metrics": [
+    {
+      "name": "offer_price",
+      "label": "限时价",
+      "label_en": "Current offer",
+      "how": "某个版本现在的限时价或权益价，每个版本一条。attribute 写版本名，和在售版本清单里的一字不差；value 只写价格。必须置换旧车才能享受的，needs_trade_in 填 true。已经过期的不算",
+      "unit": "money",
+      "versioned": true,
+      "display": "range"
+    },
+    {
+      "name": "range_ev",
+      "label": "CLTC纯电续航",
+      "label_en": "CLTC electric range",
+      "how": "CLTC纯电续航，value 只写一个数字，例如“580km”。各版本不同就分条写，每个在售版本的续航都要覆盖到",
+      "unit": "num",
+      "display": "range",
+      "suffix": " km"
+    },
+    {
+      "name": "nav_from",
+      "label": "领航辅助起配版本",
+      "label_en": "Navigation assistance starts at (list price)",
+      "how": "支持高速或城市领航辅助的最便宜在售版本。attribute 写版本名，和在售版本清单里的一字不差；value 写支持的场景。全系都没有就写进 gaps",
+      "unit": "text",
+      "versioned": true,
+      "display": "cheapest_version"
+    },
+    {
+      "name": "monthly_sales",
+      "label": "月销量",
+      "label_en": "Units per month",
+      "how": "单个车型一个自然月的销量。家族或品牌合计不要打这个标记",
+      "unit": "num",
+      "display": "monthly"
+    },
+    {
+      "name": "vat_rate",
+      "label": "汽车增值税税率",
+      "label_en": "",
+      "how": "乘用车销售适用的增值税税率",
+      "unit": "pct",
+      "per_entity": false,
+      "display": "hidden"
+    },
+    {
+      "name": "tax_rate",
+      "label": "车辆购置税税率",
+      "label_en": "",
+      "how": "车辆购置税法定税率",
+      "unit": "pct",
+      "per_entity": false,
+      "display": "hidden"
+    },
+    {
+      "name": "tax_relief",
+      "label": "新能源购置税减征比例",
+      "label_en": "",
+      "how": "现在购买新能源乘用车，购置税减征的比例，例如“减半征收”。value 不要写上限和日期",
+      "unit": "pct",
+      "per_entity": false,
+      "display": "hidden"
+    },
+    {
+      "name": "relief_cap",
+      "label": "新能源购置税减税上限",
+      "label_en": "",
+      "how": "现在每辆新能源乘用车的购置税减税上限，value 只写金额",
+      "unit": "money",
+      "per_entity": false,
+      "display": "hidden"
+    },
+    {
+      "name": "subsidy_rate",
+      "label": "全国置换更新补贴比例",
+      "label_en": "",
+      "how": "现行全国汽车置换更新补贴，买新能源乘用车按车价补贴的比例。不是报废更新",
+      "unit": "pct",
+      "per_entity": false,
+      "display": "hidden"
+    },
+    {
+      "name": "subsidy_cap",
+      "label": "全国置换更新补贴上限",
+      "label_en": "",
+      "how": "现行全国汽车置换更新补贴，买新能源乘用车的金额上限。不是报废更新",
+      "unit": "money",
+      "per_entity": false,
+      "display": "hidden"
+    }
+  ]
+}

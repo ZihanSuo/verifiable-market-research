@@ -1,12 +1,12 @@
 {
   "case_id": "aito_m7_vs_id_era_9x",
+  "extends": "profiles/cn_auto.json",
   "target": "问界新M7",
   "launch_date": "2026-12-15",
   "competitors": [],
-  "vw_reference": [
+  "references": [
     "上汽大众ID.ERA 9X"
   ],
-  "audience": "Volkswagen Group China product strategy team (Group ICV Intelligence)",
   "output_language": "en",
   "notes": "研究者是没有内部资料的外部分析者，只用公开信息。“问界新M7”指2026年12月15日上市的2027款。M7在2026年内改过不止一次款，网上旧款资料很多，每条事实要写清是哪一款，旧款的价格和参数不能当成新款的。M7有增程和纯电两种动力，写参数时要写清是哪种。ID.ERA 9X 是上汽大众2026年4月上市的增程SUV，是大众体系内的直接对照。官方宣称（订单数、功能描述）要标明是厂商口径。",
   "dimensions": [

@@ -6,8 +6,8 @@ import pytest
 
 from src.briefing_flow import mcp_server
 from src.briefing_flow.checks import check_briefing, check_table, is_empty_value, load_fetched_urls, weak_support
-from src.briefing_flow.flow import REQUIRED_SECTIONS
 from src.briefing_flow.models import FactTable
+from tests.car import REQUIRED_SECTIONS
 from tests.test_briefing_flow import URL, _fact, _md, _Resp
 
 TITLE = "大众ID. AURA L5上市：智能掀背超级家轿配置与市场反馈解读"

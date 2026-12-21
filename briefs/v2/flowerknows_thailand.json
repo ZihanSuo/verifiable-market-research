@@ -1,0 +1,66 @@
+{
+  "case_id": "flowerknows_thailand",
+  "target": "花知晓",
+  "competitors": ["Mistine", "Cathy Doll", "4U2"],
+  "industry": "泰国彩妆市场",
+  "analyst_role": "a senior analyst covering Southeast Asian beauty markets",
+  "audience": "overseas business lead of a Chinese makeup brand",
+  "task_en": "a one-page market briefing on how a Chinese makeup brand compares with local rivals in Thailand",
+  "report_title": "{target} in Thailand: market briefing",
+  "wording": {
+    "object": "品牌",
+    "object_en": "brand",
+    "price": "泰国公开标价",
+    "price_en": "Shelf price",
+    "version_fields": "产品名、品类、容量，套装要注明",
+    "version_label_example": "例如“草莓洛可可 口红 3g”写成 \"Strawberry Rococo lipstick 3g\"",
+    "price_pages": "泰国电商平台或品牌泰国官网的商品页"
+  },
+  "money": {"label": "THB", "unit": "plain", "decimals": 0},
+  "sections": ["Price and Products", "Channels", "Regulation", "Consumer Reaction"],
+  "comparison_section": "Price and Products",
+  "series_section": "Consumer Reaction",
+  "metrics": [
+    {"name": "promo_price", "label": "促销价", "label_en": "Promotional price", "unit": "money", "versioned": true, "display": "range",
+     "how": "某个产品现在在泰国的促销价，每个产品一条。attribute 写产品名，和在售版本清单里的一字不差；value 只写泰铢价格。已经过期的不算"},
+    {"name": "volume", "label": "容量", "label_en": "Net content", "unit": "num", "versioned": true, "display": "range", "suffix": " g/ml", "decimals": 1,
+     "how": "某个产品的净含量。attribute 写产品名，和在售版本清单里的一字不差；value 只写一个带单位的数字"},
+    {"name": "fda_status", "label": "泰国FDA备案", "label_en": "Thai FDA notification", "unit": "text", "display": "list",
+     "how": "品牌产品在泰国FDA的化妆品备案情况，写公开页面上能看到的备案号或状态。没有证据就写进 gaps，不要推断"},
+    {"name": "channel", "label": "销售渠道", "label_en": "Sales channels", "unit": "text", "display": "list",
+     "how": "品牌在泰国有公开证据的销售渠道，一条写一个。分清是品牌官方店、授权经销还是第三方卖家，写在 value 里"}
+  ],
+  "dimensions": [
+    {
+      "key": "price_product",
+      "name": "价格与产品",
+      "questions": ["各品牌在泰国在售的主力口红、眼影、腮红的标价是多少", "这些产品的容量是多少，有没有套装", "目前有没有促销价"],
+      "need_lineup": true,
+      "need_metrics": ["promo_price", "volume"],
+      "site_hints": ["konvy.com", "watsons.co.th", "eveandboy.com"]
+    },
+    {
+      "key": "channel",
+      "name": "销售渠道",
+      "questions": ["各品牌在泰国的线上和线下渠道有哪些", "花知晓在泰国的在售渠道是官方、授权经销还是第三方卖家"],
+      "need_metrics": ["channel"],
+      "site_hints": ["konvy.com", "beautrium.com", "shopee.co.th"]
+    },
+    {
+      "key": "regulation",
+      "name": "法规与准入",
+      "questions": ["化妆品进入泰国要办什么备案，由谁办理", "标签有什么要求", "进口关税和增值税是多少"],
+      "need_metrics": ["fda_status"],
+      "site_hints": ["fda.moph.go.th", "customs.go.th"]
+    },
+    {
+      "key": "sentiment",
+      "name": "消费者反馈",
+      "questions": ["泰国消费者和美妆媒体怎么评价花知晓的包装、显色和价格", "本土品牌被提到最多的优点和槽点是什么"],
+      "site_hints": ["pantip.com", "jeban.com"]
+    }
+  ],
+  "market": {"country": "th", "language": "th", "only_language": true},
+  "names_en": {"花知晓": "Flower Knows"},
+  "notes": "研究者是没有内部资料的外部分析者，只用公开信息。搜索词要用泰语或品牌英文名。美国和中国的售价不能当成泰国售价。第三方卖家的商品不能当成品牌官方进入泰国的证据。"
+}

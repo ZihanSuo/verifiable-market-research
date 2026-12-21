@@ -21,7 +21,7 @@ from .models import Fact
 
 _REFS = re.compile(r"\s*(?:\[F\d+\]\s*)+")
 _INLINE = re.compile(r"(\*\*.+?\*\*|\[[\d, ]+\]|\[calc\])")
-NOTE = "Independent analysis from public sources, generated automatically. Not affiliated with any carmaker. [calc] marks figures calculated by code."
+NOTE = "Independent analysis from public sources, generated automatically. Not affiliated with any company mentioned. [calc] marks figures calculated by code."
 
 
 class Sources:

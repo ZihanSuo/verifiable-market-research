@@ -15,9 +15,9 @@ from urllib.parse import urlsplit
 
 from src.marketing_crew.citation_check import FAKE_DOMAINS
 
-from .compare import METRICS, MONTH_RE, read_number, version_key
+from .compare import MONTH_RE, read_number, version_key
 from .mcp_server import cache_key, normalize_url
-from .models import Fact, FactTable
+from .models import BriefingBrief, Dimension, Fact, FactTable
 
 SEVERE = "severe"
 WARN = "warn"
@@ -144,6 +144,14 @@ def overlap(value: str, quote: str) -> float:
     return len(v & _bigrams(quote)) / len(v) if v else 1.0
 
 
+_CJK_RE = re.compile(r"[\u4e00-\u9fff]")
+
+
+def comparable(value: str, quote: str) -> bool:
+    """值是中文、摘录里一个汉字都没有（泰语、英语网页），字面重合度没有意义。"""
+    return not (_CJK_RE.search(value) and not _CJK_RE.search(quote))
+
+
 def is_page_title(quote: str, page: str) -> bool:
     title = squash((page.split("\n") + ["", ""])[1])
     q = core_quote(quote)
@@ -156,7 +164,7 @@ def weak_support(fact: Fact) -> str | None:
     terms = sorted({t for t in _TERM_RE.findall(fact.value) if t.lower() not in known and t.lower() not in _UNIT_TERMS})
     if terms:
         return f"值里的 {terms} 在摘录里没有出现"
-    if overlap(fact.value, fact.quote) < WEAK_OVERLAP:
+    if comparable(fact.value, fact.quote) and overlap(fact.value, fact.quote) < WEAK_OVERLAP:
         return "值和摘录几乎没有相同的字"
     return None
 
@@ -185,7 +193,7 @@ def check_fact(fact: Fact, idx: int, entities: list[str], fetched: set[str], cac
         issues.append(Issue("fake_domain", SEVERE, f"占位域名 {host}", idx))
 
     if fact.entity not in entities:
-        issues.append(Issue("entity_out_of_scope", SEVERE, f"车型“{fact.entity}”不在本维度范围 {entities} 内", idx))
+        issues.append(Issue("entity_out_of_scope", SEVERE, f"“{fact.entity}”不在本维度范围 {entities} 内", idx))
 
     norm = normalize_url(url)
     if norm not in fetched:
@@ -198,7 +206,9 @@ def check_fact(fact: Fact, idx: int, entities: list[str], fetched: set[str], cac
         elif page is None or quote not in squash(page):
             issues.append(Issue("quote_not_found", SEVERE, "摘录在抓到的页面原文里找不到，必须逐字复制", idx))
         elif is_page_title(fact.quote, page) and overlap(fact.value, fact.quote) < TITLE_OVERLAP:
-            issues.append(Issue("title_as_evidence", SEVERE, "摘录只是网页标题，标题里没有这个意思，要引用正文里的原句", idx))
+            # 语言不同时没法用字面判断标题里有没有这个意思，只提醒人看
+            sev = SEVERE if comparable(fact.value, fact.quote) else WARN
+            issues.append(Issue("title_as_evidence", sev, "摘录只是网页标题，标题里没有这个意思，要引用正文里的原句", idx))
 
     if is_empty_value(fact.value):
         issues.append(Issue("empty_value", SEVERE, "值是空的或者等于没查到，应该写进 gaps", idx))
@@ -216,7 +226,7 @@ def check_fact(fact: Fact, idx: int, entities: list[str], fetched: set[str], cac
     return issues
 
 
-def check_metric(fact: Fact, idx: int) -> list[Issue]:
+def check_metric(fact: Fact, idx: int, brief: BriefingBrief) -> list[Issue]:
     """代码要拿来做表的事实，必须读得出唯一一个数字。"""
     issues = []
     if fact.kind == "computed":
@@ -225,23 +235,25 @@ def check_metric(fact: Fact, idx: int) -> list[Issue]:
         issues.append(Issue("bad_label", SEVERE, f"英文短名“{fact.label_en}”里有版本名没有的数字", idx))
     if not fact.metric:
         return issues
-    if fact.metric not in METRICS:
+    m = brief.metric(fact.metric)
+    if m is None:
         issues.append(Issue("bad_metric", SEVERE, f"没有 {fact.metric} 这个指标", idx))
         return issues
-    m = METRICS[fact.metric]
-    if m.unit != "text" and read_number(fact) is None:
+    if m.unit != "text" and read_number(fact, brief) is None:
         issues.append(Issue("bad_metric", SEVERE, f"{fact.metric} 的 value 必须只有一个带单位的数字，现在是“{fact.value}”", idx))
-    if fact.metric == "monthly_sales" and not MONTH_RE.match(fact.attribute.strip()):
-        issues.append(Issue("bad_metric", SEVERE, f"monthly_sales 的 attribute 只写月份，格式 2026-01，现在是“{fact.attribute}”", idx))
+    if m.display == "monthly" and not MONTH_RE.match(fact.attribute.strip()):
+        issues.append(Issue("bad_metric", SEVERE, f"{fact.metric} 的 attribute 只写月份，格式 2026-01，现在是“{fact.attribute}”", idx))
     return issues
 
 
 def check_table(table: FactTable, entities: list[str], fetched: set[str], cache_dir: Path,
-                need_lineup: bool = False, need_metrics: list[str] | None = None) -> TableCheck:
+                brief: BriefingBrief | None = None, dim: Dimension | None = None) -> TableCheck:
+    """brief 和 dim 给出这个维度要交哪些指标、要不要版本清单。不给就只做通用检查。"""
+    need_lineup, need_metrics = (dim.need_lineup, dim.need_metrics) if dim else (False, [])
     result = TableCheck(dimension=table.dimension)
     for i, fact in enumerate(table.facts):
-        issues = check_fact(fact, i, entities, fetched, cache_dir) + check_metric(fact, i)
-        m = METRICS.get(fact.metric)
+        issues = check_fact(fact, i, entities, fetched, cache_dir) + (check_metric(fact, i, brief) if brief else [])
+        m = brief.metric(fact.metric) if brief else None
         versions = {version_key(f.attribute) for f in table.facts if f.kind == "lineup" and f.entity == fact.entity}
         if m and m.versioned and versions and version_key(fact.attribute) not in versions:
             issues.append(Issue("unknown_version", SEVERE, f"版本名“{fact.attribute}”和在售版本清单里的对不上，要一字不差", i))
@@ -251,7 +263,7 @@ def check_table(table: FactTable, entities: list[str], fetched: set[str], cache_
         else:
             result.passed_facts.append(i)
 
-    # 覆盖率：每个车型要么至少一条通过的事实，要么在 gaps 里明说查不到
+    # 覆盖率：每个对象要么至少一条通过的事实，要么在 gaps 里明说查不到
     covered = {table.facts[i].entity for i in result.passed_facts}
     gap_text = " ".join(table.gaps)
     for ent in entities:
@@ -264,8 +276,8 @@ def check_table(table: FactTable, entities: list[str], fetched: set[str], cache_
                 result.issues.append(Issue("missing_lineup", SEVERE,
                                            f"“{ent}”没有通过质检的在售版本清单（kind=lineup）。确实查不到就在 gaps 里写“{ent}：未找到在售版本清单”"))
     have = {(table.facts[i].metric, table.facts[i].entity) for i in result.passed_facts}
-    for name in need_metrics or []:
-        m = METRICS[name]
+    for name in need_metrics:
+        m = brief.metric(name)
         if m.per_entity:
             for ent in entities:
                 if (name, ent) not in have and not any(ent in g and m.label in g for g in table.gaps):
@@ -385,8 +397,8 @@ def _verified_calcs(text: str, pool: set[str]) -> tuple[set[str], list[str]]:
 def omitted_versions(markdown: str, facts: list[Fact]) -> list[int]:
     """在售版本清单里，哪些版本终稿没提到，返回 F 编号。
 
-    引用了这一条，或者某句引用了同一车型的事实并写出这个版本的价格，都算提到。
-    价格相同但说的是别的车型，不算。"""
+    引用了这一条，或者某句引用了同一对象的事实并写出这个版本的价格，都算提到。
+    价格相同但说的是别的对象，不算。"""
     seen_refs: set[int] = set()
     seen_prices: dict[str, set[str]] = {}
     for sent in split_sentences(markdown):
