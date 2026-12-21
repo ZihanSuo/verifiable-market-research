@@ -68,7 +68,7 @@ def _cn_number(text: str) -> float | None:
 def read_number(fact: Fact) -> float | None:
     """按 metric 的单位读出数字。金额统一成万元。读不出唯一一个数字就返回 None，不猜。"""
     unit = METRICS[fact.metric].unit if fact.metric else "wan"
-    v = fact.value.replace("，", ",")
+    v = fact.value.replace("，", ",").replace("％", "%")
     nums = [float(n.replace(",", "")) for n in re.findall(_NUM, v)]
     if unit == "pct":
         if not nums and "减半" in v:
@@ -144,6 +144,14 @@ class _View:
 
 def label(f: Fact) -> str:
     return f.label_en or f.attribute
+
+
+def full_name(car: str, version: str) -> str:
+    """车名和版本名拼在一起，车名结尾和版本开头重复的词只留一个（Qin PLUS EV + EV 505KM）。"""
+    words = version.split()
+    if len(words) > 1 and car.split()[-1].lower() == words[0].lower():
+        words = words[1:]
+    return " ".join([car, *words])
 
 
 def _policy(view: _View) -> dict[str, tuple[int, float]] | None:
@@ -241,7 +249,7 @@ def build_comparison(brief: BriefingBrief, facts: list[Fact]) -> Comparison:
         parts.append("**Estimated price paid** (RMB 10k, calculated by code: price plus purchase tax, minus the national trade-in subsidy. "
                      "Excludes insurance, registration and local subsidies. Assumes offers and the subsidy can be combined.)\n\n"
                      + _table([["Version", "No trade-in", "With trade-in"],
-                               *[[f"{view.name(e)} {v}", c.get(False, NOT_VERIFIED), c.get(True, NOT_VERIFIED)] for (e, v), c in paid.items()]]))
+                               *[[full_name(view.name(e), v), c.get(False, NOT_VERIFIED), c.get(True, NOT_VERIFIED)] for (e, v), c in paid.items()]]))
     parts.append("**All versions on sale** (list price, RMB 10k)\n\n" + _table([
         ["Vehicle", "Versions"],
         *[[view.name(e), "; ".join(f"{label(f)} {p:.2f} [F{i}]" for i, f, p in view.lineup(e)) or NOT_VERIFIED] for e in ents]]))

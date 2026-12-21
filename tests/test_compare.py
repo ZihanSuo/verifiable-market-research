@@ -167,3 +167,27 @@ def test_flow_inserts_tables_and_exports_word(tmp_path):
     text = "\n".join(p.text for p in doc.paragraphs)
     assert len(doc.tables) == 4 and "[F" not in text and "[1]" in text
     assert "[calc]" in doc.tables[1].cell(1, 1).text and "[F" not in doc.tables[1].cell(1, 1).text
+
+
+def test_fullwidth_percent_is_read():
+    assert read_number(F(metric="vat_rate", value="13％")) == 13
+
+
+def test_version_name_number_is_traced_only_for_computed_facts():
+    """2026-12-21 tiered 终稿只因为“M03 510 Max”里的510不合格，510是到手价那条事实的版本名。"""
+    lineup = [F(kind="lineup", attribute="510 长续航 Max", value="22.60万元", quote="510长续航Max 22.60万元", label_en="510 Max")]
+    facts = POL + lineup
+    facts = facts + computed_facts(BRIEF, facts)
+    n = next(i for i, f in enumerate(facts, 1) if f.kind == "computed")
+    sections = "\n".join(f"## {s}\n" for s in REQUIRED_SECTIONS)
+    tables = build_comparison(BRIEF, facts).text
+    assert check_briefing(f"The 510 Max costs 23.60 [F{n}].\n{sections}", facts, REQUIRED_SECTIONS, tables).ok
+    assert not check_briefing(f"The 520 Max costs 23.60 [F{n}].\n{sections}", facts, REQUIRED_SECTIONS, tables).ok
+    plain = [F(attribute="510 Max", value="快充", quote="支持快充")]  # 普通事实的属性名没核对过，不能当来源
+    assert not check_briefing(f"It has 510 [F1].\n{sections}", plain, REQUIRED_SECTIONS).ok
+
+
+def test_table_does_not_repeat_the_word_ev():
+    b = BRIEF.model_copy(update={"names_en": {A: "Qin PLUS EV", B: "Car B"}})
+    facts = POL + [F(kind="lineup", attribute="低配", value="22.60万元", label_en="EV Base")]
+    assert "| Qin PLUS EV Base |" in build_comparison(b, facts + computed_facts(b, facts)).price_tables

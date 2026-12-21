@@ -344,6 +344,8 @@ def _scale_errors(text: str, facts: list[Fact]) -> list[str]:
 def _fact_number_pool(fact: Fact) -> set[str]:
     """事实里的数字；带“万”的再补一份换算成个位的写法（10.99万 = 109900），英文简报常这么写。"""
     pool = numbers_in(fact.value) | numbers_in(fact.quote)
+    if fact.kind == "computed":  # 版本名由代码从核对过的清单里带过来，里面的数字（510 Max）可以引用
+        pool |= numbers_in(fact.attribute) | numbers_in(fact.label_en)
     for m in _GLUED_VERSION_RE.findall(f"{fact.value} {fact.quote}"):
         pool |= numbers_in(m)
     if "万" in fact.value or "万" in fact.quote:
