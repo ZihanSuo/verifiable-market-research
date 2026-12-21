@@ -1,0 +1,96 @@
+{
+  "case_id": "aura_l5_submission",
+  "target": "一汽-大众ID. AURA L5",
+  "launch_date": "2026-12-17",
+  "competitors": [
+    "比亚迪第三代秦PLUS EV",
+    "小鹏MONA M03"
+  ],
+  "vw_reference": [
+    "上汽大众ID.ERA 5S"
+  ],
+  "audience": "Volkswagen Group China product strategy team (Group ICV Intelligence)",
+  "output_language": "en",
+  "notes": "研究者是没有内部资料的外部分析者，只用公开信息。ID. AURA L5 与第三代秦PLUS EV 只差一天上市（12月16日、17日）。ID.ERA 5S 是大众体系内同价位的插混车型，用来看内部协同或内部竞争。官方宣称（订单数、功能描述）要标明是厂商口径。",
+  "dimensions": [
+    {
+      "key": "price_spec",
+      "name": "价格与核心配置",
+      "need_lineup": true,
+      "questions": [
+        "各车型的指导价、限时权益价或补贴后价格，各有几个配置版本",
+        "车身尺寸、轴距、电池容量与类型、CLTC续航、电机功率",
+        "各价位版本之间最大的配置差异（例如激光雷达只在哪个版本有）",
+        "各车型目前的限时价各有什么条件、何时到期，要不要置换旧车"
+      ],
+      "site_hints": [
+        "autohome.com.cn",
+        "dongchedi.com",
+        "yiche.com",
+        "auto.sina.cn"
+      ]
+    },
+    {
+      "key": "tech_roadmap",
+      "name": "技术路线：智驾、座舱、平台",
+      "questions": [
+        "辅助驾驶方案：芯片、算力、传感器、供应商或自研、支持的NOA场景",
+        "电子电气架构和平台（例如大众CEA、CMP，比亚迪e平台3.0 Evo）",
+        "座舱芯片和OTA能力"
+      ],
+      "site_hints": [
+        "cnevpost.com",
+        "electrive.com",
+        "autohome.com.cn",
+        "36kr.com"
+      ]
+    },
+    {
+      "key": "policy",
+      "name": "政策与补贴环境",
+      "questions": [
+        "2026年和2027年新能源乘用车购置税怎么减，减税上限是多少，插混车型有没有额外门槛",
+        "车辆购置税的税率、计税价格怎么算（含不含增值税），乘用车适用的增值税税率是多少",
+        "2026年全国置换更新和报废更新补贴的比例、上限和截止时间，两者能不能叠加，2027年有没有官方延续消息",
+        "厂商自己的限时补贴何时到期"
+      ],
+      "site_hints": [
+        "gov.cn",
+        "mof.gov.cn",
+        "mofcom.gov.cn",
+        "miit.gov.cn"
+      ]
+    },
+    {
+      "key": "sentiment",
+      "name": "上市后口碑与舆情",
+      "questions": [
+        "上市或预订以来用户和媒体讨论最多的优点与槽点",
+        "价格是否被认为有竞争力",
+        "有没有集中出现的质疑（品牌、智驾、电池供应商、质量）"
+      ],
+      "site_hints": [
+        "dongchedi.com",
+        "autohome.com.cn",
+        "weibo.com",
+        "xiaohongshu.com"
+      ]
+    },
+    {
+      "key": "sales",
+      "name": "销量走势与市场位置",
+      "questions": [
+        "各车型最近6个月每个月的销量或上险量是多少，来源口径是什么（批发、零售、上险），包含哪些年款",
+        "比亚迪秦PLUS EV换代前后的月销量，是否能和插混版分开",
+        "ID. AURA L5的预订、大定或交付数据，厂商怎么定义这个数字",
+        "10万到15万元纯电轿车市场近期的规模或主要车型排名"
+      ],
+      "site_hints": [
+        "gasgoo.com",
+        "autohome.com.cn",
+        "cnevpost.com",
+        "cpcaauto.com"
+      ]
+    }
+  ]
+}
