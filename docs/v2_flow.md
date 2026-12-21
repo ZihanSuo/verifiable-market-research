@@ -66,11 +66,22 @@ PYTHONPATH=. python -m src.briefing_flow.main --brief briefs/v2/aura_l5_vs_qin_p
 PYTHONPATH=. python -m src.briefing_flow.main --brief briefs/v2/aura_l5_vs_qin_plus_ev.json --model-profile baseline
 PYTHONPATH=. python -m src.briefing_flow.main --brief briefs/v2/aura_l5_vs_qin_plus_ev.json --model-profile tiered
 
+# 中途断了，从断点接着跑。加 --dry-run 只看会接着做什么
+PYTHONPATH=. python -m src.briefing_flow.main --brief briefs/v2/aura_l5_vs_qin_plus_ev.json --resume outputs_v2/<case>/<run>
+
 # 离线测试
 PYTHONPATH=. python -m pytest tests/ -q
 ```
 
 每次运行的产物在 `outputs_v2/<case>/<时间>_<profile>/`：规划、每个分支每一轮的事实表和质检结果、MCP 审计日志、简报各版本、`run_summary.json`（耗时、返工次数、通过和作废的事实数、数字溯源率、各角色 token 用量）。
+
+## 断点续跑
+
+- 规划、每个分支每一轮的事实表、每版初稿都已落盘。续跑时已合格的分支不再调研，没合格的用剩下的返工次数，成稿从已有的初稿接着改。
+- 旧事实表用当前规则重新质检，不采信旧的质检结果。事实有变化时 [F编号] 会错位，旧初稿改名为 `stale_briefing_try*.md` 留着，重新成稿。
+- 模型沿用目录名里的配置，不能换模型续跑。需要 `pages/` 网页缓存，它不进仓库，所以只能在原来那台机器上续。
+- 余额不足或密钥无效时立即停下，不消耗返工次数，也不会拿残缺的事实去成稿。
+- `progress.json` 在每次模型调用后更新耗时和用量。`run_summary.json` 新增 `sessions`（跑了几次）和 `usage_complete`（为 false 表示中断前的用量没有记录）。
 
 ## 对比实验
 

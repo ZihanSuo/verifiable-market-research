@@ -81,8 +81,14 @@ def report(run: Path, prices: dict) -> float | None:
     print(f"\n=== {run.name}")
     summary_path = run / "run_summary.json"
     if not summary_path.exists():
-        print("没有 run_summary.json，运行没走完，花费未知")
-        return None
+        progress = run / "progress.json"
+        if not progress.exists():
+            print("没有 run_summary.json，运行没走完，花费未知")
+            return None
+        p = json.loads(progress.read_text(encoding="utf-8"))
+        cost = cost_usd(p, prices)
+        print(f"运行没走完，已花费${cost:.4f}" + ("" if p["usage_complete"] else "（只含续跑部分）"))
+        return cost
     s = json.loads(summary_path.read_text(encoding="utf-8"))
     scope = {d["key"]: d["entities"] for d in json.loads((run / "plan.json").read_text(encoding="utf-8"))["dimensions"]}
     for key, b in s["branches"].items():
@@ -96,7 +102,8 @@ def report(run: Path, prices: dict) -> float | None:
     cost = cost_usd(s, prices)
     tokens = sum(u.get("total_tokens", 0) for u in s["usage"].values())
     print(f"简报 ok={s['briefing_ok']} 数字{s['numbers_traced']}/{s['numbers_in_briefing']} 重写{s['briefing_rewrites']} "
-          f"耗时{s['seconds']}s token={tokens} 花费${cost:.4f}")
+          f"耗时{s['seconds']}s token={tokens} 花费${cost:.4f}"
+          + ("" if s.get("usage_complete", True) else "（只含续跑部分，中断前的用量没有记录）"))
     tools = Counter((r["tool"], r["ok"]) for r in read_audit(run))
     print("工具调用", {f"{t}{'' if ok else '失败'}": n for (t, ok), n in sorted(tools.items())})
     return cost

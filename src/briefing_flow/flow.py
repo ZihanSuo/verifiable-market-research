@@ -18,6 +18,7 @@ from __future__ import annotations
 import json
 import os
 import sys
+import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
@@ -87,19 +88,31 @@ class RunPaths:
         (self.root / name).write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
+    def read_json(self, name: str):
+        path = self.root / name
+        return json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
+
+
 @dataclass
 class Usage:
+    """按角色累计 token。给了 save 就每次调用后落盘，运行中途崩了也不丢。4个分支并行写，要加锁。"""
+
     by_role: dict[str, dict[str, int]] = field(default_factory=dict)
+    save: Callable[[dict], None] | None = None
+    _lock: threading.Lock = field(default_factory=threading.Lock, repr=False)
 
     def add(self, role: str, metrics) -> None:
         if not metrics:
             return
         if hasattr(metrics, "model_dump"):
             metrics = metrics.model_dump()
-        slot = self.by_role.setdefault(role, {})
-        for k, v in dict(metrics).items():
-            if isinstance(v, (int, float)):
-                slot[k] = slot.get(k, 0) + int(v)
+        with self._lock:
+            slot = self.by_role.setdefault(role, {})
+            for k, v in dict(metrics).items():
+                if isinstance(v, (int, float)):
+                    slot[k] = slot.get(k, 0) + int(v)
+            if self.save:
+                self.save(self.by_role)
 
 
 # 三个调用模型的环节的函数签名
@@ -118,6 +131,14 @@ def _llm(model: str):
     return build_llm(model, load_settings().get("llm_options", {}).get(model, {}))
 
 
+def _kickoff(agent, role: str, usage: Usage, msg: str, **kwargs):
+    """调用 agent 并记用量。中途报错时，报错之前花掉的 token 也要记上。"""
+    try:
+        return agent.kickoff(msg, **kwargs)
+    finally:
+        usage.add(role, agent.llm.get_token_usage_summary())
+
+
 def make_planner(models: dict[str, str], usage: Usage) -> Planner:
     def run(brief: BriefingBrief) -> ResearchPlan:
         from crewai import Agent
@@ -129,8 +150,7 @@ def make_planner(models: dict[str, str], usage: Usage) -> Planner:
             f"可用车型名（只能原样使用）：{brief.entities}\n"
             f"维度 key 必须是：{[d.key for d in brief.dimensions]}"
         )
-        out = agent.kickoff(msg, response_format=ResearchPlan)
-        usage.add("planner", getattr(out, "usage_metrics", None))
+        out = _kickoff(agent, "planner", usage, msg, response_format=ResearchPlan)
         return out.pydantic
     return run
 
@@ -167,8 +187,7 @@ def make_researcher(models: dict[str, str], usage: Usage, paths: RunPaths) -> Re
             msg += f"\n\n上一版事实表没通过代码质检。只处理下面列出的问题，已通过的事实代码会保留：\n{feedback}"
         # 不用 response_format：带工具时 CrewAI 会另起一次模型调用把文字转成表格，那次调用看不到网页，
         # 会改写摘录甚至删掉事实。让研究员直接交 JSON，由代码解析。
-        out = agent.kickoff(msg)
-        usage.add(f"researcher:{dim.key}", getattr(out, "usage_metrics", None))
+        out = _kickoff(agent, f"researcher:{dim.key}", usage, msg)
         return parse_fact_table(out.raw, dim.key)
     return run
 
@@ -201,8 +220,7 @@ def make_synthesizer(models: dict[str, str], usage: Usage) -> Synthesizer:
         )
         if feedback:
             msg += f"\n\nYour previous draft failed the code check. Fix exactly these problems:\n{feedback}"
-        out = agent.kickoff(msg)
-        usage.add("synthesizer", getattr(out, "usage_metrics", None))
+        out = _kickoff(agent, "synthesizer", usage, msg)
         return out.raw
     return run
 
@@ -285,20 +303,67 @@ def rework_feedback(table: FactTable, check: TableCheck, fetched: set[str]) -> s
     return "\n".join(lines)
 
 
+class ResumeError(RuntimeError):
+    pass
+
+
+# 重试也没用的错误。遇到就停下来，留着返工次数，处理好以后用 --resume 接着跑
+FATAL_API_ERRORS = ("insufficient_quota", "credit_balance_exhausted", "invalid_api_key")
+
+
+def is_fatal(exc: Exception) -> bool:
+    return any(code in repr(exc) for code in FATAL_API_ERRORS)
+
+
+def load_branch(paths: RunPaths, key: str, entities: list[str]) -> tuple[BranchResult, int] | None:
+    """读出一个分支已落盘的最后一版事实表，用当前规则重新质检。返回（分支结果, 最后一轮编号）。
+
+    不直接采信旧的 check 文件：质检规则可能在中断期间改过。"""
+    tries = {int(p.stem.rsplit("_try", 1)[1]) for p in paths.root.glob(f"facts_{key}_try*.json")}
+    if not tries:
+        return None
+    last = max(tries)
+    table = FactTable.model_validate(paths.read_json(f"facts_{key}_try{last}.json"))
+    check = check_table(table, entities, load_fetched_urls(paths.audit, branch=key), paths.pages)
+    attempts = paths.read_json(f"attempts_{key}.json")
+    if attempts is None:  # 加断点续跑之前的运行没有这个文件，从质检文件里还原，耗时查不到
+        attempts = []
+        for n in sorted(tries):
+            c = paths.read_json(f"check_{key}_try{n}.json")
+            attempts.append({"attempt": n, "n_facts": len(c["passed_facts"]) + len(c["failed_facts"]),
+                             "n_passed": len(c["passed_facts"]), "n_severe": c["n_severe"],
+                             "issue_codes": sorted({i["code"] for i in c["issues"]})})
+    return BranchResult(key=key, table=table, check=check, attempts=attempts), last
+
+
 def run_branch(brief: BriefingBrief, dim: Dimension, planned: PlannedDimension, researcher: Researcher,
-               paths: RunPaths, max_retries: int) -> BranchResult:
-    """一个维度：调研，质检，没过就带着问题清单返工。通过的事实跨轮保留，返工只补没过的部分。"""
+               paths: RunPaths, max_retries: int, resume: bool = False) -> BranchResult:
+    """一个维度：调研，质检，没过就带着问题清单返工。通过的事实跨轮保留，返工只补没过的部分。
+
+    resume=True 时从最后一版落盘的事实表接着来：已合格就不再调研，没合格就用剩下的返工次数。"""
     feedback = ""
     attempts: list[dict] = []
     kept: list[Fact] = []
     table = FactTable(dimension=dim.key)
     check = TableCheck(dimension=dim.key)
-    for attempt in range(max_retries + 1):
+    first = 0
+    saved = load_branch(paths, dim.key, planned.entities) if resume else None
+    if saved:
+        prev, last = saved
+        if prev.check.ok:
+            return prev
+        table, check, attempts, first = prev.table, prev.check, prev.attempts, last + 1
+        kept = verified_facts(table, check)
+        feedback = rework_feedback(table, check, load_fetched_urls(paths.audit, branch=dim.key))
+    for attempt in range(first, max_retries + 1):
         t0 = time.time()
         try:
             new_table = researcher(brief, dim, planned, feedback)
         except Exception as exc:  # noqa: BLE001  一个分支崩了不该拖垮其他分支
+            if is_fatal(exc):
+                raise
             attempts.append({"attempt": attempt, "error": repr(exc)[:300], "seconds": round(time.time() - t0, 1)})
+            paths.write_json(f"attempts_{dim.key}.json", attempts)
             feedback = "\n".join(x for x in (feedback, f"上一次运行出错：{exc!r}"[:500]) if x)
             continue
         n_kept = len(kept)
@@ -312,6 +377,7 @@ def run_branch(brief: BriefingBrief, dim: Dimension, planned: PlannedDimension, 
         })
         paths.write_json(f"facts_{dim.key}_try{attempt}.json", table.model_dump())
         paths.write_json(f"check_{dim.key}_try{attempt}.json", check.to_dict())
+        paths.write_json(f"attempts_{dim.key}.json", attempts)
         kept = verified_facts(table, check)
         if check.ok:
             break
@@ -332,7 +398,7 @@ class BriefingState(BaseModel):
 class BriefingFlow(Flow[BriefingState]):
     def __init__(self, brief: BriefingBrief, run_dir: Path, *, planner: Planner, researcher: Researcher,
                  synthesizer: Synthesizer, settings: dict | None = None, models: dict | None = None,
-                 usage: Usage | None = None):
+                 usage: Usage | None = None, resume: bool = False):
         super().__init__()
         self.brief = brief
         self.paths = RunPaths(Path(run_dir))
@@ -342,11 +408,39 @@ class BriefingFlow(Flow[BriefingState]):
         self.usage = usage or Usage()
         self._t0 = time.time()
         self._branches: list[BranchResult] = []
+        self._resume = resume
+        self._progress = {"seconds": 0.0, "sessions": 0, "usage_complete": True}
+        if resume:
+            self._load_progress()
+        self._progress["sessions"] += 1
+        self.usage.save = self._save_progress
+        self._save_progress(self.usage.by_role)
+
+    def _load_progress(self) -> None:
+        """接上一次的耗时和用量。旧运行没有 progress.json，之前花的 token 查不到，标成不完整。"""
+        check_resumable(self.paths)
+        saved = self.paths.read_json("progress.json")
+        if saved is None:
+            self._progress.update(sessions=1, usage_complete=False)
+            return
+        if saved["models"] != self.models:
+            raise ResumeError(f"模型和中断前不一致：之前 {saved['models']}，现在 {self.models}")
+        self._progress = {k: saved[k] for k in self._progress}
+        self.usage.by_role = saved["usage"]
+
+    def _seconds(self) -> float:
+        """各次运行的实际耗时之和，不含中断期间。"""
+        return round(self._progress["seconds"] + time.time() - self._t0, 1)
+
+    def _save_progress(self, by_role: dict) -> None:
+        self.paths.write_json("progress.json", {**self._progress, "seconds": self._seconds(),
+                                                "models": self.models, "usage": by_role})
 
     @start()
     def plan(self):
         self.state.run_dir = str(self.paths.root)
-        plan = validate_plan(self.brief, self.planner(self.brief))
+        saved = self.paths.read_json("plan.json") if self._resume else None
+        plan = validate_plan(self.brief, ResearchPlan.model_validate(saved) if saved else self.planner(self.brief))
         self.state.plan = plan.model_dump()
         self.paths.write_json("plan.json", plan.model_dump())
         return plan
@@ -358,7 +452,8 @@ class BriefingFlow(Flow[BriefingState]):
         retries = int(self.settings.get("max_branch_retries", 2))
         workers = min(int(self.settings.get("max_parallel", 4)), len(dims))
         with ThreadPoolExecutor(max_workers=workers) as pool:
-            futures = [pool.submit(run_branch, self.brief, d, planned[d.key], self.researcher, self.paths, retries)
+            futures = [pool.submit(run_branch, self.brief, d, planned[d.key], self.researcher, self.paths, retries,
+                                   self._resume)
                        for d in dims]
             self._branches = [f.result() for f in futures]
 
@@ -373,6 +468,10 @@ class BriefingFlow(Flow[BriefingState]):
             self.state.gaps[br.key] = gaps
         fact_dicts = [f.model_dump() for f in facts]
         self.state.facts = fact_dicts
+        if self._resume and self.paths.read_json("verified_facts.json") != fact_dicts:
+            # 事实变了，[F编号] 就对不上了，旧初稿不能接着用。改名留着，不删
+            for old in self.paths.root.glob("briefing_try*.md"):
+                old.rename(old.with_name(f"stale_{old.name}"))
         self.paths.write_json("verified_facts.json", fact_dicts)
         return facts
 
@@ -383,10 +482,14 @@ class BriefingFlow(Flow[BriefingState]):
         checks = []
         md = ""
         for attempt in range(rewrites + 1):
-            md = self.synthesizer(self.brief, facts, self.state.gaps, feedback)
+            draft = self.paths.root / f"briefing_try{attempt}.md"
+            if self._resume and draft.exists():
+                md = draft.read_text(encoding="utf-8")
+            else:
+                md = self.synthesizer(self.brief, facts, self.state.gaps, feedback)
+                draft.write_text(md, encoding="utf-8")
             chk = check_briefing(md, facts, REQUIRED_SECTIONS)
             checks.append({"attempt": attempt, **chk.to_dict()})
-            (self.paths.root / f"briefing_try{attempt}.md").write_text(md, encoding="utf-8")
             if chk.ok:
                 break
             feedback = chk.feedback()
@@ -403,7 +506,9 @@ class BriefingFlow(Flow[BriefingState]):
             "case_id": self.brief.case_id,
             "architecture": "v2-flow",
             "models": self.models,
-            "seconds": round(time.time() - self._t0, 1),
+            "seconds": self._seconds(),
+            "sessions": self._progress["sessions"],
+            "usage_complete": self._progress["usage_complete"],
             "branches": {b.key: {"attempts": b.attempts, "final_ok": b.ok,
                                  "facts_passed": len(b.check.passed_facts),
                                  "facts_failed": len(b.check.failed_facts)} for b in self._branches},
@@ -421,7 +526,42 @@ class BriefingFlow(Flow[BriefingState]):
         return summary
 
 
-def build_flow(brief: BriefingBrief, run_dir: Path, profile: str | None = None) -> BriefingFlow:
+def check_resumable(paths: RunPaths) -> None:
+    if not paths.root.is_dir():
+        raise ResumeError(f"目录不存在：{paths.root}")
+    if (paths.root / "run_summary.json").exists():
+        raise ResumeError("这次运行已经完成，不需要续跑")
+    if any(paths.root.glob("facts_*_try*.json")) and not paths.pages.is_dir():
+        raise ResumeError("没有 pages/ 网页缓存，摘录没法重新核对。它不进仓库，只能在原来那台机器上续跑")
+
+
+def resume_status(brief: BriefingBrief, paths: RunPaths, settings: dict) -> list[str]:
+    """不调 API，说明续跑会接着做什么。"""
+    check_resumable(paths)
+    plan = paths.read_json("plan.json")
+    if plan is None:
+        return ["规划没做完，从头开始"]
+    retries = int(settings.get("max_branch_retries", 2))
+    lines = []
+    for p in validate_plan(brief, ResearchPlan.model_validate(plan)).dimensions:
+        saved = load_branch(paths, p.key, p.entities)
+        if saved is None:
+            lines.append(f"{p.key}：没有落盘的事实表，重新调研")
+            continue
+        br, last = saved
+        n = f"通过{len(br.check.passed_facts)}条，作废{len(br.check.failed_facts)}条"
+        if br.check.ok:
+            lines.append(f"{p.key}：{n}，已合格，直接用")
+        elif last >= retries:
+            lines.append(f"{p.key}：{n}，返工次数已用完，只用通过的")
+        else:
+            lines.append(f"{p.key}：{n}，还能返工{retries - last}次")
+    drafts = len(list(paths.root.glob("briefing_try*.md")))
+    lines.append(f"成稿：已有{drafts}版初稿" if drafts else "成稿：还没写")
+    return lines
+
+
+def build_flow(brief: BriefingBrief, run_dir: Path, profile: str | None = None, resume: bool = False) -> BriefingFlow:
     models = resolve_models(profile)
     usage = Usage()
     paths = RunPaths(Path(run_dir))
@@ -430,5 +570,5 @@ def build_flow(brief: BriefingBrief, run_dir: Path, profile: str | None = None) 
         planner=make_planner(models, usage),
         researcher=make_researcher(models, usage, paths),
         synthesizer=make_synthesizer(models, usage),
-        models=models, usage=usage,
+        models=models, usage=usage, resume=resume,
     )
