@@ -1,6 +1,6 @@
 # v2 对比实验结果
 
-2026-12-21，案例 `aura_l5_vs_qin_plus_ev`，第5轮之后的代码。数字来自 `outputs_v2/` 里的运行文件，可用 `experiments/v2_report.py` 重算。
+2026-12-21，案例 `aura_l5_vs_qin_plus_ev`，第5轮之后的代码。数字来自 `outputs_v2/` 里的运行文件，可用 `experiments/v2_report.py` 重算。第4节的抓取统计包含10次没有放进仓库的调试运行，只用仓库里的文件重算会少一些。
 
 ## 1. 模型对比
 

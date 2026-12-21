@@ -47,3 +47,15 @@ outputs_v2/_scratch/
 # 给 Claude Code 的任务说明，含个人信息，不进公开仓库
 docs/claude_code_task.md
 CLAUDE.md
+
+# v2 早期调试运行：结论和数字在 docs/v2_changelog.md，原始文件只留在本机
+outputs_v2/aura_l5_vs_qin_plus_ev/20261221_153307_baseline/
+outputs_v2/aura_l5_vs_qin_plus_ev/20261221_153337_baseline/
+outputs_v2/aura_l5_vs_qin_plus_ev/20261221_153339_baseline/
+outputs_v2/aura_l5_vs_qin_plus_ev/20261221_153818_baseline/
+outputs_v2/aura_l5_vs_qin_plus_ev/20261221_153821_baseline/
+outputs_v2/aura_l5_vs_qin_plus_ev/20261221_153823_tiered/
+outputs_v2/aura_l5_vs_qin_plus_ev/20261221_154229_baseline/
+outputs_v2/aura_l5_vs_qin_plus_ev/20261221_154231_baseline/
+outputs_v2/aura_l5_vs_qin_plus_ev/20261221_155412_baseline/
+outputs_v2/aura_l5_vs_qin_plus_ev/20261221_155413_baseline/

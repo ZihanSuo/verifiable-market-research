@@ -21,7 +21,7 @@
 
 ## 📊 先看这个
 
-**[评估结果页 →](https://zihansuo.github.io/cross-border-market-entry/)**
+**评估结果页：[docs/index.html](docs/index.html)**
 （也可克隆后直接打开 `docs/index.html`，单文件、离线可读）
 
 不想读代码的话，这一页有全部结论：跨版本遵守率热力矩阵、逐份评分表核算、
