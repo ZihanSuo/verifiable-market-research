@@ -1,64 +1,70 @@
 # 样例简报的事实来源
 
-对应 `docs/sample_briefing_aura_l5.md` 里的 [F编号]。由 `outputs_v2/aura_l5_vs_qin_plus_ev/20261221_155657_tiered/verified_facts.json` 导出，只列简报引用到的58条。全部117条见原文件。
+对应 `docs/sample_briefing_aura_l5.md` 里的 [F编号]。由 `outputs_v2/aura_l5_vs_qin_plus_ev/20261221_155655_strong/verified_facts.json` 导出，只列简报引用到的64条。全部295条见原文件。
 
 | 编号 | 车型 | 属性 | 值 | 来源 |
 |---|---|---|---|---|
-| F1 | 一汽-大众ID. AURA L5 | 上市日期及配置数量 | 12月17日上市，共三款配置。 | [chejiahao.m.autohome.com.cn](https://chejiahao.m.autohome.com.cn/info/27136597) |
-| F2 | 一汽-大众ID. AURA L5 | 580 Plus官方指导价 | 11.49万元。 | [auto.sina.cn](https://auto.sina.cn/2026-12-19/detail-inkeqqmc2482886.d.html?vt=4) |
-| F7 | 一汽-大众ID. AURA L5 | 580 Max激光雷达版限时权益价 | 12.99万元。 | [auto.sina.cn](https://auto.sina.cn/2026-12-19/detail-inkeqqmc2482886.d.html?vt=4) |
-| F10 | 一汽-大众ID. AURA L5 | 电池容量及类型 | 全系58.5千瓦时磷酸铁锂电池。 | [chejiahao.m.autohome.com.cn](https://chejiahao.m.autohome.com.cn/info/27136597) |
-| F11 | 一汽-大众ID. AURA L5 | CLTC续航 | 全系580公里。 | [chejiahao.m.autohome.com.cn](https://chejiahao.m.autohome.com.cn/info/27136597) |
-| F12 | 一汽-大众ID. AURA L5 | 电机峰值功率 | 上市车型前置单电机最大功率155kW。 | [chejiahao.m.autohome.com.cn](https://chejiahao.m.autohome.com.cn/pingan/chejiahao/detailinfo/27132538) |
-| F13 | 一汽-大众ID. AURA L5 | 相邻配置差异 | Pro较Plus增加天幕、座椅和方向盘舒适配置；Max增加激光雷达及领航辅助硬件。 | [chejiahao.m.autohome.com.cn](https://chejiahao.m.autohome.com.cn/info/27136597) |
-| F15 | 比亚迪第三代秦PLUS EV | 上市日期及配置数量 | 2026年12月16日上市，共两款车型。 | [auto.sina.com.cn](https://auto.sina.com.cn/newcar/2026-12-16/detail-inkehukv9309903.shtml) |
-| F16 | 比亚迪第三代秦PLUS EV | 505KM超越型官方指导价 | 9.99万元。 | [auto.caijing.com.cn](https://auto.caijing.com.cn/2026/1216/5197562.shtml) |
-| F17 | 比亚迪第三代秦PLUS EV | 505KM卓越型官方指导价 | 10.99万元。 | [auto.caijing.com.cn](https://auto.caijing.com.cn/2026/1216/5197562.shtml) |
-| F18 | 比亚迪第三代秦PLUS EV | 505KM超越型限时优享价 | 叠加置换补贴后9.69万元。 | [timeline.sohu.com](https://timeline.sohu.com/news/yThKOkeJfH) |
-| F19 | 比亚迪第三代秦PLUS EV | 505KM卓越型限时优享价 | 叠加置换补贴后10.69万元。 | [timeline.sohu.com](https://timeline.sohu.com/news/yThKOkeJfH) |
-| F22 | 比亚迪第三代秦PLUS EV | 电池容量及类型 | 全系47.52千瓦时磷酸铁锂刀片电池。 | [news.qq.com](https://news.qq.com/rain/a/20261218A0CZ0A00) |
-| F23 | 比亚迪第三代秦PLUS EV | CLTC续航 | 全系505公里。 | [news.qq.com](https://news.qq.com/rain/a/20261218A0CZ0A00) |
-| F24 | 比亚迪第三代秦PLUS EV | 电机峰值功率 | 后置单电机最大功率100kW。 | [auto.sina.com.cn](https://auto.sina.com.cn/newcar/2026-12-16/detail-inkehukv9309903.shtml) |
-| F25 | 比亚迪第三代秦PLUS EV | 相邻配置差异 | 卓越型较超越型升级中控屏，并增加天神之眼C、无线充电和全景天窗。 | [news.qq.com](https://news.qq.com/rain/a/20261218A0CZ0A00) |
-| F26 | 小鹏MONA M03 | 2026年12月购车优惠 | 报道的购车政策包括限时金融、升级礼及符合条件的置换减尾款，非统一现金一口价。 | [www.sina.cn](https://www.sina.cn/gc/article/nkcaxqq4715553.html) |
-| F30 | 小鹏MONA M03 | 2026款CLTC续航 | 报道列出的续航档位为510km、540km、610km及640km。 | [auto.sina.cn](https://auto.sina.cn/2026-09-13/detail-inirsuvt0244880.d.html?vt=4) |
-| F31 | 小鹏MONA M03 | 电机峰值功率 | 报道列出全系电机功率160kW。 | [auto.sina.cn](https://auto.sina.cn/2026-09-13/detail-inirsuvt0244880.d.html?vt=4) |
-| F32 | 小鹏MONA M03 | 智驾配置差异 | 报道将Max与Ultra SE分别列为单图灵芯片和双图灵芯片方案。 | [auto.sina.cn](https://auto.sina.cn/2026-09-13/detail-inirsuvt0244880.d.html?vt=4) |
-| F34 | 上汽大众ID.ERA 5S | 上市日期及配置数量 | 2026年8月21日上市，共五款配置。 | [k.sina.com.cn](https://k.sina.com.cn/article_7879923871_1d5ae189f06801hfhn.html) |
-| F35 | 上汽大众ID.ERA 5S | Pure官方指导价 | 11.99万元。 | [www.sina.cn](https://www.sina.cn/gc/article/nkcrskn6454789.html) |
-| F39 | 上汽大众ID.ERA 5S | Max官方指导价 | 14.99万元。 | [www.sina.cn](https://www.sina.cn/gc/article/nkcrskn6454789.html) |
-| F42 | 上汽大众ID.ERA 5S | Pro上市限时权益价 | 10.99万元。 | [www.ithome.com](https://www.ithome.com/0/992/487.htm) |
-| F44 | 上汽大众ID.ERA 5S | Max上市限时权益价 | 11.99万元。 | [www.ithome.com](https://www.ithome.com/0/992/487.htm) |
-| F45 | 上汽大众ID.ERA 5S | 上市权益有效条件 | 上市权益价由多项政策叠加形成，其中感恩礼要求9月30日前下定。 | [www.news.cn](http://www.news.cn/auto/20261110/cb077b03661149fcb7fc0564d8aa2e5f/c.html) |
-| F48 | 上汽大众ID.ERA 5S | 电池容量及类型 | 19.1kWh磷酸铁锂电池。 | [db.m.auto.sohu.com](https://db.m.auto.sohu.com/model_7646/a/1066600375_122420646) |
-| F49 | 上汽大众ID.ERA 5S | 电机峰值功率 | 130kW。 | [db.m.auto.sohu.com](https://db.m.auto.sohu.com/model_7646/a/1066600375_122420646) |
-| F51 | 小鹏MONA M03 | 2026年12月在售540长续航Plus指导价 | 11.98万。 | [www.sina.cn](https://www.sina.cn/gc/article/nkcaxqq4715553.html) |
-| F52 | 小鹏MONA M03 | 2026年12月在售640超长续航Plus指导价 | 12.98万。 | [www.sina.cn](https://www.sina.cn/gc/article/nkcaxqq4715553.html) |
-| F53 | 小鹏MONA M03 | 2026年12月在售510长续航Max指导价 | 12.98万。 | [www.sina.cn](https://www.sina.cn/gc/article/nkcaxqq4715553.html) |
-| F55 | 小鹏MONA M03 | 2026年12月在售510长续航Ultra SE指导价 | 14.18万。 | [www.sina.cn](https://www.sina.cn/gc/article/nkcaxqq4715553.html) |
-| F58 | 一汽-大众ID. AURA L5 | 整车平台 | 基于CMP纯电平台。 | [news.qq.com](https://news.qq.com/rain/a/20261217A0DM5X00) |
-| F59 | 一汽-大众ID. AURA L5 | 电子电气架构 | 采用CEA 1.4电子电气架构。 | [news.qq.com](https://news.qq.com/rain/a/20261217A0DM5X00) |
-| F60 | 一汽-大众ID. AURA L5 | 580 MAX智驾芯片及算力 | 580 MAX激光雷达版搭载地平线征程6H芯片，算力为420TOPS。 | [news.qq.com](https://news.qq.com/rain/a/20261218A0B6JT00) |
-| F61 | 一汽-大众ID. AURA L5 | 580 MAX感知硬件 | 580 MAX激光雷达版配备192线激光雷达。 | [news.qq.com](https://news.qq.com/rain/a/20261218A0B6JT00) |
-| F62 | 一汽-大众ID. AURA L5 | 580 MAX智驾方案 | 580 MAX激光雷达版采用酷睿程HS8端到端方案。 | [news.qq.com](https://news.qq.com/rain/a/20261218A0B6JT00) |
-| F63 | 一汽-大众ID. AURA L5 | 580 MAX领航辅助功能 | 580 MAX激光雷达版方案覆盖城市NOA和高速NOA；报道未明确交付时开通状态。 | [news.qq.com](https://news.qq.com/rain/a/20261218A0B6JT00) |
-| F64 | 一汽-大众ID. AURA L5 | 580 Plus辅助驾驶及泊车 | 580 Plus配备L2级辅助驾驶和APA自动泊车。 | [news.qq.com](https://news.qq.com/rain/a/20261218A0B6JT00) |
-| F70 | 比亚迪第三代秦PLUS EV | 高配领航及泊车功能 | 高配天神之眼C支持高快领航、遥控泊车及下车泊入；报道未明确交付时开通状态。 | [finance.sina.com.cn](https://finance.sina.com.cn/tech/roll/2026-12-16/doc-inkehuky1318558.shtml) |
-| F73 | 小鹏MONA M03 | 2026款Max及Ultra SE智驾芯片与算力 | Max搭载单颗小鹏图灵AI芯片、有效算力750TOPS；Ultra SE搭载双芯片、有效算力1500TOPS。 | [www.163.com](https://www.163.com/dy/article/KQ0F4P0L05470JBM.html) |
-| F74 | 小鹏MONA M03 | 2026款智驾软件及升级计划 | 报道发布时Ultra SE搭载小鹏第二代VLA；Max搭载第一代VLA，并计划于2026年第三季度开启第二代VLA蒸馏版上车。 | [www.163.com](https://www.163.com/dy/article/KQ0F4P0L05470JBM.html) |
-| F80 | 上汽大众ID.ERA 5S | 厂商宣称的智驾供应商及芯片 | 地平线称该车搭载酷睿程本土化研发的方案，并由地平线征程6M芯片和算法赋能。 | [www.horizon.auto](https://www.horizon.auto/news/press/470) |
-| F81 | 上汽大众ID.ERA 5S | 厂商宣称的智驾软件 | 地平线称酷睿程为上汽大众定制开发HS8方案，智驾软硬件基座来自地平线。 | [www.horizon.auto](https://www.horizon.auto/news/press/470) |
-| F82 | 上汽大众ID.ERA 5S | 智驾感知硬件 | 报道将该车智驾方案列为11颗摄像头的纯视觉方案。 | [nev.ofweek.com](https://nev.ofweek.com/2026-08/ART-77015-8460-30699034.html) |
-| F85 | 一汽-大众ID. AURA L5 | 全国新能源乘用车购置税政策 | 符合条件的新能源乘用车在2026年1月1日至2027年12月31日期间购置，车辆购置税减半征收，每辆减税额不超过1.5万元。 | [fgk.mof.gov.cn](http://fgk.mof.gov.cn/ui/src/views/law_html/1681848547093319681.html) |
-| F87 | 小鹏MONA M03 | 购置税减免目录管理 | 购置税减免由工信部和税务总局通过车型目录及车辆减免税标识管理。 | [www.mof.gov.cn](https://www.mof.gov.cn/jrttts/202306/t20230629_3893518.htm) |
-| F90 | 一汽-大众ID. AURA L5 | 全国报废更新补贴标准 | 符合条件的个人报废更新购买新能源乘用车，补贴为新车销售价格的12%，最高2万元。 | [www.mofcom.gov.cn](https://www.mofcom.gov.cn/zcjd/gnmy/art/2026/art_e901b6586de14a1c9ac8b2c50641424e.html) |
-| F91 | 比亚迪第三代秦PLUS EV | 全国置换更新补贴标准 | 符合条件的个人出售旧乘用车并换购新能源乘用车，补贴为新车销售价格的8%，最高1.5万元。 | [www.mofcom.gov.cn](https://www.mofcom.gov.cn/zcjd/gnmy/art/2026/art_e901b6586de14a1c9ac8b2c50641424e.html) |
-| F93 | 小鹏MONA M03 | 全国报废与置换补贴互斥规则 | 政策实施期间，每位个人消费者只能选择享受一次报废更新或一次置换更新补贴。 | [www.mofcom.gov.cn](https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html) |
-| F99 | 一汽-大众ID. AURA L5 | 上市限时补贴条件 | 据媒体报道，限时权益期内下订可享全系5000元限时补贴。 | [auto.sina.cn](https://auto.sina.cn/2026-12-20/detail-inketzea3644864.d.html?vt=4) |
-| F100 | 比亚迪第三代秦PLUS EV | 上市置换补贴条件 | 据媒体报道，可凭本人或亲友旧车行驶证申请3000元置换补贴，须在2026年12月31日24:00前完成购车开票。 | [cj.sina.cn](https://cj.sina.cn/articles/view/7879776391/1d5abd88706801ka30?froms=ggmp) |
-| F105 | 一汽-大众ID. AURA L5 | 厂商宣称预订订单 | 据媒体引述官方信息，自11月16日开启预订以来累计订单超过15000台；并非独立核验的交付量。 | [www.sina.cn](https://www.sina.cn/gc/article/nkespap8741866.html) |
-| F106 | 一汽-大众ID. AURA L5 | 上市期媒体价格比较 | 媒体认为顶配限时权益价与小鹏MONA M03 Max上市起售价接近，但两者价格口径不同。 | [caifuhao.eastmoney.com](https://caifuhao.eastmoney.com/news/20261218192619896492030) |
-| F108 | 一汽-大众ID. AURA L5 | 上市期媒体顾虑 | 媒体提示冬季实际续航、高阶智驾配置分层及新能源口碑仍需权衡，并非已验证的车主故障。 | [weibo.com](https://weibo.com/ttarticle/x/m/geoshow/id/2309405377605813010675?domain=auto) |
-| F112 | 小鹏MONA M03 | 口碑页面续航反馈 | 口碑页面同时归纳出续航里程较大及高速、空调场景能耗偏高等标签；页面未明确这些标签的统计时间范围。 | [k.m.autohome.com.cn](https://k.m.autohome.com.cn/6998/20830) |
-| F114 | 小鹏MONA M03 | 口碑页面辅助驾驶反馈 | 口碑页面归纳了辅助驾驶、自动泊车和语音识别的正面标签；这不是独立性能测试。 | [k.m.autohome.com.cn](https://k.m.autohome.com.cn/6998/20830) |
-| F115 | 小鹏MONA M03 | 车主自述座舱操作 | 一名用户称车机流畅、语音操作方便；属于单个用户体验。 | [k.m.autohome.com.cn](https://k.m.autohome.com.cn/6998/20830) |
+| F1 | 一汽-大众ID. AURA L5 | 正式上市日期 | 2026年12月17日 | [www.bjnews.com.cn](https://www.bjnews.com.cn/detail/1797601482129677.html) |
+| F2 | 一汽-大众ID. AURA L5 | 上市款型数量 | 三款配置 | [www.163.com](https://www.163.com/dy/article/LEEGPPKM054752XB.html) |
+| F4 | 一汽-大众ID. AURA L5 | 580 Plus上市限时权益价 | 10.99万元 | [www.163.com](https://www.163.com/dy/article/LEEBEGF705279C7K.html) |
+| F8 | 一汽-大众ID. AURA L5 | 580 Max激光雷达版上市限时权益价 | 12.99万元 | [www.163.com](https://www.163.com/dy/article/LEEBEGF705279C7K.html) |
+| F11 | 一汽-大众ID. AURA L5 | 轴距 | 2820毫米 | [news.qq.com](https://news.qq.com/rain/a/20261218A0AREF00) |
+| F14 | 一汽-大众ID. AURA L5 | 全系动力电池容量（上市报道口径） | 58.8千瓦时 | [news.qq.com](https://news.qq.com/rain/a/20261218A0AREF00) |
+| F16 | 一汽-大众ID. AURA L5 | 全系CLTC纯电续航 | 580公里 | [news.qq.com](https://news.qq.com/rain/a/20261218A0AREF00) |
+| F19 | 一汽-大众ID. AURA L5 | 580 Plus与580 Pro辅助驾驶配置 | 均配备L2级组合驾驶辅助和APA自动泊车 | [www.163.com](https://www.163.com/dy/article/LEEGPPKM054752XB.html) |
+| F20 | 一汽-大众ID. AURA L5 | 580 Pro相对Plus的舒适配置升级 | 增加三层镀银天幕、氛围灯、副驾电动调节、前排通风加热和方向盘加热 | [www.163.com](https://www.163.com/dy/article/LEEBEGF705279C7K.html) |
+| F22 | 一汽-大众ID. AURA L5 | 580 Max激光雷达版专属感知硬件 | 全系唯一配备192线激光雷达的版本 | [www.163.com](https://www.163.com/dy/article/LEEGPPKM054752XB.html) |
+| F23 | 一汽-大众ID. AURA L5 | 580 Max激光雷达版辅助驾驶计算平台 | 地平线征程6H芯片，算力420TOPS | [www.163.com](https://www.163.com/dy/article/LEEGPPKM054752XB.html) |
+| F24 | 一汽-大众ID. AURA L5 | 厂商宣称：580 Max激光雷达版领航辅助能力 | 搭载酷睿程HS8一段式端到端大模型，支持城市与高速NOA | [www.163.com](https://www.163.com/dy/article/LEEGPPKM054752XB.html) |
+| F29 | 比亚迪第三代秦PLUS EV | 正式上市日期 | 2026年12月16日 | [ai.autohome.com.cn](https://ai.autohome.com.cn/content/5f02c583da94e2c0) |
+| F34 | 比亚迪第三代秦PLUS EV | 505KM卓越型超级置换补贴后限时价 | 10.69万元 | [auto.sina.cn](https://auto.sina.cn/2026-12-17/detail-inkekaee6845107.d.html?vt=4) |
+| F35 | 比亚迪第三代秦PLUS EV | 超级置换补贴金额及申请凭证 | 3000元超级置换补贴，需凭旧车行驶证申请 | [ai.autohome.com.cn](https://ai.autohome.com.cn/content/5f02c583da94e2c0) |
+| F38 | 比亚迪第三代秦PLUS EV | 轴距 | 2800毫米 | [m.sohu.com](https://m.sohu.com/a/1115980203_120008039?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334) |
+| F41 | 比亚迪第三代秦PLUS EV | 全系CLTC纯电续航 | 505公里 | [ai.autohome.com.cn](https://ai.autohome.com.cn/content/86e09a276db3b0c7) |
+| F42 | 比亚迪第三代秦PLUS EV | 全系快充时间 | 30%-80%快充时间为24分钟 | [ai.autohome.com.cn](https://ai.autohome.com.cn/content/86e09a276db3b0c7) |
+| F50 | 小鹏MONA M03 | 2026款上市款型数量 | 6款版型 | [www.xiaopeng.com](https://www.xiaopeng.com/news/company_news/5551.html) |
+| F53 | 小鹏MONA M03 | 510长续航Max官方指导价 | 12.98万元 | [www.xiaopeng.com](https://www.xiaopeng.com/news/company_news/5551.html) |
+| F60 | 小鹏MONA M03 | 轴距（第三方车型库收录口径） | 2,815 mm | [chineseevtimes.com](https://chineseevtimes.com/zh/models/xpeng-mona-m03) |
+| F61 | 小鹏MONA M03 | 已收录版本动力电池容量区间 | 51.8–62.2 kWh | [chineseevtimes.com](https://chineseevtimes.com/zh/models/xpeng-mona-m03) |
+| F93 | 上汽大众ID.ERA 5S | 轴距 | 2766mm | [auto.cnfol.com](http://auto.cnfol.com/shijiapingce/20261126/32432990.shtml) |
+| F94 | 上汽大众ID.ERA 5S | 全系动力及驱动形式 | 1.5L发动机与前置单电机组成的插电混动系统 | [news.qq.com](https://news.qq.com/rain/a/20261116A0E57F00) |
+| F100 | 上汽大众ID.ERA 5S | 全系CLTC纯电续航 | 160公里 | [auto.cnfol.com](http://auto.cnfol.com/shijiapingce/20261126/32432990.shtml) |
+| F105 | 上汽大众ID.ERA 5S | 厂商宣称：Pro领航版相对Pro版辅助驾驶升级 | 新增城市NOA、高速NOA和智能泊车辅助 | [app.xinhuanet.com](https://app.xinhuanet.com/news/article.html?articleId=20261110cb077b03661149fcb7fc0564d8aa2e5f) |
+| F111 | 一汽-大众ID. AURA L5 | Max版辅助驾驶系统及开发商 | 580 Max激光雷达版采用酷睿程HS8一段式端到端大模型。 | [chejiahao.m.autohome.com.cn](https://chejiahao.m.autohome.com.cn/info/27136597) |
+| F116 | 一汽-大众ID. AURA L5 | 厂商宣称：Max版上市领航辅助功能 | 支持城市与高速领航辅助、变道超车、进出匝道、大车避让与车位到车位。 | [chejiahao.m.autohome.com.cn](https://chejiahao.m.autohome.com.cn/info/27136597) |
+| F118 | 一汽-大众ID. AURA L5 | 厂商宣称：后续OTA辅助驾驶功能 | 无图漫游泊车和AES自动紧急转向标注为后续OTA释放，不计为上市即交付功能。 | [auto.sina.cn](https://auto.sina.cn/2026-12-19/detail-inkeqqka5892406.d.html?vt=4) |
+| F120 | 一汽-大众ID. AURA L5 | 整车平台 | 基于一汽-大众新一代CMP模块化平台，原生适配CEA电子电气架构。 | [www.163.com](https://www.163.com/dy/article/LECROGMT05278SB9.html) |
+| F121 | 一汽-大众ID. AURA L5 | 电子电气架构版本及拓扑 | 采用CEA 1.4中央计算加区域控制电子电气架构。 | [news.qq.com](https://news.qq.com/rain/a/20261220A0FBL000) |
+| F122 | 一汽-大众ID. AURA L5 | 电子电气架构开发伙伴 | CEA 1.4架构由大众和小鹏联合开发。 | [news.qq.com](https://news.qq.com/rain/a/20261220A0FBL000) |
+| F123 | 一汽-大众ID. AURA L5 | 座舱处理器 | 媒体披露采用4nm的MTK8676芯片。 | [news.qq.com](https://news.qq.com/rain/a/20261220A0FBL000) |
+| F124 | 一汽-大众ID. AURA L5 | 座舱显示屏配置 | 15.6英寸2.5K中控屏搭配10.25英寸仪表。 | [chejiahao.m.autohome.com.cn](https://chejiahao.m.autohome.com.cn/info/27136597) |
+| F135 | 比亚迪第三代秦PLUS EV | 厂商宣称：卓越型上市领航辅助功能 | 支持高速和城市快速路领航辅助，可辅助变道及进出匝道。 | [news.qq.com](https://news.qq.com/rain/a/20261216A06ZP500) |
+| F145 | 小鹏MONA M03 | 厂商宣称：2026款各档辅助驾驶芯片及算力 | Plus未列图灵芯片，Max配1个图灵AI芯片、750TOPS，Ultra SE配2个图灵AI芯片、1500TOPS，均为整车有效算力口径。 | [www.xiaopeng.com](https://www.xiaopeng.com/m03_2026/configuration.html) |
+| F149 | 小鹏MONA M03 | 厂商宣称：2026款领航辅助配置分档 | Max及Ultra SE提供城市辅助驾驶、高速辅助驾驶和车位到车位，Plus未列装这些能力。 | [www.xiaopeng.com](https://www.xiaopeng.com/m03_2026/configuration.html) |
+| F152 | 小鹏MONA M03 | 厂商宣称：2026款座舱处理器 | 采用MT8676高性能座舱芯片。 | [www.xiaopeng.com](https://www.xiaopeng.com/m03_2026.html) |
+| F153 | 小鹏MONA M03 | 厂商宣称：2026款座舱显示屏配置 | 采用15.6英寸2.5k中控大屏。 | [www.xiaopeng.com](https://www.xiaopeng.com/m03_2026.html) |
+| F160 | 上汽大众ID.ERA 5S | 厂商宣称：高阶辅助驾驶芯片及供应商 | 行云智行系统采用地平线单颗征程6M芯片。 | [www.horizon.auto](https://www.horizon.auto/news/press/470) |
+| F163 | 上汽大众ID.ERA 5S | 厂商宣称：辅助驾驶方案及开发伙伴 | 由酷睿程基于地平线HSD算法为上汽大众定制HS8一段式端到端方案。 | [www.horizon.auto](https://www.horizon.auto/news/press/470) |
+| F177 | 一汽-大众ID. AURA L5 | 全国通用政策：新能源乘用车购置税减征期限及上限 | 2026年1月1日至2027年12月31日减半征收，每辆新能源乘用车减税额不超过1.5万元。 | [fgk.chinatax.gov.cn](https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207352/content.html) |
+| F189 | 一汽-大众ID. AURA L5 | 全国通用政策：购置税减免目录生效条件 | 自2026年1月1日起，须在有效减免税目录发布后购买已列入目录的新能源汽车。 | [shanghai.chinatax.gov.cn](http://shanghai.chinatax.gov.cn/gate/big5/shanghai.chinatax.gov.cn/tax/zcfw/zcfgk/node94/202510/t477936.html) |
+| F192 | 一汽-大众ID. AURA L5 | 2026年全国通用政策：新能源乘用车报废更新补贴标准 | 按新车价税合计销售价格的12%补贴，最高2万元。 | [www.mofcom.gov.cn](https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html) |
+| F193 | 比亚迪第三代秦PLUS EV | 2026年全国通用政策：新能源乘用车置换更新补贴标准 | 按新车销售价格的8%补贴，最高1.5万元。 | [www.mofcom.gov.cn](https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html) |
+| F199 | 上汽大众ID.ERA 5S | 2026年全国通用政策：报废更新与置换更新互斥限制 | 2026年每位个人消费者只能选择享受一次报废更新补贴或一次置换更新补贴。 | [www.mofcom.gov.cn](https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html) |
+| F205 | 一汽-大众ID. AURA L5 | 北京通用政策：置换更新跨年开票及注册限制 | 新旧车开票、旧车转让登记和新车注册登记均须在2026年1月1日至2026年12月31日期间完成。 | [sw.beijing.gov.cn](https://sw.beijing.gov.cn/tzgg/202610/t20261029_4923157.html) |
+| F210 | 比亚迪第三代秦PLUS EV | 上海通用政策：置换更新跨年开票及注册限制 | 新旧车开票、旧车转让登记及新车注册登记均须在2026年1月1日至2026年12月31日之间完成。 | [www.shanghai.gov.cn](https://www.shanghai.gov.cn/nw17239/20261203/fe4d3e3581b746b2b4210b0292ddc901.html) |
+| F217 | 一汽-大众ID. AURA L5 | 上市限时权益有效期（媒体转述） | 上市限时权益有效期至2027年1月31日。 | [k.sina.com.cn](https://k.sina.com.cn/article_7880068201_1d5b04c6906802p4oz.html) |
+| F218 | 一汽-大众ID. AURA L5 | 上市分版本限时权益价格（媒体转述） | Plus版限时权益价10.99万元，Pro版11.99万元，Max激光雷达版12.99万元。 | [k.sina.com.cn](https://k.sina.com.cn/article_7880068201_1d5b04c6906802p4oz.html) |
+| F227 | 上汽大众ID.ERA 5S | 上市限时权益价格（媒体报道） | 8月21日上市，上市限时权益价为8.99万元-11.99万元。 | [www.sohu.com](https://www.sohu.com/a/1065748592_347781) |
+| F234 | 小鹏MONA M03 | 广州通用政策：置换更新跨年开票及注册限制 | 新旧车开票、旧车最近一次转让登记和新车注册登记均须在2026年1月1日至2026年12月31日期间完成。 | [sw.gz.gov.cn](http://sw.gz.gov.cn/xxgk/tzgg/tz/content/post_11133592.html) |
+| F239 | 一汽-大众ID. AURA L5 | 媒体正面评价：入门版性价比 | 媒体肯定10.99万元入门版提供580km续航和电动大掀背的性价比。 | [ai.autohome.com.cn](https://ai.autohome.com.cn/content/8a32d7ac1440f104) |
+| F240 | 一汽-大众ID. AURA L5 | 媒体正面评价：顶配购买价值 | 媒体认为顶配12.99万元比入门版多花2万元即可获得核心辅助驾驶硬件与功能。 | [ai.autohome.com.cn](https://ai.autohome.com.cn/content/8a32d7ac1440f104) |
+| F242 | 一汽-大众ID. AURA L5 | 媒体质疑：限时价格持续性 | 媒体质疑10万元级定位依赖限时优惠，认为应同时关注指导价。 | [chejiahao.m.autohome.com.cn](https://chejiahao.m.autohome.com.cn/pingan/chejiahao/detailinfo/27135818) |
+| F244 | 一汽-大众ID. AURA L5 | 电池供应商配置交叉核验 | 另一媒体报道Plus和Pro采用国轩高科电芯，Max可选配宁德时代电芯，标示选配价格4000元。 | [www.sohu.com](https://www.sohu.com/a/1116240489_121117078) |
+| F247 | 一汽-大众ID. AURA L5 | 媒体质疑：品牌与辅助驾驶承诺兑现 | 媒体将城市NOA实际推送进度及优惠退出后的订单表现列为后续观察项，尚非车主故障报告。 | [chejiahao.m.autohome.com.cn](https://chejiahao.m.autohome.com.cn/pingan/chejiahao/detailinfo/27135818) |
+| F250 | 一汽-大众ID. AURA L5 | 厂商宣称：上市阶段累计预订量 | 厂商披露自11月16日开启预订以来累计订单突破1.5万辆，口径为预订订单。 | [finance.ifeng.com](https://finance.ifeng.com/c/8z28j7zgtNR) |
+| F252 | 一汽-大众ID. AURA L5 | 厂商宣称：最受欢迎预订版本 | 厂商披露580 Max激光雷达版最受预订用户欢迎。 | [finance.ifeng.com](https://finance.ifeng.com/c/8z28j7zgtNR) |
+| F253 | 一汽-大众ID. AURA L5 | 厂商宣称：预订新客占比 | 厂商披露首次选择一汽-大众的新用户占预订用户的65%。 | [finance.ifeng.com](https://finance.ifeng.com/c/8z28j7zgtNR) |
+| F264 | 比亚迪第三代秦PLUS EV | 媒体负面评价：补能速度 | 媒体认为86kW直流快充及30%至80%需要30分钟的补能表现相对保守。 | [timeline.sohu.com](https://timeline.sohu.com/news/yThKOkeJfH?from=news) |
+| F274 | 小鹏MONA M03 | 认证车主口碑：辅助驾驶异常减速 | 认证车主报告使用NGP时遇到两次意外猛减速，未完全刹停，属于个案。 | [k.autohome.com.cn](https://k.autohome.com.cn/detail/view_01m79z2hqb6mwkae1j6mr00000.html) |
+| F279 | 小鹏MONA M03 | 认证车主口碑：后排头部空间 | 车主报告身高1.78米的乘客坐直时头发会蹭到车顶。 | [k.autohome.com.cn](https://k.autohome.com.cn/detail/view_01m79z2hqb6mwkae1j6mr00000.html) |
+| F290 | 小鹏MONA M03 | 第三方销量数据：年度累计市场表现 | 盖世汽车销量数据库显示2026年截至11月累计销量100154辆，未区分年款及版本。 | [m.gasgoo.com](https://m.gasgoo.com/qcxl/cxxl/2026/11/2402) |
