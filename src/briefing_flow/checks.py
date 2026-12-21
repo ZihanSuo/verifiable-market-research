@@ -188,7 +188,13 @@ def verified_facts(table: FactTable, check: TableCheck) -> list[Fact]:
 # ---------------------------------------------------------------- 简报终检
 
 _FACT_REF_RE = re.compile(r"\[F(\d+)\]")
-_SENT_SPLIT_RE = re.compile(r"(?<=[.!?。！？])\s+|\n+")
+# “ID. AURA”“ID. ERA”里的点不是句号
+_SENT_SPLIT_RE = re.compile(r"(?<=[.!?。！？])(?<!ID\.)\s+")
+_LIST_MARK_RE = re.compile(r"^\s*(?:[-*]|\d+[.)])\s+")
+_LEADING_REFS_RE = re.compile(r"^(?:\[F\d+\]\s*)+")
+# 版本号常和字母连写（CEA1.4），简报里会写成 CEA 1.4。只认带小数点的，L5、M03 这类型号不算
+_GLUED_VERSION_RE = re.compile(r"(?<=[A-Za-z])\d+\.\d+")
+_SCALE_RE = re.compile(r"(\d+(?:\.\d+)?)\s*(?:thousand|million|k)\b", re.IGNORECASE)
 # 不当作事实数字的：年份、列表序号、F 编号
 _YEAR_RE = re.compile(r"^(19|20)\d\d$")
 
@@ -212,9 +218,37 @@ class BriefingCheck:
         return "\n".join(f"- [{i.code}] {i.message}" for i in self.issues if i.severity == SEVERE)
 
 
+def split_sentences(markdown: str) -> list[str]:
+    """按行再按句切。句号后面紧跟的引用（“... 1.30. [F1][F2] Next”）归前一句。"""
+    out: list[str] = []
+    for line in markdown.splitlines():
+        parts: list[str] = []
+        for part in _SENT_SPLIT_RE.split(_LIST_MARK_RE.sub("", line)):
+            refs = _LEADING_REFS_RE.match(part)
+            if refs and parts:
+                parts[-1] += " " + refs.group().strip()
+                part = part[refs.end():]
+            if part.strip():
+                parts.append(part)
+        out.extend(parts)
+    return out
+
+
+def _scale_errors(text: str, facts: list[Fact]) -> list[str]:
+    """事实里是“n万”，简报写成 n thousand / n k / n million：数字对得上，金额差了好几倍。"""
+    source = squash(" ".join(f"{f.value} {f.quote}" for f in facts))
+    bad = []
+    for n in _SCALE_RE.findall(_UNIT_NOTE_RE.sub(" ", text)):
+        if re.search(rf"(?<![\d.]){re.escape(n)}(?:[-~–—至到]\d+(?:\.\d+)?)?万", source):
+            bad.append(n)
+    return bad
+
+
 def _fact_number_pool(fact: Fact) -> set[str]:
     """事实里的数字；带“万”的再补一份换算成个位的写法（10.99万 = 109900），英文简报常这么写。"""
     pool = numbers_in(fact.value) | numbers_in(fact.quote)
+    for m in _GLUED_VERSION_RE.findall(f"{fact.value} {fact.quote}"):
+        pool |= numbers_in(m)
     if "万" in fact.value or "万" in fact.quote:
         for n in list(pool):
             try:
@@ -265,12 +299,11 @@ def check_briefing(markdown: str, facts: list[Fact], required_sections: list[str
         if not (1 <= int(ref) <= len(facts)):
             result.issues.append(Issue("unknown_fact_ref", SEVERE, f"引用了不存在的 [F{ref}]"))
 
-    for sent in _SENT_SPLIT_RE.split(markdown):
+    for sent in split_sentences(markdown):
         if sent.lstrip().startswith("#"):
             continue
         refs = [int(r) for r in _FACT_REF_RE.findall(sent) if 1 <= int(r) <= len(facts)]
         body = _FACT_REF_RE.sub("", sent)
-        body = re.sub(r"^\s*(?:[-*]|\d+[.)])\s+", "", body)  # 列表序号
         nums = {n for n in numbers_in(body) if not _YEAR_RE.match(n)}
         if not nums:
             continue
@@ -284,6 +317,8 @@ def check_briefing(markdown: str, facts: list[Fact], required_sections: list[str
         derived, calc_errors = _verified_calcs(body, pool)
         for err in calc_errors:
             result.issues.append(Issue("bad_calculation", SEVERE, f"{err}：{sent.strip()[:120]}"))
+        for n in _scale_errors(body, [facts[r - 1] for r in refs]):
+            result.issues.append(Issue("wrong_unit", SEVERE, f"{n} 在事实里的单位是“万”，不能写成 thousand、k 或 million：{sent.strip()[:120]}"))
         pool |= derived
         missing = nums - pool
         result.n_traced += len(nums) - len(missing)

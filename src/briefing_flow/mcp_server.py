@@ -115,7 +115,7 @@ def html_to_text(html: str) -> tuple[str, str]:
 
 
 # 这些状态码是站点明确拒绝自动访问。被拒一次后，本次运行不再请求这个站点，换别的来源。
-BLOCK_STATUSES = {401, 403, 429, 567}
+BLOCK_STATUSES = {401, 403, 405, 412, 429, 567}
 
 
 def blocked_status(host: str) -> int | None:

@@ -461,3 +461,46 @@ def test_parse_fact_table_keeps_quote_byte_for_byte():
     for bad in ["查不到任何内容", '{"facts": [{"entity": "只有车型"}]}', '{"facts": [}']:
         with pytest.raises(ValueError):
             parse_fact_table(bad, "price_spec")
+
+
+# ---------------------------------------------------------------- 简报终检：2026-12-21 实跑里的误判和漏判
+
+
+@pytest.mark.parametrize("body", [
+    "Entry price gap: 10.99 - 9.69 = 1.30万元. [F1][F2] The Qin is cheaper.",  # 引用放在句号后面
+    "It starts at 10.99 for the ID. AURA L5 [F1].",  # “ID.”里的点不是句号
+    "1. Watch the Qin.\n2. Review trims.",  # 列表序号
+])
+def test_briefing_sentence_split_false_positives(body):
+    res = check_briefing(_md(body), FACTS, REQUIRED_SECTIONS)
+    assert res.ok, res.issues
+
+
+def test_citation_after_period_does_not_cover_next_sentence():
+    """引用归前一句以后，后一句有数字就必须有自己的引用，不能蹭前一句的。"""
+    res = check_briefing(_md("The L5 is new. [F1] It starts at 10.99."), FACTS, REQUIRED_SECTIONS)
+    assert "uncited_number" in {i.code for i in res.issues}
+
+
+def test_list_item_content_is_still_checked():
+    res = check_briefing(_md("1. Cut the price to 8.88 now."), FACTS, REQUIRED_SECTIONS)
+    assert "uncited_number" in {i.code for i in res.issues}
+
+
+def test_version_number_glued_to_letters():
+    facts = [_fact(value="CEA1.4架构", quote="搭载CEA1.4版本电子电气架构，全车控制单元精简30%")]
+    assert check_briefing(_md("It uses CEA 1.4 [F1]."), facts, REQUIRED_SECTIONS).ok
+    assert not check_briefing(_md("It uses CEA 1.5 [F1]."), facts, REQUIRED_SECTIONS).ok
+    # 型号里的整数仍然不算数字来源
+    model = [_fact(value="L5", quote="一汽-大众ID. AURA L5正式上市")]
+    assert not check_briefing(_md("It has 5 trims [F1]."), model, REQUIRED_SECTIONS).ok
+
+
+def test_wan_written_as_thousand_is_caught():
+    """4o-mini 把 11.49万 写成 11.49 thousand，数字对得上但价格差了10倍，旧规则放过了。"""
+    for bad in ["RMB 10.99 thousand", "RMB 10.99k", "RMB 12.99 million"]:
+        codes = {i.code for i in check_briefing(_md(f"It costs {bad} [F1]."), FACTS, REQUIRED_SECTIONS).issues}
+        assert "wrong_unit" in codes, bad
+    for good in ["RMB 10.99 (10k)", "RMB 10.99万", "RMB 109.9 thousand"]:
+        codes = {i.code for i in check_briefing(_md(f"It costs {good} [F1]."), FACTS, REQUIRED_SECTIONS).issues}
+        assert "wrong_unit" not in codes, good
