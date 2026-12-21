@@ -1,0 +1,89 @@
+[
+  {
+    "attempt": 0,
+    "issues": [
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：**The entry model faces immediate price pressure from BYD.** The ID. AURA L5 launched on December 17, 2026, one day afte",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：**The strongest competitive proposition is the top trim.** The L5 Max promotional price nearly matches the MONA M03 entr",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：The L5 standardizes a 58.5kWh LFP battery, 155kW front motor and 580km CLTC range.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：Max uses a 192-line lidar and Horizon Journey 6H rated at 420 TOPS.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：XPeng claims 750 TOPS for Max and 1500 TOPS for Ultra SE, with differentiated VLA models.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：BYD's higher trim uses Orin-N rated at 84 TOPS.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：Volkswagen's reported limited-time L5 prices are 10.99/11.99/12.99 (RMB 10k).",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：FAW-Volkswagen claims over 15,000 cumulative reservations since November 16, supported by a RMB 99 reservation deposit d",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：**Defend entry value.** Emphasize the L5's range advantage over the new Qin: 580 − 505 = 75km CLTC.",
+        "fact_index": null
+      }
+    ],
+    "n_numbers": 79,
+    "n_traced": 58,
+    "weak_refs": [
+      152,
+      154,
+      155,
+      156,
+      243,
+      259
+    ],
+    "ok": false
+  },
+  {
+    "attempt": 1,
+    "issues": [],
+    "n_numbers": 75,
+    "n_traced": 75,
+    "weak_refs": [
+      152,
+      154,
+      155,
+      156,
+      163,
+      164,
+      165,
+      259
+    ],
+    "ok": true
+  }
+]

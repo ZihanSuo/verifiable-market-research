@@ -1,0 +1,262 @@
+{
+  "case_id": "aura_l5_submission",
+  "architecture": "v2-flow",
+  "models": {
+    "planner": "gpt-6.3-astra",
+    "researcher": "gpt-6.3-astra",
+    "synthesizer": "gpt-6.3-astra"
+  },
+  "seconds": 602.4,
+  "sessions": 1,
+  "usage_complete": true,
+  "branches": {
+    "price_spec": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 271.9,
+          "n_facts": 115,
+          "n_kept": 0,
+          "n_passed": 114,
+          "n_severe": 1,
+          "issue_codes": [
+            "value_not_in_quote"
+          ]
+        },
+        {
+          "attempt": 1,
+          "seconds": 13.2,
+          "n_facts": 115,
+          "n_kept": 114,
+          "n_passed": 115,
+          "n_severe": 0,
+          "issue_codes": []
+        }
+      ],
+      "final_ok": true,
+      "facts_passed": 115,
+      "facts_failed": 0
+    },
+    "tech_roadmap": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 286.4,
+          "n_facts": 73,
+          "n_kept": 0,
+          "n_passed": 70,
+          "n_severe": 3,
+          "issue_codes": [
+            "quote_not_found",
+            "weak_support"
+          ]
+        },
+        {
+          "attempt": 1,
+          "seconds": 10.6,
+          "n_facts": 73,
+          "n_kept": 70,
+          "n_passed": 73,
+          "n_severe": 0,
+          "issue_codes": [
+            "weak_support"
+          ]
+        }
+      ],
+      "final_ok": true,
+      "facts_passed": 73,
+      "facts_failed": 0
+    },
+    "policy": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 154.5,
+          "n_facts": 13,
+          "n_kept": 0,
+          "n_passed": 13,
+          "n_severe": 0,
+          "issue_codes": []
+        }
+      ],
+      "final_ok": true,
+      "facts_passed": 13,
+      "facts_failed": 0
+    },
+    "sentiment": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 201.3,
+          "n_facts": 27,
+          "n_kept": 0,
+          "n_passed": 26,
+          "n_severe": 1,
+          "issue_codes": [
+            "quote_not_found"
+          ]
+        },
+        {
+          "attempt": 1,
+          "seconds": 8.2,
+          "n_facts": 27,
+          "n_kept": 26,
+          "n_passed": 27,
+          "n_severe": 0,
+          "issue_codes": []
+        }
+      ],
+      "final_ok": true,
+      "facts_passed": 27,
+      "facts_failed": 0
+    },
+    "sales": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 274.0,
+          "n_facts": 37,
+          "n_kept": 0,
+          "n_passed": 17,
+          "n_severe": 20,
+          "issue_codes": [
+            "value_not_in_quote",
+            "weak_support"
+          ]
+        },
+        {
+          "attempt": 1,
+          "seconds": 62.8,
+          "n_facts": 37,
+          "n_kept": 17,
+          "n_passed": 37,
+          "n_severe": 0,
+          "issue_codes": [
+            "weak_support"
+          ]
+        }
+      ],
+      "final_ok": true,
+      "facts_passed": 37,
+      "facts_failed": 0
+    }
+  },
+  "verified_facts": 265,
+  "gaps": {
+    "price_spec": [],
+    "tech_roadmap": [],
+    "policy": [
+      "一汽-大众ID. AURA L5、比亚迪第三代秦PLUS EV、小鹏MONA M03、上汽大众ID.ERA 5S：政府网站检索服务持续返回错误，未能成功打开财政部、税务总局及工信部关于2026年和2027年新能源汽车车辆购置税减免比例、单车减税上限及适用购置日期的政策原文。",
+      "一汽-大众ID. AURA L5、比亚迪第三代秦PLUS EV、小鹏MONA M03、上汽大众ID.ERA 5S：未能成功打开现行《中华人民共和国车辆购置税法》原文，无法为乘用车购置税法定税率、计税价格确定方式提供符合要求的逐字引证。",
+      "一汽-大众ID. AURA L5、比亚迪第三代秦PLUS EV、小鹏MONA M03、上汽大众ID.ERA 5S：未能取得税务机关关于机动车销售发票含税价格按适用增值税税率换算为不含税计税价格的原文证据。",
+      "一汽-大众ID. AURA L5、比亚迪第三代秦PLUS EV、小鹏MONA M03：未能取得2026年起纯电动乘用车享受车辆购置税减免所需技术要求的工信部公告原文。",
+      "上汽大众ID.ERA 5S：未能取得2026年起插电式混合动力乘用车享受车辆购置税减免所需续驶里程、燃料消耗量及电能消耗量要求的工信部公告原文。",
+      "上汽大众ID.ERA 5S：未能核实对应车辆产品型号及其是否进入适用的《减免车辆购置税的新能源汽车车型目录》，不能据此认定已入选或未入选。",
+      "一汽-大众ID. AURA L5、比亚迪第三代秦PLUS EV、小鹏MONA M03、上汽大众ID.ERA 5S：未能成功打开2026年全国汽车置换更新政策原文，补贴比例、金额上限、旧车持有及转让资格、购车截止日期和申请截止日期均待核实。",
+      "一汽-大众ID. AURA L5、比亚迪第三代秦PLUS EV、小鹏MONA M03、上汽大众ID.ERA 5S：未能成功打开2026年全国汽车报废更新政策原文，补贴比例、金额上限、旧车首次注册及持有资格、报废要求、购车截止日期和申请截止日期均待核实。",
+      "一汽-大众ID. AURA L5、比亚迪第三代秦PLUS EV、小鹏MONA M03、上汽大众ID.ERA 5S：未能取得2026年全国汽车置换更新与报废更新补贴能否叠加的政府文件原文。",
+      "一汽-大众ID. AURA L5、比亚迪第三代秦PLUS EV、小鹏MONA M03、上汽大众ID.ERA 5S：因政府网站检索失败，无法确认截至调研日商务部、财政部或国务院是否已经正式发布2027年汽车置换更新及报废更新延续文件，亦无法核实实施日期和补贴标准；不能将检索失败解释为政策尚未发布。",
+      "一汽-大众ID. AURA L5：未取得厂商官方限时购车补贴具体截止日期、置换权益金额及截止日期、购置税补贴金额及截止日期的原文。",
+      "一汽-大众ID. AURA L5：未取得厂商明确允许或禁止与国家置换更新、报废更新补贴叠加的条款，以及跨年开票、交付和权益保留规则。",
+      "比亚迪第三代秦PLUS EV：仅有媒体报道限时权益开票截止时间，未取得厂商官方活动细则及明确写出超级置换补贴金额的原文，未根据指导价与权益价自行计算补贴。",
+      "比亚迪第三代秦PLUS EV：未取得独立购车补贴、购置税补贴及各自截止日期的厂商官方原文。",
+      "比亚迪第三代秦PLUS EV：未取得厂商明确说明与国家置换更新或报废更新补贴叠加条件及跨年交付权益处理规则的原文。",
+      "小鹏MONA M03：仅取得门店促销信息，未能核实其是否为2026年12月最新全国统一官方购车补贴、置换权益及购置税补贴，也未取得对应截止日期。",
+      "小鹏MONA M03：门店宣传包含国家报废补贴的综合补贴金额，但未取得厂商正式确认与国家报废更新、置换更新补贴叠加的适用条件及跨年交付权益处理规则。",
+      "上汽大众ID.ERA 5S：未找到可成功打开并核验的该车型官方购车补贴、置换权益、购置税补贴、活动截止日期、国家补贴叠加条件及跨年交付权益处理规则；未使用其他车型资料替代。"
+    ],
+    "sentiment": [],
+    "sales": [
+      "一汽-大众ID. AURA L5：未取得2026年6月至11月逐月零售、批发或上险数据；该期间早于正式上市，不能将缺失数据填为零。",
+      "一汽-大众ID. AURA L5：除上市时披露的累计预订量外，未核实其他日期的厂商预订量、大定量、锁单量或实际交付量。",
+      "一汽-大众ID. AURA L5：未核实预订金可退条件、订单去重及取消规则、大定与锁单的统计定义和相应定金金额。",
+      "比亚迪第三代秦PLUS EV：未取得2026年6月至11月秦PLUS EV独立的逐月零售、批发或上险数据，现有秦家族销量不能用于替代。",
+      "比亚迪第三代秦PLUS EV：未取得换代前后按纯电与插混版本、新旧两代纯电车型分别统计的月度销量；第三代纯电车型上市所在的12月尚无完整自然月数据。",
+      "小鹏MONA M03：未取得2026年7月、8月可公开核验的单车型交付量，CnEVData公开分车型表仅展示最近三个月。",
+      "小鹏MONA M03：未取得2026年6月至11月完整的厂商逐月单车型交付数据及独立的第三方零售或上险数据；已核实的乘联会来源交付数据不能直接认定为上险量或厂商官方交付量。",
+      "小鹏MONA M03：未核实第三方交付表是否覆盖全部年款及不同辅助驾驶版本，也未取得各版本独立销量和各统计月份的首次发布日期。",
+      "上汽大众ID.ERA 5S：未取得2026年8月上市以来至11月逐月零售、批发或上险数据及其年款覆盖和发布日期。",
+      "一汽-大众ID. AURA L5、上汽大众ID.ERA 5S：未取得上市后共同销售月份的同口径零售或上险记录，无法进一步核实价格重叠版本销量及主要销售地区。",
+      "一汽-大众ID. AURA L5、比亚迪第三代秦PLUS EV、小鹏MONA M03：未取得2026年11月及6月至11月累计的10万至15万元纯电轿车细分市场零售规模、主要车型排名及销量，也未核实市场划分采用指导价、终端成交价还是车型价格区间。"
+    ]
+  },
+  "briefing_rewrites": 1,
+  "briefing_ok": true,
+  "numbers_in_briefing": 75,
+  "numbers_traced": 75,
+  "weak_refs": [
+    152,
+    154,
+    155,
+    156,
+    163,
+    164,
+    165,
+    259
+  ],
+  "usage": {
+    "planner": {
+      "total_tokens": 3253,
+      "prompt_tokens": 1545,
+      "cached_prompt_tokens": 0,
+      "completion_tokens": 1708,
+      "reasoning_tokens": 9,
+      "cache_creation_tokens": 0,
+      "successful_requests": 1
+    },
+    "researcher:policy": {
+      "total_tokens": 161878,
+      "prompt_tokens": 156881,
+      "cached_prompt_tokens": 125357,
+      "completion_tokens": 4997,
+      "reasoning_tokens": 55,
+      "cache_creation_tokens": 0,
+      "successful_requests": 26
+    },
+    "researcher:sentiment": {
+      "total_tokens": 283131,
+      "prompt_tokens": 276097,
+      "cached_prompt_tokens": 240800,
+      "completion_tokens": 7034,
+      "reasoning_tokens": 43,
+      "cache_creation_tokens": 0,
+      "successful_requests": 26
+    },
+    "researcher:price_spec": {
+      "total_tokens": 381372,
+      "prompt_tokens": 364496,
+      "cached_prompt_tokens": 316060,
+      "completion_tokens": 16876,
+      "reasoning_tokens": 76,
+      "cache_creation_tokens": 0,
+      "successful_requests": 21
+    },
+    "researcher:tech_roadmap": {
+      "total_tokens": 366599,
+      "prompt_tokens": 352233,
+      "cached_prompt_tokens": 290962,
+      "completion_tokens": 14366,
+      "reasoning_tokens": 52,
+      "cache_creation_tokens": 0,
+      "successful_requests": 28
+    },
+    "researcher:sales": {
+      "total_tokens": 479904,
+      "prompt_tokens": 464484,
+      "cached_prompt_tokens": 385040,
+      "completion_tokens": 15420,
+      "reasoning_tokens": 592,
+      "cache_creation_tokens": 0,
+      "successful_requests": 30
+    },
+    "synthesizer": {
+      "total_tokens": 68513,
+      "prompt_tokens": 65155,
+      "cached_prompt_tokens": 0,
+      "completion_tokens": 3358,
+      "reasoning_tokens": 29,
+      "cache_creation_tokens": 0,
+      "successful_requests": 2
+    }
+  }
+}

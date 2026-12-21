@@ -1,0 +1,267 @@
+{
+  "dimension": "sentiment",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "上市时间及价格口径",
+      "value": "12月17日上市，官方指导价11.49万元—13.99万元，限时权益价10.99万元—12.99万元。",
+      "source_url": "https://ai.autohome.com.cn/content/5685a948c216b803",
+      "quote": "12月17日，一汽-大众ID. AURA L5正式上市，新车共推出三个配置版本，官方指导价为11.49万元—13.99万元，叠加限时权益后，售价区间为10.99万元—12.99万元。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "媒体对价格竞争力的预期评价",
+      "value": "媒体认为以10万—13万元纯电家轿市场为目标，采用中型轿车尺寸具有差异化。",
+      "source_url": "https://ai.autohome.com.cn/content/5685a948c216b803",
+      "quote": "从价格来看，ID. AURA L5瞄准的是10万元—13万元左右的纯电家轿市场。不过，它并没有按照传统紧凑型轿车的思路来打造，而是采用了中型轿车的车身尺寸，车长达到4883mm，轴距为2820mm。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "媒体对续航版本设置的正面评价",
+      "value": "媒体认为三个版本均提供580km标称续航，消费者无需为更长续航额外增加预算。",
+      "source_url": "https://ai.autohome.com.cn/content/5685a948c216b803",
+      "quote": "三个版本的CLTC纯电续航里程均为580km，搭载58.5kWh磷酸铁锂电池。也就是说，消费者选择不同配置时，不需要为了获得更长续航而额外增加预算，版本之间的差异主要集中在舒适性配置和智能驾驶功能上。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "媒体对家庭装载空间的预期评价",
+      "value": "媒体认为683L常规后备厢及放倒后1650L的扩展空间有利于家庭出行。",
+      "source_url": "https://ai.autohome.com.cn/content/5685a948c216b803",
+      "quote": "ID. AURA L5的常规后备厢容积为683L，后排座椅放倒后可以扩展至1650L。再加上全车44处储物空间，日常放置随身物品、儿童用品或者外出旅行的行李，都有比较灵活的安排空间。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "媒体对辅助驾驶配置价格的正面评价",
+      "value": "媒体认为12.99万元顶配限时权益价降低了获得激光雷达及高阶辅助驾驶配置的价格门槛。",
+      "source_url": "https://ai.autohome.com.cn/content/5685a948c216b803",
+      "quote": "对于消费者而言，比较直接的意义在于，激光雷达和高阶辅助驾驶功能不再只出现在价格更高的车型上。12.99万元的限时权益价，就能够买到配备这套硬件和功能的顶配版本。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "媒体对辅助驾驶实际表现的保留意见",
+      "value": "上市报道认为辅助驾驶实际体验仍待验证，未将配置宣传视为实测结论。",
+      "source_url": "https://ai.autohome.com.cn/content/5685a948c216b803",
+      "quote": "三个版本续航均为580km，差异主要在舒适配置与智驾，适合看重空间、后排乘坐和长期质保的家庭用户；短板是辅助驾驶实际体验仍待验证，冬季续航和当地优惠也需购车时自行确认。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "媒体对冬季续航的保留意见",
+      "value": "上市报道提示消费者仍需确认冬季续航表现。",
+      "source_url": "https://ai.autohome.com.cn/content/5685a948c216b803",
+      "quote": "三个版本续航均为580km，差异主要在舒适配置与智驾，适合看重空间、后排乘坐和长期质保的家庭用户；短板是辅助驾驶实际体验仍待验证，冬季续航和当地优惠也需购车时自行确认。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称的限时优惠构成（媒体转述）",
+      "value": "全系享受5000元超级焕新礼，580 MAX激光雷达版额外享受5000元超级智享礼。",
+      "source_url": "https://ai.autohome.com.cn/content/5685a948c216b803",
+      "quote": "优惠方面，全系车型可以享受5000元超级焕新礼，580 MAX激光雷达版还能够额外享受5000元超级智享礼。",
+      "source_type": "official",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称的电池供应商升级权益（媒体转述）",
+      "value": "580 MAX激光雷达版可免费升级宁德时代电池。",
+      "source_url": "https://ai.autohome.com.cn/content/5685a948c216b803",
+      "quote": "比如580 MAX激光雷达版，可以免费升级宁德时代电池、19英寸星芒轮毂，同时赠送包含14扬声器AURA SOUND音响和OMS车内监测系统的智感视听升级套装。",
+      "source_type": "official",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称的辅助驾驶能力（媒体转述）",
+      "value": "厂商产品资料宣称支持城市NOA、高速NOA、智能泊车和车位到车位辅助驾驶。",
+      "source_url": "https://ai.autohome.com.cn/content/5685a948c216b803",
+      "quote": "硬件方面，新车搭载地平线征程6H辅助驾驶芯片，算力达到420TOPS，配合酷睿程HS8一段式端到端方案，可以实现城市NOA、高速NOA以及智能泊车等功能，并支持车位到车位的辅助驾驶体验。",
+      "source_type": "official",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "媒体对合资品牌竞争压力的评价",
+      "value": "汽车人将此次上市评价为一汽-大众的体系压力测试，而非仅关注10.99万元起的价格。",
+      "source_url": "https://m.sohu.com/a/1116968433_126781?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "quote": "一汽-大众ID.AURA L5上市，表面看是一辆10.99万元起的纯电掀背家轿，实质是一汽-大众的体系压力测试。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "上市时间及价格口径",
+      "value": "12月16日上市，超越型和卓越型指导价分别为9.99万元和10.99万元，计入超级置换补贴后分别为9.69万和10.69万。",
+      "source_url": "https://news.qq.com/rain/a/20261217A00O1300",
+      "quote": "12月16日，第三代秦PLUS EV上市了。两个版本，505KM超越型指导价9.99万元、505KM卓越型10.99万元，算上这次的超级置换补贴，限时优享价分别是9.69万、10.69万。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体对入门版底盘配置的正面评价",
+      "value": "媒体肯定9.69万版本即提供后置后驱及后五连杆独立悬架，评价采用优惠价格口径。",
+      "source_url": "https://news.qq.com/rain/a/20261217A00O1300",
+      "quote": "仔细翻了下发布会给的资料，比亚迪这回在底盘上花的功夫挺大。e平台3.0 Evo、后置后驱、前麦弗逊加后五连杆独立悬架，这套东西9.69万的版本就全部给齐了。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "厂商宣称的换代后标称续航（媒体转述）",
+      "value": "两款配置的CLTC续航均为505公里。",
+      "source_url": "https://news.qq.com/rain/a/20261217A00O1300",
+      "quote": "e平台3.0 Evo、后置后驱、前麦弗逊加后五连杆独立悬架，这套东西9.69万的版本就全部给齐了。两款车CLTC续航也都是505公里。",
+      "source_type": "official",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体对换代空间升级的正面评价",
+      "value": "上市前媒体认为轴距加长82mm带来实质性的空间升级。",
+      "source_url": "https://www.sina.cn/gc/article/nkemyvh6404393.html",
+      "quote": "编辑部判断：第三代EV的82mm轴距加长是实打实的空间升级，后驱平台带来的操控提升也是同价位少见。但DM-i便宜两万多的价格优势摆在那，预算卡得紧的用户不必硬等EV。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体对后驱平台实用性的预期评价",
+      "value": "媒体认为4.75米转弯半径对老城区及地库使用场景具有实际价值。",
+      "source_url": "https://news.qq.com/rain/a/20261217A00O1300",
+      "quote": "后驱架构下，前轴不用布置驱动半轴，设计前轮转角的时候也就少了一个限制条件。对于经常在老城区、地库开车的人而言，这4.75米比多几十匹马力来得实在。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体对底盘舒适性的实测保留意见",
+      "value": "报道作者尚未实际驾驶，认为减速带及高速起伏路面的车身稳定性有待体验。",
+      "source_url": "https://news.qq.com/rain/a/20261217A00O1300",
+      "quote": "譬如后排坐俩人，斜着过个减速带，左轮先上去、右轮后上去，车身会晃荡几下？高速上经过一段起伏路，车尾能不能尽快稳住？等有机会开到车，我想重点感受下这两个场景。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体对冬季能耗的实测保留意见",
+      "value": "报道作者认为冬季短途通勤的实际电耗仍需低温测试。",
+      "source_url": "https://news.qq.com/rain/a/20261217A00O1300",
+      "quote": "很多人的冬季通勤也就十来公里，车里刚暖和起来就到公司了。暖风这一块能省多少电，对这种用车场景挺重要的。到时候找个气温低一点的地方跑一跑，看看短途通勤的电耗能做到多少。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体对舒适配置升级的正面评价",
+      "value": "媒体肯定后排坐垫加长21mm及入门版提供前排座椅通风加热。",
+      "source_url": "https://news.qq.com/rain/a/20261217A00O1300",
+      "quote": "后排坐垫还加长了21mm，对腿长一些的人来说，这点很实在。前排座椅通风、加热，入门版就有。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体对入门版辅助驾驶配置的负面评价",
+      "value": "汽车之家报道认为辅助驾驶仅高配享有，入门版智能驾驶体验有限。",
+      "source_url": "https://ai.autohome.com.cn/content/602530cdd4112ca9",
+      "quote": "适合看重驾驶质感、空间实用与冬季续航的家庭用户；但辅助驾驶仅高配享有，入门版智能驾驶体验有限。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体对高低配选择的价格评价",
+      "value": "媒体认为加1万元购买卓越型适合经常高速行驶或停车困难的消费者。",
+      "source_url": "https://news.qq.com/rain/a/20261217A00O1300",
+      "quote": "再回到两个版本。加1万元上卓越型，可以用上天神之眼C，有高快领航辅助、智能泊车，该系统的智能泊车场景还有厂家兜底。经常跑高速或者地库车位不好停，可以重点看高配。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体对内饰材料变化的正面评价",
+      "value": "报道作者赞成取消钢琴烤漆，认为有利于减少指纹清洁负担。",
+      "source_url": "https://news.qq.com/rain/a/20261217A00O1300",
+      "quote": "内饰还取消了钢琴烤漆，这个我举双手赞成，平时也不用总惦记擦指纹。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "媒体对价格与配置综合竞争力的评价",
+      "value": "报道以9.69万优惠价评价505公里标称续航、后驱和五连杆等配置的竞争力。",
+      "source_url": "https://news.qq.com/rain/a/20261217A00O1300",
+      "quote": "就拿这台9.69万的秦来说，505公里续航、后驱、五连杆，座椅通风加热。以后花10万块买台纯电家轿，挑车的时候，底盘恐怕也得列进必看项目里了。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "历史媒体对性价比市场策略的评价",
+      "value": "澎湃新闻刊载文章将该车视为性价比打法下的爆款，同时指出依赖爆款车型的经营局限。",
+      "source_url": "https://m.thepaper.cn/newsDetail_forward_30678244",
+      "quote": "而且众所周知，薄利多销的经营逻辑虽然行之有效，但却极度依赖爆款车型的销量稳定，对小鹏汽车目前的身位和体量都还有巨大提升空间，MONA M03之后，小鹏后续的性价比打法仍需要更强有力的车型接力。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "汽车之家车系用户评分",
+      "value": "汽车之家车系页面显示用户评分为4.53。",
+      "source_url": "https://car.autohome.com.cn/diandongche/series-8651.html",
+      "quote": "ID. ERA 5S\n用户评分：\n 4.53\n级 别：中型车\n续航里程：160公里\n发 动 机：1.5L",
+      "source_type": "user_generated",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "内部竞争比较所用指导价",
+      "value": "汽车之家车系页面列示指导价为11.99-14.99万。",
+      "source_url": "https://car.autohome.com.cn/diandongche/series-8651.html",
+      "quote": "内饰颜色：\n黑色/白色（浮光）\n黑色（掠影）\n指导价：11.99-14.99万",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "补能条件比较所用标称续航",
+      "value": "汽车之家车系页面列示续航里程160公里。",
+      "source_url": "https://car.autohome.com.cn/diandongche/series-8651.html",
+      "quote": "级 别：中型车\n续航里程：160公里\n发 动 机：1.5L \n充电时间：快充0.25小时",
+      "source_type": "media",
+      "kind": "fact"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5：未取得懂车帝、汽车之家论坛、微博或小红书可核实互动量的原始讨论样本，无法确认哪些优点和槽点在高互动讨论中反复出现。",
+    "一汽-大众ID. AURA L5：未取得可核实的提车车主反馈或独立道路试驾记录，现有空间、装载及辅助驾驶相关评价主要为上市媒体基于产品资料作出的预期判断。",
+    "一汽-大众ID. AURA L5：未找到足以判断品牌溢价质疑是否集中出现的评论样本、成交记录或厂商回应。",
+    "一汽-大众ID. AURA L5：未找到辅助驾驶接管表现、复杂路况表现及安全问题的独立实测、车主证据或针对性质疑的厂商回应。",
+    "一汽-大众ID. AURA L5：仅核实到顶配可免费升级宁德时代电池的权益描述，未核实其他配置的实际电池供应商、不同批次交付情况及供应商相关集中质疑。",
+    "一汽-大众ID. AURA L5：未找到整车质量集中投诉、维修工单、可核实故障案例或对应厂商回应，不能据此认定存在或不存在质量问题。",
+    "比亚迪第三代秦PLUS EV：未取得上市后高互动用户评论样本，无法确认用户对定价、标称续航及配置升级的主流态度，现有材料主要为媒体评价。",
+    "比亚迪第三代秦PLUS EV：未取得换代前后同等配置车型的完整配置对照及用户减配争议原帖，不能将不同版本的辅助驾驶配置差异直接认定为换代减配。",
+    "比亚迪第三代秦PLUS EV：未取得换代车型实际车主冬季续航、高速续航、能耗及底盘舒适性测试，标称续航不能作为实际表现。",
+    "小鹏MONA M03：未取得近期分年款、分版本的车主口碑及热门讨论，无法核实价格、能耗、前后排空间、辅助驾驶体验和质量问题的主要正负面评价。",
+    "小鹏MONA M03：未核实与两款新车相邻上市期间有效的指导价、限时优惠价、置换条件及实际成交价，历史性价比评价不能代替同期价格证据。",
+    "一汽-大众ID. AURA L5、比亚迪第三代秦PLUS EV、小鹏MONA M03：未找到相邻上市期间直接比较三车的公开文章和可核实互动量的评论，不能确认消费者对三车价格竞争力的排序。",
+    "一汽-大众ID. AURA L5与比亚迪第三代秦PLUS EV：已核实上市报道区分指导价与限时权益价，但未取得全部优惠资格、适用期限和实际成交条件，不能将优惠价视为无条件购车价格。",
+    "上汽大众ID.ERA 5S：汽车之家页面存在车系用户评分，但未取得评分人数、版本构成、评价时间及具体评价正文，无法判断评分代表性。",
+    "一汽-大众ID. AURA L5与上汽大众ID.ERA 5S：未找到同一消费者明确将两车纳入购车候选的原始帖子，不能由指导价区间重叠直接推断已经发生内部竞争。",
+    "一汽-大众ID. AURA L5与上汽大众ID.ERA 5S：未取得消费者围绕家充条件、公共充电便利性、长途需求及纯电与插混动力形式作出实际取舍的可核实讨论。",
+    "本维度检索限制：多次搜索请求返回错误，部分汽车社区页面拒绝自动访问，未建立足以支持舆情频次、情绪占比或集中度判断的样本。"
+  ]
+}

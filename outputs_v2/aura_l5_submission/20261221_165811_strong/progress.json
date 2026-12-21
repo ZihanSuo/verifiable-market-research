@@ -1,0 +1,75 @@
+{
+  "seconds": 602.4,
+  "sessions": 1,
+  "usage_complete": true,
+  "models": {
+    "planner": "gpt-6.3-astra",
+    "researcher": "gpt-6.3-astra",
+    "synthesizer": "gpt-6.3-astra"
+  },
+  "usage": {
+    "planner": {
+      "total_tokens": 3253,
+      "prompt_tokens": 1545,
+      "cached_prompt_tokens": 0,
+      "completion_tokens": 1708,
+      "reasoning_tokens": 9,
+      "cache_creation_tokens": 0,
+      "successful_requests": 1
+    },
+    "researcher:policy": {
+      "total_tokens": 161878,
+      "prompt_tokens": 156881,
+      "cached_prompt_tokens": 125357,
+      "completion_tokens": 4997,
+      "reasoning_tokens": 55,
+      "cache_creation_tokens": 0,
+      "successful_requests": 26
+    },
+    "researcher:sentiment": {
+      "total_tokens": 283131,
+      "prompt_tokens": 276097,
+      "cached_prompt_tokens": 240800,
+      "completion_tokens": 7034,
+      "reasoning_tokens": 43,
+      "cache_creation_tokens": 0,
+      "successful_requests": 26
+    },
+    "researcher:price_spec": {
+      "total_tokens": 381372,
+      "prompt_tokens": 364496,
+      "cached_prompt_tokens": 316060,
+      "completion_tokens": 16876,
+      "reasoning_tokens": 76,
+      "cache_creation_tokens": 0,
+      "successful_requests": 21
+    },
+    "researcher:tech_roadmap": {
+      "total_tokens": 366599,
+      "prompt_tokens": 352233,
+      "cached_prompt_tokens": 290962,
+      "completion_tokens": 14366,
+      "reasoning_tokens": 52,
+      "cache_creation_tokens": 0,
+      "successful_requests": 28
+    },
+    "researcher:sales": {
+      "total_tokens": 479904,
+      "prompt_tokens": 464484,
+      "cached_prompt_tokens": 385040,
+      "completion_tokens": 15420,
+      "reasoning_tokens": 592,
+      "cache_creation_tokens": 0,
+      "successful_requests": 30
+    },
+    "synthesizer": {
+      "total_tokens": 68513,
+      "prompt_tokens": 65155,
+      "cached_prompt_tokens": 0,
+      "completion_tokens": 3358,
+      "reasoning_tokens": 29,
+      "cache_creation_tokens": 0,
+      "successful_requests": 2
+    }
+  }
+}

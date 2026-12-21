@@ -1,0 +1,25 @@
+[
+  {
+    "attempt": 0,
+    "seconds": 286.4,
+    "n_facts": 73,
+    "n_kept": 0,
+    "n_passed": 70,
+    "n_severe": 3,
+    "issue_codes": [
+      "quote_not_found",
+      "weak_support"
+    ]
+  },
+  {
+    "attempt": 1,
+    "seconds": 10.6,
+    "n_facts": 73,
+    "n_kept": 70,
+    "n_passed": 73,
+    "n_severe": 0,
+    "issue_codes": [
+      "weak_support"
+    ]
+  }
+]

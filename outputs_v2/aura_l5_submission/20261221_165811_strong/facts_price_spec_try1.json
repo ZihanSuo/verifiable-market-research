@@ -1,0 +1,1041 @@
+{
+  "dimension": "price_spec",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "2027款 580 Plus 纯电动",
+      "value": "11.49万",
+      "source_url": "https://car.autohome.com.cn/price/brand-1.html?page=2",
+      "quote": "2027款 580 Plus\n新车上市 \n 11.49万 \n加载中… 询价 \n口碑口碑 图片 视频视频 配置 对比",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "2027款 580 Pro 纯电动",
+      "value": "12.49万",
+      "source_url": "https://car.autohome.com.cn/price/brand-1.html?page=2",
+      "quote": "2027款 580 Pro\n新车上市 \n 12.49万 \n加载中… 询价 \n口碑口碑 图片 视频视频 配置 对比",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "2027款 580 Max 激光雷达版 纯电动",
+      "value": "13.99万",
+      "source_url": "https://car.autohome.com.cn/price/brand-1.html?page=2",
+      "quote": "2027款 580 Max 激光雷达版\n新车上市 \n 13.99万 \n加载中… 询价 \n口碑口碑 图片 视频视频 配置 对比",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "在售版本数量",
+      "value": "3款",
+      "source_url": "https://car.autohome.com.cn/price/brand-1.html?page=2",
+      "quote": "展开3款符合条件的车型\n电动 211马力\n关注度\n指导价\n经销商参考价\n相关信息\n2027款 580 Plus",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "相邻版本上市权益价差",
+      "value": "每档1万元",
+      "source_url": "https://timeline.sohu.com/news/B9RJ1RUl4O?from=news",
+      "quote": "ID. AURA L5共有3款SKU，售价10.99-12.99万元，每个版本的跨度为1万元，全系的动力、底盘、续航都拉齐，差异主要在舒适配置和智能配置上。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "全系轴距",
+      "value": "2820mm",
+      "source_url": "https://timeline.sohu.com/news/B9RJ1RUl4O?from=news",
+      "quote": "新车车长接近4.9米，车高却只有1.5米出头，搭配2820mm轴距和短悬长轴的设定，侧面看过去，车身低趴修长，姿态相当舒展。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "全系动力电池容量",
+      "value": "58.5度",
+      "source_url": "https://timeline.sohu.com/news/B9RJ1RUl4O?from=news",
+      "quote": "ID. AURA L5全系标配58.5度磷酸铁锂电池+155kW前置单电机，CLTC续航580km，百公里电耗11.4度。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "全系动力电池类型",
+      "value": "磷酸铁锂电池",
+      "source_url": "https://timeline.sohu.com/news/B9RJ1RUl4O?from=news",
+      "quote": "ID. AURA L5全系标配58.5度磷酸铁锂电池+155kW前置单电机，CLTC续航580km，百公里电耗11.4度。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "全系驱动电机功率",
+      "value": "155kW",
+      "source_url": "https://timeline.sohu.com/news/B9RJ1RUl4O?from=news",
+      "quote": "ID. AURA L5全系标配58.5度磷酸铁锂电池+155kW前置单电机，CLTC续航580km，百公里电耗11.4度。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "全系驱动电机布局",
+      "value": "前置单电机",
+      "source_url": "https://timeline.sohu.com/news/B9RJ1RUl4O?from=news",
+      "quote": "ID. AURA L5全系标配58.5度磷酸铁锂电池+155kW前置单电机，CLTC续航580km，百公里电耗11.4度。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "全系CLTC纯电续航",
+      "value": "580km",
+      "source_url": "https://timeline.sohu.com/news/B9RJ1RUl4O?from=news",
+      "quote": "ID. AURA L5全系标配58.5度磷酸铁锂电池+155kW前置单电机，CLTC续航580km，百公里电耗11.4度。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "580 Plus起配座舱硬件",
+      "value": "4nm芯片、5G通信及15.6英寸2.5K中控屏",
+      "source_url": "https://timeline.sohu.com/news/B9RJ1RUl4O?from=news",
+      "quote": "外观上无框车门、大掀背配电动尾门全都是标配；车内4nm芯片、5G车载通信、15.6英寸2.5K大屏、主驾电调和50W风冷无线充一样没落下。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "580 Plus起配基础辅助驾驶",
+      "value": "L2辅助驾驶，提供自适应巡航、车道居中、全景影像及自动泊车",
+      "source_url": "https://timeline.sohu.com/news/B9RJ1RUl4O?from=news",
+      "quote": "同时，它还提供了基础的L2辅助驾驶，具备全速自适应巡航、车道居中、540°全景影像、APA自动泊车等能力。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "580 Pro相对Plus新增舒适配置",
+      "value": "全景天幕、257色氛围灯、副驾电调、前排加热通风记忆、方向盘加热及后排中央扶手",
+      "source_url": "https://timeline.sohu.com/news/B9RJ1RUl4O?from=news",
+      "quote": "车内补上了三层镀银全景天幕、257色氛围灯、副驾电调、前排座椅加热/通风/迎宾记忆、方向盘加热、一键成床以及后排中央扶手；",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "580 Pro相对Plus新增外部配置",
+      "value": "18英寸轮毂、贯穿灯带、发光LOGO及外后视镜自动折叠",
+      "source_url": "https://timeline.sohu.com/news/B9RJ1RUl4O?from=news",
+      "quote": "车外则升级了18英寸轮毂、前后贯穿灯带、前后发光LOGO和外后视镜锁车自动折叠。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "580 Max激光雷达版相对Pro新增辅助驾驶硬件",
+      "value": "192线激光雷达、地平线征程6H芯片和酷睿程HS8方案",
+      "source_url": "https://timeline.sohu.com/news/B9RJ1RUl4O?from=news",
+      "quote": "这最后1万元直接把192线激光雷达、地平线征程6H芯片和酷睿程HS8端到端大模型全套高阶智驾搬上车；",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称的顶配高阶辅助驾驶功能（媒体转述）",
+      "value": "支持高速NOA、城市NOA及智能泊车",
+      "source_url": "https://timeline.sohu.com/news/B9RJ1RUl4O?from=news",
+      "quote": "匹配酷睿程HS8一段式端到端全场景方案，直接打通高速NOA、城市NOA与智能泊车，可实现“车位到车位”的全链路贯通。",
+      "source_type": "official",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "580 Max激光雷达版上市限时赠送配置",
+      "value": "宁德时代电池、19英寸轮毂、AURA SOUND音响及车内监测系统",
+      "source_url": "https://timeline.sohu.com/news/B9RJ1RUl4O?from=news",
+      "quote": "更关键的是，目前还限时赠送宁德时代电池、19英寸轮毂、AURA SOUND音响和车内监测系统。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "2027款 EV 505KM超越型 后置后驱",
+      "value": "9.99万",
+      "source_url": "https://car.autohome.com.cn/price/series-5964.html",
+      "quote": "2027款 EV 505KM超越型\n新车上市\n电动后置后驱电动车单速变速箱\n 9.99万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "2027款 EV 505KM卓越型 后置后驱",
+      "value": "10.99万",
+      "source_url": "https://car.autohome.com.cn/price/series-5964.html",
+      "quote": "2027款 EV 505KM卓越型\n新车上市\n电动后置后驱电动车单速变速箱\n 10.99万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "2025款 EV 智驾版 420KM进取型 前置前驱（停产在售）",
+      "value": "8.98万",
+      "source_url": "https://car.autohome.com.cn/price/series-5964.html",
+      "quote": "2025款 EV 智驾版 420KM进取型\n停产在售\n电动前置前驱电动车单速变速箱\n 8.98万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "2025款 EV 智驾版 420KM领先型 前置前驱（停产在售）",
+      "value": "10.98万",
+      "source_url": "https://car.autohome.com.cn/price/series-5964.html",
+      "quote": "2025款 EV 智驾版 420KM领先型\n停产在售\n电动前置前驱电动车单速变速箱\n 10.98万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "2025款 EV 智驾版 510KM进取型 前置前驱（停产在售）",
+      "value": "9.98万",
+      "source_url": "https://car.autohome.com.cn/price/series-5964.html",
+      "quote": "2025款 EV 智驾版 510KM进取型\n停产在售\n电动前置前驱电动车单速变速箱\n 9.98万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "2025款 EV 智驾版 510KM领先型 前置前驱（停产在售）",
+      "value": "11.98万",
+      "source_url": "https://car.autohome.com.cn/price/series-5964.html",
+      "quote": "2025款 EV 智驾版 510KM领先型\n停产在售\n电动前置前驱电动车单速变速箱\n 11.98万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "2025款 EV 智驾版 510KM超越型 前置前驱（停产在售）",
+      "value": "12.98万",
+      "source_url": "https://car.autohome.com.cn/price/series-5964.html",
+      "quote": "2025款 EV 智驾版 510KM超越型\n停产在售\n电动前置前驱电动车单速变速箱\n 12.98万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "2025款 EV 智驾版 510KM领航版 前置前驱",
+      "value": "15.28万",
+      "source_url": "https://car.autohome.com.cn/price/series-5964.html",
+      "quote": "2025款 EV 智驾版 510KM领航版\n电动前置前驱电动车单速变速箱\n 15.28万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "2025款 EV 510KM 标准版 前置前驱",
+      "value": "17.38万",
+      "source_url": "https://car.autohome.com.cn/price/series-5964.html",
+      "quote": "2025款 EV 510KM 标准版\n电动前置前驱电动车单速变速箱\n 17.38万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "2025款 EV 510KM 畅行版 前置前驱",
+      "value": "17.98万",
+      "source_url": "https://car.autohome.com.cn/price/series-5964.html",
+      "quote": "2025款 EV 510KM 畅行版\n电动前置前驱电动车单速变速箱\n 17.98万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "2023款 EV 510KM 出行版 前置前驱",
+      "value": "17.58万",
+      "source_url": "https://car.autohome.com.cn/price/series-5964.html",
+      "quote": "2023款 EV 510KM 出行版\n电动前置前驱电动车单速变速箱\n 17.58万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "2021款 EV 420KM 出行版 前置前驱",
+      "value": "17.58万",
+      "source_url": "https://car.autohome.com.cn/price/series-5964.html",
+      "quote": "2021款 EV 420KM 出行版\n电动前置前驱电动车单速变速箱\n 17.58万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "2021款 EV 510KM 出行版 前置前驱",
+      "value": "17.98万",
+      "source_url": "https://car.autohome.com.cn/price/series-5964.html",
+      "quote": "2021款 EV 510KM 出行版\n电动前置前驱电动车单速变速箱\n 17.98万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "厂商宣布上市日期（媒体转述）",
+      "value": "12月16日",
+      "source_url": "https://ai.autohome.com.cn/content/ab688f52b10595e8",
+      "quote": "12月16日上午，比亚迪王朝网销售事业部总经理路天宣布，比亚迪第三代秦 PLUS EV正式上市。",
+      "source_type": "official",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "第三代上市版本数量",
+      "value": "两个款型",
+      "source_url": "https://ai.autohome.com.cn/content/5a57ce8234eac4d9",
+      "quote": "12月16日，比亚迪第三代秦PLUS EV正式推向市场，共推出两个款型，纯电续航统一为505km，限时优享价区间9.69万元至10.69万元。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "第三代全系车身长宽高",
+      "value": "4840/1900/1498mm",
+      "source_url": "https://ai.autohome.com.cn/content/ab688f52b10595e8",
+      "quote": "尺寸上，比亚迪第三代秦 PLUS EV长宽高分别为4840/1900/1498mm，轴距达到2800mm，车身尺寸比肩中级车。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "第三代全系轴距",
+      "value": "2800mm",
+      "source_url": "https://ai.autohome.com.cn/content/ab688f52b10595e8",
+      "quote": "尺寸上，比亚迪第三代秦 PLUS EV长宽高分别为4840/1900/1498mm，轴距达到2800mm，车身尺寸比肩中级车。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "第三代全系驱动形式",
+      "value": "后置后驱",
+      "source_url": "https://ai.autohome.com.cn/content/5a57ce8234eac4d9",
+      "quote": "底盘层面，第三代秦PLUS EV采用后置后驱布局，转向与驱动各司其职，操控精准度与质感均有提升；",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "第三代全系动力电池产品",
+      "value": "刀片电池",
+      "source_url": "https://ai.autohome.com.cn/content/5a57ce8234eac4d9",
+      "quote": "第三代秦PLUS EV脱胎于e平台3.0 Evo，采用CTB电池车身一体化技术，配备宽域吸能全铝托盘高安全电池包体与高安全刀片电池，CLTC工况续航505km。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "第三代全系CLTC纯电续航",
+      "value": "505km",
+      "source_url": "https://ai.autohome.com.cn/content/5a57ce8234eac4d9",
+      "quote": "第三代秦PLUS EV脱胎于e平台3.0 Evo，采用CTB电池车身一体化技术，配备宽域吸能全铝托盘高安全电池包体与高安全刀片电池，CLTC工况续航505km。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "第三代驱动电机马力",
+      "value": "136马力",
+      "source_url": "https://car.autohome.com.cn/price/series-5964.html",
+      "quote": "电动 136马力\n关注度\n指导价\n经销商参考价\n相关信息\n2027款 EV 505KM超越型\n新车上市\n电动后置后驱电动车单速变速箱",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "第三代平台与后悬架",
+      "value": "e平台3.0 Evo及后五连杆独立悬架",
+      "source_url": "https://ai.autohome.com.cn/content/ab688f52b10595e8",
+      "quote": "作为这轮迭代的重点，比亚迪第三代秦 PLUS EV全系基于e 平台 3.0 Evo打造，采用后驱架构和后五连杆独立悬架。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "第三代座舱硬件及系统（未区分版本）",
+      "value": "15.6英寸中控屏及DiLink 100智能座舱高阶版",
+      "source_url": "https://ai.autohome.com.cn/content/ab688f52b10595e8",
+      "quote": "内饰方面，新车拿掉了钢琴烤漆，采用简洁线条，并配备15.6英寸中控屏，内置DiLink 100智能座舱高阶版。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "厂商宣称的第三代辅助驾驶功能（媒体转述，未区分版本）",
+      "value": "天神之眼C支持高快领航辅助和全场景智能泊车辅助",
+      "source_url": "https://ai.autohome.com.cn/content/ab688f52b10595e8",
+      "quote": "智能化方面，比亚迪第三代秦 PLUS EV搭载天神之眼 C辅助驾驶，支持高快领航辅助、全场景智能泊车辅助，还支持弯道超速提醒、前方横向碰撞提醒、前方横向碰撞制动。",
+      "source_type": "official",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "第三代座椅舒适配置（未区分版本）",
+      "value": "主副驾支持通风、加热和电动调节",
+      "source_url": "https://ai.autohome.com.cn/content/5a57ce8234eac4d9",
+      "quote": "主副驾支持座椅通风加热与电动调节，后排坐垫加长21mm，中央扶手集成杯托与手机收纳槽，满员出行也能保持舒展。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2026款 540 长续航 Plus 纯电动 前置前驱 5座",
+      "value": "11.98万",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "小鹏MONA M03 2026款 540 长续航 Plus\n指导价：11.98万\n+ 对比",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2026款 640 超长续航 Plus 纯电动 前置前驱 5座",
+      "value": "12.98万",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "小鹏MONA M03 2026款 640 超长续航 Plus\n指导价：12.98万\n+ 对比",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2026款 510 长续航 Max 纯电动 前置前驱 5座",
+      "value": "12.98万",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "小鹏MONA M03 2026款 510 长续航 Max\n指导价：12.98万\n+ 对比",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2026款 610 超长续航 Max 纯电动 前置前驱 5座",
+      "value": "13.98万",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "小鹏MONA M03 2026款 610 超长续航 Max\n指导价：13.98万\n+ 对比",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2026款 510 长续航 Ultra SE 纯电动 前置前驱 5座",
+      "value": "14.18万",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "小鹏MONA M03 2026款 510 长续航 Ultra SE\n指导价：14.18万\n+ 对比",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2026款 610 超长续航 Ultra SE 纯电动 前置前驱 5座",
+      "value": "15.18万",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "小鹏MONA M03 2026款 610 超长续航 Ultra SE\n指导价：15.18万\n+ 对比",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2025款 515 长续航 Plus版 纯电动 前置前驱 5座",
+      "value": "11.98万",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "小鹏MONA M03 2025款 515 长续航 Plus版\n指导价：11.98万\n+ 对比",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2025款 620 超长续航 Plus版 纯电动 前置前驱 5座",
+      "value": "12.98万",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "小鹏MONA M03 2025款 620 超长续航 Plus版\n指导价：12.98万\n+ 对比",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2025款 502 长续航 Max版 纯电动 前置前驱 5座",
+      "value": "12.98万",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "小鹏MONA M03 2025款 502 长续航 Max版\n指导价：12.98万\n+ 对比",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2025款 600 超长续航 Max版 纯电动 前置前驱 5座",
+      "value": "13.98万",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "小鹏MONA M03 2025款 600 超长续航 Max版\n指导价：13.98万\n+ 对比",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "在售年款及版本总数",
+      "value": "26款与25款合计10款车型",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "年款\n全部在售\n26款\n25款\n停售\n24款\n纯电续航里程\nCLTC:\n502km\n510km\n515km\n540km\n600km\n610km\n620km\n640km\n 共10款车型",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2026款上市日期",
+      "value": "2026-04-02",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "上市时间\n2026-04-02 \n2026-04-02 \n2026-04-02 \n2026-04-02 \n2026-04-02 \n2026-04-02 \n2025-05-28 \n2025-05-28 \n2025-05-28 \n2025-05-28",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2025款上市日期",
+      "value": "2025-05-28",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "上市时间\n2026-04-02 \n2026-04-02 \n2026-04-02 \n2026-04-02 \n2026-04-02 \n2026-04-02 \n2025-05-28 \n2025-05-28 \n2025-05-28 \n2025-05-28",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2026款全系车身长宽高",
+      "value": "4785×1896×1445mm",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "长×宽×高(mm)\n4785×1896×1445 \n4785×1896×1445 \n4785×1896×1445 \n4785×1896×1445 \n4785×1896×1445 \n4785×1896×1445 \n4780×1896×1445 \n4780×1896×1445 \n4780×1896×1445 \n4780×1896×1445",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2025款全系车身长宽高",
+      "value": "4780×1896×1445mm",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "长×宽×高(mm)\n4785×1896×1445 \n4785×1896×1445 \n4785×1896×1445 \n4785×1896×1445 \n4785×1896×1445 \n4785×1896×1445 \n4780×1896×1445 \n4780×1896×1445 \n4780×1896×1445 \n4780×1896×1445",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "全部在售版本轴距",
+      "value": "2815mm",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "轴距(mm)\n2815 \n2815 \n2815 \n2815 \n2815 \n2815 \n2815 \n2815 \n2815 \n2815",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "全部在售版本驱动形式",
+      "value": "前置前驱",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "驱动方式\n前置前驱 \n前置前驱 \n前置前驱 \n前置前驱 \n前置前驱 \n前置前驱 \n前置前驱 \n前置前驱 \n前置前驱 \n前置前驱",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2026款540 Plus、510 Max及510 Ultra SE车重",
+      "value": "1675kg",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "车重(kg)\n1675 \n1739 \n1675 \n1730 \n1675 \n1730 \n1661 \n1739 \n1661 \n1739",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2026款640 Plus及2025款620 Plus、600 Max车重",
+      "value": "1739kg",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "车重(kg)\n1675 \n1739 \n1675 \n1730 \n1675 \n1730 \n1661 \n1739 \n1661 \n1739",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2026款610 Max及610 Ultra SE车重",
+      "value": "1730kg",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "车重(kg)\n1675 \n1739 \n1675 \n1730 \n1675 \n1730 \n1661 \n1739 \n1661 \n1739",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2025款515 Plus及502 Max车重",
+      "value": "1661kg",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "车重(kg)\n1675 \n1739 \n1675 \n1730 \n1675 \n1730 \n1661 \n1739 \n1661 \n1739",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "全部在售版本电池类型",
+      "value": "磷酸铁锂电池",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "电池类型\n磷酸铁锂电池 \n磷酸铁锂电池 \n磷酸铁锂电池 \n磷酸铁锂电池 \n磷酸铁锂电池 \n磷酸铁锂电池 \n磷酸铁锂电池 \n磷酸铁锂电池 \n磷酸铁锂电池 \n磷酸铁锂电池",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2026款540 Plus、510 Max、510 Ultra SE及2025款515 Plus、502 Max电池容量",
+      "value": "51.8kWh",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "电池容量(kWh)\n51.8 \n62.2 \n51.8 \n61.6 \n51.8 \n61.6 \n51.8 \n62.2 \n51.8 \n62.2",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2026款640 Plus及2025款620 Plus、600 Max电池容量",
+      "value": "62.2kWh",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "电池容量(kWh)\n51.8 \n62.2 \n51.8 \n61.6 \n51.8 \n61.6 \n51.8 \n62.2 \n51.8 \n62.2",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2026款610 Max及610 Ultra SE电池容量",
+      "value": "61.6kWh",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "电池容量(kWh)\n51.8 \n62.2 \n51.8 \n61.6 \n51.8 \n61.6 \n51.8 \n62.2 \n51.8 \n62.2",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2026款610 Max及610 Ultra SE电芯供应商",
+      "value": "亿纬动力",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "电芯品牌\n弗迪 \n弗迪 \n弗迪 \n亿纬动力 \n弗迪 \n亿纬动力 \n弗迪 \n弗迪 \n弗迪 \n弗迪",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "除2026款610 Max及610 Ultra SE外的在售版本电芯供应商",
+      "value": "弗迪",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "电芯品牌\n弗迪 \n弗迪 \n弗迪 \n亿纬动力 \n弗迪 \n亿纬动力 \n弗迪 \n弗迪 \n弗迪 \n弗迪",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2026款540 Plus的CLTC纯电续航",
+      "value": "540km",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "CLTC纯电续航里程(km)\n540 \n640 \n510 \n610 \n510 \n610 \n515 \n620 \n502 \n600",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2026款640 Plus的CLTC纯电续航",
+      "value": "640km",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "CLTC纯电续航里程(km)\n540 \n640 \n510 \n610 \n510 \n610 \n515 \n620 \n502 \n600",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2026款510 Max及510 Ultra SE的CLTC纯电续航",
+      "value": "510km",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "CLTC纯电续航里程(km)\n540 \n640 \n510 \n610 \n510 \n610 \n515 \n620 \n502 \n600",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2026款610 Max及610 Ultra SE的CLTC纯电续航",
+      "value": "610km",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "CLTC纯电续航里程(km)\n540 \n640 \n510 \n610 \n510 \n610 \n515 \n620 \n502 \n600",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2025款515 Plus的CLTC纯电续航",
+      "value": "515km",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "CLTC纯电续航里程(km)\n540 \n640 \n510 \n610 \n510 \n610 \n515 \n620 \n502 \n600",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2025款620 Plus的CLTC纯电续航",
+      "value": "620km",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "CLTC纯电续航里程(km)\n540 \n640 \n510 \n610 \n510 \n610 \n515 \n620 \n502 \n600",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2025款502 Max的CLTC纯电续航",
+      "value": "502km",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "CLTC纯电续航里程(km)\n540 \n640 \n510 \n610 \n510 \n610 \n515 \n620 \n502 \n600",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2025款600 Max的CLTC纯电续航",
+      "value": "600km",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "CLTC纯电续航里程(km)\n540 \n640 \n510 \n610 \n510 \n610 \n515 \n620 \n502 \n600",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2026款全系及2025款620 Plus、600 Max前电动机最大功率",
+      "value": "160kW",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "前电动机最大功率(kW)\n160 \n160 \n160 \n160 \n160 \n160 \n140 \n160 \n140 \n160",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2025款515 Plus及502 Max前电动机最大功率",
+      "value": "140kW",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "前电动机最大功率(kW)\n160 \n160 \n160 \n160 \n160 \n160 \n140 \n160 \n140 \n160",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2026款Max辅助驾驶芯片",
+      "value": "图灵芯片，750 TOPS",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "智能驾驶芯片\n- \n- \n图灵 \n图灵 \n图灵×2 \n图灵×2 \n- \n- \n英伟达 Drive Orin-X ×2 \n英伟达 Drive Orin-X ×2 \n芯片算力\n- \n- \n750 TOPS \n750 TOPS \n1500 TOPS \n1500 TOPS \n- \n- \n508 TOPS \n508 TOPS",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2026款Ultra SE辅助驾驶芯片",
+      "value": "图灵×2，1500 TOPS",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "智能驾驶芯片\n- \n- \n图灵 \n图灵 \n图灵×2 \n图灵×2 \n- \n- \n英伟达 Drive Orin-X ×2 \n英伟达 Drive Orin-X ×2 \n芯片算力\n- \n- \n750 TOPS \n750 TOPS \n1500 TOPS \n1500 TOPS \n- \n- \n508 TOPS \n508 TOPS",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2025款Max辅助驾驶芯片",
+      "value": "英伟达 Drive Orin-X ×2，508 TOPS",
+      "source_url": "https://price.pcauto.com.cn/sg30174/config.html",
+      "quote": "智能驾驶芯片\n- \n- \n图灵 \n图灵 \n图灵×2 \n图灵×2 \n- \n- \n英伟达 Drive Orin-X ×2 \n英伟达 Drive Orin-X ×2 \n芯片算力\n- \n- \n750 TOPS \n750 TOPS \n1500 TOPS \n1500 TOPS \n- \n- \n508 TOPS \n508 TOPS",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2026款高阶辅助驾驶起配版本",
+      "value": "Max起配，Plus不带高阶辅助驾驶",
+      "source_url": "https://www.sina.cn/gc/article/nkemixq6530431.html",
+      "quote": "小鹏MONA M03这次一共推出6款版型，看似复杂，其实拆开看就两条线：一条是续航（Plus和Max都有长续航/超长续航之分），另一条是智驾（Plus不带高阶智驾，Max和Ultra SE带）。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2026款同续航级别Max相对Plus价差",
+      "value": "约1万元",
+      "source_url": "https://www.sina.cn/gc/article/nkemixq6530431.html",
+      "quote": "同样续航级别下，Max版比Plus版贵1万元左右。这1万换来的是高阶智驾能力，如果你每天通勤要经过拥堵路段或经常跑高速，这钱花得值。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2026款510 Ultra SE相对510 Max价差",
+      "value": "1.2万",
+      "source_url": "https://price.pcauto.com.cn/sg30174",
+      "quote": "加1.2万升级为下一款(增加1项配置)\n智能驾驶芯片：图灵×2\n2026款 510 长续航 Ultra SE",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2026款上市阶段限时权益下订截止日期（历史政策）",
+      "value": "4月30日24点前下定",
+      "source_url": "https://www.sina.cn/gc/article/nkemixq6530431.html",
+      "quote": "4月30日24点前下定还能享受至高价值超35000元的限时权益。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "2026款历史上市权益总价值（非现金优惠）",
+      "value": "至高价值超35000元",
+      "source_url": "https://www.sina.cn/gc/article/nkemixq6530431.html",
+      "quote": "4月30日24点前下定还能享受至高价值超35000元的限时权益。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "2026款 Pure 1.5L插电混动",
+      "value": "11.99万",
+      "source_url": "https://car.autohome.com.cn/price/brand-1.html",
+      "quote": "2026款 Pure\n 11.99万 \n加载中… 询价 \n口碑口碑 图片 视频视频 配置 对比",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "2026款 Neo 1.5L插电混动",
+      "value": "12.99万",
+      "source_url": "https://car.autohome.com.cn/price/brand-1.html",
+      "quote": "2026款 Neo\n 12.99万 \n加载中… 询价 \n口碑口碑 图片 视频视频 配置 对比",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "2026款 Pro 1.5L插电混动",
+      "value": "13.99万",
+      "source_url": "https://car.autohome.com.cn/price/brand-1.html",
+      "quote": "2026款 Pro\n 13.99万 \n加载中… 询价 \n口碑口碑 图片 视频视频 配置 对比",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "2026款 Pro领航版 1.5L插电混动",
+      "value": "14.49万",
+      "source_url": "https://car.autohome.com.cn/price/brand-1.html",
+      "quote": "2026款 Pro领航版\n 14.49万 \n加载中… 询价 \n口碑口碑 图片 视频视频 配置 对比",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "2026款 Max 1.5L插电混动",
+      "value": "14.99万",
+      "source_url": "https://car.autohome.com.cn/price/brand-1.html",
+      "quote": "2026款 Max\n 14.99万 \n加载中… 询价 \n口碑口碑 图片 视频视频 配置 对比",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "首次上市日期",
+      "value": "2026年8月21日",
+      "source_url": "https://www.sohu.com/a/1065713309_122143",
+      "quote": "网通社快报2026年8月21日，上汽大众ID. ERA家族首款轿车ID. ERA 5S在成都车展正式上市。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "首次上市版本数量及名称",
+      "value": "Pure、Neo、Pro、Max四款配置",
+      "source_url": "https://www.sohu.com/a/1065713309_122143",
+      "quote": "新车共推出Pure、Neo、Pro、Max四款配置，官方指导价格为11.99万元至14.99万元。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "报价页当前在售版本数量（含Pro领航版）",
+      "value": "5款",
+      "source_url": "https://car.autohome.com.cn/price/brand-1.html",
+      "quote": "展开5款符合条件的车型\n1.5升 发动机:109马力 电动机:177马力\n关注度\n指导价\n经销商参考价\n相关信息\n2026款 Pure",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "车身长宽高",
+      "value": "4836mm×1880mm×1505mm",
+      "source_url": "https://www.sohu.com/a/1065713309_122143",
+      "quote": "车身尺寸为4836mm×1880mm×1505mm，轴距2766mm，侧面采用溜背线条与半隐藏式门把手，车尾配备贯穿式尾灯。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "轴距",
+      "value": "2766mm",
+      "source_url": "https://www.sohu.com/a/1065713309_122143",
+      "quote": "车身尺寸为4836mm×1880mm×1505mm，轴距2766mm，侧面采用溜背线条与半隐藏式门把手，车尾配备贯穿式尾灯。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "发动机及混动系统",
+      "value": "1.5L混动专用发动机与前置单电机组成插电式混动系统",
+      "source_url": "https://www.sohu.com/a/1065713309_122143",
+      "quote": "新车搭载由1.5L混动专用发动机与前置单电机组成的插电式混合动力系统，匹配1挡DHT混动变速箱。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "变速箱",
+      "value": "1挡DHT混动变速箱",
+      "source_url": "https://www.sohu.com/a/1065713309_122143",
+      "quote": "新车搭载由1.5L混动专用发动机与前置单电机组成的插电式混合动力系统，匹配1挡DHT混动变速箱。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "发动机最大净功率",
+      "value": "80kW",
+      "source_url": "https://www.sohu.com/a/1065713309_122143",
+      "quote": "发动机最大净功率80kW，驱动电机峰值功率130kW。电池容量为19.1kWh磷酸铁锂电池，CLTC工况下纯电续航里程为160km，支持30%至80%快充仅需15分钟。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "驱动电机峰值功率",
+      "value": "130kW",
+      "source_url": "https://www.sohu.com/a/1065713309_122143",
+      "quote": "发动机最大净功率80kW，驱动电机峰值功率130kW。电池容量为19.1kWh磷酸铁锂电池，CLTC工况下纯电续航里程为160km，支持30%至80%快充仅需15分钟。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "动力电池容量",
+      "value": "19.1kWh",
+      "source_url": "https://www.sohu.com/a/1065713309_122143",
+      "quote": "电池容量为19.1kWh磷酸铁锂电池，CLTC工况下纯电续航里程为160km，支持30%至80%快充仅需15分钟。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "动力电池类型",
+      "value": "磷酸铁锂电池",
+      "source_url": "https://www.sohu.com/a/1065713309_122143",
+      "quote": "电池容量为19.1kWh磷酸铁锂电池，CLTC工况下纯电续航里程为160km，支持30%至80%快充仅需15分钟。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "CLTC纯电续航",
+      "value": "160km",
+      "source_url": "https://www.sohu.com/a/1065713309_122143",
+      "quote": "电池容量为19.1kWh磷酸铁锂电池，CLTC工况下纯电续航里程为160km，支持30%至80%快充仅需15分钟。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "厂商宣称的满油满电综合续航（媒体转述）",
+      "value": "超过2000km",
+      "source_url": "https://www.sohu.com/a/1065713309_122143",
+      "quote": "在满油满电状态下，车辆综合续航里程超过2000km，CLTC亏电油耗为2.82L/100km，且支持加注92号汽油。",
+      "source_type": "official",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "厂商宣称的CLTC亏电油耗（媒体转述）",
+      "value": "2.82L/100km",
+      "source_url": "https://www.sohu.com/a/1065713309_122143",
+      "quote": "在满油满电状态下，车辆综合续航里程超过2000km，CLTC亏电油耗为2.82L/100km，且支持加注92号汽油。",
+      "source_type": "official",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "全系起配座舱硬件",
+      "value": "8.8英寸液晶仪表、15.6英寸2.5K中控屏及高通骁龙8295P芯片",
+      "source_url": "https://www.sohu.com/a/1065713309_122143",
+      "quote": "内饰延续德系简约风格，保留少量实体按键并采用怀挡设计，全系标配8.8英寸液晶仪表与15.6英寸2.5K中控大屏，车机芯片采用高通骁龙8295P，支持四音区语音识别、CarPlay及HiCar手机互联。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "Pure版基础配置",
+      "value": "无高阶智驾硬件，配备前后独立悬架",
+      "source_url": "https://www.sohu.com/a/1065713309_122143",
+      "quote": "入门Pure版虽无高阶智驾硬件，但保留了前后独立悬架、86%高强度钢车身及六维电池安全防护等核心机械素质。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "Neo版主要配置",
+      "value": "540度全景影像、哨兵模式及3.5kW对外放电",
+      "source_url": "https://www.sohu.com/a/1065713309_122143",
+      "quote": "Neo版主打实用经济性，标配540度全景影像、“哨兵”模式及3.5kW对外放电功能。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "Pro版主要舒适配置",
+      "value": "前排座椅通风、加热及10点按摩，全景天幕和电动遮阳帘",
+      "source_url": "https://www.sohu.com/a/1065713309_122143",
+      "quote": "Pro版侧重舒适体验，前排座椅提供通风、加热及10点按摩功能，副驾座椅支持145度躺倒并与后排联动形成1.8米平面空间，配备全景天幕及电动遮阳帘。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "首次上市阵容激光雷达搭载版本",
+      "value": "Max版",
+      "source_url": "https://www.sohu.com/a/1065713309_122143",
+      "quote": "顶配Max版车型搭载与地平线旗下酷睿程联合开发的“行云智行”高阶辅助驾驶系统，基于GAIA世界模型和端到端大模型技术，配备激光雷达，支持城市NOA、高速NOA领航辅助，以及跨楼层记忆泊车和循迹倒车功能。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "厂商宣称的Max版高阶辅助驾驶功能（媒体转述）",
+      "value": "支持城市NOA、高速NOA、跨楼层记忆泊车及循迹倒车",
+      "source_url": "https://www.sohu.com/a/1065713309_122143",
+      "quote": "顶配Max版车型搭载与地平线旗下酷睿程联合开发的“行云智行”高阶辅助驾驶系统，基于GAIA世界模型和端到端大模型技术，配备激光雷达，支持城市NOA、高速NOA领航辅助，以及跨楼层记忆泊车和循迹倒车功能。",
+      "source_type": "official",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "首次上市阶段订金抵扣权益（历史政策）",
+      "value": "支付1000元订金可抵扣5000元尾款",
+      "source_url": "https://www.sohu.com/a/1065713309_122143",
+      "quote": "上市期间执行限时权益政策，支付1000元订金可抵扣5000元尾款，折合限时权益价为11.59万元至14.59万元。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "上市日期（媒体报道）",
+      "value": "12月17日",
+      "source_url": "https://timeline.sohu.com/news/B9RJ1RUl4O?from=news",
+      "quote": "12月17日，一汽-大众ID. AURA序列首款轿车——ID. AURA L5正式上市。",
+      "source_type": "media",
+      "kind": "fact"
+    }
+  ],
+  "gaps": []
+}

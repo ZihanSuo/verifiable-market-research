@@ -1,0 +1,351 @@
+{
+  "dimension": "sales",
+  "facts": [
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称预订金金额",
+      "value": "预订金为99元。",
+      "source_url": "https://cnevpost.com/2026/11/16/faw-vw-opens-reservations-id-aura-l5",
+      "quote": "Customers can place a reservation deposit of 99 yuan ($14.7), which counts toward 2,000 yuan off the purchase price.",
+      "source_type": "official",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称预订金抵扣权益",
+      "value": "99元预订金可抵扣2,000元购车款。",
+      "source_url": "https://cnevpost.com/2026/11/16/faw-vw-opens-reservations-id-aura-l5",
+      "quote": "Customers can place a reservation deposit of 99 yuan ($14.7), which counts toward 2,000 yuan off the purchase price.",
+      "source_type": "official",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称预订客户年龄结构",
+      "value": "35岁以下客户占预订客户的40%。",
+      "source_url": "https://cnevpost.com/2026/12/17/faw-vw-launches-id-aura-l5",
+      "quote": "The ID. AURA L5 has received more than 15,000 pre-orders since reservations opened on November 16, with customers under 35 accounting for 40% of the total and women making up 35%, FAW-Volkswagen said.",
+      "source_type": "official",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称预订客户性别结构",
+      "value": "女性占预订客户的35%。",
+      "source_url": "https://cnevpost.com/2026/12/17/faw-vw-launches-id-aura-l5",
+      "quote": "The ID. AURA L5 has received more than 15,000 pre-orders since reservations opened on November 16, with customers under 35 accounting for 40% of the total and women making up 35%, FAW-Volkswagen said.",
+      "source_type": "official",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "上市指导价区间",
+      "value": "官方指导价为114,900元至139,900元。",
+      "source_url": "https://cnevpost.com/2026/12/17/faw-vw-launches-id-aura-l5",
+      "quote": "Its official guide prices range from 114,900 yuan to 139,900 yuan.",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称上市限时价格区间",
+      "value": "上市限时价格为109,900元至129,900元。",
+      "source_url": "https://cnevpost.com/2026/12/17/faw-vw-launches-id-aura-l5",
+      "quote": "The ID. AURA L5 is available at limited-time promotional prices ranging from 109,900 yuan ($16,380) to 129,900 yuan, FAW-Volkswagen announced at a launch event on Thursday.",
+      "source_type": "official",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "上市指导价区间",
+      "value": "两个版本的指导价分别为99,900元和109,900元。",
+      "source_url": "https://cnevpost.com/2026/12/16/byd-launches-third-gen-qin-plus-ev",
+      "quote": "The Chinese new energy vehicle (NEV) giant officially launched the new Qin Plus EV on Wednesday, offering 2 variants with guide prices of 99,900 yuan ($14,900) and 109,900 yuan, respectively.",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "纯电新旧代车型识别特征",
+      "value": "第三代纯电版本续航为505公里，上一代为420公里和510公里。",
+      "source_url": "https://cnevpost.com/2026/12/16/byd-launches-third-gen-qin-plus-ev",
+      "quote": "Both variants of the third-generation Qin Plus EV offer a range of 505 km (314 miles), replacing the previous generation's 420 km and 510 km range options.",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "秦家族销量统计覆盖范围",
+      "value": "秦PLUS同时存在纯电和插混版本，秦家族还包含秦L及秦Max，家族总销量不能视为秦PLUS EV销量。",
+      "source_url": "https://cnevpost.com/2026/12/16/byd-launches-third-gen-qin-plus-ev",
+      "quote": "The Qin Plus is the entry-level model in BYD's Qin series and is available in both all-electric and plug-in hybrid versions. The series also includes the Qin L and the more premium Qin Max",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "厂商宣称所属秦家族前11个月累计销量（非单车型）",
+      "value": "秦家族前11个月累计销量为254,026辆。",
+      "source_url": "https://cnevpost.com/2026/12/16/byd-launches-third-gen-qin-plus-ev",
+      "quote": "In the first 11 months of this year, cumulative sales of the Qin series totaled 254,026 units, down 57.69% year-on-year.",
+      "source_type": "official",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "6月交付量同比变化",
+      "value": "月度交付量同比增长0.61%。",
+      "source_url": "https://cnevpost.com/2026/07/11/xpeng-jun-2026-deliveries-breakdown",
+      "quote": "The model's monthly deliveries rose 0.61% from a year earlier and were largely flat compared with 14,160 units in May.",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "6月销量报道所列车型价格区间",
+      "value": "价格区间为119,800元至151,800元。",
+      "source_url": "https://cnevpost.com/2026/07/11/xpeng-jun-2026-deliveries-breakdown",
+      "quote": "The Mona M03 currently has a starting price range of 119,800 yuan ($17,620) to 151,800 yuan.",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "第三方分车型数据的车系区分情况",
+      "value": "乘联会分车型表将MONA M03和MONA L05分列，但未在表头按年款或辅助驾驶版本拆分。",
+      "source_url": "https://cnevdata.com/automakers/xpeng",
+      "quote": "Period G6 G7 G9 GX P7 series P7+ X9 Mona M03 Mona L05",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "市场统计动力类型",
+      "value": "属于插电式混合动力轿车，不应计入纯电轿车细分市场。",
+      "source_url": "https://cnevpost.com/2026/08/21/saic-vw-launches-id-era-5s",
+      "quote": "The SAIC Volkswagen ID. ERA 5S plug-in hybrid sedan. The model was launched at the 2026 Chengdu Auto Show on August 21.",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "上市版本数量",
+      "value": "上市时提供5个版本。",
+      "source_url": "https://cnevpost.com/2026/08/21/saic-vw-launches-id-era-5s",
+      "quote": "The new model is available in 5 variants, with official starting prices of 119,900 yuan ($17,680), 129,900 yuan, 139,900 yuan, 144,900 yuan and 149,900 yuan, respectively.",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "上市指导价区间",
+      "value": "上市指导价为119,900元至149,900元。",
+      "source_url": "https://cnevpost.com/2026/08/21/saic-vw-launches-id-era-5s",
+      "quote": "The new model is available in 5 variants, with official starting prices of 119,900 yuan ($17,680), 129,900 yuan, 139,900 yuan, 144,900 yuan and 149,900 yuan, respectively.",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "厂商宣称上市限时价格区间",
+      "value": "上市限时价格为89,900元至119,900元。",
+      "source_url": "https://cnevpost.com/2026/08/21/saic-vw-launches-id-era-5s",
+      "quote": "SAIC Volkswagen is offering limited-time incentives for the new model, bringing prices down to 89,900 yuan ($13,260), 99,900 yuan, 109,900 yuan, 114,900 yuan and 119,900 yuan, respectively.",
+      "source_type": "official",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "正式上市日期",
+      "value": "2026年十二月17日正式上市。",
+      "source_url": "https://cnevpost.com/2026/12/17/faw-vw-launches-id-aura-l5",
+      "quote": "Dec 17, 2026, 6:03 PM GMT+8\n 1\n 5\n FAW-Volkswagen launched the ID. AURA L5 electric sedan on December 17 at a limited-time starting price of 109,900 yuan ($16,380).",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "预订开启日期",
+      "value": "2026年十一月16日开启预订。",
+      "source_url": "https://cnevpost.com/2026/11/16/faw-vw-opens-reservations-id-aura-l5",
+      "quote": "Nov 16, 2026, 8:10 PM GMT+8\n 0\n 3\n FAW-Volkswagen has opened reservations in China for the ID. AURA L5 electric sedan, which offers a CLTC range of 580 kilometers.",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称上市发布会累计预订量",
+      "value": "自十一月16日开启预订以来，累计预订超过15,000辆，口径为预订而非交付。",
+      "source_url": "https://cnevpost.com/2026/12/17/faw-vw-launches-id-aura-l5",
+      "quote": "The ID. AURA L5 has received more than 15,000 pre-orders since reservations opened on November 16, with customers under 35 accounting for 40% of the total and women making up 35%, FAW-Volkswagen said.",
+      "source_type": "official",
+      "kind": "fact"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "厂商宣称预订量披露报道日期",
+      "value": "上市及累计预订量报道发布于2026年十二月17日。",
+      "source_url": "https://cnevpost.com/2026/12/17/faw-vw-launches-id-aura-l5",
+      "quote": "Dec 17, 2026, 6:03 PM GMT+8\n 1\n 5\n FAW-Volkswagen launched the ID. AURA L5 electric sedan on December 17 at a limited-time starting price of 109,900 yuan ($16,380).",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "正式上市日期",
+      "value": "2026年十二月16日正式上市。",
+      "source_url": "https://cnevpost.com/2026/12/16/byd-launches-third-gen-qin-plus-ev",
+      "quote": "Dec 16, 2026, 10:04 AM GMT+8\n 0\n 6\n BYD launched the third-generation Qin Plus EV in China on December 16, with a starting guide price of 99,900 yuan ($14,900).",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "插混版本换代时间",
+      "value": "第三代秦PLUS DM-i于十月27日上市。",
+      "source_url": "https://cnevpost.com/2026/12/16/byd-launches-third-gen-qin-plus-ev",
+      "quote": "The third-generation Qin Plus DM-i was launched on October 27 in 3 variants with guide prices ranging from 79,900 yuan to 100,900 yuan, with a starting price 20,000 yuan below that of its all-electric counterpart.",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "厂商宣称所属秦家族11月销量（非单车型）",
+      "value": "秦家族十一月销量为22,134辆，不是秦PLUS EV独立销量。",
+      "source_url": "https://cnevpost.com/2026/12/16/byd-launches-third-gen-qin-plus-ev",
+      "quote": "BYD's Qin series sold 22,134 units in November, down 68.75% year-on-year and 8.92% month-on-month, according to data compiled by CnEVPost.",
+      "source_type": "official",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "所属秦家族11月销量同比（非单车型）",
+      "value": "秦家族十一月销量同比下降68.75%。",
+      "source_url": "https://cnevpost.com/2026/12/16/byd-launches-third-gen-qin-plus-ev",
+      "quote": "BYD's Qin series sold 22,134 units in November, down 68.75% year-on-year and 8.92% month-on-month, according to data compiled by CnEVPost.",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "所属秦家族11月销量环比（非单车型）",
+      "value": "秦家族十一月销量环比下降8.92%。",
+      "source_url": "https://cnevpost.com/2026/12/16/byd-launches-third-gen-qin-plus-ev",
+      "quote": "BYD's Qin series sold 22,134 units in November, down 68.75% year-on-year and 8.92% month-on-month, according to data compiled by CnEVPost.",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "6月第三方车型交付量",
+      "value": "六月交付14,197辆，数据来自乘联会并由CnEVPost整理。",
+      "source_url": "https://cnevpost.com/2026/07/11/xpeng-jun-2026-deliveries-breakdown",
+      "quote": "The Mona M03 delivered 14,197 units in June, contributing 35.38% of Xpeng's total June deliveries of 40,126 units, according to data from the China Passenger Car Association (CPCA) compiled by CnEVPost.",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "6月第三方车型交付数据发布日期",
+      "value": "2026年七月11日发布。",
+      "source_url": "https://cnevpost.com/2026/07/11/xpeng-jun-2026-deliveries-breakdown",
+      "quote": "Jul 11, 2026, 9:46 AM GMT+8\n 0\n 8\n Xpeng Mona M03 Monthly Deliveries 2024-2026",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "6月交付量占小鹏品牌交付量比例",
+      "value": "六月占小鹏品牌总交付量的35.38%。",
+      "source_url": "https://cnevpost.com/2026/07/11/xpeng-jun-2026-deliveries-breakdown",
+      "quote": "The Mona M03 delivered 14,197 units in June, contributing 35.38% of Xpeng's total June deliveries of 40,126 units, according to data from the China Passenger Car Association (CPCA) compiled by CnEVPost.",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "6月小鹏品牌内销量排名",
+      "value": "六月为小鹏品牌交付量最高的车型。",
+      "source_url": "https://cnevpost.com/2026/07/11/xpeng-jun-2026-deliveries-breakdown",
+      "quote": "Mona M03 delivered 14,197 units in June, retaining its position as the best-selling Xpeng model.",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "第三方分车型交付数据统计来源",
+      "value": "CnEVData分车型月度交付表以乘联会为数据源，最新统计期为2026年十一月。",
+      "source_url": "https://cnevdata.com/automakers/xpeng",
+      "quote": "Xpeng models monthly deliveries\nUnit: units · Source: CPCA · Latest period: Nov 2026",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "9月第三方车型交付量",
+      "value": "2026年九月交付5,554辆。",
+      "source_url": "https://cnevdata.com/automakers/xpeng",
+      "quote": "Sept 2026\n3,956\n560\n2,019\n7,224\n1,336\n2,993\n1,610\n5,554\n—",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "10月第三方车型交付量",
+      "value": "2026年十月交付7,160辆。",
+      "source_url": "https://cnevdata.com/automakers/xpeng",
+      "quote": "Oct 2026\n4,020\n379\n1,929\n4,676\n1,313\n2,982\n1,660\n7,160\n1,019",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "11月第三方车型交付量",
+      "value": "2026年十一月交付6,097辆。",
+      "source_url": "https://cnevdata.com/automakers/xpeng",
+      "quote": "Period G6 G7 G9 GX P7 series P7+ X9 Mona M03 Mona L05 \nNov 2026\n2,987\n304\n1,480\n4,136\n1,032\n1,817\n858\n6,097\n16,553",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "第三方分车型销量表更新日期",
+      "value": "数据页面更新于2026年十二月11日。",
+      "source_url": "https://cnevdata.com/automakers/xpeng",
+      "quote": "Data Hub / Automakers / Xpeng\nXpeng\nUpdated Dec 11, 2026",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "厂商宣称所属品牌11月总交付量（非单车型）",
+      "value": "小鹏品牌十一月总交付量为60,041辆，不是MONA单车型交付量。",
+      "source_url": "https://cnevpost.com/2026/12/01/xpeng-deliveries-nov-2026",
+      "quote": "Xpeng delivered 60,041 vehicles in November, with the Mona L05 helping drive sales growth.",
+      "source_type": "official",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "正式上市日期",
+      "value": "2026年八月21日正式上市。",
+      "source_url": "https://cnevpost.com/2026/08/21/saic-vw-launches-id-era-5s",
+      "quote": "The SAIC Volkswagen ID. ERA 5S plug-in hybrid sedan. The model was launched at the 2026 Chengdu Auto Show on August 21.",
+      "source_type": "media",
+      "kind": "fact"
+    }
+  ],
+  "gaps": [
+    "一汽-大众ID. AURA L5：未取得2026年6月至11月逐月零售、批发或上险数据；该期间早于正式上市，不能将缺失数据填为零。",
+    "一汽-大众ID. AURA L5：除上市时披露的累计预订量外，未核实其他日期的厂商预订量、大定量、锁单量或实际交付量。",
+    "一汽-大众ID. AURA L5：未核实预订金可退条件、订单去重及取消规则、大定与锁单的统计定义和相应定金金额。",
+    "比亚迪第三代秦PLUS EV：未取得2026年6月至11月秦PLUS EV独立的逐月零售、批发或上险数据，现有秦家族销量不能用于替代。",
+    "比亚迪第三代秦PLUS EV：未取得换代前后按纯电与插混版本、新旧两代纯电车型分别统计的月度销量；第三代纯电车型上市所在的12月尚无完整自然月数据。",
+    "小鹏MONA M03：未取得2026年7月、8月可公开核验的单车型交付量，CnEVData公开分车型表仅展示最近三个月。",
+    "小鹏MONA M03：未取得2026年6月至11月完整的厂商逐月单车型交付数据及独立的第三方零售或上险数据；已核实的乘联会来源交付数据不能直接认定为上险量或厂商官方交付量。",
+    "小鹏MONA M03：未核实第三方交付表是否覆盖全部年款及不同辅助驾驶版本，也未取得各版本独立销量和各统计月份的首次发布日期。",
+    "上汽大众ID.ERA 5S：未取得2026年8月上市以来至11月逐月零售、批发或上险数据及其年款覆盖和发布日期。",
+    "一汽-大众ID. AURA L5、上汽大众ID.ERA 5S：未取得上市后共同销售月份的同口径零售或上险记录，无法进一步核实价格重叠版本销量及主要销售地区。",
+    "一汽-大众ID. AURA L5、比亚迪第三代秦PLUS EV、小鹏MONA M03：未取得2026年11月及6月至11月累计的10万至15万元纯电轿车细分市场零售规模、主要车型排名及销量，也未核实市场划分采用指导价、终端成交价还是车型价格区间。"
+  ]
+}
