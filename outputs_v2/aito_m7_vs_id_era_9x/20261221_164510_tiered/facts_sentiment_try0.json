@@ -1,0 +1,158 @@
+{
+  "dimension": "sentiment",
+  "facts": [
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款上市后配置价值评价",
+      "value": "作者认为增程Max五座最划算，核心价值包括底盘、补能和智驾配置。",
+      "source_url": "https://auto.ifeng.com/c/8ytnu19WimS",
+      "quote": "在我看来，最划算的选择是Max增程五座，28.98万元的它保留了问界新M7这次改款最核心的全部价值：途灵底盘、800V、ADS 5，同时把预算控制在30万以内。Ultra的豪华配置和四激光雷达有它的受众，但对于大多数家庭用户来说，Max已经是一台“短板被补上之后，长板依然很长”的车。",
+      "source_type": "user_generated",
+      "kind": "fact"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款上市后高低配价值评价",
+      "value": "作者认为Ultra增加的舒适配置和感知硬件有价值，但对日常家庭出行而言Max体验已较完整。",
+      "source_url": "https://auto.ifeng.com/c/8ytnu19WimS",
+      "quote": "Ultra多花4万，换来的是四激光雷达、副驾零重力座椅、四门智慧电动门、25扬声器音响、17.3英寸后排娱乐屏。这些东西有价值，但属于“锦上添花”：副驾屏和后排屏对带娃家庭有吸引力，智慧电动门有仪式感，四激光雷达是面向未来的冗余。如果你的用车场景是日常通勤+周末家庭出行，Max版的体验完整度已经足够高。",
+      "source_type": "user_generated",
+      "kind": "fact"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款上市后的老车主反应",
+      "value": "报道转述老车主对快速迭代有落差，也有人赞赏新款的舒适和安全细节。",
+      "source_url": "https://auto.sina.cn/2026-12-16/detail-inkefxff9502032.d.html?vt=4",
+      "quote": "调侃派：有老车主看完发布会发博调侃“天塌了”，这更多是新车迭代节奏快带来的情绪表达\n真香派：有买过两台M7的老车主表示，看到新M7的副驾零重力、UWB生命体检测、全车防夹等细节后“真香”",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款上市后的频繁改款讨论",
+      "value": "评论区有人调侃新款推出频繁；作者认为密集迭代容易造成老车主心理落差。",
+      "source_url": "https://www.163.com/dy/article/LEC3IUDA053502RT.html",
+      "quote": "评论区有人调侃：过几天再出新款的调侃，这确实是一个真实的观感。问界M7在短时间内多次改款，容易让老车主产生刚买就换代的心理落差，也会让潜在用户觉得产品迭代过于密集。",
+      "source_type": "user_generated",
+      "kind": "fact"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款上市后的保值讨论",
+      "value": "作者认为频繁迭代可能影响老车主保值率和售后政策；这不是已实现折价的实测证据。",
+      "source_url": "https://www.163.com/dy/article/LEC3IUDA053502RT.html",
+      "quote": "当然了，频繁迭代也有代价。老车主的保值率、售后政策、车型认知都会受到影响，因此企业需要在快速更新和稳定口碑之间找到平衡。这个问题可以批评，但不能因为发布次数多，就直接否定产品本身。",
+      "source_type": "user_generated",
+      "kind": "fact"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款上市后价格讨论",
+      "value": "作者称部分评论者认为上市价格太贵，但不代表所有家庭用户。",
+      "source_url": "https://www.163.com/dy/article/LEC3IUDA053502RT.html",
+      "quote": "更重要的是，用户的购买决策本来就不一样。有人只看裸车价，有人看三年总用车成本；有人追求极致性价比，有人更在意品牌、智驾、安全和售后。评论区有人认为价格太贵，这代表的是一部分人的价值判断，却不能代表所有家庭用户的选择。",
+      "source_type": "user_generated",
+      "kind": "fact"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款智驾实际表现证据边界",
+      "value": "报道指出新款已陆续到店、规模交付即将启动，真实路况智驾和长期口碑仍待检验。",
+      "source_url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405376691085639814?domain=auto",
+      "quote": "目前新 M7 已经陆续到店，全国规模交付即将启动。发布会的掌声只是开端，接下来，订单转化、交付节奏、真实路况的智驾表现、用户长期口碑，才是检验余承东这一轮出牌成色的标尺。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "上市价格与入门配置价值评价",
+      "value": "作者称Pro四驱版指导价30.98万元、上市权益价29.98万元，认为入门配置较完整。",
+      "source_url": "https://auto.ifeng.com/c/8yLHOSpaOtC",
+      "quote": "第一看标配。上汽大众 ID. ERA 9X 的 Pro 四驱版指导价 30.98 万元、权益价 29.98 万元，EA211 增程器、R7 模型、主动后轮转向、192 线激光雷达与魔术屏一次给齐；Max 与 Ultra 四驱版 33.98 万元、35.98 万元，继续加舒适与配置。",
+      "source_type": "user_generated",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "2026款用户口碑调查",
+      "value": "车质网称参与口碑评价的用户多认可空间、操控和能耗，部分用户反映隔音和语音系统不足。",
+      "source_url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405347696843292745?domain=auto",
+      "quote": "在用户口碑中，多数消费者对2026款上汽大众ID.ERA 9X的外观设计、乘坐空间、动力操控和能耗表示满意，不过部分消费者反映其存在隔音差以及车机语音系统反应略慢、功能偏少等缺点。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "2026款质量与智驾投诉",
+      "value": "车质网截至报道时受理38宗投诉，部分车主反馈车机系统及驾驶辅助系统问题；投诉不等同于已核实故障率。",
+      "source_url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405347696843292745?domain=auto",
+      "quote": "截至发稿，车质网共受理2026款上汽大众ID.ERA 9X投诉38宗，其中单纯质量类问题的投诉27宗，投诉故障数为50个。在这些投诉中，车身附件及电器投诉占比较大。据部分车主反馈，该车存在“车机系统问题”、“驾驶辅助系统故障”等问题。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "2026款销售服务投诉",
+      "value": "车质网称服务类投诉主要集中在订金纠纷、出售问题车和隐瞒信息。",
+      "source_url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405347696843292745?domain=auto",
+      "quote": "截至发稿，车质网共受理2026款上汽大众ID.ERA 9X的服务类问题投诉11宗，主要问题集中在销售问题，具体表现为“定（订）金纠纷”、“出售问题车”和“隐瞒相关信息”等。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "Max版试驾者的增程器与风噪体验",
+      "value": "试驾者认为增程器介入时噪声和振动控制较好但仍可察觉，高速风噪明显。",
+      "source_url": "http://club.m.autohome.com.cn/bbs/thread/7c15ab3a61d35846/116612182-1.html",
+      "quote": "隔音方面，低速纯电很安静；高速120km/h风噪依旧明显，车身大这个短板客观存在。增程器介入时，震动和噪音控制好，但仔细感受还是能察觉。R7智驾高速、环路跟车、变道柔和。",
+      "source_type": "user_generated",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "试驾者的增程器体验",
+      "value": "另一名试驾者称保电模式下增程器介入时，车内几乎感知不到发动机噪声和振动。",
+      "source_url": "https://club.m.autohome.com.cn/bbs/thread/4addd898089eebf3/115447049-1.html?type=Jing",
+      "quote": "纯电行驶时，动力输出平顺线性，电门响应跟脚、提速轻快无顿挫。即便切换保电模式让增程器介入工作，车内也几乎感知不到发动机的噪音与震动。得益于完善的隔音用料与整车静谧调校，整车隔绝风噪、路噪能力出色，静谧质感远优于我的帕萨特，长途驾乘不易产生听觉疲劳，舒适度提升非常明显。",
+      "source_type": "user_generated",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "Max版试驾者的座舱及软件评价",
+      "value": "试驾者认可第二排舒适性，但称第三方应用不多且偶有轻微卡顿。",
+      "source_url": "http://club.m.autohome.com.cn/bbs/thread/7c15ab3a61d35846/116612182-1.html",
+      "quote": "内饰Nappa真皮触感细腻，二排独立座椅带通风、加热、按摩，坐感很舒服。2+2+2六座布局，进出第三排过道宽敞，三排启用后后备箱依旧能放行李；小物件收纳空间多。车机界面简洁，R7智驾硬件齐全，语音控制好用，但第三方应用不多，偶尔有轻微卡顿。",
+      "source_type": "user_generated",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "Max版试驾者的不足评价",
+      "value": "试驾者认为第三排适合短途，后备箱空间及车机生态有不足。",
+      "source_url": "http://club.m.autohome.com.cn/bbs/thread/7c15ab3a61d35846/116612182-1.html",
+      "quote": "不足：高速风噪突出；车机生态一般，偶发卡顿；第三排适合短途应急，长时间乘坐容易累；空悬后期维保成本更高；后备箱不够大。",
+      "source_type": "user_generated",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "试驾者的城市辅助驾驶体验",
+      "value": "试驾者称城市辅助驾驶跟车和变道较平顺；这只是单次试驾感受。",
+      "source_url": "https://club.m.autohome.com.cn/bbs/thread/4addd898089eebf3/115447049-1.html?type=Jing",
+      "quote": "第二是城市NOA智能辅助驾驶，彻底刷新了我对大众智能配置的认知。整套智驾系统适配市区复杂路况，跟车平顺、识别精准，能够智能识别红绿灯、车道线、行人和非机动车。市区拥堵路段可自动跟车、平顺启停，弯道、变道辅助动作轻柔不突兀，没有生硬的机械感。",
+      "source_type": "user_generated",
+      "kind": "fact"
+    }
+  ],
+  "gaps": [
+    "问界新M7：未找到足够可核验的2027款订车者或早期车主讨论，无法分别归纳增程版和纯电版反复出现的优缺点。",
+    "问界新M7：未找到能明确核验为2027款车主亲历的智驾故障、装配质量或品牌信任问题，不能将旧款评论或泛指车主的报道直接归入新款。",
+    "问界新M7：未找到可靠的2027款上市后真实二手成交折价数据；保值担忧与实际折价需区分。",
+    "问界新M7与上汽大众ID.ERA 9X：未找到针对2027款问界新M7与该车上市价格及对应配置价值的直接媒体或用户对比。",
+    "上汽大众ID.ERA 9X：未找到足够独立、可核验的长期车主增程器性能与亏电使用体验，现有正面动力感受主要为试驾者反馈。",
+    "上汽大众ID.ERA 9X：未找到可直接引用的厂商原始订单及功能声明，无法将其与独立车主体验作严格逐项核对。",
+    "上汽大众ID.ERA 9X：未找到足够可核验的上市后车主品牌信任讨论，无法判断相关观点是否反复出现。"
+  ]
+}

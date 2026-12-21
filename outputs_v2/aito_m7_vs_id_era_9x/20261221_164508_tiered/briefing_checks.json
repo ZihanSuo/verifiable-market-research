@@ -1,0 +1,79 @@
+[
+  {
+    "attempt": 0,
+    "issues": [
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：The 2027 New M7 launched on 15 December 2026.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：Public listings cover 18 variants, including two older-platform Classic versions and 16 new-series variants.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：The new-series AITO measures 5080/1999/1780 mm, with a 3030 mm wheelbase.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：**ADAS:** AITO claims Huawei ADS 5.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：**Powertrain:** AITO claims an 800V platform for its new series.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：EREV uses a 56 kWh LFP battery; BEV uses a 100 kWh ternary lithium battery.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：AITO’s reported launch benefits reach RMB 32,000 through 31 January 2027, including noncash options.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：Volkswagen’s reported year-end campaign runs through 31 December 2026.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：AITO claimed more than 5,800 firm orders within one hour.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：**Defend the ID.ERA 9X Max price position.** Its six-seat EREV AWD premium over the equivalent New M7 Max is 33.98 − 32.",
+        "fact_index": null
+      }
+    ],
+    "n_numbers": 73,
+    "n_traced": 56,
+    "weak_refs": [],
+    "ok": false
+  },
+  {
+    "attempt": 1,
+    "issues": [],
+    "n_numbers": 69,
+    "n_traced": 69,
+    "weak_refs": [],
+    "ok": true
+  }
+]

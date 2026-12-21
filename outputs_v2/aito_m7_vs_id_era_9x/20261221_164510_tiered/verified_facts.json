@@ -1,0 +1,821 @@
+[
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款 增程 Max后驱版 5座",
+    "value": "28.98万元",
+    "source_url": "https://price.pcauto.com.cn/sg28721",
+    "quote": "2027款 增程 Max后驱版 5座新上市\n参数\n图片\n价格趋势\n购车计算\n+对比\n28.98万",
+    "source_type": "media",
+    "kind": "lineup"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款 增程 Max后驱版 6座",
+    "value": "30.98万元",
+    "source_url": "https://price.pcauto.com.cn/sg28721",
+    "quote": "2027款 增程 Max后驱版 6座新上市\n参数\n图片\n价格趋势\n购车计算\n+对比\n30.98万",
+    "source_type": "media",
+    "kind": "lineup"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款 增程 Ultra后驱版 5座",
+    "value": "32.98万元",
+    "source_url": "https://price.pcauto.com.cn/sg28721",
+    "quote": "2027款 增程 Ultra后驱版 5座新上市\n参数\n图片\n价格趋势\n购车计算\n+对比\n32.98万",
+    "source_type": "media",
+    "kind": "lineup"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款 增程 Ultra后驱版 6座",
+    "value": "34.98万元",
+    "source_url": "https://price.pcauto.com.cn/sg28721",
+    "quote": "2027款 增程 Ultra后驱版 6座新上市\n参数\n图片\n价格趋势\n购车计算\n+对比\n34.98万",
+    "source_type": "media",
+    "kind": "lineup"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款 增程 四驱经典版 5座",
+    "value": "27.98万元",
+    "source_url": "https://price.pcauto.com.cn/sg28721",
+    "quote": "2027款 增程 四驱经典版 5座新上市\n参数\n图片\n价格趋势\n购车计算\n+对比\n27.98万",
+    "source_type": "media",
+    "kind": "lineup"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款 增程 四驱经典版 6座",
+    "value": "29.98万元",
+    "source_url": "https://price.pcauto.com.cn/sg28721",
+    "quote": "2027款 增程 四驱经典版 6座新上市\n参数\n图片\n价格趋势\n购车计算\n+对比\n29.98万",
+    "source_type": "media",
+    "kind": "lineup"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款 Max纯电版 阔五座",
+    "value": "30.98万元",
+    "source_url": "https://ipad.pcauto.com.cn/5197/51973334.html",
+    "quote": "Max增程版 享六座\n30.98\nMax纯电版 阔五座\n30.98\nMax纯电版 享六座\n32.98",
+    "source_type": "media",
+    "kind": "lineup"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款 Max纯电版 享六座",
+    "value": "32.98万元",
+    "source_url": "https://ipad.pcauto.com.cn/5197/51973334.html",
+    "quote": "Max纯电版 阔五座\n30.98\nMax纯电版 享六座\n32.98\nUltra增程版 阔五座\n32.98",
+    "source_type": "media",
+    "kind": "lineup"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款 Ultra纯电版 阔五座",
+    "value": "34.98万元",
+    "source_url": "https://ipad.pcauto.com.cn/5197/51973334.html",
+    "quote": "Ultra增程版 享六座\n34.98\nUltra纯电版 阔五座\n34.98\n Ultra纯电版 享六座\n36.98",
+    "source_type": "media",
+    "kind": "lineup"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款 Ultra纯电版 享六座",
+    "value": "36.98万元",
+    "source_url": "https://ipad.pcauto.com.cn/5197/51973334.html",
+    "quote": "Ultra增程版 享六座\n34.98\nUltra纯电版 阔五座\n34.98\n Ultra纯电版 享六座\n36.98",
+    "source_type": "media",
+    "kind": "lineup"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "2026款 Pro 四驱版",
+    "value": "30.98万元",
+    "source_url": "https://car.autohome.com.cn/diandongche/series-8092.html",
+    "quote": "2026款 Pro 四驱版\n 免税\n 电动\n 中置前驱 \n 30.98万\n 加载中…",
+    "source_type": "media",
+    "kind": "lineup"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "2026款 Max 四驱版",
+    "value": "33.98万元",
+    "source_url": "https://car.autohome.com.cn/diandongche/series-8092.html",
+    "quote": "2026款 Max 四驱版\n 免税\n 电动\n 中置前驱 \n 33.98万\n 加载中…",
+    "source_type": "media",
+    "kind": "lineup"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "2026款 Ultra 四驱版",
+    "value": "35.98万元",
+    "source_url": "https://car.autohome.com.cn/diandongche/series-8092.html",
+    "quote": "2026款 Ultra 四驱版 \n 免税\n 电动\n 中置前驱 \n 35.98万\n 加载中…",
+    "source_type": "media",
+    "kind": "lineup"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款上市首销权益",
+    "value": "2027年1月31日前下定可享至高32000元首销权益，含选配金、主驾零重力座椅和舒享包。",
+    "source_url": "https://ipad.pcauto.com.cn/5197/51973334.html",
+    "quote": "权益有效期：2026年12月15日-2027年1月31日\n1.限时3年0息金融方案；\n2.至高32000元首销权益：至高10000元通用选配金(随心选) 、免费升级价值10000元主驾零重力座椅、免费升级价值12000元舒享包（含冷暖箱、二排隐私遮阳帘、头枕音响、WHUD）；",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款车身尺寸及轴距",
+    "value": "长宽高为5080/1999/1780mm，轴距为3030mm。",
+    "source_url": "https://ipad.pcauto.com.cn/5197/51973334.html",
+    "quote": "车身尺寸方面，问界新M7的长宽高分别为5080/1999/1780mm，轴距为3030mm，提供5/6座可选，尺寸与现款车型保持一致。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款增程版电池",
+    "value": "增程版采用56.036kWh磷酸铁锂电池。",
+    "source_url": "https://ai.autohome.com.cn/content/04ece096f4fa5f61",
+    "quote": "电池方面，增程版换装56.036kWh磷酸铁锂电池，由宁德时代提供，WLTC纯电续航分为255km和265km两个等级，CLTC综合续航至高1475km。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款纯电版电池",
+    "value": "纯电版标配100kWh三元锂电池。",
+    "source_url": "https://ai.autohome.com.cn/content/04ece096f4fa5f61",
+    "quote": "纯电版标配100kWh三元锂电池，CLTC纯电续航覆盖636km至715km，两驱长续航版本达到715km，与现款710km的上限基本持平。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款增程版电机功率",
+    "value": "增程后驱电机功率为227千瓦，四驱电机综合功率为397千瓦。",
+    "source_url": "https://ipad.pcauto.com.cn/5197/51973334.html",
+    "quote": "动力方面，问界新M7全系采用800V高压平台，增程版1.5T增程器最大功率118千瓦，后驱版电机最大功率227千瓦，四驱版电机综合功率397千瓦；纯电后驱版电机功率为227千瓦，四驱版电机综合功率387千瓦，最高车速均为200km/h。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款纯电版电机功率",
+    "value": "纯电后驱电机功率为227千瓦，四驱电机综合功率为387千瓦。",
+    "source_url": "https://ipad.pcauto.com.cn/5197/51973334.html",
+    "quote": "动力方面，问界新M7全系采用800V高压平台，增程版1.5T增程器最大功率118千瓦，后驱版电机最大功率227千瓦，四驱版电机综合功率397千瓦；纯电后驱版电机功率为227千瓦，四驱版电机综合功率387千瓦，最高车速均为200km/h。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款增程版续航",
+    "value": "增程版CLTC纯电续航为350km，综合续航最高1475km；报道未对应到每个版本。",
+    "source_url": "https://ipad.pcauto.com.cn/5197/51973334.html",
+    "quote": "续航方面，新车搭载最新华为巨鲸电池平台，增程版标配56度电池，CLTC纯电续航350km，CLTC综合续航至高1475km；纯电版标配100度电池，CLTC纯电续航分别为715km、661km、681km、636km，SOC 20%-80%仅需15分钟。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款纯电版续航",
+    "value": "纯电版CLTC续航有715km、661km、681km、636km四个数值；报道未逐一对应版本。",
+    "source_url": "https://ipad.pcauto.com.cn/5197/51973334.html",
+    "quote": "续航方面，新车搭载最新华为巨鲸电池平台，增程版标配56度电池，CLTC纯电续航350km，CLTC综合续航至高1475km；纯电版标配100度电池，CLTC纯电续航分别为715km、661km、681km、636km，SOC 20%-80%仅需15分钟。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款Max与Ultra辅助驾驶硬件差异",
+    "value": "Max配前向及后向激光雷达；Ultra在此基础上增加侧向固态激光雷达。",
+    "source_url": "https://ipad.pcauto.com.cn/5197/51973334.html",
+    "quote": "辅助驾驶层面，问界新M7全系搭载华为乾崑智驾ADS 5.0，其中Max版标配1颗896线激光雷达、1颗后向高精度固态激光雷达；而Ultra版采用L3级自动驾驶架构设计，采用四激光雷达方案，在Max版基础上增加2颗侧向固态激光雷达，都支持高速/城区领航辅助驾驶、全场景智能泊车、全维防碰撞5.0等功能。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款Max与Ultra座舱配置差异",
+    "value": "Ultra增加副驾零重力座椅、智慧电动门和后排娱乐屏，音响扬声器数量也不同。",
+    "source_url": "https://cj.sina.cn/articles/view/7879996427/1d5af340b06801msay",
+    "quote": "舒适配置：Ultra标配全新副驾零重力座椅、智慧电动门、后排娱乐屏套装和25扬声器华为悦彰卓越系列音响；Max对应为19扬声器，副驾零重力等配置按Max具体版本配置表为准。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款底盘配置",
+    "value": "上市报道所列车型采用前双叉臂后五连杆，并标配双腔闭式空气悬架及CDC。",
+    "source_url": "https://ipad.pcauto.com.cn/5197/51973334.html",
+    "quote": "底盘方面，问界新M7采用前双叉臂后五连杆独立悬架的形式，全系标配双腔闭式空气悬架+CDC连续可变阻尼减振器，具备700mm应急涉水深度。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "2026款车身尺寸及轴距",
+    "value": "长宽高为5207/1997/1810mm，轴距为3070mm。",
+    "source_url": "https://www.saicmotor.com/m/xwzx/mtbd/2026/64332.shtml",
+    "quote": "车身尺寸方面，新车长宽高分别为5207/1997/1810mm，轴距为3070mm。 风阻系数低至0.253Cd。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "2026款座位布局",
+    "value": "采用六座布局。",
+    "source_url": "https://www.saicmotor.com/m/xwzx/mtbd/2026/64332.shtml",
+    "quote": "座舱打造上，ID.ERA 9X推出\"云栖智舱\"，实现了六座平权的驾乘体验，全车40处储物仓，且每个座位均配备独立手机盒、USB接口和杯托，同时搭载双向智能冷暖冰箱，兼顾储物与使用需求。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "2026款Pro电池与续航",
+    "value": "Pro采用51.1kWh磷酸铁锂电池，CLTC纯电续航347km、综合续航1611km。",
+    "source_url": "https://www.sohu.com/a/1019349773_115542",
+    "quote": "Pro版用的是51.1kWh的磷酸铁锂电池，CLTC纯电续航347km，综合续航1611km，800V快充10%-80%需19分钟。轮毂是20英寸，音响为18扬声器ERA SOUND系统，座椅按摩为十点按摩。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "2026款Max与Ultra电池及续航",
+    "value": "Max和Ultra采用65.2kWh电池，CLTC纯电续航406km、综合续航1651km。",
+    "source_url": "https://www.sina.cn/gc/article/nkemixq6496817.html",
+    "quote": "ID.ERA 9X的Max和Ultra版本同样搭载65.2kWh宁德时代骁遥电池，CLTC纯电续航406km，但综合续航最高达到1651km，配合800V高压快充平台，15分钟可补充55%电量，长途自驾无需频繁规划补能节点。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "2026款Pro与Max底盘配置差异",
+    "value": "Pro采用机械悬架；Max增加双腔空气悬架和DCC。",
+    "source_url": "https://www.sohu.com/a/1019349773_115542",
+    "quote": "首先是底盘，Max版增加了150mm行程的闭式双腔空气悬架+DCC连续可变阻尼减振器，支持“智能预瞄魔毯”功能，可以提前15米预判路面、主动调节悬架。如果你经常走烂路、过减速带，这套空悬带来的滤震效果跟Pro版的机械悬挂确实是两码事。。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "2026款Max与Ultra座舱配置差异",
+    "value": "Ultra在Max基础上增加后排吸顶屏、流媒体内后视镜和主驾零重力座椅等配置。",
+    "source_url": "https://www.sohu.com/a/1019349773_115542",
+    "quote": "Ultra版在Max版的基础上继续加2万，电池、底盘、动力、辅助驾驶都没变，增加的配置集中在“排面”上，21.4英寸3K后排吸顶屏、流媒体内后视镜、主驾零重力座椅、ADB自适应矩阵大灯，以及手势控制等功能。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "2026款辅助驾驶配置",
+    "value": "报道指三款配置均配备激光雷达和Momenta R7模型，支持城区及高速领航辅助。",
+    "source_url": "https://www.sohu.com/a/1019349773_115542",
+    "quote": "智能驾驶也是全系标配了192线激光雷达加上Momenta R7强化学习世界模型，支持城区和高速领航辅助。简单说，Pro版买到的辅助驾驶功能和Ultra版是一样的。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "2026款WLTC亏电油耗",
+    "value": "公开报道的WLTC亏电油耗为6.27L/100km。",
+    "source_url": "https://www.chextx.com/News/wap/aid/40156.html",
+    "quote": "9X的WLTC亏电油耗公开值为6.27L/100km，阅读时应与8X各自的工况和车身级别一起理解。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款智驾系统及供应商",
+    "value": "增程和纯电车型搭载华为乾崑智驾ADS 5。",
+    "source_url": "https://www.seres.cn/company-news/1530.html",
+    "quote": "问界新M7采用整车一体架构设计，拥有感知、计算、定位、通信、供电、转向、制动、交互全链路八大冗余，做到单点失效时，功能不失效。车辆搭载华为乾崑智驾®ADS 5，配备896线双光路图像级激光雷达在内的4激光雷达矩阵，全车38个传感器，可实现全天候360°感知。",
+    "source_type": "official",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款Max版激光雷达配置",
+    "value": "汽车之家报道称Max版标配1颗896线激光雷达和1颗后向高精度固态激光雷达。",
+    "source_url": "https://www.autohome.com.cn/advice/202612/1319079.html",
+    "quote": "辅助驾驶：全系华为乾崑ADS 5.0。Max版标配1颗896线激光雷达加1颗后向高精度固态激光雷达；Ultra版在这个基础上再加2颗侧向固态激光雷达，构成四激光雷达方案，并按L3级自动驾驶架构设计。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款Ultra版激光雷达配置",
+    "value": "汽车之家报道称Ultra版在Max版基础上增加2颗侧向固态激光雷达，构成四激光雷达方案。",
+    "source_url": "https://www.autohome.com.cn/advice/202612/1319079.html",
+    "quote": "辅助驾驶：全系华为乾崑ADS 5.0。Max版标配1颗896线激光雷达加1颗后向高精度固态激光雷达；Ultra版在这个基础上再加2颗侧向固态激光雷达，构成四激光雷达方案，并按L3级自动驾驶架构设计。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款上市领航辅助",
+    "value": "汽车之家报道全系可使用高速与城区领航辅助。",
+    "source_url": "https://www.autohome.com.cn/advice/202612/1319079.html",
+    "quote": "辅助驾驶：全系华为乾崑ADS 5.0。Max版标配1颗896线激光雷达加1颗后向高精度固态激光雷达；Ultra版在这个基础上再加2颗侧向固态激光雷达，构成四激光雷达方案，并按L3级自动驾驶架构设计。高速与城区领航辅助、全场景智能泊车、全维防碰撞5.0，全系都能用。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款电子电气及冗余架构厂商宣称",
+    "value": "增程与纯电车型采用整车一体架构，厂商宣称具备感知、计算、定位、通信、供电、转向、制动和交互冗余。",
+    "source_url": "https://www.seres.cn/company-news/1530.html",
+    "quote": "问界新M7采用整车一体架构设计，拥有感知、计算、定位、通信、供电、转向、制动、交互全链路八大冗余，做到单点失效时，功能不失效。",
+    "source_type": "official",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款高压架构",
+    "value": "增程与纯电车型全系标配800V高压平台。",
+    "source_url": "https://www.seres.cn/company-news/1530.html",
+    "quote": "续航层面，问界新M7全系标配800V高压平台，搭配全新智能增程系统，实现更低能耗、更长续航与更平顺的动力输出，畅享安心无忧的幸福感。",
+    "source_type": "official",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款底盘平台",
+    "value": "增程与纯电车型搭载华为途灵底盘平台。",
+    "source_url": "https://m.163.com/dy/article/LE7JBPLA05128A8R.html",
+    "quote": "问界新M7底盘搭载华为途灵平台，增程、纯电车型全系采用华为巨鲸电池800V高压电池平台3.0，即便是入门版本，也配备闭式双腔空气悬架、CDC连续可变阻尼减振器，以及全铝合金双叉臂前独立悬架、五连杆后独立悬架。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款增程版增程器",
+    "value": "增程版搭载1.5TGDI四缸增程器。",
+    "source_url": "https://m.163.com/dy/article/LE7JBPLA05128A8R.html",
+    "quote": "续航层面，新车全系标配800V高压平台。纯电版配备100度华为巨鲸电池，CLTC续航最高715公里。增程版配备56度巨鲸电池，搭载1.5TGDI四缸增程器，CLTC综合续航最高1475公里。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款座舱系统",
+    "value": "新车搭载鸿蒙座舱。",
+    "source_url": "https://www.seres.cn/company-news/1530.html",
+    "quote": "问界新M7搭载专属鸿蒙座舱，智享随心所欲的幸福感。前排三联立体屏幕采用对称式布局，尽显平衡之美。",
+    "source_type": "official",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款座舱交互厂商宣称",
+    "value": "厂商称新增指向性语音控车，可通过语音和手势控制座椅、车窗、车门及遮阳帘。",
+    "source_url": "https://www.seres.cn/company-news/1530.html",
+    "quote": "全息感知空间网络进一步升级，问界新M7新增指向性语音控车功能，通过“语音+手势”即可控制座椅、车窗、车门、遮阳帘等配置，实现“指哪控哪”；",
+    "source_type": "official",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "智驾系统及供应商",
+    "value": "全系标配行云智能辅助驾驶，采用Momenta R7世界模型。",
+    "source_url": "https://news.qq.com/rain/a/20261130A0CF6800",
+    "quote": "上汽大众 ID. ERA 9X 的感知硬件包括 192 线激光雷达、12 个超声波雷达、11 颗高清摄像头与安波福第七代毫米波雷达，且不分版本；全系标配行云智能辅助驾驶，首发搭载 Momenta R7 世界模型，支持城市 / 高速 NOA，另有 NSA 窄路通行、离车记忆循迹倒车、驾驶员失能自动靠边停车，并面向已购车用户陆续推送 OTA 升级。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "分版本感知硬件",
+    "value": "报道称各版本均配备192线激光雷达、12个超声波雷达、11颗高清摄像头和安波福第七代毫米波雷达。",
+    "source_url": "https://news.qq.com/rain/a/20261130A0CF6800",
+    "quote": "上汽大众 ID. ERA 9X 的感知硬件包括 192 线激光雷达、12 个超声波雷达、11 颗高清摄像头与安波福第七代毫米波雷达，且不分版本；全系标配行云智能辅助驾驶，首发搭载 Momenta R7 世界模型，支持城市 / 高速 NOA，另有 NSA 窄路通行、离车记忆循迹倒车、驾驶员失能自动靠边停车，并面向已购车用户陆续推送 OTA 升级。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "智驾芯片",
+    "value": "控制器拆解文章称其智驾域控制器核心芯片为新芯航途X7。",
+    "source_url": "https://www.sohu.com/a/1079428831_121124477",
+    "quote": "大众ID. Era 9X智驾域控制器PCB核心芯片是新芯航途（新芯航途（苏州）科技有限公司）的X7。 新芯航途和刚刚上市的momenta（初速度）关系紧密，两者是紧密的“前孵化+战略协同+业务互补”关系，在资本、团队、业务上深度交织，但在股权上无直接隶属关系。",
+    "source_type": "other",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "截至2026年12月15日的领航场景",
+    "value": "媒体报道称全系支持城市和高速NOA，具体功能交付按OTA节奏推进。",
+    "source_url": "https://auto.ifeng.com/c/8yxaXPtS1cC",
+    "quote": "智驾方面，大众9X 首发搭载 Momenta R7 世界模型，全系标配行云智能辅助驾驶，支持城市 / 高速 NOA，城市 NOA 等 30 万级高阶智驾技术下放到了全系。硬件层面，192 线激光雷达与 12 个超声波雷达为全车布置，NSA 窄路通行处理老小区与村道会车。功能交付按 OTA 节奏推进，面向已购车用户陆续推送 OTA 升级，具体功能以量产交付状态为准。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "智驾OTA推送",
+    "value": "媒体报道9月29日开始向用户陆续推送Momenta R7升级，涵盖车位到车位领航辅助。",
+    "source_url": "https://www.yilantop.com/news/107541",
+    "quote": "亿欧汽车9月29日讯，今日，上汽大众ID. ERA 9X迎来OTA升级，首发搭载的Momenta R7世界模型正式面向用户陆续推送。此次升级涵盖车位到车位领航辅助（D2D）、漫游巡航LCC增强、窄路借位避让及多项泊车功能，进一步完善从日常通勤到复杂道路、从行车到泊车的智能辅助驾驶体验，让“物理AI”技术更好地融入日常出行。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "整车平台",
+    "value": "媒体在上市前报道称该车基于CMP生产平台开发。",
+    "source_url": "https://news.qq.com/rain/a/20260209A05LKD00",
+    "quote": "小鹏汽车在过去一段时间完成了对旗下两款产品的动力升级，新一代鲲鹏超级增程，让小鹏一下子竞争起了理想，成为了增程超级大户。不过，在另一条拥有大量小鹏元件的生产线上，第一款大众增程量产车已经开始了预批量生产，而它就是基于CMP生产平台与CEA电子电气架构开发的ID.ERA 9X。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "电子电气架构",
+    "value": "媒体报道称其CEA电子电气架构采用中央超算加区域控制模式。",
+    "source_url": "https://news.qq.com/rain/a/20260522A0ARRO00",
+    "quote": "大众ID.ERA 9X搭载的CEA电子电气架构同样采用“中央超算+区域控制”模式，将ECU数量减少约30%，大幅降低系统复杂度，具备高性能中央计算平台和可持续的迭代能力。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "座舱操作系统",
+    "value": "媒体评测称VW OS由CARIAD主导开发，基于Android Automotive OS深度定制。",
+    "source_url": "https://news.qq.com/rain/a/20260514A02VRS00",
+    "quote": "新一代VW OS智慧车联系统由大众集团软件公司CARIAD主导开发，基于Android Automotive OS深度定制，融合Linux内核与Adaptive AUTOSAR架构。CEA集中式电子架构由大众汽车、CARIAD中国与小鹏汽车联合研发，两者共同为上汽大众ID.ERA 9X的智能座舱提供了核心支持。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "座舱处理器",
+    "value": "控制器拆解文章称其座舱域控制器核心芯片为高通SA8295P，未明确覆盖全部配置。",
+    "source_url": "https://www.sohu.com/a/1079428831_121124477",
+    "quote": "大众ID. Era 9X座舱域控制器型号为ASM-ZXD END，由零束科技设计，生产厂家是浦东延锋，同平台的还有上汽奥迪的新能源车型E5。核心芯片是高通的SA8295P，与2025版智己的L6/L7/LS6/LS7的座舱域控制器也非常接近，基本上可算同平台。",
+    "source_type": "other",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "座舱OTA版本",
+    "value": "汽车之家报道首次OTA升级至VW OS 1.1.0，覆盖导航、语音、车机界面、手机互联和远程控车。",
+    "source_url": "https://m.autohome.com.cn/news/202606/1315140.html",
+    "quote": "[汽车之家 资讯] 日前，上汽大众对外公布，旗下增程大型SUV ID.ERA 9X(参数|询价)开启OTA更新，系统版本升级至VW OS 1.1.0，本次更新包含总计800余项细节调整，覆盖导航、语音、车机界面、手机互联、远程控车等座舱相关功能。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "座舱OTA语音功能",
+    "value": "媒体报道首次OTA新增免唤醒连续对话及可见即可说功能。",
+    "source_url": "https://m.autohome.com.cn/news/202606/1315140.html",
+    "quote": "升级智能语音交互，新增免唤醒连续对话、可见即可说功能；扩充方言识别库，支持多地区口音识别；新增功能操作二次确认弹窗，减少车窗、空调、座椅等功能误触发。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "座舱OTA远程看护功能",
+    "value": "媒体报道首次OTA增加手机端远程实时画面查看功能。",
+    "source_url": "https://m.autohome.com.cn/news/202606/1315140.html",
+    "quote": "远程看护升级，配套手机客户端增加远程实时画面查看功能，可调取车身外置摄像头与车内监控画面；同步优化车辆状态同步速度，电量、油量、胎压、门锁状态刷新频次提升，远程解锁、预约空调、预约充电等功能运行稳定性调整。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "高压架构",
+    "value": "媒体报道称该车采用800V碳化硅平台。",
+    "source_url": "https://www.saicmotor.com/chinese/xwzx/mtbd/2026/64089.shtml",
+    "quote": "再叠加65.2kWh大电池、800V碳化硅平台、前后双电机和97.5%电驱效率，使ID. ERA 9X具备380kW最大功率、660N·m峰值扭矩",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "增程器技术",
+    "value": "采用EA211 1.5T增程器，配合深度米勒循环、APS大气等离子喷涂、高压燃油喷射及VTG可变截面涡轮增压。",
+    "source_url": "https://www.saicmotor.com/chinese/xwzx/mtbd/2026/64089.shtml",
+    "quote": "EA211 1.5T增程器配合APS大气等离子喷涂、深度米勒循环、350bar高压燃油喷射和VTG可变截面涡轮增压",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款购置税政策",
+    "value": "符合条件的新能源乘用车在政策期内购置，购置税减半，单车减税额不超过1.5万元；公告未安排跨入2027年时改变这一规则。",
+    "source_url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207352/content.html",
+    "quote": "一、对购置日期在2024年1月1日至2025年12月31日期间的新能源汽车免征车辆购置税，其中，每辆新能源乘用车免税额不超过3万元；对购置日期在2026年1月1日至2027年12月31日期间的新能源汽车减半征收车辆购置税，其中，每辆新能源乘用车减税额不超过1.5万元。",
+    "source_type": "government",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "购置税税率与减税上限",
+    "value": "符合条件的新能源乘用车适用10%的车辆购置税税率和减半优惠，但减税额以1.5万元为限。",
+    "source_url": "https://www.mof.gov.cn/jrttts/202306/t20230629_3893518.htm",
+    "quote": "以销售价格30万元的新能源乘用车为例，车辆购置税税率为10%，应纳税额为3万元（30×10%），按减半征收政策减税额为1.5万元（3×50%），因未超过1.5万元的减税限额，按政策规定，张某可享受1.5万元的减税额，需缴纳车辆购置税1.5万元；",
+    "source_type": "government",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款购置日期认定",
+    "value": "购置日期按机动车销售统一发票等有效凭证的开具日期确定，而非仅以下定日期确定。",
+    "source_url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207352/content.html",
+    "quote": "购置日期按照机动车销售统一发票或海关关税专用缴款书等有效凭证的开具日期确定。",
+    "source_type": "government",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款纯电版购置税技术门槛",
+    "value": "纯电动乘用车百公里电能消耗量不得高于对应车型的国家标准限值。",
+    "source_url": "https://guangdong.chinatax.gov.cn/gdsw/zjfg/2025-10/10/content_287010380d67487486b3b760488d6926.shtml",
+    "quote": "一、纯电动乘用车有关技术要求调整如下：纯电动乘用车百公里电能消耗量应不高于《电动汽车能量消耗量限值 第1部分：乘用车》（GB 36980.1—2025）对应车型的电能消耗量限值。",
+    "source_type": "government",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "增程式购置税纯电续驶里程门槛",
+    "value": "增程式乘用车有条件的等效全电里程须不低于100公里。",
+    "source_url": "https://guangdong.chinatax.gov.cn/gdsw/zjfg/2025-10/10/content_287010380d67487486b3b760488d6926.shtml",
+    "quote": "（一）插电式（含增程式）混合动力乘用车纯电动续驶里程应满足有条件的等效全电里程不低于100公里。",
+    "source_type": "government",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款增程版购置税电量保持模式油耗门槛",
+    "value": "电量保持模式燃料消耗量相对对应国标限值，整备质量2510kg以下须小于70%，2510kg及以上须小于75%。",
+    "source_url": "https://guangdong.chinatax.gov.cn/gdsw/zjfg/2025-10/10/content_287010380d67487486b3b760488d6926.shtml",
+    "quote": "（二）插电式（含增程式）混合动力乘用车电量保持模式试验的燃料消耗量（不含电能转化的燃料消耗量）与《乘用车燃料消耗量限值》（GB 19578—2024）中对应车型的燃料消耗量限值相比：整备质量为2510kg以下的乘用车，应小于70%；整备质量为2510kg及以上的乘用车，应小于75%；",
+    "source_type": "government",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "增程式购置税电量消耗模式电耗门槛",
+    "value": "电量消耗模式电耗相对对应国标限值，整备质量2510kg以下须小于140%，2510kg及以上须小于145%。",
+    "source_url": "https://guangdong.chinatax.gov.cn/gdsw/zjfg/2025-10/10/content_287010380d67487486b3b760488d6926.shtml",
+    "quote": "（三）插电式（含增程式）混合动力乘用车电量消耗模式试验的电能消耗量与《电动汽车能量消耗量限值 第1部分：乘用车》（GB 36980.1—2025）中对应车型的电能消耗量限值相比：整备质量为2510kg以下的乘用车，应小于140%；整备质量为2510kg及以上的乘用车，应小于145%；",
+    "source_type": "government",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款购置税减免目录要求",
+    "value": "享受减免须核对适用目录、减免税标识及其他申报资料；具体车型资格尚待核实。",
+    "source_url": "https://guangdong.chinatax.gov.cn/gdsw/zjfg/2025-10/10/content_287010380d67487486b3b760488d6926.shtml",
+    "quote": "五、2026年1月1日（含）起，在2026年及以后生效的《减免税目录》发布后，购置列入《减免税目录》的新能源汽车，可按规定享受车辆购置税减免政策。税务机关依据《减免税目录》、减免税标识以及办理车辆购置税纳税申报所需要提供的其他资料，办理车辆购置税减税手续。",
+    "source_type": "government",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "全国报废更新补贴条件",
+    "value": "个人须报废符合规定注册日期的旧乘用车，并购买纳入购置税减免目录的新能源乘用车；具体车型入目录情况尚待核实。",
+    "source_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html",
+    "quote": "第一条 2026年，对个人消费者报废2013年6月30日（含当日，下同）前注册登记的汽油乘用车、2015年6月30日前注册登记的柴油及其他燃料乘用车，或2019年12月31日前注册登记的新能源乘用车，并购买纳入工业和信息化部《减免车辆购置税的新能源汽车车型目录》的新能源乘用车或2.0升及以下排量的燃油乘用车，给予一次性补贴。",
+    "source_type": "government",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款全国报废更新补贴标准",
+    "value": "符合条件的新能源乘用车报废更新补贴按新车销售价格的12%计算，最高2万元；具体车型资格尚待核实。",
+    "source_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html",
+    "quote": "对报废上述符合条件旧车并购买新能源乘用车的，按新车销售价格（价税合计，下同）的12%给予补贴，补贴金额（向上取整至整元，下同）最高2万元；",
+    "source_type": "government",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "全国置换更新补贴标准",
+    "value": "个人出售旧乘用车并换购符合条件的新能源乘用车，可按新车销售价格的8%获补贴，最高1.5万元。",
+    "source_url": "https://www.mofcom.gov.cn/zcjd/gnmy/art/2026/art_e901b6586de14a1c9ac8b2c50641424e.html",
+    "quote": "第二部分是汽车置换更新。2026年，对个人消费者通过售卖方式转让乘用车旧车，并购买符合条件的乘用车新车的，给予一次性补贴。其中，对换购新能源乘用车的，按新车销售价格的8%给予补贴，补贴金额最高1.5万元；",
+    "source_type": "government",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款全国以旧换新补贴互斥规则",
+    "value": "政策实施期间，个人只能选择享受一次报废更新或一次置换更新补贴。",
+    "source_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_2a65998b79af47eaaf2115ef1ce234f9.html",
+    "quote": "第十条 2026年汽车以旧换新政策实施期间，每位个人消费者只能选择享受一次汽车报废更新补贴或一次汽车置换更新补贴。在汽车以旧换新补贴申请审核期间，其所新购置的汽车应登记在申请人名下。",
+    "source_type": "government",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "上海置换更新补贴标准",
+    "value": "符合条件的新能源乘用车置换更新按新车销售价格的8%补贴，最高1.5万元；具体车型资格尚待核实。",
+    "source_url": "https://www.shanghai.gov.cn/sctzsj/20260202/39821983955540939f62b234ef1f1075.html",
+    "quote": "2026年，对个人消费者通过售卖方式转让登记在本人名下的乘用车，并购买纳入工业和信息化部《减免车辆购置税的新能源汽车车型目录》的新能源乘用车或2.0升及以下排量的燃油乘用车，给予一次性补贴。对换购符合上述条件新能源乘用车的，按新车销售价格的8%给予补贴，补贴金额最高1.5万元；",
+    "source_type": "government",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款上海补贴资格",
+    "value": "上海以旧换新补贴需报名并经公证摇号取得资格。",
+    "source_url": "https://www.shanghai.gov.cn/nw17239/20261203/fe4d3e3581b746b2b4210b0292ddc901.html",
+    "quote": "一、2026年我市按照“个人消费者报名、公证摇号、中签获取资格”方式，开展汽车报废更新和置换更新补贴活动。未经公证摇号取得资格的个人消费者，其补贴申请不予受理。即时摇号截止时间为2026年12月31日24时。",
+    "source_type": "government",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "上海补贴申请截止时间",
+    "value": "上海补贴申请截止2027年1月10日24时，补正截止2027年1月20日24时。",
+    "source_url": "https://www.shanghai.gov.cn/nw17239/20261203/fe4d3e3581b746b2b4210b0292ddc901.html",
+    "quote": "二、2026年我市汽车以旧换新补贴申请截止时间为2027年1月10日24时。如需更改补正相关信息的，应于2027年1月20日24时前通过原渠道补充提供相关信息。逾期未提交补贴申请或补正相关申请信息的，不予受理。",
+    "source_type": "government",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款上海置换更新材料时间",
+    "value": "上海置换补贴要求相关发票及车辆登记日期在2026年1月1日至2026年12月31日之间。",
+    "source_url": "https://www.shanghai.gov.cn/nw17239/20261203/fe4d3e3581b746b2b4210b0292ddc901.html",
+    "quote": "四、汽车置换更新补贴申请人提交的《二手车销售统一发票》和《机动车销售统一发票》所载明的开票日期，以及转让的乘用车旧车《机动车登记证书》所载明的最近一次转让登记日期和新购置乘用车《机动车登记证书》所载明的注册登记日期，均应在2026年1月1日至2026年12月31日之间取得。",
+    "source_type": "government",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款首销权益厂商宣称",
+    "value": "媒体报道首销权益最高价值32000元，属于权益包价值而非现金直降。",
+    "source_url": "https://auto.sina.cn/2026-12-17/detail-inkemupz0397011.d.html?vt=4",
+    "quote": "通用选配金：至高10000元，可用于选配。\n合计口径：三项按最高价值合计32000元，属于权益价值包，并非现金直降。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款老车主增换购权益厂商宣称",
+    "value": "媒体报道鸿蒙智行车主增购或换购可享20000元尾款减免，截止2027年1月31日。",
+    "source_url": "https://auto.sina.cn/2026-12-17/detail-inkemupz0397011.d.html?vt=4",
+    "quote": "老车主增换购：鸿蒙智行车主增购/换购问界新M7，享尾款减免20000元，截止2027年1月31日。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "预售订金权益厂商宣称",
+    "value": "上汽集团官网转载报道预售时有5000元订金抵10000元尾款权益；不能据此认定年末仍有效。",
+    "source_url": "https://www.saicmotor.com/chinese/xwzx/mtbd/2026/64089.shtml",
+    "quote": "3月30日，上汽大众ID. ERA 9X开启预售，共推出Pro、Max、Ultra三款四驱版车型，预售价分别为32.98万元、35.98万元和37.98万元。值得一提的是，上汽大众随新车公布了包括5000元订金抵10000元尾款订金膨胀礼在内的多重预购权益，",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款上市后配置价值评价",
+    "value": "作者认为增程Max五座最划算，核心价值包括底盘、补能和智驾配置。",
+    "source_url": "https://auto.ifeng.com/c/8ytnu19WimS",
+    "quote": "在我看来，最划算的选择是Max增程五座，28.98万元的它保留了问界新M7这次改款最核心的全部价值：途灵底盘、800V、ADS 5，同时把预算控制在30万以内。Ultra的豪华配置和四激光雷达有它的受众，但对于大多数家庭用户来说，Max已经是一台“短板被补上之后，长板依然很长”的车。",
+    "source_type": "user_generated",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款上市后高低配价值评价",
+    "value": "作者认为Ultra增加的舒适配置和感知硬件有价值，但对日常家庭出行而言Max体验已较完整。",
+    "source_url": "https://auto.ifeng.com/c/8ytnu19WimS",
+    "quote": "Ultra多花4万，换来的是四激光雷达、副驾零重力座椅、四门智慧电动门、25扬声器音响、17.3英寸后排娱乐屏。这些东西有价值，但属于“锦上添花”：副驾屏和后排屏对带娃家庭有吸引力，智慧电动门有仪式感，四激光雷达是面向未来的冗余。如果你的用车场景是日常通勤+周末家庭出行，Max版的体验完整度已经足够高。",
+    "source_type": "user_generated",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款上市后的老车主反应",
+    "value": "报道转述老车主对快速迭代有落差，也有人赞赏新款的舒适和安全细节。",
+    "source_url": "https://auto.sina.cn/2026-12-16/detail-inkefxff9502032.d.html?vt=4",
+    "quote": "调侃派：有老车主看完发布会发博调侃“天塌了”，这更多是新车迭代节奏快带来的情绪表达\n真香派：有买过两台M7的老车主表示，看到新M7的副驾零重力、UWB生命体检测、全车防夹等细节后“真香”",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款上市后的频繁改款讨论",
+    "value": "评论区有人调侃新款推出频繁；作者认为密集迭代容易造成老车主心理落差。",
+    "source_url": "https://www.163.com/dy/article/LEC3IUDA053502RT.html",
+    "quote": "评论区有人调侃：过几天再出新款的调侃，这确实是一个真实的观感。问界M7在短时间内多次改款，容易让老车主产生刚买就换代的心理落差，也会让潜在用户觉得产品迭代过于密集。",
+    "source_type": "user_generated",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款上市后的保值讨论",
+    "value": "作者认为频繁迭代可能影响老车主保值率和售后政策；这不是已实现折价的实测证据。",
+    "source_url": "https://www.163.com/dy/article/LEC3IUDA053502RT.html",
+    "quote": "当然了，频繁迭代也有代价。老车主的保值率、售后政策、车型认知都会受到影响，因此企业需要在快速更新和稳定口碑之间找到平衡。这个问题可以批评，但不能因为发布次数多，就直接否定产品本身。",
+    "source_type": "user_generated",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款上市后价格讨论",
+    "value": "作者称部分评论者认为上市价格太贵，但不代表所有家庭用户。",
+    "source_url": "https://www.163.com/dy/article/LEC3IUDA053502RT.html",
+    "quote": "更重要的是，用户的购买决策本来就不一样。有人只看裸车价，有人看三年总用车成本；有人追求极致性价比，有人更在意品牌、智驾、安全和售后。评论区有人认为价格太贵，这代表的是一部分人的价值判断，却不能代表所有家庭用户的选择。",
+    "source_type": "user_generated",
+    "kind": "fact"
+  },
+  {
+    "entity": "问界新M7",
+    "attribute": "2027款智驾实际表现证据边界",
+    "value": "报道指出新款已陆续到店、规模交付即将启动，真实路况智驾和长期口碑仍待检验。",
+    "source_url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405376691085639814?domain=auto",
+    "quote": "目前新 M7 已经陆续到店，全国规模交付即将启动。发布会的掌声只是开端，接下来，订单转化、交付节奏、真实路况的智驾表现、用户长期口碑，才是检验余承东这一轮出牌成色的标尺。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "上市价格与入门配置价值评价",
+    "value": "作者称Pro四驱版指导价30.98万元、上市权益价29.98万元，认为入门配置较完整。",
+    "source_url": "https://auto.ifeng.com/c/8yLHOSpaOtC",
+    "quote": "第一看标配。上汽大众 ID. ERA 9X 的 Pro 四驱版指导价 30.98 万元、权益价 29.98 万元，EA211 增程器、R7 模型、主动后轮转向、192 线激光雷达与魔术屏一次给齐；Max 与 Ultra 四驱版 33.98 万元、35.98 万元，继续加舒适与配置。",
+    "source_type": "user_generated",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "2026款用户口碑调查",
+    "value": "车质网称参与口碑评价的用户多认可空间、操控和能耗，部分用户反映隔音和语音系统不足。",
+    "source_url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405347696843292745?domain=auto",
+    "quote": "在用户口碑中，多数消费者对2026款上汽大众ID.ERA 9X的外观设计、乘坐空间、动力操控和能耗表示满意，不过部分消费者反映其存在隔音差以及车机语音系统反应略慢、功能偏少等缺点。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "2026款质量与智驾投诉",
+    "value": "车质网截至报道时受理38宗投诉，部分车主反馈车机系统及驾驶辅助系统问题；投诉不等同于已核实故障率。",
+    "source_url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405347696843292745?domain=auto",
+    "quote": "截至发稿，车质网共受理2026款上汽大众ID.ERA 9X投诉38宗，其中单纯质量类问题的投诉27宗，投诉故障数为50个。在这些投诉中，车身附件及电器投诉占比较大。据部分车主反馈，该车存在“车机系统问题”、“驾驶辅助系统故障”等问题。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "2026款销售服务投诉",
+    "value": "车质网称服务类投诉主要集中在订金纠纷、出售问题车和隐瞒信息。",
+    "source_url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405347696843292745?domain=auto",
+    "quote": "截至发稿，车质网共受理2026款上汽大众ID.ERA 9X的服务类问题投诉11宗，主要问题集中在销售问题，具体表现为“定（订）金纠纷”、“出售问题车”和“隐瞒相关信息”等。",
+    "source_type": "media",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "Max版试驾者的增程器与风噪体验",
+    "value": "试驾者认为增程器介入时噪声和振动控制较好但仍可察觉，高速风噪明显。",
+    "source_url": "http://club.m.autohome.com.cn/bbs/thread/7c15ab3a61d35846/116612182-1.html",
+    "quote": "隔音方面，低速纯电很安静；高速120km/h风噪依旧明显，车身大这个短板客观存在。增程器介入时，震动和噪音控制好，但仔细感受还是能察觉。R7智驾高速、环路跟车、变道柔和。",
+    "source_type": "user_generated",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "试驾者的增程器体验",
+    "value": "另一名试驾者称保电模式下增程器介入时，车内几乎感知不到发动机噪声和振动。",
+    "source_url": "https://club.m.autohome.com.cn/bbs/thread/4addd898089eebf3/115447049-1.html?type=Jing",
+    "quote": "纯电行驶时，动力输出平顺线性，电门响应跟脚、提速轻快无顿挫。即便切换保电模式让增程器介入工作，车内也几乎感知不到发动机的噪音与震动。得益于完善的隔音用料与整车静谧调校，整车隔绝风噪、路噪能力出色，静谧质感远优于我的帕萨特，长途驾乘不易产生听觉疲劳，舒适度提升非常明显。",
+    "source_type": "user_generated",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "Max版试驾者的座舱及软件评价",
+    "value": "试驾者认可第二排舒适性，但称第三方应用不多且偶有轻微卡顿。",
+    "source_url": "http://club.m.autohome.com.cn/bbs/thread/7c15ab3a61d35846/116612182-1.html",
+    "quote": "内饰Nappa真皮触感细腻，二排独立座椅带通风、加热、按摩，坐感很舒服。2+2+2六座布局，进出第三排过道宽敞，三排启用后后备箱依旧能放行李；小物件收纳空间多。车机界面简洁，R7智驾硬件齐全，语音控制好用，但第三方应用不多，偶尔有轻微卡顿。",
+    "source_type": "user_generated",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "Max版试驾者的不足评价",
+    "value": "试驾者认为第三排适合短途，后备箱空间及车机生态有不足。",
+    "source_url": "http://club.m.autohome.com.cn/bbs/thread/7c15ab3a61d35846/116612182-1.html",
+    "quote": "不足：高速风噪突出；车机生态一般，偶发卡顿；第三排适合短途应急，长时间乘坐容易累；空悬后期维保成本更高；后备箱不够大。",
+    "source_type": "user_generated",
+    "kind": "fact"
+  },
+  {
+    "entity": "上汽大众ID.ERA 9X",
+    "attribute": "试驾者的城市辅助驾驶体验",
+    "value": "试驾者称城市辅助驾驶跟车和变道较平顺；这只是单次试驾感受。",
+    "source_url": "https://club.m.autohome.com.cn/bbs/thread/4addd898089eebf3/115447049-1.html?type=Jing",
+    "quote": "第二是城市NOA智能辅助驾驶，彻底刷新了我对大众智能配置的认知。整套智驾系统适配市区复杂路况，跟车平顺、识别精准，能够智能识别红绿灯、车道线、行人和非机动车。市区拥堵路段可自动跟车、平顺启停，弯道、变道辅助动作轻柔不突兀，没有生硬的机械感。",
+    "source_type": "user_generated",
+    "kind": "fact"
+  }
+]

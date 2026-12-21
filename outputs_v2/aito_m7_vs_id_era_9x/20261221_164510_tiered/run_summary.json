@@ -1,0 +1,184 @@
+{
+  "case_id": "aito_m7_vs_id_era_9x",
+  "architecture": "v2-flow",
+  "models": {
+    "planner": "gpt-6.3-astra",
+    "researcher": "gpt-6.1-terra",
+    "synthesizer": "gpt-6.3-astra"
+  },
+  "seconds": 272.9,
+  "sessions": 1,
+  "usage_complete": true,
+  "branches": {
+    "price_spec": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 146.9,
+          "n_facts": 32,
+          "n_kept": 0,
+          "n_passed": 32,
+          "n_severe": 0,
+          "issue_codes": []
+        }
+      ],
+      "final_ok": true,
+      "facts_passed": 32,
+      "facts_failed": 0
+    },
+    "tech_roadmap": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 137.7,
+          "n_facts": 24,
+          "n_kept": 0,
+          "n_passed": 22,
+          "n_severe": 2,
+          "issue_codes": [
+            "quote_not_found",
+            "weak_support"
+          ]
+        },
+        {
+          "attempt": 1,
+          "seconds": 18.6,
+          "n_facts": 24,
+          "n_kept": 22,
+          "n_passed": 24,
+          "n_severe": 0,
+          "issue_codes": [
+            "weak_support"
+          ]
+        }
+      ],
+      "final_ok": true,
+      "facts_passed": 24,
+      "facts_failed": 0
+    },
+    "policy": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 141.8,
+          "n_facts": 19,
+          "n_kept": 0,
+          "n_passed": 19,
+          "n_severe": 0,
+          "issue_codes": []
+        }
+      ],
+      "final_ok": true,
+      "facts_passed": 19,
+      "facts_failed": 0
+    },
+    "sentiment": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 182.3,
+          "n_facts": 16,
+          "n_kept": 0,
+          "n_passed": 16,
+          "n_severe": 0,
+          "issue_codes": []
+        }
+      ],
+      "final_ok": true,
+      "facts_passed": 16,
+      "facts_failed": 0
+    }
+  },
+  "verified_facts": 91,
+  "gaps": {
+    "price_spec": [
+      "问界新M7：在售版本清单未能完整核对。太平洋汽车报价页显示共18个车型，但打开的正文只展开了部分版本；增程及纯电四驱Max、Ultra等未展开版本的指导价尚未逐一核实。",
+      "问界新M7：2026年12月15日上市报道列出八款基础车型，但未找到逐版本、可核对的限时成交价；已记录首销权益，不能将权益金额等同于现金降价。",
+      "问界新M7：未找到2027款增程和纯电各版本逐一对应的CLTC续航完整表；不同报道对部分增程四驱版本续航数值存在冲突。",
+      "问界新M7：未找到2027款四驱经典版与Max、Ultra逐项配置差异的可靠完整表；经典版是否属于12月15日发布的八款基础车型也未核实。",
+      "上汽大众ID.ERA 9X：未找到2026年12月15日前后各在售版本可核对的限时价或补贴后价；上市限时权益不能直接视为当时仍有效。",
+      "上汽大众ID.ERA 9X：未找到按版本划分的可靠电机功率完整表；公开报道与汽车网站列示的各版本马力存在差异。",
+      "上汽大众ID.ERA 9X：未找到Max和Ultra电池化学体系的一致证据；也未找到各版本WLTC纯电及综合续航完整数据。"
+    ],
+    "tech_roadmap": [],
+    "policy": [
+      "问界新M7：未核实2027款增程和纯电各版本在适用购置税减免目录中的具体批次及车型代码。",
+      "上汽大众ID.ERA 9X：未核实各版本在适用购置税减免目录中的具体批次及车型代码。",
+      "问界新M7、上汽大众ID.ERA 9X：未找到可确认2027年汽车报废和置换更新补贴延续及具体标准的政府文件。",
+      "问界新M7、上汽大众ID.ERA 9X：未核实上海是否存在可在2026年12月15日前后与上述以旧换新补贴另行叠加的区级补贴，以及与厂家权益叠加的正式规则。",
+      "问界新M7：未找到可直接核对的厂家首销权益完整细则，包括车型限制、叠加限制和交付截止时间。",
+      "上汽大众ID.ERA 9X：未找到可核对的2026年12月同期厂家优惠金额、资格、叠加限制及下定或交付截止时间。",
+      "问界新M7、上汽大众ID.ERA 9X：全国以旧换新申请截止时间因地方执行而异；除上海外，未逐省核实。"
+    ],
+    "sentiment": [
+      "问界新M7：未找到足够可核验的2027款订车者或早期车主讨论，无法分别归纳增程版和纯电版反复出现的优缺点。",
+      "问界新M7：未找到能明确核验为2027款车主亲历的智驾故障、装配质量或品牌信任问题，不能将旧款评论或泛指车主的报道直接归入新款。",
+      "问界新M7：未找到可靠的2027款上市后真实二手成交折价数据；保值担忧与实际折价需区分。",
+      "问界新M7与上汽大众ID.ERA 9X：未找到针对2027款问界新M7与该车上市价格及对应配置价值的直接媒体或用户对比。",
+      "上汽大众ID.ERA 9X：未找到足够独立、可核验的长期车主增程器性能与亏电使用体验，现有正面动力感受主要为试驾者反馈。",
+      "上汽大众ID.ERA 9X：未找到可直接引用的厂商原始订单及功能声明，无法将其与独立车主体验作严格逐项核对。",
+      "上汽大众ID.ERA 9X：未找到足够可核验的上市后车主品牌信任讨论，无法判断相关观点是否反复出现。"
+    ]
+  },
+  "briefing_rewrites": 1,
+  "briefing_ok": true,
+  "numbers_in_briefing": 47,
+  "numbers_traced": 47,
+  "weak_refs": [],
+  "usage": {
+    "planner": {
+      "total_tokens": 2491,
+      "prompt_tokens": 1297,
+      "cached_prompt_tokens": 1069,
+      "completion_tokens": 1194,
+      "reasoning_tokens": 9,
+      "cache_creation_tokens": 0,
+      "successful_requests": 1
+    },
+    "researcher:tech_roadmap": {
+      "total_tokens": 165957,
+      "prompt_tokens": 159279,
+      "cached_prompt_tokens": 91903,
+      "completion_tokens": 6678,
+      "reasoning_tokens": 620,
+      "cache_creation_tokens": 0,
+      "successful_requests": 7
+    },
+    "researcher:policy": {
+      "total_tokens": 173253,
+      "prompt_tokens": 167196,
+      "cached_prompt_tokens": 115196,
+      "completion_tokens": 6057,
+      "reasoning_tokens": 312,
+      "cache_creation_tokens": 0,
+      "successful_requests": 5
+    },
+    "researcher:price_spec": {
+      "total_tokens": 178368,
+      "prompt_tokens": 171831,
+      "cached_prompt_tokens": 126984,
+      "completion_tokens": 6537,
+      "reasoning_tokens": 619,
+      "cache_creation_tokens": 0,
+      "successful_requests": 7
+    },
+    "researcher:sentiment": {
+      "total_tokens": 325685,
+      "prompt_tokens": 319555,
+      "cached_prompt_tokens": 264937,
+      "completion_tokens": 6130,
+      "reasoning_tokens": 876,
+      "cache_creation_tokens": 0,
+      "successful_requests": 11
+    },
+    "synthesizer": {
+      "total_tokens": 33991,
+      "prompt_tokens": 31086,
+      "cached_prompt_tokens": 0,
+      "completion_tokens": 2905,
+      "reasoning_tokens": 32,
+      "cache_creation_tokens": 0,
+      "successful_requests": 2
+    }
+  }
+}

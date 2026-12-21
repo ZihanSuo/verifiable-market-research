@@ -1,0 +1,177 @@
+{
+  "case_id": "aito_m7_vs_id_era_9x",
+  "architecture": "v2-flow",
+  "models": {
+    "planner": "gpt-6.3-astra",
+    "researcher": "gpt-6.1-terra",
+    "synthesizer": "gpt-6.3-astra"
+  },
+  "seconds": 368.6,
+  "sessions": 1,
+  "usage_complete": true,
+  "branches": {
+    "price_spec": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 169.0,
+          "n_facts": 39,
+          "n_kept": 0,
+          "n_passed": 39,
+          "n_severe": 0,
+          "issue_codes": []
+        }
+      ],
+      "final_ok": true,
+      "facts_passed": 39,
+      "facts_failed": 0
+    },
+    "tech_roadmap": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 218.8,
+          "n_facts": 26,
+          "n_kept": 0,
+          "n_passed": 26,
+          "n_severe": 0,
+          "issue_codes": []
+        }
+      ],
+      "final_ok": true,
+      "facts_passed": 26,
+      "facts_failed": 0
+    },
+    "policy": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 275.4,
+          "n_facts": 23,
+          "n_kept": 0,
+          "n_passed": 23,
+          "n_severe": 0,
+          "issue_codes": []
+        }
+      ],
+      "final_ok": true,
+      "facts_passed": 23,
+      "facts_failed": 0
+    },
+    "sentiment": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "seconds": 96.6,
+          "n_facts": 10,
+          "n_kept": 0,
+          "n_passed": 10,
+          "n_severe": 0,
+          "issue_codes": []
+        }
+      ],
+      "final_ok": true,
+      "facts_passed": 10,
+      "facts_failed": 0
+    }
+  },
+  "verified_facts": 98,
+  "gaps": {
+    "price_spec": [
+      "问界新M7：上市报道中的八款价格表未完整列出驱动形式，且与汽车网站列示的十六款新序列存在范围差异；在售清单按汽车之家逐项列示，不能将其全部认定为上市发布会所列八款。",
+      "问界新M7：未找到足以可靠核对2027款增程四驱经典版车身尺寸、电池容量、化学体系及综合续航的完整参数表。",
+      "问界新M7：未能逐版本可靠核对2027款新序列增程综合续航；部分媒体对增程纯电续航和纯电四驱续航的数字存在冲突。",
+      "问界新M7：未找到完整、可核对的2027款逐版本配置对比表，尚不能完整归因各档价差及与ID.ERA 9X同价位版本的配置差异。",
+      "上汽大众ID.ERA 9X：未找到足以可靠核对Ultra版电池化学体系及各版本电机输出的逐版本参数表；上市报道对系统功率表述存在差异。",
+      "上汽大众ID.ERA 9X：未找到完整、可核对的Pro至Max逐项底盘、座椅、舒适和座舱配置升级表。"
+    ],
+    "tech_roadmap": [
+      "问界新M7：未找到明确适用于2027款增程与纯电各版本的智驾芯片型号、算力和完整传感器清单。",
+      "问界新M7：未找到可逐版本区分上市即交付与未来OTA承诺的高速、城区及泊车功能清单；Max领航能力仅找到媒体作者描述。",
+      "问界新M7：未找到2027款增程器发动机型号、发电机及发电技术的可靠详细资料。",
+      "问界新M7：未找到2027款增程与纯电版座舱处理器型号、系统版本及具体OTA更新范围的可靠资料。",
+      "上汽大众ID.ERA 9X：未找到可核对的各配置完整智驾芯片、算力及摄像头和毫米波雷达数量清单。",
+      "上汽大众ID.ERA 9X：未找到截至2026年12月按配置区分的高速、城区和泊车功能实际安装率或独立验证清单；R7已开放OTA不等同于每辆车均已升级。",
+      "上汽大众ID.ERA 9X：未找到明确命名的整车电子电气架构、增程发电机技术及整车各控制器OTA覆盖范围。"
+    ],
+    "policy": [
+      "问界新M7：未核实2027款增程及纯电各版本对应的工信部减免税目录型号，也未核实各版本按指导价可获得的具体减税额。",
+      "上汽大众ID.ERA 9X：未核实各增程版本对应的工信部减免税目录型号，也未核实各版本按指导价可获得的具体减税额。",
+      "问界新M7、上汽大众ID.ERA 9X：未找到能确认2027年新购车辆继续适用汽车报废或置换补贴及其具体标准的正式细则；上海和北京延至2027年的申报窗口针对的是2026年符合条件的交易。",
+      "问界新M7、上汽大众ID.ERA 9X：未核实2026年末上海、北京各区额外汽车补贴的具体可用活动及其与国家以旧换新补贴的叠加条件。",
+      "问界新M7：未找到可核对的厂商原始公告，以确认2027款全部上市权益的适用版本、支付及交付条件。",
+      "上汽大众ID.ERA 9X：未找到可核对的厂商原始公告，以确认2026年12月权益的全部支付、交付及登记条件。",
+      "问界新M7、上汽大众ID.ERA 9X：未找到全国统一的2026年以旧换新申请截止日期；已列出上海和北京的地方期限。"
+    ],
+    "sentiment": [
+      "问界新M7：未找到足够的预售至上市首月车主论坛和独立报道，无法判断2027款反复出现的优点、投诉及增程与纯电之间的差异。",
+      "问界新M7：未找到足够的上市后潜客反馈，无法判断价格、版本价值和配置增减的高频观点；已找到的媒体报道对价格和配置口径亦有差异。",
+      "问界新M7：未找到明确针对2026年12月更新的老车主反馈，无法判断多次改款、折旧和老用户待遇方面的重复反应。",
+      "问界新M7：未找到足以证实2027款智驾、软件可靠性、装配质量或品牌信誉问题的多位车主亲历记录。",
+      "上汽大众ID.ERA 9X：未找到足够的独立续航实测与已购车主长期用车记录，无法判断续航、能耗及驾乘体验的高频优缺点。",
+      "上汽大众ID.ERA 9X：未找到足够的上市至2026年12月的价格与价值评价序列，也未找到2026年12月15日后与2027款问界新M7的可靠直接价格或配置对比。",
+      "上汽大众ID.ERA 9X：未找到足够的可核验车主亲历记录，无法判断智驾、软件、装配质量或品牌信誉方面哪些问题反复出现。"
+    ]
+  },
+  "briefing_rewrites": 1,
+  "briefing_ok": true,
+  "numbers_in_briefing": 69,
+  "numbers_traced": 69,
+  "weak_refs": [],
+  "usage": {
+    "planner": {
+      "total_tokens": 2529,
+      "prompt_tokens": 1297,
+      "cached_prompt_tokens": 0,
+      "completion_tokens": 1232,
+      "reasoning_tokens": 9,
+      "cache_creation_tokens": 0,
+      "successful_requests": 1
+    },
+    "researcher:sentiment": {
+      "total_tokens": 68627,
+      "prompt_tokens": 65057,
+      "cached_prompt_tokens": 42082,
+      "completion_tokens": 3570,
+      "reasoning_tokens": 309,
+      "cache_creation_tokens": 0,
+      "successful_requests": 5
+    },
+    "researcher:price_spec": {
+      "total_tokens": 132233,
+      "prompt_tokens": 123358,
+      "cached_prompt_tokens": 77922,
+      "completion_tokens": 8875,
+      "reasoning_tokens": 597,
+      "cache_creation_tokens": 0,
+      "successful_requests": 6
+    },
+    "researcher:tech_roadmap": {
+      "total_tokens": 152508,
+      "prompt_tokens": 146016,
+      "cached_prompt_tokens": 101278,
+      "completion_tokens": 6492,
+      "reasoning_tokens": 440,
+      "cache_creation_tokens": 0,
+      "successful_requests": 6
+    },
+    "researcher:policy": {
+      "total_tokens": 147115,
+      "prompt_tokens": 140034,
+      "cached_prompt_tokens": 89549,
+      "completion_tokens": 7081,
+      "reasoning_tokens": 317,
+      "cache_creation_tokens": 0,
+      "successful_requests": 5
+    },
+    "synthesizer": {
+      "total_tokens": 36929,
+      "prompt_tokens": 33856,
+      "cached_prompt_tokens": 0,
+      "completion_tokens": 3073,
+      "reasoning_tokens": 59,
+      "cache_creation_tokens": 0,
+      "successful_requests": 2
+    }
+  }
+}

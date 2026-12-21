@@ -1,0 +1,51 @@
+[
+  {
+    "attempt": 0,
+    "issues": [
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：The target is the 2027 AITO New M7 launched on December 15, 2026.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：AITO's lowest verified entry price is RMB 27.98 (10k) for the Classic AWD five-seater, which sacrifices the additional s",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：**Assisted driving.** AITO uses Huawei ADS 5.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：Eligible vehicles purchased during 2026–2027 receive a purchase-tax reduction of half, capped at RMB 1.5 (10k).",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：A complaint platform recorded 38 cases involving the 2026 ID.ERA 9X, including infotainment and assistance-system issues",
+        "fact_index": null
+      }
+    ],
+    "n_numbers": 48,
+    "n_traced": 43,
+    "weak_refs": [
+      53
+    ],
+    "ok": false
+  },
+  {
+    "attempt": 1,
+    "issues": [],
+    "n_numbers": 47,
+    "n_traced": 47,
+    "weak_refs": [],
+    "ok": true
+  }
+]

@@ -1,0 +1,364 @@
+{
+  "dimension": "price_spec",
+  "facts": [
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款 增程 四驱经典版 5座",
+      "value": "27.98万",
+      "source_url": "https://ai.autohome.com.cn/series/6643",
+      "quote": "2027款 增程 四驱经典版 5座\n增程 · 208km纯电续航 · 5座 · 1%人关注\n参数图片购车计算\n指导价27.98万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款 增程 Max后驱版 5座",
+      "value": "28.98万",
+      "source_url": "https://ai.autohome.com.cn/series/6643",
+      "quote": "2027款 增程 Max后驱版 5座 \n增程 · 350km纯电续航 · 5座 · 2%人关注\n参数图片购车计算\n指导价28.98万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款 增程 Max四驱版 5座",
+      "value": "30.98万",
+      "source_url": "https://ai.autohome.com.cn/series/6643",
+      "quote": "2027款 增程 Max四驱版 5座\n增程 · 330km纯电续航 · 5座 · 1%人关注\n参数图片购车计算\n指导价30.98万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款 增程 Ultra后驱版 5座",
+      "value": "32.98万",
+      "source_url": "https://ai.autohome.com.cn/series/6643",
+      "quote": "2027款 增程 Ultra后驱版 5座\n增程 · 350km纯电续航 · 5座 · 1%人关注\n参数图片购车计算\n指导价32.98万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款 增程 Ultra四驱版 5座",
+      "value": "34.98万",
+      "source_url": "https://ai.autohome.com.cn/series/6643",
+      "quote": "2027款 增程 Ultra四驱版 5座\n增程 · 330km纯电续航 · 5座 · 52%人关注\n参数图片购车计算\n指导价34.98万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款 增程 四驱经典版 6座",
+      "value": "29.98万",
+      "source_url": "https://ai.autohome.com.cn/series/6643",
+      "quote": "2027款 增程 四驱经典版 6座\n增程 · 208km纯电续航 · 6座 · 1%人关注\n参数图片购车计算\n指导价29.98万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款 增程 Max后驱版 6座",
+      "value": "30.98万",
+      "source_url": "https://ai.autohome.com.cn/series/6643",
+      "quote": "2027款 增程 Max后驱版 6座\n增程 · 350km纯电续航 · 6座 · 1%人关注\n参数图片购车计算\n指导价30.98万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款 增程 Max四驱版 6座",
+      "value": "32.98万",
+      "source_url": "https://ai.autohome.com.cn/series/6643",
+      "quote": "2027款 增程 Max四驱版 6座\n增程 · 330km纯电续航 · 6座 · 1%人关注\n参数图片购车计算\n指导价32.98万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款 增程 Ultra后驱版 6座",
+      "value": "34.98万",
+      "source_url": "https://ai.autohome.com.cn/series/6643",
+      "quote": "2027款 增程 Ultra后驱版 6座\n增程 · 350km纯电续航 · 6座 · 1%人关注\n参数图片购车计算\n指导价34.98万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款 增程 Ultra四驱版 6座",
+      "value": "36.98万",
+      "source_url": "https://ai.autohome.com.cn/series/6643",
+      "quote": "2027款 增程 Ultra四驱版 6座\n增程 · 330km纯电续航 · 6座 · 8%人关注\n参数图片购车计算\n指导价36.98万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款 纯电 Max后驱版 5座",
+      "value": "30.98万",
+      "source_url": "https://ai.autohome.com.cn/series/6643",
+      "quote": "2027款 纯电 Max后驱版 5座\n纯电 · 715km纯电续航 · 5座 · 13%人关注\n参数图片购车计算\n指导价30.98万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款 纯电 Max四驱版 5座",
+      "value": "32.98万",
+      "source_url": "https://ai.autohome.com.cn/series/6643",
+      "quote": "2027款 纯电 Max四驱版 5座\n纯电 · 661km纯电续航 · 5座 · 1%人关注\n参数图片购车计算\n指导价32.98万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款 纯电 Ultra后驱版 5座",
+      "value": "34.98万",
+      "source_url": "https://ai.autohome.com.cn/series/6643",
+      "quote": "2027款 纯电 Ultra后驱版 5座\n纯电 · 681km纯电续航 · 5座 · 2%人关注\n参数图片购车计算\n指导价34.98万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款 纯电 Ultra四驱版 5座",
+      "value": "36.98万",
+      "source_url": "https://ai.autohome.com.cn/series/6643",
+      "quote": "2027款 纯电 Ultra四驱版 5座\n纯电 · 636km纯电续航 · 5座 · 9%人关注\n参数图片购车计算\n指导价36.98万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款 纯电 Max后驱版 6座",
+      "value": "32.98万",
+      "source_url": "https://ai.autohome.com.cn/series/6643",
+      "quote": "2027款 纯电 Max后驱版 6座\n纯电 · 715km纯电续航 · 6座 · 2%人关注\n参数图片购车计算\n指导价32.98万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款 纯电 Max四驱版 6座",
+      "value": "34.98万",
+      "source_url": "https://ai.autohome.com.cn/series/6643",
+      "quote": "2027款 纯电 Max四驱版 6座\n纯电 · 661km纯电续航 · 6座 · 1%人关注\n参数图片购车计算\n指导价34.98万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款 纯电 Ultra后驱版 6座",
+      "value": "36.98万",
+      "source_url": "https://ai.autohome.com.cn/series/6643",
+      "quote": "2027款 纯电 Ultra后驱版 6座\n纯电 · 681km纯电续航 · 6座 · 1%人关注\n参数图片购车计算\n指导价36.98万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款 纯电 Ultra四驱版 6座",
+      "value": "38.98万",
+      "source_url": "https://ai.autohome.com.cn/series/6643",
+      "quote": "2027款 纯电 Ultra四驱版 6座\n纯电 · 636km纯电续航 · 6座 · 8%人关注\n参数图片购车计算\n指导价38.98万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "2026款 Pro 四驱版 增程式",
+      "value": "30.98万",
+      "source_url": "https://db.auto.sohu.com/model_7823",
+      "quote": "2026款 / 1.5T / 143马力 / 增程式\n 指导价\n 本市最低价\n 2026款 Pro 四驱版\n 30.98万\n 29.98万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "2026款 Max 四驱版 增程式",
+      "value": "33.98万",
+      "source_url": "https://db.auto.sohu.com/model_7823",
+      "quote": "加3万升级为下一款（增加2项配置）\n 2026款 Max 四驱版\n 33.98万\n 32.98万",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "2026款 Ultra 四驱版 增程式",
+      "value": "35.98万",
+      "source_url": "https://db.auto.sohu.com/model_7823",
+      "quote": "· 流媒体内后视镜\n 2026款 Ultra 四驱版\n 35.98万\n 34.98万\n 参数\n 图片",
+      "source_type": "media",
+      "kind": "lineup"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款在售版本范围",
+      "value": "在售车型包含基于旧平台的两款增程四驱经典版，以及新序列的增程和纯电版本。",
+      "source_url": "https://ai.autohome.com.cn/content/8a998c151f19ac9a",
+      "quote": "特别值得一提的是，新车上市后2027款问界M7共提供18款版型配置版本可选，包含2款基于400V平台、不含896线激光雷达的四驱经典版车型，以及增程/纯电、5座/6座、后驱/四驱、Max/Ultra系列组合搭配的16款车型。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款新序列首销权益",
+      "value": "2027年1月31日前下定可享至高32000元首销权益，包含选配金、主驾零重力座椅及舒享包。",
+      "source_url": "https://ai.autohome.com.cn/content/8a998c151f19ac9a",
+      "quote": "12月15日，问界新M7上市，售价为28.98万-36.98万元，起售价较预售下调2万元，官方称升级超过60项配置，上市1小时大定突破5800台。2027年1月31日前下定，可享至高32000元首销权益，含10000元通用选配金、价值10000元主驾零重力座椅、价值12000元舒享包等。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款新序列老车主增换购权益",
+      "value": "鸿蒙智行车主增购或换购享尾款减免20000元。",
+      "source_url": "https://news.qq.com/rain/a/20261215A0CBLE00",
+      "quote": "3.更多惊喜权益：价值21000元华为乾智驾ADS 高阶功能包补贴权益、价值4000元辅助驾驶无忧服务权益、价值2000元交付大礼包；\n4.老车主专属增换购权益：鸿蒙智行车主增购/换购享尾款减免20000元；",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款新序列增程及纯电车身尺寸与座位",
+      "value": "长宽高为5080/1999/1780mm，轴距3030mm，提供5座和6座。",
+      "source_url": "https://news.qq.com/rain/a/20261215A0CBLE00",
+      "quote": "车身尺寸方面，问界新M7的长宽高分别为5080/1999/1780mm，轴距为3030mm，提供5/6座可选，尺寸与现款车型保持一致。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款新序列增程与纯电驱动电机功率",
+      "value": "增程后驱电机227千瓦、四驱综合397千瓦；纯电后驱227千瓦、四驱综合387千瓦。",
+      "source_url": "https://news.qq.com/rain/a/20261215A0CBLE00",
+      "quote": "动力方面，问界新M7全系采用800V高压平台，增程版1.5T增程器最大功率118千瓦，后驱版电机最大功率227千瓦，四驱版电机综合功率397千瓦；纯电后驱版电机功率为227千瓦，四驱版电机综合功率387千瓦，最高车速均为200km/h。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款新序列电池容量与续航",
+      "value": "增程版电池56度、CLTC综合续航最高1475km；纯电版电池100度，CLTC纯电续航有715km、661km、681km和636km。",
+      "source_url": "https://news.qq.com/rain/a/20261215A0CBLE00",
+      "quote": "续航方面，新车搭载最新华为巨鲸电池平台，增程版标配56度电池，CLTC纯电续航350km，CLTC综合续航至高1475km；纯电版标配100度电池，CLTC纯电续航分别为715km、661km、681km、636km，SOC 20%-80%仅需15分钟。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款新序列电池化学体系",
+      "value": "增程版采用磷酸铁锂电池，纯电版采用三元锂电池。",
+      "source_url": "https://ai.autohome.com.cn/content/9582c2b4dd91d502",
+      "quote": "增程版依旧是 1.5T 增程器（118 千瓦），后驱单电机 227 千瓦，四驱版前 170 千瓦加后 227 千瓦，系统综合 397 千瓦；电池换到 56 千瓦时磷酸铁锂（宁德时代供货），CLTC 纯电续航 327 公里，综合续航标称 1475 公里。纯电版用 100 千瓦时三元锂电池，两驱 CLTC 续航 715 公里，四驱 660 公里，四驱零百加速 4.7 秒。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款新序列智驾硬件版本差异",
+      "value": "Max配置两颗激光雷达，Ultra增加两颗侧向固态雷达，采用四激光雷达矩阵。",
+      "source_url": "https://ai.autohome.com.cn/content/8a998c151f19ac9a",
+      "quote": "智驾硬件上，经典版搭载1颗激光雷达；896线双光路图像级激光雷达从Max系列开始出现，Max版为2颗（1颗896线主激光雷达加1颗后向固态雷达），Ultra版再加2颗侧向固态雷达，构成4激光雷达矩阵。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "问界新M7",
+      "attribute": "2027款新序列底盘",
+      "value": "采用前双叉臂、后五连杆独立悬架，标配双腔闭式空气悬架和CDC减振器。",
+      "source_url": "https://news.qq.com/rain/a/20261215A0CBLE00",
+      "quote": "底盘方面，问界新M7采用前双叉臂后五连杆独立悬架的形式，全系标配双腔闭式空气悬架+CDC连续可变阻尼减振器，具备700mm应急涉水深度。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "2026款增程上市版本数量",
+      "value": "2026年4月25日上市，推出3款增程车型。",
+      "source_url": "https://www.saicmotor.com/m/xwzx/mtbd/2026/64332.shtml",
+      "quote": "2026年4月29日 来源：太平洋汽车\n4月25日，上汽大众旗舰SUV ID. ERA 9X在北京车展正式上市，新车共计推出3款车型，售价30.98-35.98万元，限时权益价29.98-34.98万元。新车定位为大型增程式SUV，搭载EA211 1.5T增程器，CLTC纯电续航超400km，综合续航突破1600km，底盘部分更是配备空气悬架和后轮转向。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "2026款增程上市限时权益价",
+      "value": "上市限时权益价为29.98万至34.98万元。",
+      "source_url": "https://www.saicmotor.com/m/xwzx/mtbd/2026/64332.shtml",
+      "quote": "4月25日，上汽大众旗舰SUV ID. ERA 9X在北京车展正式上市，新车共计推出3款车型，售价30.98-35.98万元，限时权益价29.98-34.98万元。新车定位为大型增程式SUV，搭载EA211 1.5T增程器，CLTC纯电续航超400km，综合续航突破1600km，底盘部分更是配备空气悬架和后轮转向。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "2026款增程2026年12月经销商公开报价",
+      "value": "江苏众望汽车店2026年12月17日报价：Pro裸车29.98万、Max裸车32.98万、Ultra裸车34.98万。",
+      "source_url": "https://dealer.autohome.com.cn/12742/news_1599163976.html",
+      "quote": "2026款 Pro 四驱版\n 29.98万\n 1.00万\n 30.98万\n 询价\n 2026款 Max 四驱版\n 32.98万\n 1.00万\n 33.98万\n 询价\n 2026款 Ultra 四驱版 \n 34.98万\n 1.00万\n 35.98万\n 询价\n注：2026年12月17日行情 车辆价格随时变动，敬请关注当地市场",
+      "source_type": "other",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "2026款增程车身尺寸",
+      "value": "长宽高为5207/1997/1810mm，轴距3070mm。",
+      "source_url": "https://m.autohome.com.cn/news/202604/1313904.html",
+      "quote": "车身侧面采用悬浮式车顶设计，线条硬朗流畅，搭配多条辐抛光轮圈，豪华感凸显；同时配备电吸门、迎宾灯，后门开启角度可达80度，大幅提升上下车便利性，进一步强化豪华属性。车身尺寸方面，新车长宽高分别为5207/1997/1810mm，轴距达3070mm，尺寸全面超越大众途昂，稳居大型SUV阵营。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "2026款增程座位布局",
+      "value": "采用六座布局。",
+      "source_url": "https://m.autohome.com.cn/news/202604/1313904.html",
+      "quote": "新车采用六座布局，支持满员出行、前排舒享、四座舒享、后排尊享、小憩、大床房6种空间变换模式，灵活适配不同用车场景。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "2026款增程各版本电池容量及CLTC续航",
+      "value": "Pro电池51.1kWh、CLTC纯电347km、综合1611km；Max和Ultra电池65.2kWh、CLTC纯电406km、综合1651km。",
+      "source_url": "https://m.autohome.com.cn/news/202604/1313904.html",
+      "quote": "电池与续航方面，新车搭载宁德时代骁遥MAX超大电池，其中Pro版本配备51.1kWh电池组，CLTC纯电续航347km，CLTC综合续航1611km；Max、Ultra版本配备65.2kWh电池组，CLTC纯电续航406km，CLTC综合续航1651km。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "2026款增程电池化学体系",
+      "value": "Pro采用磷酸铁锂电池，Max采用三元锂电池。",
+      "source_url": "https://news.qq.com/rain/a/20260426A03ME100",
+      "quote": "再来看看这次上市三款车型的配置差异。入门的 Pro 版，用的是 51.1kWh 的磷酸铁锂电池，供应商是正力新能，CLTC 纯电续航只有 347km，能量密度和循环寿命都不如中高配的宁德时代电芯。真正值得选的是32.98万的 Max 版，用上了宁德时代 65.2kWh 的骁遥三元锂电池，CLTC 纯电续航拉到406km，配合800V高压平台，10%-80%快充只要16.5分钟，日常通勤一周一充完全够用，长途补能也不焦虑。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "2026款增程驱动形式",
+      "value": "Pro、Max、Ultra均为四驱版本。",
+      "source_url": "https://news.qq.com/rain/a/20260425A0727100",
+      "quote": "2026 北京车展上，上汽大众 ID. ERA 系列首款旗舰车型 ID. ERA 9X 正式上市。新车推出 Pro、Max、Ultra 三款四驱车型，官方指导价 30.98 万 - 35.98 万元，4 月 25 日至 5 月 31 日限时权益价 29.98 万 - 34.98 万元，同步推出多重上市礼遇，以德系旗舰实力切入高端新能源市场。",
+      "source_type": "media",
+      "kind": "fact"
+    },
+    {
+      "entity": "上汽大众ID.ERA 9X",
+      "attribute": "2026款增程Max至Ultra配置差异",
+      "value": "搜狐报价页的版本比较列出主座椅腿托调节、手势控制、矩阵式灯光和流媒体内后视镜。",
+      "source_url": "https://db.auto.sohu.com/model_7823",
+      "quote": "加2万升级为下一款（增加4项配置）\n· 主座椅腿托调节\n· 手势控制\n· 矩阵式灯光\n· 流媒体内后视镜\n 2026款 Ultra 四驱版",
+      "source_type": "media",
+      "kind": "fact"
+    }
+  ],
+  "gaps": [
+    "问界新M7：上市报道中的八款价格表未完整列出驱动形式，且与汽车网站列示的十六款新序列存在范围差异；在售清单按汽车之家逐项列示，不能将其全部认定为上市发布会所列八款。",
+    "问界新M7：未找到足以可靠核对2027款增程四驱经典版车身尺寸、电池容量、化学体系及综合续航的完整参数表。",
+    "问界新M7：未能逐版本可靠核对2027款新序列增程综合续航；部分媒体对增程纯电续航和纯电四驱续航的数字存在冲突。",
+    "问界新M7：未找到完整、可核对的2027款逐版本配置对比表，尚不能完整归因各档价差及与ID.ERA 9X同价位版本的配置差异。",
+    "上汽大众ID.ERA 9X：未找到足以可靠核对Ultra版电池化学体系及各版本电机输出的逐版本参数表；上市报道对系统功率表述存在差异。",
+    "上汽大众ID.ERA 9X：未找到完整、可核对的Pro至Max逐项底盘、座椅、舒适和座舱配置升级表。"
+  ]
+}

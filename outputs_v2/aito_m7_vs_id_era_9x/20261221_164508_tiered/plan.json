@@ -1,0 +1,64 @@
+{
+  "dimensions": [
+    {
+      "key": "price_spec",
+      "questions": [
+        "For the 2027 model-year 问界新M7 identified by the 15 December 2026 launch date, what are the complete EREV and BEV trim lineups, official list prices and manufacturer-announced introductory prices or discounts?",
+        "For 上汽大众ID.ERA 9X launched in April 2026, how many EREV trims were introduced, and what are their official list prices, launch offers and publicly advertised prices as of December 2026?",
+        "What are the body dimensions, wheelbase and seating configurations of the 2027 问界新M7 EREV and BEV and 上汽大众ID.ERA 9X, including any trim-specific differences?",
+        "For each 2027 问界新M7 EREV and BEV trim, what are the battery chemistry and capacity, rated electric range, applicable combined range, drivetrain and motor output, with the range test cycle identified?",
+        "For each 上汽大众ID.ERA 9X EREV trim, what are the battery chemistry and capacity, rated electric and combined ranges, range test cycles, drivetrain and motor output?",
+        "According to published trim comparison tables, which upgrades in driver assistance, chassis, seating, comfort and cockpit equipment account for the largest price steps within each model's lineup, and how do similarly priced trims compare?"
+      ],
+      "entities": [
+        "问界新M7",
+        "上汽大众ID.ERA 9X"
+      ]
+    },
+    {
+      "key": "tech_roadmap",
+      "questions": [
+        "Which assisted-driving system, supplier, computing chips, disclosed computing power and sensor configurations are specified for the 2027 问界新M7 EREV and BEV, and which highway, urban and parking assistance functions are available at launch versus promised through OTA?",
+        "Which assisted-driving system, supplier, computing chips, disclosed computing power and sensor configurations does 上汽大众ID.ERA 9X use by trim, and which highway, urban and parking assistance functions have been publicly confirmed as delivered by December 2026?",
+        "What vehicle platform, electrical/electronic architecture and high-voltage architecture are publicly documented for the 2027 问界新M7 EREV and BEV, and what range-extender engine and generation technology does the EREV use?",
+        "What vehicle platform, electrical/electronic architecture, high-voltage architecture and range-extender engine and generation technology are publicly documented for 上汽大众ID.ERA 9X?",
+        "Which cockpit operating system, processor and OTA update capabilities are documented for the 2027 问界新M7 EREV and BEV, and which features are manufacturer claims rather than independently demonstrated functions?",
+        "Which cockpit operating system, processor and vehicle-wide OTA capabilities are documented for 上汽大众ID.ERA 9X, and which software upgrades have been publicly confirmed as delivered since its April 2026 launch?"
+      ],
+      "entities": [
+        "问界新M7",
+        "上汽大众ID.ERA 9X"
+      ]
+    },
+    {
+      "key": "policy",
+      "questions": [
+        "What do official Chinese government notices specify for NEV purchase-tax relief rates, per-vehicle caps and qualifying purchase dates in late 2026 and 2027, and is any change scheduled for 1 January 2027?",
+        "What minimum electric-range, fuel-consumption and electricity-consumption requirements apply to EREVs under the 2026–2027 NEV purchase-tax rules, and how do they differ from BEV requirements?",
+        "Which 2027 问界新M7 EREV and BEV variants and 上汽大众ID.ERA 9X EREV variants appear in published MIIT purchase-tax relief catalogues, and what tax relief would eligible trims receive at their announced list prices?",
+        "What national vehicle scrappage and replacement subsidy rules, payment caps, eligibility conditions and application deadlines apply to purchases of either model in late 2026, and what continuation into 2027 has been officially confirmed?",
+        "What additional or locally administered replacement subsidies are available in Shanghai and Beijing for eligible purchases of either model in late 2026, and can they be combined with national incentives?",
+        "When do the manufacturer-announced purchase benefits for the December 2026 launch of the 2027 问界新M7 and the contemporaneous offers for 上汽大众ID.ERA 9X expire, and what ordering, payment, delivery or registration conditions apply?"
+      ],
+      "entities": [
+        "问界新M7",
+        "上汽大众ID.ERA 9X"
+      ]
+    },
+    {
+      "key": "sentiment",
+      "questions": [
+        "In public owner forums and media coverage specifically discussing the 2027 问界新M7 from its preorder period through the first month after 15 December 2026, which advantages and complaints recur most often, and do they differ between EREV and BEV versions?",
+        "How do prospective buyers and automotive reviewers assess the 2027 问界新M7 launch prices and trim-level value, and which equipment additions or omissions are most frequently cited?",
+        "What recurring reactions from existing owners followed the December 2026 问界新M7 update, particularly regarding multiple revisions within 2026, perceived depreciation and treatment of earlier buyers?",
+        "Since the April 2026 launch of 上汽大众ID.ERA 9X, which strengths and weaknesses recur in public owner reviews and independent road tests, particularly regarding range, energy consumption, ride comfort and cabin usability?",
+        "How did public perceptions of 上汽大众ID.ERA 9X pricing and value evolve between its April launch and December 2026, and what direct price or equipment comparisons with the 2027 问界新M7 appear after 15 December?",
+        "For each model's specified launch generation, what recurring concerns about driver assistance, software reliability, build quality or brand credibility appear in public discussions, and which are supported by documented owner experiences rather than speculation or manufacturer statements?"
+      ],
+      "entities": [
+        "问界新M7",
+        "上汽大众ID.ERA 9X"
+      ]
+    }
+  ]
+}
