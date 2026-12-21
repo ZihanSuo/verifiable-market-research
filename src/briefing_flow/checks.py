@@ -215,7 +215,8 @@ def check_fact(fact: Fact, idx: int, entities: list[str], fetched: set[str], cac
     return issues
 
 
-def check_table(table: FactTable, entities: list[str], fetched: set[str], cache_dir: Path) -> TableCheck:
+def check_table(table: FactTable, entities: list[str], fetched: set[str], cache_dir: Path,
+                need_lineup: bool = False) -> TableCheck:
     result = TableCheck(dimension=table.dimension)
     for i, fact in enumerate(table.facts):
         issues = check_fact(fact, i, entities, fetched, cache_dir)
@@ -231,6 +232,12 @@ def check_table(table: FactTable, entities: list[str], fetched: set[str], cache_
     for ent in entities:
         if ent not in covered and ent not in gap_text:
             result.issues.append(Issue("uncovered_entity", SEVERE, f"“{ent}”既没有通过质检的事实，也没有在 gaps 里说明查不到"))
+    if need_lineup:
+        listed = {table.facts[i].entity for i in result.passed_facts if table.facts[i].kind == "lineup"}
+        for ent in entities:
+            if ent not in listed and not any(ent in g and "在售版本" in g for g in table.gaps):
+                result.issues.append(Issue("missing_lineup", SEVERE,
+                                           f"“{ent}”没有通过质检的在售版本清单（kind=lineup）。确实查不到就在 gaps 里写“{ent}：未找到在售版本清单”"))
     return result
 
 
@@ -338,6 +345,23 @@ def _verified_calcs(text: str, pool: set[str]) -> tuple[set[str], list[str]]:
     return derived, errors
 
 
+def omitted_versions(markdown: str, facts: list[Fact]) -> list[int]:
+    """在售版本清单里，哪些版本终稿没提到，返回 F 编号。
+
+    引用了这一条，或者某句引用了同一车型的事实并写出这个版本的价格，都算提到。
+    价格相同但说的是别的车型，不算。"""
+    seen_refs: set[int] = set()
+    seen_prices: dict[str, set[str]] = {}
+    for sent in split_sentences(markdown):
+        refs = {int(r) for r in _FACT_REF_RE.findall(sent) if 1 <= int(r) <= len(facts)}
+        seen_refs |= refs
+        nums = numbers_in(_FACT_REF_RE.sub("", sent))
+        for r in refs:
+            seen_prices.setdefault(facts[r - 1].entity, set()).update(nums)
+    return [i for i, f in enumerate(facts, 1) if f.kind == "lineup" and i not in seen_refs
+            and not (numbers_in(f.value) and numbers_in(f.value) <= seen_prices.get(f.entity, set()))]
+
+
 def check_briefing(markdown: str, facts: list[Fact], required_sections: list[str]) -> BriefingCheck:
     """每个带数字的句子都要引用 [F编号]，数字要能在被引用的事实里找到。"""
     result = BriefingCheck()
@@ -353,6 +377,11 @@ def check_briefing(markdown: str, facts: list[Fact], required_sections: list[str
     for ref in set(_FACT_REF_RE.findall(markdown)):
         if not (1 <= int(ref) <= len(facts)):
             result.issues.append(Issue("unknown_fact_ref", SEVERE, f"引用了不存在的 [F{ref}]"))
+
+    for n in omitted_versions(markdown, facts):
+        f = facts[n - 1]
+        result.issues.append(Issue("lineup_omitted", SEVERE,
+                                   f"在售版本没有提到：{f.entity} {f.attribute}，{f.value} [F{n}]。写进价格部分，或者在 Data Gaps 里点名并引用"))
 
     cited = {int(r) for r in _FACT_REF_RE.findall(markdown)}
     result.weak_refs = [n for n in sorted(cited) if 1 <= n <= len(facts) and weak_support(facts[n - 1])]

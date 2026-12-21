@@ -20,6 +20,7 @@ class Dimension(BaseModel):
     name: str
     questions: list[str] = Field(default_factory=list)
     site_hints: list[str] = Field(default_factory=list, description="优先检索的站点，如 dongchedi.com")
+    need_lineup: bool = Field(default=False, description="这个维度要不要交每个车型的在售版本清单")
 
 
 class BriefingBrief(BaseModel):
@@ -70,6 +71,7 @@ class Fact(BaseModel):
     source_url: str = Field(description="具体页面的URL，必须是本次用 search_and_open 或 fetch_page 成功打开过的")
     quote: str = Field(description="页面原文摘录，逐字复制，30到200字")
     source_type: SourceType = "media"
+    kind: Literal["fact", "lineup"] = Field(default="fact", description="lineup 表示在售版本清单里的一条，attribute 是版本名，value 是指导价")
 
 
 class FactTable(BaseModel):

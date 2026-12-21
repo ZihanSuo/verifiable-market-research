@@ -183,6 +183,8 @@ def make_researcher(models: dict[str, str], usage: Usage, paths: RunPaths) -> Re
             f"优先站点：{dim.site_hints}\n背景：{brief.notes}\n\n要回答的问题：\n"
             + "\n".join(f"- {q}" for q in planned.questions)
         )
+        if dim.need_lineup:
+            msg += "\n\n" + read_prompt("lineup")
         if feedback:
             msg += f"\n\n上一版事实表没通过代码质检。只处理下面列出的问题，已通过的事实代码会保留：\n{feedback}"
         # 不用 response_format：带工具时 CrewAI 会另起一次模型调用把文字转成表格，那次调用看不到网页，
@@ -208,7 +210,7 @@ def make_synthesizer(models: dict[str, str], usage: Usage) -> Synthesizer:
         agent = Agent(role="Senior analyst, ICV Intelligence", goal="Write a fact-traceable management briefing",
                       backstory=read_prompt("synthesizer"), llm=_llm(models["synthesizer"]), verbose=False)
         fact_lines = "\n".join(
-            f"[F{i + 1}] {f.entity} | {f.attribute} | {f.value} | {f.source_type} | {f.source_url}\n      quote: {f.quote}"
+            f"[F{i + 1}] {'LINEUP | ' if f.kind == 'lineup' else ''}{f.entity} | {f.attribute} | {f.value} | {f.source_type} | {f.source_url}\n      quote: {f.quote}"
             for i, f in enumerate(facts)
         )
         gap_lines = "\n".join(f"- {k}: {g}" for k, gs in gaps.items() for g in gs) or "（无）"
@@ -315,7 +317,7 @@ def is_fatal(exc: Exception) -> bool:
     return any(code in repr(exc) for code in FATAL_API_ERRORS)
 
 
-def load_branch(paths: RunPaths, key: str, entities: list[str]) -> tuple[BranchResult, int] | None:
+def load_branch(paths: RunPaths, key: str, entities: list[str], need_lineup: bool = False) -> tuple[BranchResult, int] | None:
     """读出一个分支已落盘的最后一版事实表，用当前规则重新质检。返回（分支结果, 最后一轮编号）。
 
     不直接采信旧的 check 文件：质检规则可能在中断期间改过。"""
@@ -324,7 +326,7 @@ def load_branch(paths: RunPaths, key: str, entities: list[str]) -> tuple[BranchR
         return None
     last = max(tries)
     table = FactTable.model_validate(paths.read_json(f"facts_{key}_try{last}.json"))
-    check = check_table(table, entities, load_fetched_urls(paths.audit, branch=key), paths.pages)
+    check = check_table(table, entities, load_fetched_urls(paths.audit, branch=key), paths.pages, need_lineup)
     attempts = paths.read_json(f"attempts_{key}.json")
     if attempts is None:  # 加断点续跑之前的运行没有这个文件，从质检文件里还原，耗时查不到
         attempts = []
@@ -347,7 +349,7 @@ def run_branch(brief: BriefingBrief, dim: Dimension, planned: PlannedDimension, 
     table = FactTable(dimension=dim.key)
     check = TableCheck(dimension=dim.key)
     first = 0
-    saved = load_branch(paths, dim.key, planned.entities) if resume else None
+    saved = load_branch(paths, dim.key, planned.entities, dim.need_lineup) if resume else None
     if saved:
         prev, last = saved
         if prev.check.ok:
@@ -369,7 +371,7 @@ def run_branch(brief: BriefingBrief, dim: Dimension, planned: PlannedDimension, 
         n_kept = len(kept)
         table = merge_kept(kept, new_table)
         fetched = load_fetched_urls(paths.audit, branch=dim.key)
-        check = check_table(table, planned.entities, fetched, paths.pages)
+        check = check_table(table, planned.entities, fetched, paths.pages, dim.need_lineup)
         attempts.append({
             "attempt": attempt, "seconds": round(time.time() - t0, 1), "n_facts": len(table.facts),
             "n_kept": n_kept, "n_passed": len(check.passed_facts), "n_severe": check.n_severe,
@@ -544,8 +546,9 @@ def resume_status(brief: BriefingBrief, paths: RunPaths, settings: dict) -> list
         return ["规划没做完，从头开始"]
     retries = int(settings.get("max_branch_retries", 2))
     lines = []
+    lineup = {d.key: d.need_lineup for d in brief.dimensions}
     for p in validate_plan(brief, ResearchPlan.model_validate(plan)).dimensions:
-        saved = load_branch(paths, p.key, p.entities)
+        saved = load_branch(paths, p.key, p.entities, lineup[p.key])
         if saved is None:
             lines.append(f"{p.key}：没有落盘的事实表，重新调研")
             continue

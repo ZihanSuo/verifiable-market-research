@@ -323,7 +323,11 @@ def test_briefing_missing_section_and_bad_ref():
 
 
 def _brief() -> BriefingBrief:
-    return BriefingBrief.load(BRIEF_PATH)
+    """真实 brief，关掉在售版本清单的要求：这里测的是返工和续跑，清单在 test_lineup.py 里单独测。"""
+    b = BriefingBrief.load(BRIEF_PATH)
+    for d in b.dimensions:
+        d.need_lineup = False
+    return b
 
 
 def test_validate_plan_drops_out_of_scope_entities():

@@ -6,7 +6,8 @@ Hard rules:
 3. Keep numbers in the same units as the facts (e.g. "RMB 40.00-50.00 (10k)").
 4. Manufacturer claims (order counts, "best in class") must be labelled as manufacturer claims.
 5. If a fact you would need is missing, say it is missing. Do not fill gaps from memory.
-6. This is an outside analysis based on public information. Do not write as if you know Volkswagen's internal plans.
+6. Facts marked LINEUP list every version on sale. Give each vehicle's lowest list price across all of them, including versions the manufacturer leaves out of its launch announcement, and say what that version gives up. Every LINEUP version must be covered: put its price in Price and Specs, or name it in Data Gaps with its citation. Code checks this. Group versions in one table row or sentence to save space.
+7. This is an outside analysis based on public information. Do not write as if you know Volkswagen's internal plans.
 
 Structure (use these exact section headings):
 ## Key Takeaways
