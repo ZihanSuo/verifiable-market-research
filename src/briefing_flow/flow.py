@@ -28,7 +28,7 @@ import yaml
 from crewai.flow.flow import Flow, listen, start
 from pydantic import BaseModel, Field
 
-from .checks import TableCheck, check_briefing, check_table, load_fetched_urls, verified_facts
+from .checks import SEVERE, TableCheck, check_briefing, check_table, load_fetched_urls, verified_facts
 from .models import BriefingBrief, Dimension, Fact, FactTable, PlannedDimension, ResearchPlan
 
 PKG_DIR = Path(__file__).resolve().parent
@@ -161,7 +161,7 @@ def make_researcher(models: dict[str, str], usage: Usage, paths: RunPaths) -> Re
             + "\n".join(f"- {q}" for q in planned.questions)
         )
         if feedback:
-            msg += f"\n\n上一版事实表没通过代码质检，问题如下。只修这些问题，已通过的事实保留：\n{feedback}"
+            msg += f"\n\n上一版事实表没通过代码质检。只处理下面列出的问题，已通过的事实代码会保留：\n{feedback}"
         out = agent.kickoff(msg, response_format=FactTable)
         usage.add(f"researcher:{dim.key}", getattr(out, "usage_metrics", None))
         table = out.pydantic
@@ -226,33 +226,79 @@ class BranchResult:
     attempts: list[dict]
 
 
+def _fact_key(f: Fact) -> tuple[str, str, str, str]:
+    return (f.entity, f.attribute.strip(), f.value.strip(), f.source_url.strip())
+
+
+def merge_kept(kept: list[Fact], table: FactTable) -> FactTable:
+    """已通过的事实由代码保留在前面，这一轮新交的接在后面，重复的不要。gaps 以最新一轮为准。"""
+    seen = {_fact_key(f) for f in kept}
+    fresh = []
+    for f in table.facts:
+        if _fact_key(f) not in seen:
+            seen.add(_fact_key(f))
+            fresh.append(f)
+    return FactTable(dimension=table.dimension, facts=[*kept, *fresh], gaps=table.gaps)
+
+
+def rework_feedback(table: FactTable, check: TableCheck, fetched: set[str]) -> str:
+    """返工意见要自带上下文：每次返工都是新的 agent，看不到上一版表格，只说“第N条错了”它没法改。"""
+    by_fact: dict[int, list[str]] = {}
+    general: list[str] = []
+    for i in check.issues:
+        if i.severity != SEVERE:
+            continue
+        (general if i.fact_index is None else by_fact.setdefault(i.fact_index, [])).append(f"[{i.code}] {i.message}")
+    lines = []
+    if check.passed_facts:
+        lines.append("已通过并由代码保留的事实（不用重交）：")
+        lines += [f"- {f.entity} | {f.attribute} | {f.value}" for f in verified_facts(table, check)]
+    if by_fact:
+        lines.append("没通过的事实（改好后重交，改不了就换来源或写进 gaps）：")
+        for idx, msgs in by_fact.items():
+            f = table.facts[idx]
+            lines.append(f"- {f.entity} | {f.attribute} | {f.value} | {f.source_url} | 摘录：{f.quote[:200]}")
+            lines += [f"    问题：{m}" for m in msgs]
+    if general:
+        lines.append("整张表的问题：")
+        lines += [f"- {m}" for m in general]
+    if fetched:
+        lines.append("本分支已成功打开过的页面（可以直接用 find_in_page 查原文）：")
+        lines += [f"- {u}" for u in sorted(fetched)]
+    return "\n".join(lines)
+
+
 def run_branch(brief: BriefingBrief, dim: Dimension, planned: PlannedDimension, researcher: Researcher,
                paths: RunPaths, max_retries: int) -> BranchResult:
-    """一个维度：调研，质检，没过就带着问题清单返工。返工次数用完后，只保留通过的事实。"""
+    """一个维度：调研，质检，没过就带着问题清单返工。通过的事实跨轮保留，返工只补没过的部分。"""
     feedback = ""
     attempts: list[dict] = []
+    kept: list[Fact] = []
     table = FactTable(dimension=dim.key)
     check = TableCheck(dimension=dim.key)
     for attempt in range(max_retries + 1):
         t0 = time.time()
         try:
-            table = researcher(brief, dim, planned, feedback)
+            new_table = researcher(brief, dim, planned, feedback)
         except Exception as exc:  # noqa: BLE001  一个分支崩了不该拖垮其他分支
             attempts.append({"attempt": attempt, "error": repr(exc)[:300], "seconds": round(time.time() - t0, 1)})
-            feedback = f"上一次运行出错：{exc!r}"[:500]
+            feedback = "\n".join(x for x in (feedback, f"上一次运行出错：{exc!r}"[:500]) if x)
             continue
+        n_kept = len(kept)
+        table = merge_kept(kept, new_table)
         fetched = load_fetched_urls(paths.audit, branch=dim.key)
         check = check_table(table, planned.entities, fetched, paths.pages)
         attempts.append({
             "attempt": attempt, "seconds": round(time.time() - t0, 1), "n_facts": len(table.facts),
-            "n_passed": len(check.passed_facts), "n_severe": check.n_severe,
+            "n_kept": n_kept, "n_passed": len(check.passed_facts), "n_severe": check.n_severe,
             "issue_codes": sorted({i.code for i in check.issues}),
         })
         paths.write_json(f"facts_{dim.key}_try{attempt}.json", table.model_dump())
         paths.write_json(f"check_{dim.key}_try{attempt}.json", check.to_dict())
+        kept = verified_facts(table, check)
         if check.ok:
             break
-        feedback = check.feedback()
+        feedback = rework_feedback(table, check, fetched)
     return BranchResult(key=dim.key, table=table, check=check, attempts=attempts)
 
 

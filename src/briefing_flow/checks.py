@@ -51,12 +51,6 @@ class TableCheck:
         d["ok"] = self.ok
         return d
 
-    def feedback(self) -> str:
-        """喂回给研究员返工用的问题清单。"""
-        lines = [f"- [{i.code}] 第{i.fact_index}条: {i.message}" if i.fact_index is not None else f"- [{i.code}] {i.message}"
-                 for i in self.issues if i.severity == SEVERE]
-        return "\n".join(lines)
-
 
 # ---------------------------------------------------------------- 审计与缓存
 

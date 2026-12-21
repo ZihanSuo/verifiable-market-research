@@ -290,3 +290,52 @@ def test_flow_retries_only_failing_branch_and_drops_bad_facts(tmp_path, monkeypa
     assert summary["briefing_rewrites"] == 1 and summary["briefing_ok"]
     assert (paths.root / "briefing.md").read_text().endswith("Price is 10.99 [F1].")
     assert json.loads((paths.root / "run_summary.json").read_text())["architecture"] == "v2-flow"
+
+
+def test_rework_keeps_passed_facts_and_shows_failed_content(run_env):
+    """2026-12-21 首跑：price_spec 第2轮3条通过，第3轮新 agent 交了另一张表，最后归零。
+    通过的事实要跨轮保留；返工意见要带上作废事实的原内容，新 agent 才知道改什么。"""
+    from src.briefing_flow.flow import run_branch
+
+    b = _brief()
+    dim = b.dimensions[0]
+    planned = PlannedDimension(key=dim.key, questions=["q"], entities=ENTS)
+    seen: list[str] = []
+    bad = _fact(attribute="续航", value="999km", quote="CLTC续航999km，这句原文里没有")
+
+    def researcher(brief, d, p, feedback):
+        seen.append(feedback)
+        mcp_server.fetch_page(URL)
+        if len(seen) == 1:
+            return FactTable(dimension=d.key, facts=[_fact(), bad], gaps=[ENTS[1]])
+        if len(seen) == 2:
+            raise RuntimeError("connection reset")
+        return FactTable(dimension=d.key, facts=[_fact(), _fact(attribute="续航", value="580km", quote="全系CLTC续航580km，Max版配备192线激光雷达")],
+                         gaps=[ENTS[1]])
+
+    paths = RunPaths(run_env)
+    res = run_branch(b, dim, planned, researcher, paths, max_retries=2)
+    assert "999km" in seen[1] and "10.99-12.99万元" in seen[1] and mcp_server.normalize_url(URL) in seen[1]
+    assert "999km" in seen[2] and "connection reset" in seen[2]  # 报错那轮不丢问题清单
+    assert res.check.ok and [f.value for f in res.table.facts] == ["10.99-12.99万元", "580km"]  # 重交的旧事实不重复计数
+    assert res.attempts[2]["n_kept"] == 1
+
+
+def test_kept_facts_survive_when_later_round_is_worse(run_env):
+    from src.briefing_flow.flow import run_branch
+
+    b = _brief()
+    dim = b.dimensions[0]
+    planned = PlannedDimension(key=dim.key, questions=["q"], entities=ENTS)
+    calls = []
+
+    def researcher(brief, d, p, feedback):
+        calls.append(1)
+        mcp_server.fetch_page(URL)
+        if len(calls) == 1:
+            return FactTable(dimension=d.key, facts=[_fact()])
+        return FactTable(dimension=d.key, facts=[_fact(attribute="x", source_url="https://www.example-auto.cn/never/1")])
+
+    res = run_branch(b, dim, planned, researcher, RunPaths(run_env), max_retries=1)
+    assert not res.check.ok  # 没覆盖秦PLUS，还是不合格，标准没变
+    assert len(res.check.passed_facts) == 1 and len(res.check.failed_facts) == 1
