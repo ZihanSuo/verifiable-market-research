@@ -470,6 +470,29 @@ def make_artifact_competitor_guardrail(
     return _guardrail
 
 
+def make_scoring_fix_guardrail(
+    locale: str = "",
+    soft_max_retries: int = 2,
+    agent_role: str = "",
+):
+    """加权总分由代码计算并统一结论档位；永远放行，只改写内容。
+
+    与 `scoring` 的区别：`scoring` 发现算错就退回让模型重算（仍是模型心算），
+    `scoring_fix` 直接用代码算好写回去。详见 scoring_fix.py。
+    """
+    from .scoring_fix import fix_scoring_text, render_fix_report
+
+    def _guardrail(task_output: Any) -> tuple[bool, Any]:
+        text = getattr(task_output, "raw", None) or str(task_output)
+        fixed, report = fix_scoring_text(text)
+        print(render_fix_report(report, agent_role or "scoring_fix"))
+        return (True, fixed)
+
+    _guardrail.__name__ = "scoring_fix_guardrail"
+    _guardrail.__annotations__["return"] = tuple[bool, Any]
+    return _guardrail
+
+
 # guardrail 名称 → 工厂函数。task yaml 里写 `guardrail: citation` 即可挂上；
 # 需要多个时写成逗号分隔（`guardrail: citation,search_effort`），按顺序全部通过才算过。
 GUARDRAIL_FACTORIES = {
@@ -479,6 +502,7 @@ GUARDRAIL_FACTORIES = {
     "artifact_feasibility": make_artifact_feasibility_guardrail,
     "artifact_competitor": make_artifact_competitor_guardrail,
     "scoring": make_scoring_guardrail,
+    "scoring_fix": make_scoring_fix_guardrail,
 }
 
 

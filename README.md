@@ -15,7 +15,7 @@
 | 案例 | 3 个（护肤 / 彩妆 / 家电，英国 / 泰国 / 德国） |
 | 归档版本 | 33 个，每版一份 CHANGELOG |
 | 机械检测 | 18 类，每一条都来自一次真实失败 |
-| 回归测试 | 60 个，**测的是检验工具本身** |
+| 回归测试 | 62 个，**测的是检验工具本身** |
 
 ---
 
@@ -90,7 +90,7 @@
 benchmark 用品牌名当匹配键，召回率从 38% 虚高到 75%。
 
 **报告错了只影响一份产出，尺子错了会让所有版本的对比结论都反过来。**
-所以 [`tests/`](tests/) 里 60 个用例测的是检验工具，每个用例都对应一次真实踩过的坑。
+所以 [`tests/`](tests/) 里的用例测的是检验工具，每个用例都对应一次真实踩过的坑。
 
 ---
 
@@ -129,7 +129,8 @@ PYTHONPATH=. python -m src.marketing_crew.main \
 不花 API 也能跑的检查：
 
 ```bash
-PYTHONPATH=. python -m pytest tests/ -q                    # 60 个回归测试
+PYTHONPATH=. python -m pytest tests/ -q                    # 检验工具回归测试
+PYTHONPATH=. python experiments/eval_v2.py freeze          # 三个冻结包的五项机械指标
 PYTHONPATH=. python experiments/rule_compliance_matrix.py  # 跨版本矩阵
 ```
 
@@ -141,6 +142,7 @@ PYTHONPATH=. python experiments/rule_compliance_matrix.py  # 跨版本矩阵
 
 | | |
 |---|---|
+| [docs/eval_protocol.md](docs/eval_protocol.md) | **评测协议**：五项机械指标、冻结包当场数字、对照实验怎么跑 |
 | [docs/findings.md](docs/findings.md) | **七个发现的完整推导**，含一次被自己推翻的过度解读 |
 | [docs/system_design.md](docs/system_design.md) | 架构与三层验证体系设计 |
 | [docs/experiments.md](docs/experiments.md) | 对照实验记录（单变量模型对比、agentic 四轮、QA benchmark） |

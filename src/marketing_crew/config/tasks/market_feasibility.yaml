@@ -215,6 +215,9 @@ expected_output: |
 
   ## 参考文献（标题 | URL | 年份 | 级别A/B/C）
 output_file: outputs/market_feasibility.md
+# 加权总分由代码计算并统一结论档位（2026-09-28：4 次运行 3 次算错，1 次翻档）。
+# 挂了 guardrail 后产出改由 callback 写文件，见 crew.py。
+guardrail: scoring_fix
 context: []
 include_global_knowledge: false
 knowledge_mode: registry

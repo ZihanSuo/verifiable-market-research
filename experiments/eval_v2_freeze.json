@@ -1,0 +1,100 @@
+{
+  "protocol": "docs/eval_protocol.md",
+  "note": "Frozen demo packs scored with current citation_check / scoring_check. Not the single-prompt contrast.",
+  "cases": [
+    {
+      "dir": "outputs/花知晓/backup_v4",
+      "locale": "th",
+      "files_expected": [
+        "market_feasibility.md",
+        "evidence_gap_fill.md",
+        "market_expansion.md",
+        "competitor_battlecard.md"
+      ],
+      "files_present": [
+        "market_feasibility.md",
+        "evidence_gap_fill.md",
+        "market_expansion.md",
+        "competitor_battlecard.md"
+      ],
+      "files_missing": [],
+      "e2e_file_rate": 1.0,
+      "citation_urls": 37,
+      "citation_severe": 0,
+      "citation_warnings": 2,
+      "citation_density": 0.0,
+      "zero_url_trap": false,
+      "scoring_tables": 1,
+      "scoring_errors": 1,
+      "wall_clock_sec": null,
+      "token_cost_usd": null,
+      "id": "flowerknows_th",
+      "label": "花知晓 → 泰国",
+      "role": "freeze_demo",
+      "brief": "briefs/flowerknows_thailand.json"
+    },
+    {
+      "dir": "outputs/东边野兽/backup_v8",
+      "locale": "uk",
+      "files_expected": [
+        "market_feasibility.md",
+        "evidence_gap_fill.md",
+        "market_expansion.md",
+        "competitor_battlecard.md"
+      ],
+      "files_present": [
+        "market_feasibility.md",
+        "market_expansion.md",
+        "competitor_battlecard.md"
+      ],
+      "files_missing": [
+        "evidence_gap_fill.md"
+      ],
+      "e2e_file_rate": 0.75,
+      "citation_urls": 36,
+      "citation_severe": 1,
+      "citation_warnings": 6,
+      "citation_density": 0.28,
+      "zero_url_trap": false,
+      "scoring_tables": 1,
+      "scoring_errors": 2,
+      "wall_clock_sec": null,
+      "token_cost_usd": null,
+      "id": "herbeast_uk",
+      "label": "东边野兽 → 英国",
+      "role": "freeze_demo",
+      "brief": "briefs/herbeast_uk_v2.json"
+    },
+    {
+      "dir": "outputs/石头科技/v1",
+      "locale": "de",
+      "files_expected": [
+        "market_feasibility.md",
+        "evidence_gap_fill.md",
+        "market_expansion.md",
+        "competitor_battlecard.md"
+      ],
+      "files_present": [
+        "market_feasibility.md",
+        "evidence_gap_fill.md",
+        "market_expansion.md",
+        "competitor_battlecard.md"
+      ],
+      "files_missing": [],
+      "e2e_file_rate": 1.0,
+      "citation_urls": 34,
+      "citation_severe": 1,
+      "citation_warnings": 5,
+      "citation_density": 0.29,
+      "zero_url_trap": false,
+      "scoring_tables": 1,
+      "scoring_errors": 0,
+      "wall_clock_sec": null,
+      "token_cost_usd": null,
+      "id": "roborock_de",
+      "label": "石头科技 → 德国",
+      "role": "freeze_demo",
+      "brief": "briefs/roborock_germany.json"
+    }
+  ]
+}

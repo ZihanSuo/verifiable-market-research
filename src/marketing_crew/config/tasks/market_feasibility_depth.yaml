@@ -4,8 +4,8 @@ output_file: outputs/market_feasibility.md
 context: []
 include_global_knowledge: false
 knowledge_mode: registry
-# 硬证据地板 → 评分算术 → 引用。共享软上限见 guardrails._compose（防整条 Crew 被重试耗尽打断）
-guardrail: artifact_feasibility,scoring,citation
+# 硬证据地板 → 评分算术（代码直接算，2026-09-28 起由 scoring 换成 scoring_fix）→ 引用。共享软上限见 guardrails._compose
+guardrail: artifact_feasibility,scoring_fix,citation
 guardrail_max_retries: 3
 description: |
   以下是用户提供的项目信息与原始材料。本步骤输出**决策备忘录式可行性研究**（Depth V1）。
