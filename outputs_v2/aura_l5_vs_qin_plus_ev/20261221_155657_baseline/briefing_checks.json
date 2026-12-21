@@ -1,0 +1,23 @@
+[
+  {
+    "attempt": 0,
+    "issues": [
+      {
+        "code": "number_not_in_fact",
+        "severity": "severe",
+        "message": "数字 ['10.99'] 在引用的事实里找不到：This positions it competitively against both 比亚迪第三代秦PLUS EV at an introductory price of RMB 9.69万 [F7] and 小鹏MONA M03 st",
+        "fact_index": null
+      }
+    ],
+    "n_numbers": 14,
+    "n_traced": 13,
+    "ok": false
+  },
+  {
+    "attempt": 1,
+    "issues": [],
+    "n_numbers": 16,
+    "n_traced": 16,
+    "ok": true
+  }
+]

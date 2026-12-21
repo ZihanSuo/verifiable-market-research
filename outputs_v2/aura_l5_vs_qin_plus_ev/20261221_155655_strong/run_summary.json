@@ -1,0 +1,132 @@
+{
+  "case_id": "aura_l5_vs_qin_plus_ev",
+  "architecture": "v2-flow",
+  "models": {
+    "planner": "gpt-6.3-astra",
+    "researcher": "gpt-6.3-astra",
+    "synthesizer": "gpt-6.3-astra"
+  },
+  "seconds": 32.5,
+  "sessions": 2,
+  "usage_complete": false,
+  "branches": {
+    "price_spec": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "n_facts": 109,
+          "n_passed": 107,
+          "n_severe": 2,
+          "issue_codes": [
+            "quote_not_found"
+          ]
+        },
+        {
+          "attempt": 1,
+          "n_facts": 109,
+          "n_passed": 109,
+          "n_severe": 0,
+          "issue_codes": []
+        }
+      ],
+      "final_ok": true,
+      "facts_passed": 109,
+      "facts_failed": 0
+    },
+    "tech_roadmap": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "n_facts": 65,
+          "n_passed": 64,
+          "n_severe": 1,
+          "issue_codes": [
+            "quote_not_found"
+          ]
+        },
+        {
+          "attempt": 1,
+          "n_facts": 65,
+          "n_passed": 65,
+          "n_severe": 0,
+          "issue_codes": []
+        }
+      ],
+      "final_ok": true,
+      "facts_passed": 65,
+      "facts_failed": 0
+    },
+    "policy": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "n_facts": 60,
+          "n_passed": 59,
+          "n_severe": 1,
+          "issue_codes": [
+            "quote_not_found"
+          ]
+        },
+        {
+          "attempt": 1,
+          "n_facts": 60,
+          "n_passed": 60,
+          "n_severe": 0,
+          "issue_codes": []
+        }
+      ],
+      "final_ok": true,
+      "facts_passed": 60,
+      "facts_failed": 0
+    },
+    "sentiment": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "n_facts": 61,
+          "n_passed": 56,
+          "n_severe": 5,
+          "issue_codes": [
+            "quote_not_found",
+            "value_not_in_quote"
+          ]
+        },
+        {
+          "attempt": 1,
+          "n_facts": 61,
+          "n_passed": 61,
+          "n_severe": 0,
+          "issue_codes": []
+        }
+      ],
+      "final_ok": true,
+      "facts_passed": 61,
+      "facts_failed": 0
+    }
+  },
+  "verified_facts": 295,
+  "gaps": {
+    "price_spec": [],
+    "tech_roadmap": [],
+    "policy": [],
+    "sentiment": [
+      "一汽-大众ID. AURA L5：本轮没有待修复的未通过事实，已通过的事实由代码保留，不重复提交。",
+      "小鹏MONA M03：汽车之家质量评价页面抓取文本中故障次数与下一项排名数字连写，无法提供可独立通过数字校验的胎噪及风噪具体反馈次数，本轮仅保留样本人数和故障排名。"
+    ]
+  },
+  "briefing_rewrites": 1,
+  "briefing_ok": true,
+  "numbers_in_briefing": 61,
+  "numbers_traced": 61,
+  "usage": {
+    "synthesizer": {
+      "total_tokens": 41266,
+      "prompt_tokens": 39909,
+      "cached_prompt_tokens": 0,
+      "completion_tokens": 1357,
+      "reasoning_tokens": 14,
+      "cache_creation_tokens": 0,
+      "successful_requests": 1
+    }
+  }
+}

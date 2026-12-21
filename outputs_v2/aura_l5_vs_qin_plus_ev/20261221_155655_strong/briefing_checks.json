@@ -1,0 +1,59 @@
+[
+  {
+    "attempt": 0,
+    "issues": [
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：**Assisted driving:** The L5 Max combines 192-line lidar, Horizon Journey 6H, 420 TOPS and CARIZON HS8.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：XPeng claims urban and highway assistance on Max and Ultra SE, with effective computing power of 750 and 1,500 TOPS resp",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：**Architecture and cockpit:** The L5 uses CMP and the Volkswagen-XPeng jointly developed CEA 1.4 architecture.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：Eligible NEVs receive a 50% purchase-tax reduction during 2026–2027, capped at RMB 1.5 (10k) per passenger vehicle.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：The L5 promotion reportedly runs through January 31, 2027.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：Volkswagen claims more than 15,000 reservations since November 16, with Max the most popular trim and 65% of reservation",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：**Protect the Max price position.** Its promotional premium over MONA's entry Max is only 12.99 − 12.98 = 0.01 (RMB 10k)",
+        "fact_index": null
+      }
+    ],
+    "n_numbers": 55,
+    "n_traced": 41,
+    "ok": false
+  },
+  {
+    "attempt": 1,
+    "issues": [],
+    "n_numbers": 61,
+    "n_traced": 61,
+    "ok": true
+  }
+]

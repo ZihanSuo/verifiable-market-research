@@ -405,3 +405,53 @@
 {"ts": 1797840149.896287, "branch": "price_spec", "tool": "find_in_page", "url": "https://auto.news18a.com/news/storys_288877.html", "keyword": "上汽大众ID. ERA 5S", "ok": true, "hits": 3}
 {"ts": 1797840164.335299, "branch": "price_spec", "tool": "web_search", "query": "小鹏MONA M03 电池容量 site:autohome.com.cn", "ok": true, "n_results": 1, "n_dropped": 9}
 {"ts": 1797840164.336545, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/24575473", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797841030.4270668, "branch": "price_spec", "tool": "find_in_page", "url": "https://k.sina.com.cn/article_5119716713_13128ad6900101ohxc.html", "keyword": "一汽-大众ID. AURA L5", "ok": true, "hits": 0}
+{"ts": 1797841030.431233, "branch": "price_spec", "tool": "find_in_page", "url": "https://www.xiaopeng.com/m03/configuration.html?fromto=GWDHSJ", "keyword": "电机最大功率", "ok": true, "hits": 1}
+{"ts": 1797841030.455606, "branch": "price_spec", "tool": "find_in_page", "url": "https://www.xiaopeng.com/m03_2026.html", "keyword": "续航里程", "ok": true, "hits": 4}
+{"ts": 1797841030.457023, "branch": "price_spec", "tool": "find_in_page", "url": "https://www.byd.com/cn/dynasty-home/models/qin/3-qin-plus-EV", "keyword": "指导价", "ok": true, "hits": 0}
+{"ts": 1797841030.476908, "branch": "price_spec", "tool": "find_in_page", "url": "https://www.autohome.com.cn/config/series/8651.html", "keyword": "上汽大众ID.ERA 5S", "ok": true, "hits": 0}
+{"ts": 1797841037.081683, "branch": "price_spec", "tool": "web_search", "query": "一汽-大众ID. AURA L5 site:autohome.com.cn", "ok": true, "n_results": 3, "n_dropped": 7}
+{"ts": 1797841037.083137, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27148777", "ok": false, "skipped": true, "error": "host blocked earlier (405)"}
+{"ts": 1797841042.108587, "branch": "price_spec", "tool": "fetch_page", "url": "https://live.m.autohome.com.cn/live/975066", "ok": false, "error": "[Errno 54] Connection reset by peer"}
+{"ts": 1797841042.110523, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27141789", "ok": false, "skipped": true, "error": "host blocked earlier (405)"}
+{"ts": 1797841043.589809, "branch": "price_spec", "tool": "web_search", "query": "小鹏MONA M03 site:autohome.com.cn", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797841044.208957, "branch": "price_spec", "tool": "fetch_page", "url": "https://car.autohome.com.cn/diandongche/series-6998-0-3-0-0-0-0-1.html", "ok": true, "status": 200, "chars": 4238}
+{"ts": 1797841046.459359, "branch": "price_spec", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV site:autohome.com.cn", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797841046.460742, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.m.autohome.com.cn/info/27147802", "ok": false, "skipped": true, "error": "host blocked earlier (405)"}
+{"ts": 1797841046.718675, "branch": "price_spec", "tool": "web_search", "query": "上汽大众ID.ERA 5S site:autohome.com.cn", "ok": true, "n_results": 3, "n_dropped": 7}
+{"ts": 1797841047.08849, "branch": "price_spec", "tool": "fetch_page", "url": "https://car.autohome.com.cn/diandongche/series-8651.html", "ok": true, "status": 200, "chars": 4299}
+{"ts": 1797841051.75649, "branch": "price_spec", "tool": "find_in_page", "url": "https://car.autohome.com.cn/diandongche/series-6998-0-3-0-0-0-0-1.html", "keyword": "电机", "ok": true, "hits": 0}
+{"ts": 1797841051.7580202, "branch": "price_spec", "tool": "find_in_page", "url": "https://car.autohome.com.cn/diandongche/series-6998-0-3-0-0-0-0-1.html", "keyword": "续航", "ok": true, "hits": 5}
+{"ts": 1797841051.759202, "branch": "price_spec", "tool": "find_in_page", "url": "https://car.autohome.com.cn/diandongche/series-8651.html", "keyword": "指导价", "ok": true, "hits": 2}
+{"ts": 1797841057.774205, "branch": "price_spec", "tool": "web_search", "query": "一汽-大众ID. AURA L5 site:yiche.com", "ok": true, "n_results": 1, "n_dropped": 9}
+{"ts": 1797841057.952966, "branch": "price_spec", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV site:yiche.com", "ok": true, "n_results": 3, "n_dropped": 7}
+{"ts": 1797841058.340662, "branch": "price_spec", "tool": "fetch_page", "url": "https://vc.yiche.com/vplay/14882226.html", "ok": true, "status": 200, "chars": 1935}
+{"ts": 1797841058.784301, "branch": "price_spec", "tool": "fetch_page", "url": "https://news.m.yiche.com/hao/wenzhang/115530473", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797841059.425333, "branch": "price_spec", "tool": "fetch_page", "url": "https://news.m.yiche.com/hao/wenzhang/115530334", "ok": false, "status": 200, "chars": 0, "error": "too little text"}
+{"ts": 1797841060.0834088, "branch": "price_spec", "tool": "fetch_page", "url": "https://hao.yiche.com/wenzhang/115521553", "ok": true, "status": 200, "chars": 4490}
+{"ts": 1797841064.9089541, "branch": "price_spec", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV site:dongchedi.com", "ok": true, "n_results": 0, "n_dropped": 0}
+{"ts": 1797841065.179074, "branch": "price_spec", "tool": "web_search", "query": "一汽-大众ID. AURA L5 site:dongchedi.com", "ok": true, "n_results": 0, "n_dropped": 0}
+{"ts": 1797841069.762618, "branch": "price_spec", "tool": "web_search", "query": "比亚迪第三代秦PLUS EV 价格", "ok": true, "n_results": 5, "n_dropped": 0}
+{"ts": 1797841070.7612789, "branch": "price_spec", "tool": "web_search", "query": "一汽-大众ID. AURA L5 价格", "ok": true, "n_results": 5, "n_dropped": 0}
+{"ts": 1797841074.5231628, "branch": "price_spec", "tool": "fetch_page", "url": "https://auto.sina.cn/2026-12-18/detail-inkenmma6348025.d.html?vt=4", "ok": true, "status": 200, "chars": 387}
+{"ts": 1797841074.624198, "branch": "price_spec", "tool": "fetch_page", "url": "https://finance.sina.cn/chanjing/gdxw/2026-12-20/detail-inkeumsm9700836.d.html?oid=3800614703768950&vt=4&cid=76478", "ok": true, "status": 200, "chars": 620}
+{"ts": 1797841077.738202, "branch": "price_spec", "tool": "find_in_page", "url": "https://finance.sina.cn/chanjing/gdxw/2026-12-20/detail-inkeumsm9700836.d.html?oid=3800614703768950&vt=4&cid=76478", "keyword": "纯电续航", "ok": true, "hits": 4}
+{"ts": 1797841077.7404969, "branch": "price_spec", "tool": "find_in_page", "url": "https://auto.sina.cn/2026-12-18/detail-inkenmma6348025.d.html?vt=4", "keyword": "限时权益价", "ok": true, "hits": 1}
+{"ts": 1797841080.667425, "branch": "price_spec", "tool": "find_in_page", "url": "https://auto.sina.cn/2026-12-18/detail-inkenmma6348025.d.html?vt=4", "keyword": "580 Max", "ok": true, "hits": 2}
+{"ts": 1797841084.597213, "branch": "price_spec", "tool": "web_search", "query": "小鹏MONA M03 site:autohome.com.cn", "ok": true, "n_results": 3, "n_dropped": 7}
+{"ts": 1797841085.022502, "branch": "price_spec", "tool": "fetch_page", "url": "https://car.autohome.com.cn/config/series/6998.html", "ok": true, "status": 200, "chars": 790}
+{"ts": 1797841090.2872488, "branch": "price_spec", "tool": "fetch_page", "url": "https://car.autohome.com.cn/config/series/6998.html", "ok": true, "status": 200, "chars": 790}
+{"ts": 1797841092.54724, "branch": "price_spec", "tool": "web_search", "query": "小鹏MONA M03 电池 site:autohome.com.cn", "ok": true, "n_results": 3, "n_dropped": 7}
+{"ts": 1797841092.5484889, "branch": "price_spec", "tool": "fetch_page", "url": "https://chejiahao.autohome.com.cn/info/24575473", "ok": false, "skipped": true, "error": "host blocked earlier (567)"}
+{"ts": 1797841092.8998039, "branch": "price_spec", "tool": "fetch_page", "url": "https://car.autohome.com.cn/config/series/6998.html", "ok": true, "status": 200, "chars": 790}
+{"ts": 1797841097.3823822, "branch": "price_spec", "tool": "web_search", "query": "小鹏MONA M03 电池容量 类型 轴距 尺寸", "ok": true, "n_results": 5, "n_dropped": 0}
+{"ts": 1797841102.055082, "branch": "price_spec", "tool": "web_search", "query": "小鹏MONA M03 site:dongchedi.com", "ok": true, "n_results": 1, "n_dropped": 0}
+{"ts": 1797841102.723478, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.dongchedi.com/video/7616636963705700889", "ok": false, "status": 200, "chars": 3, "error": "too little text"}
+{"ts": 1797841108.210641, "branch": "price_spec", "tool": "web_search", "query": "小鹏MONA M03 电池 参数 车身尺寸 轴距", "ok": true, "n_results": 5, "n_dropped": 0}
+{"ts": 1797841112.016704, "branch": "price_spec", "tool": "web_search", "query": "小鹏MONA M03", "ok": true, "n_results": 10, "n_dropped": 0}
+{"ts": 1797841112.501832, "branch": "price_spec", "tool": "fetch_page", "url": "https://www.xiaopeng.com/m03_2026.html", "ok": true, "status": 200, "chars": 2961}
+{"ts": 1797841115.2277608, "branch": "price_spec", "tool": "find_in_page", "url": "https://www.xiaopeng.com/m03_2026.html", "keyword": "尺寸 轴距 电池", "ok": true, "hits": 0}
+{"ts": 1797841121.04237, "branch": "price_spec", "tool": "web_search", "query": "小鹏MONA M03 site:zhidao.baidu.com", "ok": true, "n_results": 3, "n_dropped": 0}
+{"ts": 1797841121.381255, "branch": "price_spec", "tool": "web_search", "query": "小鹏MONA M03 site:m.pcauto.com.cn", "ok": true, "n_results": 3, "n_dropped": 7}
+{"ts": 1797841122.093732, "branch": "price_spec", "tool": "fetch_page", "url": "https://zhidao.baidu.com/question/1651178095568558460/answer/4694137218?fr=wap_business_answers&", "ok": true, "status": 200, "chars": 1577}
+{"ts": 1797841122.693928, "branch": "price_spec", "tool": "fetch_page", "url": "https://m.pcauto.com.cn/note/848607525929488164.html", "ok": true, "status": 200, "chars": 1283}

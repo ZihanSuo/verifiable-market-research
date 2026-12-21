@@ -1,0 +1,30 @@
+{
+  "seconds": 72.1,
+  "sessions": 2,
+  "usage_complete": false,
+  "models": {
+    "planner": "gpt-6.3-astra",
+    "researcher": "gpt-6.3-astra",
+    "synthesizer": "gpt-6.3-astra"
+  },
+  "usage": {
+    "researcher:price_spec": {
+      "total_tokens": 14099,
+      "prompt_tokens": 13647,
+      "cached_prompt_tokens": 5451,
+      "completion_tokens": 452,
+      "reasoning_tokens": 0,
+      "cache_creation_tokens": 0,
+      "successful_requests": 2
+    },
+    "synthesizer": {
+      "total_tokens": 73094,
+      "prompt_tokens": 70115,
+      "cached_prompt_tokens": 0,
+      "completion_tokens": 2979,
+      "reasoning_tokens": 14,
+      "cache_creation_tokens": 0,
+      "successful_requests": 2
+    }
+  }
+}

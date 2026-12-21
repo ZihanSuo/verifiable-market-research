@@ -1,0 +1,90 @@
+[
+  {
+    "attempt": 0,
+    "issues": [
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：**Competitive range, but exposed on entry-level assisted driving.** The L5 offers 580 km CLTC across all trims, against ",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：**The flagship is Volkswagen’s strongest competitive proposition.** The L5 Max combines lidar, urban navigation assistan",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：The L5 Plus, Pro and Max carry promotional prices of RMB 10.99, 11.99 and 12.99 (10k), respectively.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：The advertised premium of the L5 Plus over the Qin flagship is **10.99 − 10.69 = 0.30 (RMB 10k)**.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：BYD’s offer requires a qualifying trade-in subsidy and invoicing by 31 December.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：Media identify the architecture generation as CEA 1.4.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：| Qin flagship | Orin-N, 84 TOPS; manufacturer claims highway assistance and automated parking.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：Qualifying NEVs receive a 50% purchase-tax reduction during 2026–2027, capped at RMB 1.5 (10k) per vehicle.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：National scrappage and trade-in subsidies respectively cover 12% and 8% of qualifying purchase prices, capped at RMB 2 a",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：Volkswagen claims more than 15,000 pre-orders.",
+        "fact_index": null
+      },
+      {
+        "code": "uncited_number",
+        "severity": "severe",
+        "message": "这句有数字但没有引用事实：**Benchmark flagship software against XPeng.** The L5 Max promotional price and M03 510 Max MSRP differ by 12.99 − 12.98",
+        "fact_index": null
+      }
+    ],
+    "n_numbers": 60,
+    "n_traced": 37,
+    "ok": false
+  },
+  {
+    "attempt": 1,
+    "issues": [
+      {
+        "code": "number_not_in_fact",
+        "severity": "severe",
+        "message": "数字 ['50'] 在引用的事实里找不到：Qualifying NEVs receive a 50% purchase-tax reduction during 2026–2027, capped at RMB 1.5 (10k) per vehicle, subject to o",
+        "fact_index": null
+      }
+    ],
+    "n_numbers": 63,
+    "n_traced": 62,
+    "ok": false
+  }
+]

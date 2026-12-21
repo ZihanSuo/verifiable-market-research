@@ -41,6 +41,38 @@
   },
   {
     "entity": "一汽-大众ID. AURA L5",
+    "attribute": "指导价",
+    "value": "限时权益价10.99万至12.99万元",
+    "source_url": "https://auto.sina.cn/2026-12-18/detail-inkenmma6348025.d.html?vt=4",
+    "quote": "580 Plus：10.99 万元\n580 Pro：11.99 万元\n580 Max（激光雷达版）：12.99 万元",
+    "source_type": "official"
+  },
+  {
+    "entity": "比亚迪第三代秦PLUS EV",
+    "attribute": "指导价",
+    "value": "9.69万元起",
+    "source_url": "https://finance.sina.cn/chanjing/gdxw/2026-12-20/detail-inkeumsm9700836.d.html?oid=3800614703768950&vt=4&cid=76478",
+    "quote": "限时优享价9.69-10.69万元。",
+    "source_type": "official"
+  },
+  {
+    "entity": "小鹏MONA M03",
+    "attribute": "续航",
+    "value": "515-620km",
+    "source_url": "https://zhidao.baidu.com/question/1651178095568558460/answer/4694137218?fr=wap_business_answers&",
+    "quote": "电池提供51.8/62.2kWh两种磷酸铁锂电池，续航里程将有515km和620km两种选择。",
+    "source_type": "official"
+  },
+  {
+    "entity": "小鹏MONA M03",
+    "attribute": "轴距",
+    "value": "2815mm",
+    "source_url": "https://m.pcauto.com.cn/note/848607525929488164.html",
+    "quote": "2815mm轴距，后排膝部空间达2拳半",
+    "source_type": "official"
+  },
+  {
+    "entity": "一汽-大众ID. AURA L5",
     "attribute": "辅助驾驶方案",
     "value": "该车采用4纳米座舱芯片，算力达到17万DMIPS，支持城市和高速NOA，传感器由大众中国与小鹏联合开发，整体OTA能力强。",
     "source_url": "https://www.jnexpert.com/article/detail?id=38888",

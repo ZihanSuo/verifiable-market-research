@@ -1,0 +1,190 @@
+{
+  "case_id": "aura_l5_vs_qin_plus_ev",
+  "architecture": "v2-flow",
+  "models": {
+    "planner": "gpt-4o-mini",
+    "researcher": "gpt-4o-mini",
+    "synthesizer": "gpt-4o-mini"
+  },
+  "seconds": 144.9,
+  "sessions": 2,
+  "usage_complete": false,
+  "branches": {
+    "price_spec": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "n_facts": 6,
+          "n_passed": 4,
+          "n_severe": 2,
+          "issue_codes": [
+            "quote_not_found"
+          ]
+        },
+        {
+          "attempt": 1,
+          "n_facts": 10,
+          "n_passed": 5,
+          "n_severe": 5,
+          "issue_codes": [
+            "quote_not_found"
+          ]
+        },
+        {
+          "attempt": 2,
+          "seconds": 108.4,
+          "n_facts": 10,
+          "n_kept": 5,
+          "n_passed": 9,
+          "n_severe": 1,
+          "issue_codes": [
+            "value_not_in_quote"
+          ]
+        }
+      ],
+      "final_ok": false,
+      "facts_passed": 9,
+      "facts_failed": 1
+    },
+    "tech_roadmap": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "n_facts": 3,
+          "n_passed": 2,
+          "n_severe": 1,
+          "issue_codes": [
+            "value_not_in_quote"
+          ]
+        },
+        {
+          "attempt": 1,
+          "n_facts": 5,
+          "n_passed": 3,
+          "n_severe": 2,
+          "issue_codes": [
+            "quote_not_found",
+            "value_not_in_quote"
+          ]
+        },
+        {
+          "attempt": 2,
+          "n_facts": 8,
+          "n_passed": 4,
+          "n_severe": 4,
+          "issue_codes": [
+            "quote_not_found",
+            "value_not_in_quote"
+          ]
+        }
+      ],
+      "final_ok": false,
+      "facts_passed": 4,
+      "facts_failed": 4
+    },
+    "policy": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "n_facts": 3,
+          "n_passed": 2,
+          "n_severe": 1,
+          "issue_codes": [
+            "quote_not_found"
+          ]
+        },
+        {
+          "attempt": 1,
+          "n_facts": 4,
+          "n_passed": 3,
+          "n_severe": 2,
+          "issue_codes": [
+            "uncovered_entity",
+            "value_not_in_quote"
+          ]
+        },
+        {
+          "attempt": 2,
+          "n_facts": 4,
+          "n_passed": 4,
+          "n_severe": 0,
+          "issue_codes": []
+        }
+      ],
+      "final_ok": true,
+      "facts_passed": 4,
+      "facts_failed": 0
+    },
+    "sentiment": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "n_facts": 9,
+          "n_passed": 6,
+          "n_severe": 3,
+          "issue_codes": [
+            "quote_not_found",
+            "value_not_in_quote"
+          ]
+        },
+        {
+          "attempt": 1,
+          "n_facts": 9,
+          "n_passed": 9,
+          "n_severe": 0,
+          "issue_codes": []
+        }
+      ],
+      "final_ok": true,
+      "facts_passed": 9,
+      "facts_failed": 0
+    }
+  },
+  "verified_facts": 26,
+  "gaps": {
+    "price_spec": [
+      "小鹏MONA M03：未找到电池容量与电池类型的最新资料。",
+      "一汽-大众ID. AURA L5：未找到车身尺寸与其他配置版本的细节。",
+      "比亚迪第三代秦PLUS EV：未找到车身尺寸、轴距及电池相关信息。",
+      "上汽大众ID.ERA 5S：未找到车身尺寸、轴距及电池相关信息。",
+      "1 facts dropped after failing code checks"
+    ],
+    "tech_roadmap": [
+      "比亚迪第三代秦PLUS EV：未找到关于其座舱芯片的具体信息。",
+      "小鹏MONA M03：未找到关于其辅助驾驶方案（所用芯片、算力、传感器等）的具体信息。",
+      "4 facts dropped after failing code checks"
+    ],
+    "policy": [
+      "小鹏MONA M03：未找到最新限时补贴到期信息。"
+    ],
+    "sentiment": [
+      "一汽-大众ID. AURA L5：未找到用户反馈关于软件体验和智能驾驶的详细描述。",
+      "比亚迪第三代秦PLUS EV：未找到用户反馈具体的槽点评价。",
+      "小鹏MONA M03：未找到用户反馈关于在竞争对手面前的强项和槽点的具体讨论。"
+    ]
+  },
+  "briefing_rewrites": 1,
+  "briefing_ok": true,
+  "numbers_in_briefing": 16,
+  "numbers_traced": 16,
+  "usage": {
+    "researcher:price_spec": {
+      "total_tokens": 114314,
+      "prompt_tokens": 112021,
+      "cached_prompt_tokens": 103424,
+      "completion_tokens": 2293,
+      "reasoning_tokens": 0,
+      "cache_creation_tokens": 0,
+      "successful_requests": 17
+    },
+    "synthesizer": {
+      "total_tokens": 8498,
+      "prompt_tokens": 6932,
+      "cached_prompt_tokens": 6656,
+      "completion_tokens": 1566,
+      "reasoning_tokens": 0,
+      "cache_creation_tokens": 0,
+      "successful_requests": 2
+    }
+  }
+}

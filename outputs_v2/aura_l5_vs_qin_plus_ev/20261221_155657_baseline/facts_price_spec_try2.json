@@ -1,0 +1,91 @@
+{
+  "dimension": "price_spec",
+  "facts": [
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "续航",
+      "value": "515-620km",
+      "source_url": "https://k.sina.com.cn/article_7879923053_1d5ae156d01901mt2w.html",
+      "quote": "CLTC综合续航515-620km。",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "电机功率",
+      "value": "160kW（218马力）",
+      "source_url": "https://k.sina.com.cn/article_7879923053_1d5ae156d01901mt2w.html",
+      "quote": "电机功率160kW（218马力），零百加速7.4秒",
+      "source_type": "official"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "指导价",
+      "value": "11.99万—14.99万元",
+      "source_url": "https://k.sina.com.cn/article_7879996689_1d5af351106801f2iq.html",
+      "quote": "常规指导价为11.99万—14.99万元（Pure/Neo/Pro/Max四档）。",
+      "source_type": "official"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "续航",
+      "value": "CLTC纯电续航160km",
+      "source_url": "https://k.sina.com.cn/article_7879776492_1d5abd8ec06801gt0f.html",
+      "quote": "CLTC纯电续航160km，WLTC纯电续航120km。",
+      "source_type": "official"
+    },
+    {
+      "entity": "上汽大众ID.ERA 5S",
+      "attribute": "续航",
+      "value": "CLTC纯电续航160km",
+      "source_url": "https://www.xchuxing.com/article/173432",
+      "quote": "CLTC纯电续航160km",
+      "source_type": "official"
+    },
+    {
+      "entity": "一汽-大众ID. AURA L5",
+      "attribute": "指导价",
+      "value": "限时权益价10.99万至12.99万元",
+      "source_url": "https://auto.sina.cn/2026-12-18/detail-inkenmma6348025.d.html?vt=4",
+      "quote": "580 Plus：10.99 万元\n580 Pro：11.99 万元\n580 Max（激光雷达版）：12.99 万元",
+      "source_type": "official"
+    },
+    {
+      "entity": "比亚迪第三代秦PLUS EV",
+      "attribute": "指导价",
+      "value": "9.69万元起",
+      "source_url": "https://finance.sina.cn/chanjing/gdxw/2026-12-20/detail-inkeumsm9700836.d.html?oid=3800614703768950&vt=4&cid=76478",
+      "quote": "限时优享价9.69-10.69万元。",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "续航",
+      "value": "515-620km",
+      "source_url": "https://zhidao.baidu.com/question/1651178095568558460/answer/4694137218?fr=wap_business_answers&",
+      "quote": "电池提供51.8/62.2kWh两种磷酸铁锂电池，续航里程将有515km和620km两种选择。",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "电机功率",
+      "value": "160kW（218马力）",
+      "source_url": "https://zhidao.baidu.com/question/1651178095568558460/answer/4694137218?fr=wap_business_answers&",
+      "quote": "新车将提供两种电机，最大功率分别为140kW和160kW",
+      "source_type": "official"
+    },
+    {
+      "entity": "小鹏MONA M03",
+      "attribute": "轴距",
+      "value": "2815mm",
+      "source_url": "https://m.pcauto.com.cn/note/848607525929488164.html",
+      "quote": "2815mm轴距，后排膝部空间达2拳半",
+      "source_type": "official"
+    }
+  ],
+  "gaps": [
+    "小鹏MONA M03：未找到电池容量与电池类型的最新资料。",
+    "一汽-大众ID. AURA L5：未找到车身尺寸与其他配置版本的细节。",
+    "比亚迪第三代秦PLUS EV：未找到车身尺寸、轴距及电池相关信息。",
+    "上汽大众ID.ERA 5S：未找到车身尺寸、轴距及电池相关信息。"
+  ]
+}

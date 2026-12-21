@@ -302,3 +302,5 @@
 {"ts": 1797840124.687833, "branch": "tech_roadmap", "tool": "find_in_page", "url": "https://www.iautocloud.com.cn/news/detail.html?id=21662", "keyword": "CEA", "ok": true, "hits": 1}
 {"ts": 1797840124.689829, "branch": "tech_roadmap", "tool": "find_in_page", "url": "https://www.163.com/dy/article/LE9NOBSS0511D91O.html", "keyword": "400V", "ok": true, "hits": 1}
 {"ts": 1797840146.732484, "branch": "policy", "tool": "fetch_page", "url": "https://guangdong.chinatax.gov.cn/gdsw/zjfg/2025-10/10/content_287010380d67487486b3b760488d6926.shtml", "ok": true, "status": 200, "chars": 1951}
+{"ts": 1797841030.130999, "branch": "price_spec", "tool": "find_in_page", "url": "https://www.sina.cn/gc/article/nkchuwu3414685.html", "keyword": "五款配置", "ok": true, "hits": 4}
+{"ts": 1797841030.132673, "branch": "price_spec", "tool": "find_in_page", "url": "https://auto.sina.cn/2026-07-10/detail-inihhvkf8471764.d.html?vt=4", "keyword": "750", "ok": true, "hits": 3}

@@ -1,0 +1,21 @@
+{
+  "seconds": 32.5,
+  "sessions": 2,
+  "usage_complete": false,
+  "models": {
+    "planner": "gpt-6.3-astra",
+    "researcher": "gpt-6.3-astra",
+    "synthesizer": "gpt-6.3-astra"
+  },
+  "usage": {
+    "synthesizer": {
+      "total_tokens": 41266,
+      "prompt_tokens": 39909,
+      "cached_prompt_tokens": 0,
+      "completion_tokens": 1357,
+      "reasoning_tokens": 14,
+      "cache_creation_tokens": 0,
+      "successful_requests": 1
+    }
+  }
+}

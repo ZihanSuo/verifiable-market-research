@@ -824,6 +824,22 @@
     "source_type": "official"
   },
   {
+    "entity": "小鹏MONA M03",
+    "attribute": "Max与Ultra SE辅助驾驶硬件差异",
+    "value": "Max版单颗图灵芯片750TOPS，Ultra SE版双芯片1500TOPS。",
+    "source_url": "https://auto.sina.cn/2026-07-10/detail-inihhvkf8471764.d.html?vt=4",
+    "quote": "年轻用户最看重三点：颜值（轿跑造型）、智能驾驶（VLA 2.0，Max版搭载单颗图灵芯片750TOPS，Ultra SE版双芯片1500TOPS）、空间（后排可放倒）。",
+    "source_type": "media"
+  },
+  {
+    "entity": "上汽大众ID.ERA 5S",
+    "attribute": "上市版本及数量",
+    "value": "共五款配置，分别为Pure、Neo、Pro、Pro领航、Max。",
+    "source_url": "https://www.sina.cn/gc/article/nkchuwu3414685.html",
+    "quote": "上汽大众ID.ERA 5S，2026年8月21日成都车展上市，定位德系超混智能家轿，限时权益价8.99万至11.99万元，共Pure、Neo、Pro、Pro领航、Max五款配置。",
+    "source_type": "media"
+  },
+  {
     "entity": "一汽-大众ID. AURA L5",
     "attribute": "上市配置版本",
     "value": "提供580 Plus、580 Pro和580 Max激光雷达版三款配置。",

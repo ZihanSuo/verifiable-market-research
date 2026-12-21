@@ -1,0 +1,30 @@
+{
+  "seconds": 144.9,
+  "sessions": 2,
+  "usage_complete": false,
+  "models": {
+    "planner": "gpt-4o-mini",
+    "researcher": "gpt-4o-mini",
+    "synthesizer": "gpt-4o-mini"
+  },
+  "usage": {
+    "researcher:price_spec": {
+      "total_tokens": 114314,
+      "prompt_tokens": 112021,
+      "cached_prompt_tokens": 103424,
+      "completion_tokens": 2293,
+      "reasoning_tokens": 0,
+      "cache_creation_tokens": 0,
+      "successful_requests": 17
+    },
+    "synthesizer": {
+      "total_tokens": 8498,
+      "prompt_tokens": 6932,
+      "cached_prompt_tokens": 6656,
+      "completion_tokens": 1566,
+      "reasoning_tokens": 0,
+      "cache_creation_tokens": 0,
+      "successful_requests": 2
+    }
+  }
+}

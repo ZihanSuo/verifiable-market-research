@@ -1,0 +1,27 @@
+{
+  "dimension": "price_spec",
+  "issues": [
+    {
+      "code": "value_not_in_quote",
+      "severity": "severe",
+      "message": "值里的数字 ['218'] 在摘录里没有出现",
+      "fact_index": 8
+    }
+  ],
+  "passed_facts": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9
+  ],
+  "failed_facts": [
+    8
+  ],
+  "n_severe": 1,
+  "ok": false
+}

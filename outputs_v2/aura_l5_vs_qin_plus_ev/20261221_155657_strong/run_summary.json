@@ -1,0 +1,146 @@
+{
+  "case_id": "aura_l5_vs_qin_plus_ev",
+  "architecture": "v2-flow",
+  "models": {
+    "planner": "gpt-6.3-astra",
+    "researcher": "gpt-6.3-astra",
+    "synthesizer": "gpt-6.3-astra"
+  },
+  "seconds": 72.1,
+  "sessions": 2,
+  "usage_complete": false,
+  "branches": {
+    "price_spec": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "n_facts": 105,
+          "n_passed": 103,
+          "n_severe": 2,
+          "issue_codes": [
+            "quote_not_found",
+            "value_not_in_quote"
+          ]
+        },
+        {
+          "attempt": 1,
+          "seconds": 10.7,
+          "n_facts": 105,
+          "n_kept": 103,
+          "n_passed": 105,
+          "n_severe": 0,
+          "issue_codes": []
+        }
+      ],
+      "final_ok": true,
+      "facts_passed": 105,
+      "facts_failed": 0
+    },
+    "tech_roadmap": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "n_facts": 65,
+          "n_passed": 61,
+          "n_severe": 4,
+          "issue_codes": [
+            "quote_not_found"
+          ]
+        },
+        {
+          "attempt": 1,
+          "n_facts": 65,
+          "n_passed": 65,
+          "n_severe": 0,
+          "issue_codes": []
+        }
+      ],
+      "final_ok": true,
+      "facts_passed": 65,
+      "facts_failed": 0
+    },
+    "policy": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "n_facts": 52,
+          "n_passed": 51,
+          "n_severe": 1,
+          "issue_codes": [
+            "quote_not_found"
+          ]
+        },
+        {
+          "attempt": 1,
+          "n_facts": 52,
+          "n_passed": 52,
+          "n_severe": 0,
+          "issue_codes": []
+        }
+      ],
+      "final_ok": true,
+      "facts_passed": 52,
+      "facts_failed": 0
+    },
+    "sentiment": {
+      "attempts": [
+        {
+          "attempt": 0,
+          "n_facts": 34,
+          "n_passed": 34,
+          "n_severe": 0,
+          "issue_codes": []
+        }
+      ],
+      "final_ok": true,
+      "facts_passed": 34,
+      "facts_failed": 0
+    }
+  },
+  "verified_facts": 256,
+  "gaps": {
+    "price_spec": [],
+    "tech_roadmap": [],
+    "policy": [],
+    "sentiment": [
+      "一汽-大众ID. AURA L5：核实上市日期为2026年12月17日，含上市日在内的首七日为12月17日至23日；目前取得的汽车之家上市讨论主要覆盖12月17日至19日，未覆盖完整七日。",
+      "一汽-大众ID. AURA L5：未获得可引用的懂车帝首周车友圈讨论，无法验证汽车之家出现的价格、品牌溢价、电池和辅助驾驶争议是否跨平台反复出现。",
+      "一汽-大众ID. AURA L5：汽车之家样本以价格推演帖、发布会现场帖及回复为主，不能作为认证车主的长期用车报告，也不足以统计正负面舆情比例。",
+      "一汽-大众ID. AURA L5：未取得认证车主关于电池供应商可靠性、电池衰减、辅助驾驶实际表现、车身装配、异响或其他制造质量问题的可核验证据；论坛的供应商品牌质疑不能认定为产品质量缺陷。",
+      "一汽-大众ID. AURA L5：未获得独立机构核实的锁单、退订、实际交付或上险注册数据，无法核验厂商预订数的实际转化率。",
+      "一汽-大众ID. AURA L5：未找到能够证明与ID.ERA 5S发生实际客户分流、订单转移或渠道协同的公开数据，目前只有媒体对竞争关系及动力路线差异的判断。",
+      "比亚迪第三代秦PLUS EV：核实上市日期为2026年12月16日，含上市日在内的首七日为12月16日至22日；未获得足够的懂车帝、汽车之家、微博或小红书同期预订用户及车主原帖，无法确认反复出现的用户评价。",
+      "比亚迪第三代秦PLUS EV：尚未找到2026年12月可核验的第三代纯电车型车主实际续航、辅助驾驶表现、座舱使用体验和产品质量投诉；现有冬季续航担忧属于媒体推测。",
+      "比亚迪第三代秦PLUS EV：未查到明确针对第三代秦PLUS EV的厂商预订量、上市订单量或独立交付及上险注册数据，不能采用秦家族、DM-i车型或其他车型的订单数字替代。",
+      "小鹏MONA M03：未找到2026年12月可核验的最新限时权益价、终端成交价及各配置版本同期成交差异，年度款上市价仅作为公开价格基准。",
+      "小鹏MONA M03：未获得足够的2026年12月同期车主原帖，无法确认实际续航、冬季能耗、辅助驾驶、座舱易用性及产品质量方面的重复性好评与投诉。",
+      "小鹏MONA M03：检出的部分论坛用车报告涉及旧款车型，且存在辅助驾驶配置被回复者质疑的情况，未将其作为同期可靠车主口碑纳入事实表。",
+      "三款车型：未找到足够的同期用户直接横评或独立媒体逐配置横评，无法确定消费者对三车各版本性价比的普遍排序；指导价、限时权益价和带置换条件的优惠价不能直接视为同口径成交价。",
+      "三款车型：当前可引用资料不足以开展具有代表性的跨平台情绪比例、投诉频次、声量趋势或车主满意度排名。"
+    ]
+  },
+  "briefing_rewrites": 1,
+  "briefing_ok": false,
+  "numbers_in_briefing": 63,
+  "numbers_traced": 62,
+  "usage": {
+    "researcher:price_spec": {
+      "total_tokens": 14099,
+      "prompt_tokens": 13647,
+      "cached_prompt_tokens": 5451,
+      "completion_tokens": 452,
+      "reasoning_tokens": 0,
+      "cache_creation_tokens": 0,
+      "successful_requests": 2
+    },
+    "synthesizer": {
+      "total_tokens": 73094,
+      "prompt_tokens": 70115,
+      "cached_prompt_tokens": 0,
+      "completion_tokens": 2979,
+      "reasoning_tokens": 14,
+      "cache_creation_tokens": 0,
+      "successful_requests": 2
+    }
+  }
+}
