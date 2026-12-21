@@ -90,7 +90,48 @@ def test_mcp_server_exposes_tools_over_stdio():
                 await s.initialize()
                 return sorted(t.name for t in (await s.list_tools()).tools)
 
-    assert asyncio.run(list_tools()) == ["fetch_page", "find_in_page", "web_search"]
+    assert asyncio.run(list_tools()) == ["fetch_page", "find_in_page", "search_and_open", "web_search"]
+
+
+def _fake_serper(monkeypatch, links):
+    monkeypatch.setenv("SERPER_API_KEY", "test")
+
+    class R:
+        status_code = 200
+        def raise_for_status(self): pass
+        def json(self): return {"organic": [{"title": f"标题{i}", "link": u, "snippet": "摘要里的假数字8.88万"} for i, u in enumerate(links)]}
+
+    monkeypatch.setattr(mcp_server.httpx, "post", lambda *a, **kw: R())
+    monkeypatch.setattr(mcp_server, "_blocked_hosts", {})
+
+
+def test_web_search_hides_snippets_and_drops_google_redirects(run_env, monkeypatch):
+    _fake_serper(monkeypatch, ["https://www.google.com/goto?url=abc", URL])
+    out = mcp_server.web_search("AURA L5 价格")
+    assert URL in out and "google.com" not in out and "8.88" not in out
+
+
+def test_search_and_open_really_fetches_and_returns_verbatim_lines(run_env, monkeypatch):
+    _fake_serper(monkeypatch, [URL])
+    out = mcp_server.search_and_open("AURA L5 价格", "售价 万元")
+    assert QUOTE in out and "8.88" not in out and "填充正文" not in out
+    assert load_fetched_urls(run_env / "audit.jsonl", branch="price_spec") == {mcp_server.normalize_url(URL)}
+
+
+def test_search_and_open_failed_page_is_not_citable(run_env, monkeypatch):
+    _fake_serper(monkeypatch, [URL])
+    monkeypatch.setattr(mcp_server.httpx, "get", lambda url, **kw: _Resp(PAGE_HTML, 404))
+    assert QUOTE not in mcp_server.search_and_open("AURA L5 价格", "售价")
+    assert load_fetched_urls(run_env / "audit.jsonl") == set()
+
+
+def test_blocked_host_is_not_hit_again(run_env, monkeypatch):
+    calls = []
+    monkeypatch.setattr(mcp_server, "_blocked_hosts", {})
+    monkeypatch.setattr(mcp_server.httpx, "get", lambda url, **kw: calls.append(url) or _Resp("denied", 567))
+    assert mcp_server.fetch_page(URL).startswith("ERROR")
+    assert mcp_server.fetch_page(URL + "?p=2").startswith("ERROR")
+    assert len(calls) == 1 and load_fetched_urls(run_env / "audit.jsonl") == set()
 
 
 # ---------------------------------------------------------------- 事实表质检

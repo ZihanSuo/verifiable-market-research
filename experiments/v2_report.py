@@ -62,7 +62,7 @@ def fetch_stats(runs: list[Path]) -> dict[str, Counter]:
     stats: dict[str, Counter] = {}
     for run in runs:
         for r in read_audit(run):
-            if r["tool"] == "fetch_page":
+            if r["tool"] == "fetch_page" and not r.get("skipped"):  # 被拒后主动跳过的不算请求
                 host = urlsplit(r["url"]).netloc
                 stats.setdefault(host, Counter())["ok" if r["ok"] else "fail"] += 1
     return stats
