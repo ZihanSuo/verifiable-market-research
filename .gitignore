@@ -44,3 +44,5 @@ _backups/
 # v2：抓到的网页全文只用于质检比对，不进仓库
 outputs_v2/**/pages/
 outputs_v2/_scratch/
+# 给 Claude Code 的任务说明，含个人信息，不进公开仓库
+docs/claude_code_task.md
